@@ -1,57 +1,29 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="EN┃ AMAZON PRIME",EN┃ Harvest (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2442612.mkv&play_token=cL57T1HmIk&type=movie
-#EXTINF:-1 tvg-logo="" group-title="EN┃ AMAZON PRIME",EN┃ Ghosts: The Possession of Button House (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2442611.mkv&play_token=d00ju3KodC&type=movie
-#EXTINF:-1 tvg-logo="" group-title="EN┃ AMAZON PRIME",EN┃ Daniel and the Fiery Furnace (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2442608.mkv&play_token=7dzARHbCn1&type=movie
-#EXTINF:-1 tvg-logo="" group-title="EN┃ AMAZON PRIME",EN┃ Clashing Through the Snow (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2442607.mkv&play_token=8xLsPps3d8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dmxxKMl4pmsfUGRbSCtVW7KreS6.jpg" group-title="EN┃ AMAZON PRIME",EN┃ The Rivals of Amziah King (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2419431.mkv&play_token=ec2AIn4okD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qtNdrKvD5MqvUbAQEja5WaKuVN1.jpg" group-title="EN┃ AMAZON PRIME",EN┃ King Ivory (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2419430.mkv&play_token=nroTcAmJke&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vlKgtTrLlcv2OCFETv6VTqQyLuP.jpg" group-title="EN┃ AMAZON PRIME",EN┃ First Christmas Home (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2419426.mkv&play_token=QqtTsnNFuw&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oV5r8NlY2qJbttdoH0kVd3q2AnI.jpg" group-title="EN┃ AMAZON PRIME",EN┃ Time for Them to Come Home for Christmas (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2416575.mkv&play_token=Ge2sOYmfBj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x4d5qYyjYBJcYIFujoVIKURod28.jpg" group-title="EN┃ AMAZON PRIME",EN┃ National Theatre at Home: War Horse (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2365178.mkv&play_token=hyRXBklyVj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dnyHZJgy31bUGZmtTMpnGJK85cU.jpg" group-title="EN┃ AMAZON PRIME",EN┃ T Bird (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2365171.mkv&play_token=0hBYqFvHQU&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hUeokUVXBCgLYf6pUSsEGJAQBjd.jpg" group-title="EN┃ AMAZON PRIME",EN┃ Heel (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2365160.mkv&play_token=IuvVPbedXn&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5tmffZhi559MC3FzPi48I7UMJJR.jpg" group-title="EN┃ AMAZON PRIME",EN┃ Camp (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2365154.mkv&play_token=f1TNeXyipv&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6dbCO59o0FZ3EPH0sgUC71h00uP.jpg" group-title="EN┃ AMAZON PRIME",EN┃ Do Or Die (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361005.mkv&play_token=XWipePqPqP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g6Z1LHeKNoh87xmQOI7xk59m008.jpg" group-title="EN┃ AMAZON PRIME",EN┃ Blue Emanuelle (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361004.mkv&play_token=Ey2VZK3eKi&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gUAWodBBFn35ODmgdEOL6dLj3p4.jpg" group-title="EN┃ AMAZON PRIME",EN┃ Verity (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360999.mkv&play_token=VfNDqCUe9H&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uS8yoiA6NfsuYeOTbVfpem8Ib9.jpg" group-title="EN┃ AMAZON PRIME",EN┃ V/H/S/MIXTAPE (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360998.mkv&play_token=5P0RCbwFX6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1HW5lVwsuLo6CHW3i9Cm240jLL2.jpg" group-title="EN┃ AMAZON PRIME",EN┃ Union County (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360997.mkv&play_token=7EgEhxO8YZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5RZs7BrmQEz498HIOV0fnyYmgZ1.jpg" group-title="EN┃ AMAZON PRIME",EN┃ The Weight (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360995.mkv&play_token=XRmCKWM4lm&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wGNiQH6EfbmV7jBHmrRf4kA1WIw.jpg" group-title="EN┃ AMAZON PRIME",EN┃ The Uprising (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360994.mkv&play_token=B5XMNBWQHO&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jFiMdTG8Hw41A3VxrzLEWtMFIYX.jpg" group-title="EN┃ AMAZON PRIME",EN┃ The Stunt Driver (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360993.mkv&play_token=pGKOMxqSCZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg" group-title="EN┃ AMAZON PRIME",EN┃ The Mongoose (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360991.mkv&play_token=WqAkkbZaIZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bBAeq5GAt6QKUL5eS0UalflLysH.jpg" group-title="EN┃ AMAZON PRIME",EN┃ The Militia (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360990.mkv&play_token=XGizH9eQfi&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tGzHMnQF42fT0BZcIEWf0sobeAq.jpg" group-title="EN┃ AMAZON PRIME",EN┃ The Fix (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360988.mkv&play_token=dF1H2Ak6wo&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zShaBZCBknqIFEzZp5BfETKV5ho.jpg" group-title="EN┃ AMAZON PRIME",EN┃ The End of Oak Street (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360987.mkv&play_token=DzRczMbKFz&type=movie
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMigBYbBj7rdh6L3ErK36dSDxpLBj-EYALbWVCwwwo58F3mveZ6TXJw98&s=10" group-title="EN┃ AMAZON PRIME",EN┃ The Christmas Rewrite (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360985.mkv&play_token=Cbe8gVQBfn&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i2cNnJg1pkez7b4B1DUAjUdJ1FD.jpg" group-title="EN┃ AMAZON PRIME",EN┃ She Dances (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360983.mkv&play_token=Uj1viOZt9F&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a54YwgUQpdSH1jR2pmDULuujaQU.jpg" group-title="EN┃ AMAZON PRIME",EN┃ Rosebush Pruning (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360982.mkv&play_token=AcfjJEwZUP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8Ytng6mEmuaNJbIw7bYCC24gsW8.jpg" group-title="EN┃ AMAZON PRIME",EN┃ Primetime (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360980.mkv&play_token=7w0VfepBAc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Dasher (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459812.mkv&play_token=9aIBPNdCby&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6uFfmr790HSdCJcfCeQcltAZUrt.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Chico Bon Bon and the Very Berry Holiday (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459811.mkv&play_token=AXVoZxzv44&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/evas4bB5grpqliq4vb2wl3m6XA6.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Carlos Almaraz: Playing with Fire (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459810.mkv&play_token=pfImGBxBgB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Iz8x7wTsa4Xe7Cl4DM0mk9WWMZ.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Baby Mamas (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459809.mkv&play_token=pvbirp4hvY&type=movie
+#EXTINF:-1 tvg-logo="https://a.ltrbxd.com/resized/film-poster/1/4/6/4/8/8/9/1464889-give-me-the-ball-0-600-0-900-crop.jpg?v=68492dac36" group-title="EN┃ AMAZON PRIME",┃EN┃ givemetheball (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459808.mkv&play_token=78heJx8Krc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/256r0WmLu730bca8q52OxoSJZnD.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ 12 Days of Christmas Eve (2004)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459807.mkv&play_token=3LPoblA9w9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Spider-Man: Brand New Day (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459805.mkv&play_token=CB7ONDsLbI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bZ3djZqj4ghdLaAetVewmwJYkLB.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Sins of an Amish Husband (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459804.mkv&play_token=68TyuMSz47&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wfvv8XuQfdoFp5OxRa6pSoN4Qox.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Meet Monica Velour (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459802.mp4&play_token=gmkoyVwRlE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sLrcPTbhpGfRLVlcECCzjl5hkzu.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Kwik Stop  (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459801.mkv&play_token=LIubDQHslC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9H2UkD2zfVSG7vU9a3g5kLcgOyH.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Killer Charm (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459800.mkv&play_token=deGbEBVvdC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2fLUCNV3UxL3qUwpsVvXjBJ2hQT.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Crocodile Dose (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459797.mkv&play_token=tflE7usQUX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9l1NuFjel2j89hiuiJbsxfblqjy.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Clayface (20260
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459796.mkv&play_token=JnCDyMEbTZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nqaVaz8wTUwV2UNjjxJ46CjEaqV.jpg" group-title="EN┃ AMAZON PRIME",┃EN┃ Christmas Delivered (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2459795.mkv&play_token=4W1MEHUwTM&type=movie

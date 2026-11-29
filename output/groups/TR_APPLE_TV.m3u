@@ -1,29 +1,29 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ Kötü Huy (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1751305.mkv&play_token=mwOXXlfUCc&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ Sesin Hikâyesi (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1742782.mkv&play_token=l93fYp8FNA&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ Giant (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1742314.mkv&play_token=bc7XYx5sP8&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ The Instigators (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739400.mkv&play_token=QsEwpiDuAZ&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ The Beanie Bubble (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739397.mkv&play_token=gyE6y4Wtgp&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ The Banker (2020)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739396.mkv&play_token=YYAPI1CGh0&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ Raymond ve Ray (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739312.mkv&play_token=ZQ0Z2BvJt2&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ Hayvan Mezarlığı: Kan Bağı (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739307.mkv&play_token=5kCZfncaAA&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ Flora and Son (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739304.mkv&play_token=3OgzRDLqAq&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ Fingernails (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739303.mkv&play_token=m5XbENchAV&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ Causeway (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739299.mkv&play_token=535CQxbp42&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ Star Trek: Bilinmeze Doğru (Star Trek Into Darkness)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400213.mkv&play_token=WiWAbN6TnC&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ Star Trek
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400187.mkv&play_token=JsaD03xygk&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ APPLE TV+",TR┃ London Calling
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400181.mkv&play_token=iVfhylHJbs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s9Gev2eDPnYeoS1B2QwqSqXBHYb.jpg" group-title="TR┃ APPLE TV+",TR┃ Kötü Huy (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1751305.mkv&play_token=dRzM8WbSx8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vFqxkexPDfkafDT4hjyHRA3zbFv.jpg" group-title="TR┃ APPLE TV+",TR┃ Sesin Hikâyesi (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1742782.mkv&play_token=kLpVT3Mum1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kd2AEp0yK5b3gNZILMcSJyY5NI3.jpg" group-title="TR┃ APPLE TV+",TR┃ Giant (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1742314.mkv&play_token=ydrSQkyWgD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dnYWsIFDmygCjNg65rY3uBymx81.jpg" group-title="TR┃ APPLE TV+",TR┃ The Instigators (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739400.mkv&play_token=Xt2qxnNo4J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9YDW8dCrQyRpppK5985hKY1Mc8X.jpg" group-title="TR┃ APPLE TV+",TR┃ The Beanie Bubble (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739397.mkv&play_token=MuMiel0MaZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/biXzsw22U6vSd0XktmZwAOc4uik.jpg" group-title="TR┃ APPLE TV+",TR┃ The Banker (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739396.mkv&play_token=q2q67wrxz0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fdKZmSQHD17JjGUYkluhpttgJRi.jpg" group-title="TR┃ APPLE TV+",TR┃ Raymond ve Ray (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739312.mkv&play_token=NLbZISdXJq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mPyNQD92BhShuws1qlsOTG6rC2a.jpg" group-title="TR┃ APPLE TV+",TR┃ Hayvan Mezarlığı: Kan Bağı (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739307.mkv&play_token=QpxB4kYkEp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pq2p8ovf8PZps2HafvJaLrZK8gS.jpg" group-title="TR┃ APPLE TV+",TR┃ Flora and Son (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739304.mkv&play_token=83RnqhcJW9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q04g3un61aeBoheQEso7enM28AF.jpg" group-title="TR┃ APPLE TV+",TR┃ Fingernails (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739303.mkv&play_token=DbuL7GOsnV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bUzKIqFIS05Ss31zRTfZfHJIgDP.jpg" group-title="TR┃ APPLE TV+",TR┃ Causeway (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739299.mkv&play_token=eKGzMyz4Qr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mkq9Kh1mbWcvo3bOH5ryYwYRvUS.jpg" group-title="TR┃ APPLE TV+",TR┃ Star Trek: Bilinmeze Doğru (Star Trek Into Darkness)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400213.mkv&play_token=jvtZnsXhax&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lV5OpzAss1z06YNagOVap1I35mH.jpg" group-title="TR┃ APPLE TV+",TR┃ Star Trek
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400187.mkv&play_token=pW1AlRWQcD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cpQ4VxBJO7vGV3IUdKzSNf4tH9V.jpg" group-title="TR┃ APPLE TV+",TR┃ London Calling
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400181.mkv&play_token=ZmzxuEnk4R&type=movie

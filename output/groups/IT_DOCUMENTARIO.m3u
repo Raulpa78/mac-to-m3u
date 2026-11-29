@@ -1,29 +1,125 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ Napoli magica
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1148827.mp4&play_token=PCXHo2pZNc&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ Il Re di Napoli - Storia e leggenda di Mario Merola
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1148780.mp4&play_token=te4f0DCuHm&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ Edoardo Bennato - Sono solo canzonette
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1148745.mp4&play_token=rSiSCrqWgU&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ Caccia all'uomo - Cesare Battisti  una vita in fuga
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1148730.mp4&play_token=KkLt5Sxk3n&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ Mia Martini - Io sono Mia
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1146878.mp4&play_token=2w5mfKNWo1&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ Mad City Chickens
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107342.mp4&play_token=gttXl5zLQk&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ Liftoff!: Success and Failure on the Launch Pad
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107253.mp4&play_token=vquUFLTRBu&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ La prima onda - Milano al tempo del Covid-19
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107205.mp4&play_token=m8s3oOrJGy&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ La Maison
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107199.mp4&play_token=p1J6n5vnIA&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ La divina cometa
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1105153.mp4&play_token=4dixFEPhIT&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",Kedi - 2017
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1105092.mp4&play_token=YKoNoOPN7Q&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ Il viaggio degli eroi
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104977.mp4&play_token=qFFNWWzs7z&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ Il mio amico Massimo
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104964.mp4&play_token=fgdDHuSENc&type=movie
-#EXTINF:-1 tvg-logo="" group-title="IT┃ DOCUMENTARIO",IT┃ I cacciatori del cielo
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104909.mp4&play_token=WKRrDEaHZx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4x1wcTCcOQbfoUN9XWn2O0mvv9j.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Napoli magica
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1148827.mp4&play_token=HjZ0GOl7Ge&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rpU7zD5h5uYpauZIFZ94VlbBK86.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Il Re di Napoli - Storia e leggenda di Mario Merola
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1148780.mp4&play_token=NxtevrHn80&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/67UoJlORb1d4LQ1JwLukpicZRoO.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Edoardo Bennato - Sono solo canzonette
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1148745.mp4&play_token=jolsubzp8D&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nq5PGv86I7g9tSG2zMSExLHu0ci.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Caccia all'uomo - Cesare Battisti  una vita in fuga
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1148730.mp4&play_token=y7u2TkA4XU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uAZMY2je5PSoLrjvMLBZanKGXca.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Mia Martini - Io sono Mia
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1146878.mp4&play_token=9r7xe9jTYF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4o0YkacUNiMGi0C9hPXqwkYYiOW.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Mad City Chickens
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107342.mp4&play_token=cAgfGlBXR5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rwoDtiLWtICw7qWjnYPJmJafern.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Liftoff!: Success and Failure on the Launch Pad
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107253.mp4&play_token=mPBfuUGozd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cLQg6N2t8AS0tWIgcGvKnMIarHz.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ La prima onda - Milano al tempo del Covid-19
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107205.mp4&play_token=Rsqmjs7D7t&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5fDVJn6NcJNJExgkl6M3LrPYeDm.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ La Maison
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107199.mp4&play_token=IY8vYeyJmz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7DXFkSFDuZh1JPWJzKYOWWaYnDW.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ La divina cometa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1105153.mp4&play_token=VMGVea33pJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A2tHjuF0bey1AN0NbS9fLXOUH0t.jpg" group-title="IT┃ DOCUMENTARIO",Kedi - 2017
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1105092.mp4&play_token=0GP19CTAcI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2rhO8IcuRjd738TaNrkEnwRUtVY.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Il viaggio degli eroi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104977.mp4&play_token=QwLzWJvsAK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jCxlkbivt6veDvP7bxlyR8uVJ6I.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Il mio amico Massimo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104964.mp4&play_token=V65qIT2SxQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/UKBQOZ9wxMMbqRlOhNJ85GK2pe.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ I cacciatori del cielo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104909.mp4&play_token=19GM1nrwHh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3MZEQZNUL08SVwO3kF5iCcjxztO.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Gloria
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104668.mp4&play_token=m4NE6oMcjE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ve5X6t4kbYEDo5uzHzbXv0RXxJN.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Franco Zeffirelli  conformista ribelle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104543.mp4&play_token=IVYIY67QnZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cjOD8XjP3m0ywVaMnjJfcJigjHJ.jpg" group-title="IT┃ DOCUMENTARIO",Figli del destino - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103901.mp4&play_token=RA5QGKiA4y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fyRwh8mFXONhiRAtuCbrFEyngcW.jpg" group-title="IT┃ DOCUMENTARIO",Fuocoammare - 2016
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103865.mp4&play_token=0Iv4EiWEV7&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuSGSIcXYZnXd2O5icb2h8ZW4mHeD6U3aGMw&s" group-title="IT┃ DOCUMENTARIO",IT┃ Fifty Old Dogs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103845.mp4&play_token=qzRDHrIlZY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mhRvuteVAWJe8J5QeGbRKeDRtdA.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ #Female Pleasure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103832.mp4&play_token=DZtPK84ZSn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6NcYnLOIg8V2ysBbQdajcejL8jc.jpg" group-title="IT┃ DOCUMENTARIO",Fastest - 2011
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103808.mp4&play_token=LAD7X8RiLX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7xkEZq1l7ixl2Beu63C3RRcpyXC.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Funghi fantastici
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103792.mp4&play_token=fYufcJFiOg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/igtALo7638WulIIdBSQetdjFGWN.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Family Romance  LLC
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103779.mp4&play_token=CcltmTva9d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nm2L53AHKX2aju50reUfRmzMksn.jpg" group-title="IT┃ DOCUMENTARIO",La Ch'tite Famille - 2018
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103777.mp4&play_token=ZuLx7DMAEh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f6NoGTsmu0t7sTGqvfZ8oraRPwp.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ End Game
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103714.mp4&play_token=yFXPSvATwD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gfPvRUBeWz3EWIYR8YuIPnTK3am.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Diego Maradona
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103526.mp4&play_token=3NFdcjjNUR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/orY9G1ZylaVnqPPjQ1M6cEArA6U.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Diabolik sono io
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103509.mp4&play_token=LxU9uRmcLz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dFIa89v7Tk1AsJImbxnpk8OwNwX.jpg" group-title="IT┃ DOCUMENTARIO",David Bowie: Five Years - 2013
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103408.mp4&play_token=MGNARMd9gB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yyTF9pkhQHXpFqGTlPoXfiliyqd.jpg" group-title="IT┃ DOCUMENTARIO",Dario Fo  l'ultimo Mistero Buffo - 2022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103392.mp4&play_token=9STk7inPpc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9UkITjHB63x9Gxp4HGJdBXTQaEJ.jpg" group-title="IT┃ DOCUMENTARIO",From Rocky to Creed: The Legacy Continues - 2015
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103366.mp4&play_token=8tG6na9VAQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zifAMOwCT8yY5Wcl7NlA9x6hjcF.jpg" group-title="IT┃ DOCUMENTARIO",Counterpunch - 2017
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103334.mp4&play_token=SPh8VLI8w1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xOqE6TmUecwMPw81FSAtkIAFSjV.jpg" group-title="IT┃ DOCUMENTARIO",Caffè sospeso - 2017
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103300.mp4&play_token=4ekqzTcgTv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6WZWieLROGZc60Jamo4w9d2QKFL.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Chiedi chi era Giovanni Falcone
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103249.mp4&play_token=yyxgu4pNJg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4hMk90YdXFRBjqqzusmy3titedv.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Caterina Caselli - Una vita  100 vite
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103221.mp4&play_token=GRiy3737b1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n3v6w8jAHeNu7yqMG54z6OZ1MUd.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Night Cruise
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046522.mp4&play_token=2tdANHvYmC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/beu8TQ6ODnaL5E3MXGet7lA0gI1.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Mosul
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046446.mp4&play_token=m6dkQiElSm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rQfutJfJL3SgcThccDdaK8JVp81.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Millennium Actress: Tracks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046404.mp4&play_token=t3DZPyebhF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rVJ2JRvx9oMmPgy1fwbdecaJAPe.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Promises
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046333.mp4&play_token=GBEUXV79Eh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qnhSrCVfNiSkV9YnEEgUHHrl4eo.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Pooh - Un attimo ancora
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046306.mp4&play_token=QAG4XPvoow&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qe7v15X1vry5q6SgGPncq2nwADc.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Fuoristrada
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046167.mp4&play_token=Gjj1t4chZF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5s9U8h7NWHhXqWxqu2QtOGnP7WX.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Racing Extinction
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1045966.mp4&play_token=HPX731aoTc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q59vHz5l2aiP3SpxVlXoAx7nWF8.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Tetris: From Russia with Love
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1045943.mp4&play_token=ioy923suex&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hnYrGNcj1KKE8Vs4FjVvAafXceK.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Take Your Pills
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1045908.mp4&play_token=2V1pRKzEAf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uNVN5MyQOAOKoqWL9ClVVWbZbW1.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Stuntman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1045869.mp4&play_token=9S6H71C4Bt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uQpuTtCrRijWyTiPPzYCL92XWYM.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ SOS: The Salton Sea Walk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1045811.mp4&play_token=I0ApQ3eSey&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r84Qve8mVeDXBKnSnBSQIS2OaD.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ The Eyes of Tammy Faye
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1044970.mp4&play_token=7MENRWHvfI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jAmRetaZoCfJBF3pAg63Kzm4UTl.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Dream Team
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1044955.mp4&play_token=o0JXcfvBTx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/69bsIXyzJhhM9rPxpHkGPdbRjAc.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ The Connection
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1044920.mp4&play_token=V9PPwHhSi8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x1fXNHPv0oHJVMmxQodBTFm0LQ6.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ The Short Game
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1044812.mp4&play_token=rgN7xtNHTG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9WDEURULdOYI6j9I8rnaQTM3h3P.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ The Manor - Una famiglia a luci rosse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1044718.mp4&play_token=DTjJXXHVTt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/czL0pSnPEEJJsjrJzg8q86ALvnE.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Generazione Marte
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1044706.mp4&play_token=JSVAZNdq1u&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4qzgxaWtAtl19YwHvtQ1E8Kju6P.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Bikram: Guru dello yoga  predatore sessuale
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1043131.mp4&play_token=gD1h2wlpIZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pfhZmNseXeMTytzSOIpmR3ydC6c.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Band
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1043071.mp4&play_token=2pWvDMWGT5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kArMnk5utn2fEYr9hkMfKSPTcRE.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Assalto al cielo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1042996.mp4&play_token=5tgnjpoIse&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tQtK78GtQrF28i94VGGOJvwZLQ2.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Arnoldo Mondadori - I libri per cambiare il mondo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1042989.mp4&play_token=Tw4DUVZykB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/he85BGyoCi42KWtwkC2sXlqdkWQ.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Amanda Knox
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1042924.mp4&play_token=6YMwnp0pQK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rLJsyoJabFR95hj4KUDAnz79rdX.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Ailo - Un'avventura tra i ghiacci
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1042832.mp4&play_token=cGivmRkPCn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AsxZEpO00TLI3VY2mrxMZC5jESv.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Gladbeck flippt aus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1042760.mp4&play_token=QKhl0H6ewI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqB9nUa6Dpr6fzbhk0PUggMnLeE.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ WILL
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1041850.mp4&play_token=dfPiBbQIOh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h5tYmdB90dRv0IFrd86xpZyQ2mp.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Stavamo bene insieme
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1041812.mp4&play_token=PxKB20LjCv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6QzpoBnPnfdI4AfUodvXHl8WZFS.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ The Wasteland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1041594.mp4&play_token=sf7Vq9w8CT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/efAxEHMvlgE4qterU0FWwovxkOa.jpg" group-title="IT┃ DOCUMENTARIO",IT┃ Trattieni il respiro: un tuffo sotto il ghiaccio
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754850.mkv&play_token=GZLkw0Wht6&type=movie

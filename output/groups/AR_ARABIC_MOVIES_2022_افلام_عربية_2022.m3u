@@ -1,147 +1,379 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/doOEZ3OV8O7bvGRnOPevO8B382y.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ الدعوة عامة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1405031.mkv&play_token=1y0TBE1evY&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cXD23v93qyFwXNBz3Z5kaTMac9h.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃   كيرة  والجن
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1364004.mp4&play_token=R5Br7beCGj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o1wRIwEttuWUByTm1wXsfCstNlh.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ الرجل الذي باع جلده
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326106.mp4&play_token=OvbrU7Zo70&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a1ZodPxxpjz7BNCo6h4q8M9iR65.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ 90 يوم
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1322409.mkv&play_token=U9MOglkLJd&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sx4cvAJaG9Uk5NkK8doG4j13upQ.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ وقفة رجالة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1319099.mp4&play_token=IKyooDsSXa&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/64JNudrfAbV3uEy6s1EdJ0yHttt.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ ١٩ ب
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1319016.mp4&play_token=PER5CHjSSo&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oGvqPQ07IEEnygNYFBr2xp0ZxSt.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ 11:11
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318781.mkv&play_token=0rgos7asok&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pGiwg30vb0ir5yNhuZpVrEDXzo8.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ كاملا
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191218.mp4&play_token=23VG7n13Sq&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41tQUgUXh0fHB9vGoLJRmmLuCW9.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ مشكي و عاود
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1032285.mkv&play_token=ssMv1jmGNG&type=movie
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/jjM4WfKw/150x150-20bd64c248f3b9cdfc1190773c42fd6cb987e0690c7d93a385462816a1873791.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ أخ
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=997134.mkv&play_token=rulL5oGH89&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJOPgEAAO7FjV0ODrSuw3CFALG8.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ ضيوف شرف
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=974295.mkv&play_token=i3dS1BhJSK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jxOpp3SiJybVITFhK1B4uKz6wax.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ المدفون يجب أن يبقى
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=965321.mp4&play_token=jNjc5BArTd&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3gA0DiFwY6Zh9XoHTGop28vMHdo.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ تسليم أهالي
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865905.mkv&play_token=zVfVyFCirE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/un228GFGzr1ZLG0VvqeSP4P1C8P.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ فجوة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848127.mkv&play_token=nYy09Rjsgy&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r171FkeIUvxYReLqr5xDkhBMZDu.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ رحلة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848125.mp4&play_token=sqyYlKpiL7&type=movie
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/tgQkzBz0/djqwucynhprpkzsqeklk.webp" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  فلفل أحمر
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848121.mp4&play_token=d3ZuRMgL3z&type=movie
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/4yQRJKNy/e-Bu-Ebgo-ED3rko7-Efg-O29a4-Oq-FK9.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  DNA
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848120.mkv&play_token=GKDr7ClWzp&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y92cTW9pIw3K2AX7l9R6GS1FKZ2.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ أشباح أوروبا
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848102.mkv&play_token=HLBtz4AG37&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6WTbZcNj7fWmzYGQGlosInfZCLA.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ صالون هدى
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848100.mkv&play_token=NCArIeWRsg&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j34pZc2dMgqiyDth0fkXteWEviZ.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ فرح
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=795402.mkv&play_token=gwGRSX83mE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3GQ8TDOhCT1t6UW50qfAQjp2aFa.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ طعم التفاح أحمر
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=771219.mp4&play_token=eux6ZJljOf&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7ZWHKh9gQwlDn8gDTj9InIgWg45.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ تحت تهديد السلاح
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=770886.mkv&play_token=YFj7s4e0Pq&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aFoXZV1wY7LykyuZJPV0zoYRTdF.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ أصحب ولا أعز
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=770884.mkv&play_token=fd4XiE62Sr&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uM7cL5jnXvKMHtDploJu30Gfu27.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃عمهم
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=770882.mkv&play_token=7uzL0qss8v&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m6SxJqwMYmBstrcVLsjbdtiMZJT.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ كامله
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=739249.mp4&play_token=FC3kjMrdZ6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Ajq4nT460EZFZisSrhl5xQOyaz7.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  واحد تاني
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732169.mp4&play_token=27E4Ip3S9d&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8y8ufYZHNuh7Y58kmA9byvPoWBz.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃   هاشتاج جوزني
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732165.mp4&play_token=sK2aO2szr5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8pqrjWCq4ojshgtJca1qat9wvmc.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃   نبيل الجميل اخصائي تجميل
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732162.mkv&play_token=C6czkp65VI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3TlpIP3dE0Z9MhBhQiayLLUmuvK.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ مينون ومناخوليا
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732160.mp4&play_token=wMiY0p82GT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7xItlrzGki3bI6hHC9lXLEAz8gO.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  معالي ماما
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732155.mp4&play_token=5olN08nq8b&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mMGbNF3lGIZIarAc8pmiqX1mDAo.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ كيرة  والجن
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732149.mp4&play_token=ElZLPIwC0L&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y6nQfL4KuDBrqzzUiBlWtq39m3T.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ 14قمر
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732147.mp4&play_token=R0msPjFRji&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8fyBWTFlJDnH3R31h746mxzC8Xp.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ سفاح نابل
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732133.mp4&play_token=4OCRKJYV2R&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3gA0DiFwY6Zh9XoHTGop28vMHdo.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  تسليم أهالي
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732119.mp4&play_token=wSmMDaGhmJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kyIKLxluJQVUHKbyNUbkvgr3avd.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ بحبك
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732109.mp4&play_token=ni6rnvQrs8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/djrr4soQVEMNqcs64u700HcjmTr.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ أميرة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732088.mp4&play_token=ldS1IAjO93&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y92cTW9pIw3K2AX7l9R6GS1FKZ2.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  أشباح أوروبا
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732086.mp4&play_token=KJU6STs6CG&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zta3iaJRh4Zty5n1o3N65PRYbKX.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  تماسيح النيل
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732080.mp4&play_token=rwbpFAFfp5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AbISOCWGfoDWz4tSDkRxYlKbiHi.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  الهيبة الفيلم
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732079.mp4&play_token=fsg399UWca&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oESEbowjIbmSUBbqX1Fd4JRSZzC.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  كوستا برافا، لبنان
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732076.mp4&play_token=s2SK4RM2po&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2An6vEAdQKmMDf6aae8YV1QZnOe.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ الرجل الرابع
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732073.mp4&play_token=wjKdySOoC8&type=movie
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VkHq3LL3/five-minutes-560x315.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ خمس دقائق
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732065.mp4&play_token=pJNBFxVijH&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nEUJO3KSiQnGrFwHqIPV0FsQGa1.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ حدث فى٢ طلعت حرب
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732064.mp4&play_token=Fpt8MczItB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5CZhP9hGBhUmRqWT5PwrFVSTOoL.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ النهر
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732061.mp4&play_token=T2pd00EvS1&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zxLL3IrwMI58oLw7YxTr8R5VsHK.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ الجريمة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732060.mp4&play_token=L5qASqhH98&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2Kn8ESWTC20AlFqUnwahGZbzSl8.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ فيلم الاختيار 3: القرار
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732059.mp4&play_token=VVosWLaBeI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aFoXZV1wY7LykyuZJPV0zoYRTdF.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ أصحاب... ولا أعزّ
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=730860.mp4&play_token=l91qxfkLJi&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vbIG1u31qzyLMtnMU29R1SKbG6O.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ من أجل زيكو
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=730853.mp4&play_token=yLfa4jm3VL&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2U0oAVAE0lDRhNmJPPYhDW9kQ8t.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ آنا
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=730834.mp4&play_token=nsTvNOYKCi&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y6nQfL4KuDBrqzzUiBlWtq39m3T.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃قمر 14
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=730832.mp4&play_token=jsj4zlz9Eg&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6eZ3W3bzOY0QU6wdX13xSMKVKQB.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ 6 أيام
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=730830.mp4&play_token=sIVxFoVTNX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kbMWtalJT2hBwUfa0TiFWPhZwd3.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ فارس
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=727660.mp4&play_token=jYSj1nEQkS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqoubLur5xjUMLkPMQSr9f2qiBd.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ زومبي على جنبي
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=724552.mp4&play_token=2eUj6c4MBB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m4IRp6TLAJxmLfPSI7DBxNHywMd.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ حامل اللقب
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=724542.mp4&play_token=AQAbHl1XwB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wvL3QfygKKh4yV3dRDrYYn4oiRy.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ جدران
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=724541.mp4&play_token=9kYwOAPgBP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ltpfqNusMK8OR1Z0cVNMbqoDlkL.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ الكمين
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722891.mp4&play_token=IISi3Rw91C&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jZ58C9r3KJLdkyCTvRAvQh7tkI5.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ سكة طويلة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722762.mp4&play_token=asO8Qyjl7l&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/70GxBGDYJ5yyjQxsNEBKQ10EtOb.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ خطة مازنجر
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722747.mp4&play_token=hokzBRicC9&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a1iuubGjQA2kmBnzxewxyUFGPE.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  حظك اليوم
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722740.mp4&play_token=Q2bDnzkLPR&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/QfcQrPeaStmlEHqO0Gsl1zR2WI.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ هانوفيل
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722739.mp4&play_token=no8hpVxhwQ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8XWX3z1XAqmmXOnc9d4FSjbWVNG.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ غدوة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722736.mp4&play_token=hk1oDZfb4u&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p5H90Wx2BRsBqrCIKqghijVrMqC.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ مخرج 56
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722730.mp4&play_token=2lNFF42xec&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uM7cL5jnXvKMHtDploJu30Gfu27.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ عمهم
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722715.mp4&play_token=hUDwj4nCIh&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s9otsqxZJHZsNsiSWXcENdGmolG.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ أما عن حالة الطقس
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722713.mp4&play_token=D7EGGdCL2p&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4wofvWbk3vpwdwNgbYkFxxn1cE1.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  الخلاط+
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722711.mp4&play_token=Sdr1BMrgBY&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cpmfv10xQRoGDSZR23d2c8r5epS.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃  الباب الأخضر
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722707.mp4&play_token=zALad1NEEE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mRRme2w4vzAK43QOF1LWVQyTNaZ.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ حياة امرأة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722703.mp4&play_token=wgZaxFzH22&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A61HftZbDnxonBwaRjCwO8cM1Y3.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ طرف ثالث
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722513.mp4&play_token=VGb1QY764g&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eSF27SKEED2zrqbQZ3FeORXutU5.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ فضل و نعمة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722506.mp4&play_token=U5ogYvQrbQ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a1iuubGjQA2kmBnzxewxyUFGPE.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ حظك اليوم
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=663962.mp4&play_token=vG4EgwPsbU&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yodXPhHH0tGlRhvRuQgI99EcLdB.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ الشنطة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=663929.mkv&play_token=2ux4lwETlT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9r36FCAEW3WPmNdCC60rY2KkGuj.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ عروستي
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=663925.mkv&play_token=eaTDnxR384&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mBmzQ30n6hrWecT3GTOFcMhZ3Cb.jpg" group-title="┃AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",┃AR┃ مهمة مش مهمة
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=663919.mkv&play_token=JwzGJxQGhr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nrIzmxlsxplJ4hdYf7zC3BkYfHY.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ يوم الحداد الوطني في المكسيك
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428416.mp4&play_token=gobFlRj4Ws&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428415.mp4&play_token=6SxnMvui70&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428414.mp4&play_token=iFfVT8TrJR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mBmzQ30n6hrWecT3GTOFcMhZ3Cb.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ مهمة مش مهمة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428413.mp4&play_token=ap0USnltCA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428412.mp4&play_token=CZoGg9IPhx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428411.mp4&play_token=qgHLfQYiig&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428410.mp4&play_token=Lyr8ju7CNX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428409.mp4&play_token=Q45k2VIs2v&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428408.mp4&play_token=CciotRlr3h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428407.mp4&play_token=F3LZH4cGlJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bZtWUy8yzNpLsea9CR247ZcPeSF.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ريش
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428406.mp4&play_token=fLikXDhjYm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428405.mp4&play_token=qyVx7YALLp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428404.mp4&play_token=sqJs6e4alK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428403.mp4&play_token=RW0AhHuyzO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qBhwiD38rSWMpWQjOYmBpucl7L8.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ بنات عبد الرحمن
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428402.mp4&play_token=cHSiAzZC1J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428401.mp4&play_token=XvuB7svLZH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ اميرة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428400.mp4&play_token=UvydZtfJ2z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428399.mp4&play_token=Oc14wk7O5T&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428398.mp4&play_token=bnf6P7dHyh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428397.mp4&play_token=VUQhyo6PCG&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الإمبراطور
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428396.mp4&play_token=6dWnpVsdQg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ استدعاء ولي عمرو
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428395.mp4&play_token=FMDzM9ddxK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أوروبا
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428394.mp4&play_token=1sqUfsPE7o&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أربعون عاما و ليلة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428393.mp4&play_token=6o6TZeI5Oy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nrIzmxlsxplJ4hdYf7zC3BkYfHY.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ يوم الحداد الوطني في المكسيك
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428392.mp4&play_token=5C0L60CsUw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4FfRj0P6d5qHGRZQZbZzlk8OaQP.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ La Daronne
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428391.mp4&play_token=o1W7OPWi6y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dJnJRvEunUmjrfFvPRw4iD1vox.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ 12 الثلاثاء
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428390.mp4&play_token=ZkMmwGjQu5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ مافتونسي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428389.mp4&play_token=YW9J6MGzGz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1iAB4FyRXyCQjBmP5DlTbjRTiud.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ عالم التلفزيون
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428388.mp4&play_token=s20vMrawhz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4qlqxVTUVdsqf3f4k0nZO97DQX5.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ زومبي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428387.mp4&play_token=tIjTqLQR8G&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mRRme2w4vzAK43QOF1LWVQyTNaZ.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حياة امرأة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428386.mp4&play_token=lFAxR8Ccpj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oY0XPgaFx64mVigzMMEtMMoTSBq.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ النداهة واحة سيوة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428385.mp4&play_token=g2IV9A0fa0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fsTsIfQD7llNF18KhJrLiEkCrtO.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أخويا
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428384.mp4&play_token=IdfMajABBV&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ 6 ايام
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428383.mp4&play_token=xEqCxMA7aT&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ واحدة كدة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428382.mp4&play_token=SeXTHvV9qz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lv7VHYoLeBzZMdP1tJNWcbqtCSF.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ قبل الاربعين
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428381.mp4&play_token=DSq4hGsLjD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oNnnjmIjU2hqfaWCiN2THQ5VQNQ.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ عا أمل تجي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428380.mp4&play_token=7kwaEpXmhO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rOCzc9makL6HgQIOuhMcUFCPvT5.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ 30 مارس
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428379.mp4&play_token=S3EiqZepGl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ١٩ب
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427469.mp4&play_token=8bjjCSvQ2S&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bCj06VYtD5F0JXMtSnqlh66vTqm.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ويزو سكول
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427468.mkv&play_token=qgk4VxDr2Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sx4cvAJaG9Uk5NkK8doG4j13upQ.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ وقفة رجالة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427467.mp4&play_token=C2Hwrv5hs3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kb59YOQUZ3ZqTKP7me7Oa0myR2K.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ هيليوبوليس
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427466.mp4&play_token=LVpNQjyfB1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7lcEE3NlKmwAI3hc4UtvRH34AhD.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ هوى
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427465.mp4&play_token=oDlxld1gwf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/QfcQrPeaStmlEHqO0Gsl1zR2WI.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ هانوفيل
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427464.mp4&play_token=3pqB3qa2lV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zQm7fZzgoeWrqsW3Tl0oltxRchc.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ موكب المومياوات الملكية
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427463.mp4&play_token=XvwcTu9ScM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7PDFWUSsFixwficdl6pEoIE8fyp.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ملك الحلبة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427462.mp4&play_token=0cl3IPdTS2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ مجنون فرح
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427461.mp4&play_token=mmMRjpFdTg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c79gxPvnRQjP4kWvPEmSblpTy6G.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ماما حامل
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427460.mp4&play_token=F1bhuuHHvN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nlWsbl5zS9HE6xWblbRshPsDg3l.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ لف وارجع تاني
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427459.mkv&play_token=XY6aaGfSK3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9GNke3x9J4rYgErGGsh3QrB81G2.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ قابل للكسر
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427458.mp4&play_token=9yCDmKrGGE&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ فضل ونعمة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427457.mp4&play_token=y9qr0tGo3X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8XWX3z1XAqmmXOnc9d4FSjbWVNG.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ غدوة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427456.mp4&play_token=VKir9WrWAN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yvDJMrv5LilJMV4ZDtPtTb5abkz.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ عياض في الرياض
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427455.mp4&play_token=3RWCsq95Zl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uM7cL5jnXvKMHtDploJu30Gfu27.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ عمهم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427454.mp4&play_token=GQgHhdiGyp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJOPgEAAO7FjV0ODrSuw3CFALG8.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ضيوف شرف
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427453.mp4&play_token=HFZYAVjOoQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6WTbZcNj7fWmzYGQGlosInfZCLA.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ صالون هدى
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427452.mp4&play_token=88FZmVxmRg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mUH9g5gOBuCdJ8WrxVIYN2zdrkq.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ شوجر دادي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427451.mp4&play_token=9zr4mq49f4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zNmgWNdMNB1G3muzYDmXnbATfKU.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ شلبي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427450.mp4&play_token=TphPAOzNF1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yYSjl9sWjy9PpJB5TZ2vp1YF3DP.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حمى البحر المتوسط
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427449.mkv&play_token=7KPvC6wPc0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4BfJWsVJIBZQujqOhvDNVd60gdT.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حظك اليوم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427448.mp4&play_token=mjgXQSTFhx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mj1jl3csdFvQdwUsHyTqyiF9zhx.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حاسب تحلم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427447.mp4&play_token=xW5Q0mOwZs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zhIPprTzuP0cXSribq4LiYjPbjr.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ تاج
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427446.mp4&play_token=fTcb8W9vCM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tORTe56DzndNNFZPUrd4wW6K2nk.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ بيروت هولدم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427445.mp4&play_token=vPU8hU3k1L&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/564xtDPGkU0IlG5KHVIuyZuAGh7.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ المطاريد
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427444.mp4&play_token=y14kk8CfGV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cuAwBpC7iwJoxOUE5J0FPRVBE1K.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الفيل
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427443.mkv&play_token=PXdlly3tVh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/exVFIuYWYyLKXxYHylyVbYJVYnf.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الشاهد الوحيد
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427442.mp4&play_token=kGSAbf32Ki&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ البعبع
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427441.mp4&play_token=xid1kfSXTM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cpmfv10xQRoGDSZR23d2c8r5epS.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الباب الاخضر
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427440.mp4&play_token=SEAtYa76G4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nTFEv5X0g5roVexTbP7TK2VfluE.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الإنس والنمس
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427439.mp4&play_token=GlAA14Q4px&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ 200 جنيه
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427438.mp4&play_token=i7maplOiwu&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ 10 ايام من حياة رجل طيب
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427437.mp4&play_token=Ve30z42mAJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ جعفر العمدة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427436.mp4&play_token=Yto3l7N5LR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427434.mp4&play_token=SsRyzvCIQo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ نسل الأغراب
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427433.mkv&play_token=lPMOcDSSyy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dzuanOd42R7dg6UjAGvfXPGh1j.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ولا غلطة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427432.mp4&play_token=bd4zKkPVn6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6dYlPfAD8kjnSZtjaZiVTZebyeu.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Turning Red
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427430.mp4&play_token=830KPGLjIl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2R7XkEk15ZYrS4uaP8zYm4RZfsE.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ تراب الماس
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427429.mp4&play_token=sSaS6jyds6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1jWHtbVStO98vSg6IpdbOQHD4J5.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ المترجم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427428.mp4&play_token=3czDQ26nFa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bwMtiUTQ2b35rbFUQ5dpwHHRg6e.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ تسليم أهالي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427425.mp4&play_token=1HunsatTXY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sEG7Lutr0u96twQgUihse5ztzWs.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ريما
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427420.mp4&play_token=oIYZyzCAow&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dPjotaHopb6uvm1gRwrQbaYRiJK.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Ralph Breaks the Internet
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427418.mp4&play_token=w6L50i5d6d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zaZhjKrJeWczQ3AotKoQObppEbH.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Pinocchio
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427417.mp4&play_token=9UNmhD3j14&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Nour Wejouh Moharama
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427415.mp4&play_token=9KFAovPfpo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oa6MoJFRezeI08vQQdcOafENYNf.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ نص ساعة جواز
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427414.mp4&play_token=RHxra4dcje&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Mynoun W Manoukhelya
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427413.mp4&play_token=oE1Q2DKzD6&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Mr Harley
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427412.mp4&play_token=dr3DBlpMZ3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ozDxQoN6W4BDhWQfWGSKsZhGt8w.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Luca
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2427000.mp4&play_token=iTs7iZdJs9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ctm5nxLP4hjW8PFTHIrQEomADmI.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ليلة ساخنة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426999.mp4&play_token=y9xpxI4fG1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6KDQmv8dcEpl7bRnX8m7zMkdGVH.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ خلي بالك من عقلك
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426996.mp4&play_token=98KYFupuWw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fUSnc1zbXoCVV3kUvelZLw0Q3IS.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ قلبي دليلي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426994.mp4&play_token=TZyTuPD21Z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AwqazIYfx9I6SQZc6RkUTPtXLmI.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ إسماعيلية رايح جاي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426993.mp4&play_token=5rd6VewvJx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ إسماعيل ياسين في البوليس
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426992.mp4&play_token=M6jyOT1Kkm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6grlbCXYXNHS2Ag03M7xmvmL8c.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حين ميسرة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426990.mp4&play_token=zFHmvKx4SM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Harami Al Hob
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426989.mp4&play_token=DZQlSrkIn1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ همام في امستردام
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426988.mp4&play_token=gk6tgsOKpG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4BGDdtksFITevCG6jLvRkZOF40m.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حلاق السيدات
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426987.mp4&play_token=JNjwDN8Kxr&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حدث في 2 طلعت حرب
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426986.mp4&play_token=OptrvlNYka&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Grace Of Humanity
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426984.mp4&play_token=Q4yeWKaFrq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ygd9zvLuYu8UZWdTDiCJixIIgq.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الست الناظرة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426980.mp4&play_token=gaw8tfNqNK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/exVFIuYWYyLKXxYHylyVbYJVYnf.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الشاهد الوحيد
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426979.mp4&play_token=sb4sH5Tvt3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8a2UrPfcJ9HKxVl2fxBCGSdzqgi.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ احترس من الخط
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426977.mp4&play_token=9d1Dybfzkh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7zRCb33SOYP8xcdodTp7a3XlFyn.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Before We Forget
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426975.mp4&play_token=1CSCp7Te47&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mnBDGJoyXH09BPIplceAFWK1kIE.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ بعد الشر
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426973.mp4&play_token=3M1nMlURId&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ عيب يا لولو عيب
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426972.mp4&play_token=cNRZHNCIb9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dAuhHcgj2JZIQtQoZio1tbDXtdo.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أنا اللي قتلت الحنش
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426970.mp4&play_token=vTkf4hP31u&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ AmisgudedMind
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426969.mp4&play_token=mCn53h5cnV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kJ7U9hfuJbpXaeYcEB75uxPWSuD.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أمير الظلام
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426968.mp4&play_token=I3GBV71Gs6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1pq2OvH8vRIhfjbX6SSUG29sLkc.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ التعويذة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426967.mp4&play_token=z9Y6I16JSE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2An6vEAdQKmMDf6aae8YV1QZnOe.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الرجل الرابع
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426964.mp4&play_token=f8Bk9MoJbS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/odBNLxSioZYnabH3wjvG9Jn9EzD.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الجحيم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426962.mp4&play_token=f3HXn5EeRM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AbISOCWGfoDWz4tSDkRxYlKbiHi.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الهيبة الفيلم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426961.mp4&play_token=VDLUyNZmUW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/isixm5X2sddsLWkYhw14A83h6NH.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الهلفوت
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426960.mp4&play_token=D5DXERjynb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2okYcTFswRqMhbpcszClVCKt0Xw.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الأفوكاتو
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426959.mp4&play_token=HD63eeq6fq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fIcXBKjxfcXHtn5Jpjgy0FqShbX.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ Abboud At Home
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426957.mp4&play_token=ZmGzD6mW5Z&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الشبح
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426956.mp4&play_token=Sjywn7IbCa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mWQ1vBaGmkiwHJRiQw5hjwIVOQO.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ٢٠٠ جنيه
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426955.mp4&play_token=l3vq2y5zhZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/doOEZ3OV8O7bvGRnOPevO8B382y.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الدعوة عامة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1405031.mkv&play_token=NDdJMpfmjd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cXD23v93qyFwXNBz3Z5kaTMac9h.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ كيرة والجن
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1364004.mp4&play_token=0vT30wNwy2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o1wRIwEttuWUByTm1wXsfCstNlh.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الرجل الذي باع جلده
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326106.mp4&play_token=2000mTyIcC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a1ZodPxxpjz7BNCo6h4q8M9iR65.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ 90 يوم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1322409.mkv&play_token=b1Fviq6lQ4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sx4cvAJaG9Uk5NkK8doG4j13upQ.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ وقفة رجالة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1319099.mp4&play_token=BPwzUqEtvn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/64JNudrfAbV3uEy6s1EdJ0yHttt.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ١٩ ب
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1319016.mp4&play_token=webk1ltGUH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oGvqPQ07IEEnygNYFBr2xp0ZxSt.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ 11:11
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318781.mkv&play_token=QvjzFtLbLY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pGiwg30vb0ir5yNhuZpVrEDXzo8.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ كاملا
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191218.mp4&play_token=q1ztpqMEQ4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/41tQUgUXh0fHB9vGoLJRmmLuCW9.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ مشكي و عاود
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1032285.mkv&play_token=bIWODlSAp8&type=movie
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jjM4WfKw/150x150-20bd64c248f3b9cdfc1190773c42fd6cb987e0690c7d93a385462816a1873791.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أخ
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=997134.mkv&play_token=9SFyeCf1ae&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJOPgEAAO7FjV0ODrSuw3CFALG8.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ ضيوف شرف
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=974295.mkv&play_token=66FDKGcGRI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jxOpp3SiJybVITFhK1B4uKz6wax.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ المدفون يجب أن يبقى
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=965321.mp4&play_token=uvbGNfSbZj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3gA0DiFwY6Zh9XoHTGop28vMHdo.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ تسليم أهالي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865905.mkv&play_token=2l0NsBzcRD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/un228GFGzr1ZLG0VvqeSP4P1C8P.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ فجوة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848127.mkv&play_token=lFCn94GL0R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r171FkeIUvxYReLqr5xDkhBMZDu.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ رحلة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848125.mp4&play_token=QAcHa7dfsa&type=movie
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tgQkzBz0/djqwucynhprpkzsqeklk.webp" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ فلفل أحمر
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848121.mp4&play_token=3oT4qWtD8a&type=movie
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4yQRJKNy/e-Bu-Ebgo-ED3rko7-Efg-O29a4-Oq-FK9.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ DNA
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848120.mkv&play_token=fUzfK27Kwu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y92cTW9pIw3K2AX7l9R6GS1FKZ2.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أشباح أوروبا
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848102.mkv&play_token=g2rtSWVsxC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6WTbZcNj7fWmzYGQGlosInfZCLA.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ صالون هدى
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=848100.mkv&play_token=dKmlOxSaTC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j34pZc2dMgqiyDth0fkXteWEviZ.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ فرح
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=795402.mkv&play_token=1d0vB5ctOJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3GQ8TDOhCT1t6UW50qfAQjp2aFa.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ طعم التفاح أحمر
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=771219.mp4&play_token=QR8IkJhiWv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7ZWHKh9gQwlDn8gDTj9InIgWg45.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ تحت تهديد السلاح
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=770886.mkv&play_token=w4g2chdMKY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aFoXZV1wY7LykyuZJPV0zoYRTdF.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أصحب ولا أعز
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=770884.mkv&play_token=TGaRD9RQpo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uM7cL5jnXvKMHtDploJu30Gfu27.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ عمهم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=770882.mkv&play_token=4sF9TqMRJg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m6SxJqwMYmBstrcVLsjbdtiMZJT.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ كامله
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=739249.mp4&play_token=A9JhknI9ei&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Ajq4nT460EZFZisSrhl5xQOyaz7.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ واحد تاني
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732169.mp4&play_token=zYZjqjZvvg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8y8ufYZHNuh7Y58kmA9byvPoWBz.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ هاشتاج جوزني
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732165.mp4&play_token=O699itCHuR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8pqrjWCq4ojshgtJca1qat9wvmc.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ نبيل الجميل اخصائي تجميل
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732162.mkv&play_token=KdqpI2S4TZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3TlpIP3dE0Z9MhBhQiayLLUmuvK.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ مينون ومناخوليا
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732160.mp4&play_token=rJniZ6UK1Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7xItlrzGki3bI6hHC9lXLEAz8gO.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ معالي ماما
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732155.mp4&play_token=f7oxhRrdhi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mMGbNF3lGIZIarAc8pmiqX1mDAo.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ كيرة والجن
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732149.mp4&play_token=AwwOlTHCEF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y6nQfL4KuDBrqzzUiBlWtq39m3T.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ 14قمر
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732147.mp4&play_token=thrsNymmyI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8fyBWTFlJDnH3R31h746mxzC8Xp.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ سفاح نابل
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732133.mp4&play_token=VHzz9I8o09&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3gA0DiFwY6Zh9XoHTGop28vMHdo.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ تسليم أهالي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732119.mp4&play_token=KBNTUYI4xq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kyIKLxluJQVUHKbyNUbkvgr3avd.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ بحبك
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732109.mp4&play_token=4ErLpGHnBZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/djrr4soQVEMNqcs64u700HcjmTr.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أميرة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732088.mp4&play_token=8yVaLTlFxn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y92cTW9pIw3K2AX7l9R6GS1FKZ2.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أشباح أوروبا
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732086.mp4&play_token=yYFwYXfefA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zta3iaJRh4Zty5n1o3N65PRYbKX.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ تماسيح النيل
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732080.mp4&play_token=torMkab1uS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AbISOCWGfoDWz4tSDkRxYlKbiHi.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الهيبة الفيلم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732079.mp4&play_token=TdDjvHwxoS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oESEbowjIbmSUBbqX1Fd4JRSZzC.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ كوستا برافا، لبنان
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732076.mp4&play_token=gTiTUqZdAp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2An6vEAdQKmMDf6aae8YV1QZnOe.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الرجل الرابع
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732073.mp4&play_token=7azSE1fU4R&type=movie
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VkHq3LL3/five-minutes-560x315.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ خمس دقائق
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732065.mp4&play_token=apwtKRSK57&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nEUJO3KSiQnGrFwHqIPV0FsQGa1.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حدث فى٢ طلعت حرب
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732064.mp4&play_token=AJGscP7G4t&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5CZhP9hGBhUmRqWT5PwrFVSTOoL.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ النهر
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732061.mp4&play_token=vlThVO1cl7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zxLL3IrwMI58oLw7YxTr8R5VsHK.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الجريمة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732060.mp4&play_token=Frwv936Ez9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2Kn8ESWTC20AlFqUnwahGZbzSl8.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ فيلم الاختيار 3: القرار
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732059.mp4&play_token=spdGJ2Av9M&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aFoXZV1wY7LykyuZJPV0zoYRTdF.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أصحاب... ولا أعزّ
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=730860.mp4&play_token=jIXoImVxYI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vbIG1u31qzyLMtnMU29R1SKbG6O.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ من أجل زيكو
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=730853.mp4&play_token=80dWJTlU2N&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2U0oAVAE0lDRhNmJPPYhDW9kQ8t.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ آنا
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=730834.mp4&play_token=ykq4Fh4dU2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y6nQfL4KuDBrqzzUiBlWtq39m3T.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ قمر 14
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=730832.mp4&play_token=IuKxmuayzY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6eZ3W3bzOY0QU6wdX13xSMKVKQB.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ 6 أيام
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=730830.mp4&play_token=shUokRpqdu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kbMWtalJT2hBwUfa0TiFWPhZwd3.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ فارس
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=727660.mp4&play_token=W5TzAxKOwj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqoubLur5xjUMLkPMQSr9f2qiBd.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ زومبي على جنبي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=724552.mp4&play_token=KAgJf3uf9U&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m4IRp6TLAJxmLfPSI7DBxNHywMd.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حامل اللقب
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=724542.mp4&play_token=OZSd5eYmeR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wvL3QfygKKh4yV3dRDrYYn4oiRy.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ جدران
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=724541.mp4&play_token=5ykwxfNjbE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ltpfqNusMK8OR1Z0cVNMbqoDlkL.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الكمين
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722891.mp4&play_token=EM9A2L74cx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jZ58C9r3KJLdkyCTvRAvQh7tkI5.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ سكة طويلة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722762.mp4&play_token=uCQnDzkVod&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/70GxBGDYJ5yyjQxsNEBKQ10EtOb.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ خطة مازنجر
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722747.mp4&play_token=sE16rJtll3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a1iuubGjQA2kmBnzxewxyUFGPE.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حظك اليوم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722740.mp4&play_token=gcETSFAhnK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/QfcQrPeaStmlEHqO0Gsl1zR2WI.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ هانوفيل
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722739.mp4&play_token=rCxI9gWjgf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8XWX3z1XAqmmXOnc9d4FSjbWVNG.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ غدوة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722736.mp4&play_token=eSm9n3w5KM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p5H90Wx2BRsBqrCIKqghijVrMqC.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ مخرج 56
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722730.mp4&play_token=CBrSSnpNDC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uM7cL5jnXvKMHtDploJu30Gfu27.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ عمهم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722715.mp4&play_token=zaAhBFhjso&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s9otsqxZJHZsNsiSWXcENdGmolG.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ أما عن حالة الطقس
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722713.mp4&play_token=ypt2TuUmaW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4wofvWbk3vpwdwNgbYkFxxn1cE1.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الخلاط+
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722711.mp4&play_token=0iJvGNVY9B&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cpmfv10xQRoGDSZR23d2c8r5epS.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الباب الأخضر
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722707.mp4&play_token=1fmg4E9hkA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mRRme2w4vzAK43QOF1LWVQyTNaZ.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حياة امرأة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722703.mp4&play_token=MMqxMFTVft&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A61HftZbDnxonBwaRjCwO8cM1Y3.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ طرف ثالث
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722513.mp4&play_token=plX3nkGKsF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eSF27SKEED2zrqbQZ3FeORXutU5.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ فضل و نعمة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722506.mp4&play_token=4w4XgH24yo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a1iuubGjQA2kmBnzxewxyUFGPE.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ حظك اليوم
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=663962.mp4&play_token=1Za1Yl889U&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yodXPhHH0tGlRhvRuQgI99EcLdB.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ الشنطة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=663929.mkv&play_token=ZeXR1HNrLR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9r36FCAEW3WPmNdCC60rY2KkGuj.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ عروستي
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=663925.mkv&play_token=8JQXajMKim&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mBmzQ30n6hrWecT3GTOFcMhZ3Cb.jpg" group-title="AR┃ ARABIC MOVIES 2022 | افلام عربية 2022",AR┃ مهمة مش مهمة
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=663919.mkv&play_token=c3CjSLHQQe&type=movie

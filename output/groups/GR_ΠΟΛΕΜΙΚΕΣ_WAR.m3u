@@ -1,113 +1,183 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bbADqCeTMMhyUqXWXGlbQgY6oK1.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Forbidden Ground
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1289469.mkv&play_token=M4X7tZS0ot&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1D4vcJmJc58WXarpRtwgd2do9Rg.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Θηρία Χωρίς Πατρίδα [Beasts Of No Nation]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1265968.mkv&play_token=c3iWHoWJxf&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xiomIXcm2WBlcidt7XwnMjRBOtB.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Ο Θάνατος Του Στάλιν [The Death Of Stalin]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1213205.mkv&play_token=Oxp4f0sJOP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bU2Q2rCH5VFrJNKSyx6wSmQZFsX.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Πολεμική Μηχανή [War Machine]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1203118.mkv&play_token=m1lMY0PUdW&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bMG8c80lyEkBXVgyHVqsdQhjgf6.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ The Last Full Measure
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121665.mkv&play_token=CZ8fCULjC0&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jSPTs6c9MQrd2rsrnqMJXQ0o3xz.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Utu
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1116063.mkv&play_token=whOSz3x8XM&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9WtImcI6k9XOcnPmSeN2Kzpf4ay.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Bonhoeffer: Pastor. Spy. Assassin
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1089418.mkv&play_token=sdabxdFKG1&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8htJ7keZTwa08aC9OKyiqaq1cNJ.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Battle Over Britain
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055566.mkv&play_token=k3KBvPOQv6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qtyq9UcYQL20BxtNYWYT7Q9YZ1s.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Against the Sun
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055564.mkv&play_token=dOXtF09Lvc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jDr1iXVPKSdzPMb1QeGwacEL9Vq.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Sometimes in April
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1027116.mkv&play_token=PzfpajldXW&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9e4bjwqLSbEtWBQLQZOM7AKVkuH.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Kobane
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1027113.mkv&play_token=u30SfOxJ33&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/38iMM0sHOqNz315ApF9bEjT4rFA.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Rules of Engagement
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1002352.mkv&play_token=5c05KCJKt8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uzdtS6BjQgEvYucEeVoIXL1lJht.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ The Six Triple Eight
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=991265.mkv&play_token=sGjXnCcItD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JSGH90ofsTL9RSPDkEGv2uoc5y.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Torpedo
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=987827.mkv&play_token=pgdAmb3bL5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y4PHn3ppLXqmhvbI9IphPn2HiZJ.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Katyn
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=987818.mkv&play_token=Zw02ZxgnEm&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6IQEDnHKMvzforhtQW9mwW5kSHB.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ LOLA
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=984367.mkv&play_token=KGSNml41kw&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dgdO3WvlTD9PfTQzoXIH9xYqBbD.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ In Tranzit
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=984366.mkv&play_token=0fkbZVxoOd&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5MhX9z9ZsByU9vtOAozqNRdXiO6.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Persona Non Grata
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983241.mkv&play_token=GkI6a1Ku3h&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zdNWyuim8gpJHe1LtKaDrs43dWz.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Lee
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983234.mkv&play_token=h7O8vjDT77&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/36u474iAHVxoVMOEuHYPsEIfuxu.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Warsaw 44
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=961876.mkv&play_token=iTAhoGf9oK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7RIjrdwyqsjrBsbuHH0VLOq62JG.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Beyond the Line
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=961863.mkv&play_token=2xMBqgNYQ3&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e9tyjbF2rugENtBolTtEhHOXgzD.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Blitz [AppleTV]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=957003.mkv&play_token=OpjmYCXAmJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/buk4VchhkvC7jLV9qwNVRsO8GX0.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Chess Story
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=953134.mkv&play_token=NSEFRme1f8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AhNHLqrz33VVl0cCOWiR38FV78y.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ The Hitler Gang
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=953128.mkv&play_token=sN1DXDuqCh&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p3pHw85UMZPegfMZBA6dZ06yarm.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Hotel Rwanda
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=946990.mkv&play_token=tEljYp4uKN&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zz5PV5ZpKajEP7hHAxGtNfFdb8v.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Downfall
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=930902.mkv&play_token=bAw2jsai47&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/93IGD8AQqUq4JxVyvHSCfBzQBtP.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ The Last Frontier
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=927803.mkv&play_token=tjms4mkY8A&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/skHqceAFYee0JZuYd9MVk2IQggi.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Brothers
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=923651.mkv&play_token=EOu56RG9VN&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xjorsS84euahsmGlnEEeE3LFSVZ.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ 71
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=919247.mkv&play_token=Pdxm8282ke&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AsSxBwz8ubOSneq3C2bBkqAHpz.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ The Shamrock Spitfire
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911582.mkv&play_token=05AdktcoN7&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rgf5T0yy6c6asRbDOk1xa10KTUM.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Only The Brave
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911581.mkv&play_token=WvQTVj7I8w&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a6kFsaDCulCLfYHmKLDKTYaddM4.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Testament of Youth
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911094.mkv&play_token=SnhU3J4SLt&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiK75tIcn8JBi1QnqwBL0CcJtbO.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Northern Limit Line
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911087.mkv&play_token=lEM50nlkJX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a51x5NWJqdzWbFA58dwRgwfgQDj.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Before Dawn
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=909116.mkv&play_token=eW3kn4ZpxK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8BuRgEY3dMw8usxelybUS1K3NMd.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Alone In Berlin
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=909115.mkv&play_token=qZsnQZYfqq&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tWcAb9gFbuQjrAPHA3lfJz0ysJ0.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Lore
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=907138.mkv&play_token=lwrEsYfw2h&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mdQqHr070c4mbfwJ6zani0asSDA.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Company of Heroes
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=905868.mkv&play_token=9p7MzOQKcs&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uq1eYgd0xSSFjVJMXtSjUgdNuYK.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Eismayer
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=900189.mkv&play_token=LXgRlB5TqR&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uRBmj6jz56hCkgxzNsvrk1mNJNO.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ 9 April
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=900170.mkv&play_token=kNWW3XylRR&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/adrno1y0mKpMwjSlMQojZEUk82V.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ The Siege Of Jadotville
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=893682.mkv&play_token=t7I5ibgzkn&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nb7fYnVnWeTRYNxvKFLDbcRV87f.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Simon: An English Legionnaire
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=893666.mkv&play_token=MvfTOqskTh&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3nag9eCEMIo4yVZD7sKLodEPe8T.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Т-34
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889101.mkv&play_token=c8I8coqFuc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gwLUPEqjHz55khkXeQB3hOYx1ao.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Essential Killing
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889090.mkv&play_token=fn79AHxkYM&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iZf0KyrE25z1sage4SYFLCCrMi9.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ 1917
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889078.mkv&play_token=k2cmMZkMdx&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aw2K9mV3DE4ez3glmKmBxpzrDPQ.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Sand Castle
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=887200.mkv&play_token=AjdgnMTb98&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hcQYSBhtr59VHt7YJSMCaTEWtu8.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Bitva za Sevastopol [Battle For Sevastopol]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=887189.mkv&play_token=FlpDMyAiMP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aZrWYkxCCwSPKp4VjVvn46uHbIX.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Το Άλαμο [The Alamo]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883408.mkv&play_token=xnazZTh1BD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8LpGhP4IssE4kx0UQreRrOErxmw.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Everyman's War
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883404.mkv&play_token=vYz5YbSIdP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sEzXqrTIlTmhoDnJipVxM0NI0uA.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Castles in the Sky
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=877000.mkv&play_token=ooOL7bD3Cr&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zaBIrloyhGK7iNTZMb3f9SARsl8.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Lone Survivor [Ο Μόνος Επιζών]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=868339.mkv&play_token=fBmJaz6yRE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8POAZwZpp24l1IgKKM8ZRAQ2kid.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ The Wall
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865868.mkv&play_token=6HtVeiznnC&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pIGMaBiA2uyh8NRjyqgYAPcrse5.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ Sophie Scholl: The Final Days
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=862494.mkv&play_token=cf0oUihThH&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ The Covenant [Άρρηκτος Δεσμός]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854795.mkv&play_token=YIV0QkVzzJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eNRlFpNRhhSyOPQSXyKa4DMjaG7.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ The Counterfeiters
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=844348.mkv&play_token=Z1NHDFDmuu&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aQx5vOURCo4SD71s7BBJIozGmt3.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃ In the Valley of Elah
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=844344.mkv&play_token=pWXNXGpZox&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3aBv9Oln0aoBrEbkMabHIVat6CY.jpg" group-title="┃GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",┃GR┃  The Catcher Was a Spy
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820832.mkv&play_token=cANFbO8A2f&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bbADqCeTMMhyUqXWXGlbQgY6oK1.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Forbidden Ground
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1289469.mkv&play_token=tthdkZLWhz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1D4vcJmJc58WXarpRtwgd2do9Rg.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Θηρία Χωρίς Πατρίδα [Beasts Of No Nation]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1265968.mkv&play_token=kzLU7xi6OA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xiomIXcm2WBlcidt7XwnMjRBOtB.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Ο Θάνατος Του Στάλιν [The Death Of Stalin]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1213205.mkv&play_token=3ucqX9NwP3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bU2Q2rCH5VFrJNKSyx6wSmQZFsX.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Πολεμική Μηχανή [War Machine]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1203118.mkv&play_token=nd9xHwpEY9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bMG8c80lyEkBXVgyHVqsdQhjgf6.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Last Full Measure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121665.mkv&play_token=rYnceC7JaJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jSPTs6c9MQrd2rsrnqMJXQ0o3xz.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Utu
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1116063.mkv&play_token=ZHFJkNgJwC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9WtImcI6k9XOcnPmSeN2Kzpf4ay.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Bonhoeffer: Pastor. Spy. Assassin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1089418.mkv&play_token=OWIkSnUgGw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8htJ7keZTwa08aC9OKyiqaq1cNJ.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Battle Over Britain
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055566.mkv&play_token=1tz69tNXws&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qtyq9UcYQL20BxtNYWYT7Q9YZ1s.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Against the Sun
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055564.mkv&play_token=Q3j6f7Nx9V&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jDr1iXVPKSdzPMb1QeGwacEL9Vq.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Sometimes in April
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1027116.mkv&play_token=pH1IK69MS3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9e4bjwqLSbEtWBQLQZOM7AKVkuH.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Kobane
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1027113.mkv&play_token=i8jCsDqBEL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/38iMM0sHOqNz315ApF9bEjT4rFA.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Rules of Engagement
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1002352.mkv&play_token=UTByTG8bcP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uzdtS6BjQgEvYucEeVoIXL1lJht.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Six Triple Eight
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=991265.mkv&play_token=y3yd8MFQzI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JSGH90ofsTL9RSPDkEGv2uoc5y.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Torpedo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=987827.mkv&play_token=tPcpEEIukK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y4PHn3ppLXqmhvbI9IphPn2HiZJ.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Katyn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=987818.mkv&play_token=OWdf3iyxDx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6IQEDnHKMvzforhtQW9mwW5kSHB.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ LOLA
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=984367.mkv&play_token=04xBmMqwZA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dgdO3WvlTD9PfTQzoXIH9xYqBbD.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ In Tranzit
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=984366.mkv&play_token=S3GqgGRpMQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5MhX9z9ZsByU9vtOAozqNRdXiO6.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Persona Non Grata
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983241.mkv&play_token=tM14rscsSM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zdNWyuim8gpJHe1LtKaDrs43dWz.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Lee
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983234.mkv&play_token=S6jjApdTV3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/36u474iAHVxoVMOEuHYPsEIfuxu.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Warsaw 44
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=961876.mkv&play_token=SElK5fUYjv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7RIjrdwyqsjrBsbuHH0VLOq62JG.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Beyond the Line
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=961863.mkv&play_token=XzAOayJnI2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e9tyjbF2rugENtBolTtEhHOXgzD.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Blitz [AppleTV]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=957003.mkv&play_token=J6WDl5DwYN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/buk4VchhkvC7jLV9qwNVRsO8GX0.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Chess Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=953134.mkv&play_token=FY7jD7Wpzs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AhNHLqrz33VVl0cCOWiR38FV78y.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Hitler Gang
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=953128.mkv&play_token=XVnxBrbV8v&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p3pHw85UMZPegfMZBA6dZ06yarm.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Hotel Rwanda
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=946990.mkv&play_token=i3kf3Lakm8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zz5PV5ZpKajEP7hHAxGtNfFdb8v.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Downfall
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=930902.mkv&play_token=44yHopOwej&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/93IGD8AQqUq4JxVyvHSCfBzQBtP.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Last Frontier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=927803.mkv&play_token=hGrZYIocrn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/skHqceAFYee0JZuYd9MVk2IQggi.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Brothers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=923651.mkv&play_token=NiA80MhG6y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xjorsS84euahsmGlnEEeE3LFSVZ.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ 71
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=919247.mkv&play_token=lQkX9q4nGH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AsSxBwz8ubOSneq3C2bBkqAHpz.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Shamrock Spitfire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911582.mkv&play_token=GDLKdi6Fuv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rgf5T0yy6c6asRbDOk1xa10KTUM.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Only The Brave
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911581.mkv&play_token=YoqeTXfYTR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a6kFsaDCulCLfYHmKLDKTYaddM4.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Testament of Youth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911094.mkv&play_token=IyD2ZqHbsT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eiK75tIcn8JBi1QnqwBL0CcJtbO.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Northern Limit Line
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911087.mkv&play_token=WaBDoXeDF8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a51x5NWJqdzWbFA58dwRgwfgQDj.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Before Dawn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=909116.mkv&play_token=lWmdk0CZZ6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8BuRgEY3dMw8usxelybUS1K3NMd.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Alone In Berlin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=909115.mkv&play_token=AGIdDCY5N8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tWcAb9gFbuQjrAPHA3lfJz0ysJ0.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Lore
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=907138.mkv&play_token=OjfimwpjxN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mdQqHr070c4mbfwJ6zani0asSDA.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Company of Heroes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=905868.mkv&play_token=Wa6p7ic5Sm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uq1eYgd0xSSFjVJMXtSjUgdNuYK.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Eismayer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=900189.mkv&play_token=cY8oUxzEwd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uRBmj6jz56hCkgxzNsvrk1mNJNO.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ 9 April
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=900170.mkv&play_token=gfhfWhbF1K&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/adrno1y0mKpMwjSlMQojZEUk82V.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Siege Of Jadotville
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=893682.mkv&play_token=Z3cWKlCqRN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nb7fYnVnWeTRYNxvKFLDbcRV87f.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Simon: An English Legionnaire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=893666.mkv&play_token=jk7RjkPF4G&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3nag9eCEMIo4yVZD7sKLodEPe8T.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Т-34
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889101.mkv&play_token=LG8UEAJC37&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gwLUPEqjHz55khkXeQB3hOYx1ao.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Essential Killing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889090.mkv&play_token=yLKsYJpmbl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iZf0KyrE25z1sage4SYFLCCrMi9.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ 1917
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889078.mkv&play_token=iitibRP8XG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aw2K9mV3DE4ez3glmKmBxpzrDPQ.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Sand Castle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=887200.mkv&play_token=HxVemrWOpT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hcQYSBhtr59VHt7YJSMCaTEWtu8.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Bitva za Sevastopol [Battle For Sevastopol]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=887189.mkv&play_token=46mc7oPFEq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aZrWYkxCCwSPKp4VjVvn46uHbIX.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Το Άλαμο [The Alamo]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883408.mkv&play_token=mzlCOO17Kn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8LpGhP4IssE4kx0UQreRrOErxmw.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Everyman's War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883404.mkv&play_token=Sx0n2QOhmP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sEzXqrTIlTmhoDnJipVxM0NI0uA.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Castles in the Sky
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=877000.mkv&play_token=87qb4wUKdr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zaBIrloyhGK7iNTZMb3f9SARsl8.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Lone Survivor [Ο Μόνος Επιζών]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=868339.mkv&play_token=ldjFrtGogR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8POAZwZpp24l1IgKKM8ZRAQ2kid.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Wall
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865868.mkv&play_token=MvGhi8m4sJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pIGMaBiA2uyh8NRjyqgYAPcrse5.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Sophie Scholl: The Final Days
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=862494.mkv&play_token=enUrYEM4vs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Covenant [Άρρηκτος Δεσμός]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854795.mkv&play_token=ZlSDZNsw2R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eNRlFpNRhhSyOPQSXyKa4DMjaG7.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Counterfeiters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=844348.mkv&play_token=zOf7ipO1oA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aQx5vOURCo4SD71s7BBJIozGmt3.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ In the Valley of Elah
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=844344.mkv&play_token=XT4WyxPvvm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3aBv9Oln0aoBrEbkMabHIVat6CY.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Catcher Was a Spy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820832.mkv&play_token=WbE1rjoSGq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qfdDq5YMm1RBCWbEhDAJOKSPCSF.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Butcher of Prague
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820826.mkv&play_token=UmhHOCQNOC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5eHtQC77fmILNRd7FG70SOdChs8.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Beneath Hill 60
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820822.mkv&play_token=psSrhUS5WK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fUnSSQukwTwBSdCbufEE36petLq.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Tears of the Sun
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=819923.mkv&play_token=rMLKzO7iTB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/baEsjm8fMi51hDOFwwDQRekY9Xw.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Michael Collins
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=807931.mkv&play_token=6qNoexNsme&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/BTOXjg1pLPKMCvC2mpFFEOgGur.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Red Ghost
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=802167.mkv&play_token=vaj2hjcXeA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Welcome to Sarajevo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=798741.mkv&play_token=9fTEKK9LvR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jii0CWMcjFmCfrTXsRyMuwjlNY3.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Caine Mutiny Court-Martial
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=786663.mkv&play_token=swruMUCLJI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xfQV6nTH6zpvhmdcTOoBR2Q4Z2M.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Mine
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=782150.mkv&play_token=HR4NufCaeB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3PwynrJ8jJnCnurDQ8dsLXszQun.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Tangerines
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=763571.mkv&play_token=h7wwUosTC5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hPkqY2EMqWUnFEoedukilIUieVG.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Outpost
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=761522.mkv&play_token=JsVhNCldtk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/90vDxCbrw1m6NpOnQg3b7LtxNoT.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Diplomacy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=759358.mkv&play_token=tBvFWo03UR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kjMbDciooTbJPofVXgAoFjfX8Of.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Greyhound
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=755117.mkv&play_token=biQfYpFDq3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6qOtH7LWsv4UaxAfZ5uQjDnzBE.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Bitter Harvest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=751973.mkv&play_token=Ll5BF1Ooaq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3slcSL2i9oub4SUT8oF28npx9z5.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Parkland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=738740.mkv&play_token=6umhPyr80T&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gx7I64c46380zpRX66EsdL7Ga9x.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Commander
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=732319.mkv&play_token=BzlwAlPA1L&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/czFIaeukSxNEccysQeys1PCkuOG.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Green Zone
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=630357.mkv&play_token=33dNOtc5s8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/40q1Ak3r3x7uYvgBxHSOWDlKiJ6.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Golda
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=611049.mkv&play_token=pmp7GkJN8n&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ycLkg9bFYHD15fgXYwJ6AxNe4MB.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Jeanne du Barry
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=604907.mkv&play_token=DM3MIDjoqR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/G7oRsHKAwe1S9yM1IcfcUSRNnb.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Battle of Jangsari
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=572580.mkv&play_token=faZM1klG3h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3deptzxNrXNVQYRoLCv1aFxsSor.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ American Traitor: The Trial of Axis Sally
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=572468.mkv&play_token=2Zjb2ICl59&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3FjfGLlanl6fhdJCapZ75pYURSK.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ While at War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=572270.mkv&play_token=sKc9HLEUZK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sQuHW0CtZnw0i2VBTu9ZE7WmPBc.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Catcher Was a Spy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=562424.mkv&play_token=hf5jtw2kSn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cDMYybBU4COJfTwcPgnihwY5EiP.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Braveheart
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=541435.mkv&play_token=H0gq8a2tek&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7ZrIkdRTbPNCB6LCk71CxWLVJMc.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Paul  Apostle of Christ
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540890.mkv&play_token=924IjuWI1J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vdkphnrXmqOvh0mEwYN9xrWGI3w.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ War Horse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540843.mkv&play_token=raUfTMp2aS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mo3yj3ALwt2ZLEShhK8cbGQIUtp.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Chappaquiddick
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518660.mkv&play_token=vFnIPLprml&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yjFCfffM2TTwWpxQYFZuqlnueeu.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Prizefighter: The Life of Jem Belcher
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=474638.mkv&play_token=nwSpzR0dpr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lmIibRnjWDg56Rsx0KY1Y1U0wok.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Operation Mincemeat
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=474629.mkv&play_token=rWLQtrxKFf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ytazXDPHkEpIXYjaIBSaaQeoi5x.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ My Name Is Sara
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=474623.mkv&play_token=6PkfHRt5AK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7q9B3WQVx2CDT5vD3kOjUrxkIzk.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Little Kingdom
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=473338.mkv&play_token=pXigxTHDaE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3nag9eCEMIo4yVZD7sKLodEPe8T.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ T-34
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378605.mkv&play_token=sTyVZk6jwY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1HGiHGbVNmrc246zbdrVxvs1p9G.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Wolf Warrior 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=368267.mkv&play_token=MI2kxJHjdf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eDPPm6nCiOrJY38yjXAWONB7P6P.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Legend of Tomiris
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=368189.mkv&play_token=Mg30CUpOeO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rTDEDVP6g2H7dC216AbxohDPCX9.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ The Auschwitz Report
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=368177.mkv&play_token=PIw5UgyWlb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cMTxgJcF8ZG7JIPd4ueJ5YP79uf.jpg" group-title="GR┃ ΠΟΛΕΜΙΚΕΣ┃ WAR",GR┃ Devotion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344737.mkv&play_token=9221u300eK&type=movie

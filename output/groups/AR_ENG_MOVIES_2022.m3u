@@ -1,57 +1,169 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zehhtcLHnTOE0lw9rLTIRsJeeW2.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Sisu
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1387904.mp4&play_token=HCsGNnkVOB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o1VO6eYoldYkHppaEbp3hYW701N.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Cannibal Troll
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363991.mp4&play_token=qNOzuxMB88&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/plLlSOS1ii4CZ6z08vJt9kMW1C4.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Cannibal Lake
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363990.mp4&play_token=DuknydKDzc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qeV15PpR8jFJA9TF9JPXIoqEgp1.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Candyman
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363989.mp4&play_token=RXJOcvtuw1&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iPvyM9S9XA6l1Wd6J4AkcC4O5aa.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Camino
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363984.mp4&play_token=35ePHSBPZP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/peuL3gyrAsLNiZLSr6SE0NJeBNv.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Call of the Unseen
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363981.mp4&play_token=u9BCuLih7f&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n3oV6065tgYpukAjLxSbWcfqdg9.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Call Jane
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363980.mp4&play_token=rmsbfT9ol6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gwOOUmpPi74AcemVCiYc6C8xuFG.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ C.O.R.N.
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363974.mp4&play_token=DDO9TTOxyt&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kNZqzDmY3mr4JqicNJsjLGVWbDj.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Buyut
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363973.mp4&play_token=rrcBdj95of&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2KdkRsYuzYPlJMLrV39gdjY3WkS.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Butcher's Crossing
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363971.mp4&play_token=xJJaEbBaGp&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9fGjmzxdiKWsrlY3syrm2aXeTq7.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃  Bushwick
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363969.mp4&play_token=pa4e9muHug&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iaFjMFZHiyDBHlDknOQAsX7VFwK.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃  Burning Lies
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363965.mp4&play_token=uoGBJhQU7s&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6GH0Sv9zQwky0GrBQdHGej7kyau.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃  Burning Days
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363964.mp4&play_token=5l495qa57L&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Burn
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363963.mp4&play_token=A4U6OslRpS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Uc7SOQSykREi7BSeSONVUGhp8V.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Burial Ground Massacre
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363961.mp4&play_token=dBm3dD23Xc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c4D22vnat4DUm9a9TFPZ0abDEsc.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Burial
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1363960.mp4&play_token=hkI3GVek5P&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fabZkaVHYJ67KbZx7oFoitauX34.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃  About Fate
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360728.mp4&play_token=saLbkoEIFB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hveOWwCXauIxdGT79y5fDl1B2Nf.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Special Delivery
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343711.mp4&play_token=HmlcCfI1k8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/so05qY0sDY0348bRg0tK9tSnnEq.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ The Exorcism of Hannah Stevenson
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332047.mp4&play_token=0yuoJn7mHI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hangTmbxpSV4gpHG7MgSlCWSSFa.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ The Exorcism of God
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332046.mp4&play_token=8eu1O14wMc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/meBdUcg308d7jhoVShOXxJDU8pn.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ The Devil's Deception
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332036.mp4&play_token=i2tGWCyZEO&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bKozWiIzy5J3C3cTmBOgA6m8EEb.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ Miss Willoughby and the Haunted Bookshop
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328647.mp4&play_token=EdAjYfIClM&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/slx22eZsH9REVQs5IDWhAek7M2T.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ The Legend of La Llorona
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327416.mp4&play_token=eZTpVyWH31&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/baRmzUPP3QkDEAFOlS4b33AHXWp.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ The Legend of Hawes
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327413.mp4&play_token=q1uK9ArvLo&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bJOpQRut7NebgYT0nUN9UDyi8og.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ The Leech
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327410.mp4&play_token=LXpWi18Wsi&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/S99eCSnRFfeZJmDaIGIZF58H7w.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ The Ledge
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327409.mp4&play_token=JPF5ZVDhoL&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lkMotc2mM4VuJmMPWUkZ8niEFbP.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ The Last Victim
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327400.mp4&play_token=IvikeNR2zz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yZfrCSYghN9N5wXw2AH3S8Bai1F.jpg" group-title="┃AR┃ ENG MOVIES 2022",┃AR┃ The Last Possession
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327395.mp4&play_token=zHmymx5e8E&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428776.mp4&play_token=8gTsEz2iVa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7i7yuJoXCv12rQwYdSWcImhryrL.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Darkness
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428775.mp4&play_token=iTA06TEAU5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fD9ymW0HEJtKt46MtvbUNovSJxC.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Curse of Bridge Hollow
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428774.mp4&play_token=t8gowxwE6S&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Crimes That Bind
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428773.mp4&play_token=E1uqHDnWRd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4qlg0XaVQVCo3nw5xQIwC9eiyX.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Courier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428772.mkv&play_token=EtFyhGmU9p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Champion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428771.mp4&play_token=lSOwbOz7iv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sF1UsNxHeeNI2uAxKg7Oax9Vg3l.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Christmas Challenge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428770.mp4&play_token=fnu1gptPr5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7yZRaqOAvYCvxiFLVtSbswXwu2S.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Lone Caller
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428769.mp4&play_token=hE3GhIpZGs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iKmykghTmvQj6zum79TsdUL5mPF.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Call
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428768.mp4&play_token=n3XjSvwJ7a&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428767.mp4&play_token=ihNNbZVYrm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q5u1b1h90GgBaukDRnQKhCjvjFt.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Robbing Mussolini
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428766.mp4&play_token=IxTjX5XJcV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgfSR6wEvNbiUjHR9ovl8kogUna.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Roald Dahl's Matilda the Musical
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428765.mp4&play_token=aDg9l5FIhb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bAKCbByXeZ9UyFKIR04ry4fCQX3.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ River Wild
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428764.mp4&play_token=8rDRLPQ1GO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3uDFq30KZhosZ5BzRs3RnDzdtSK.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ River
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428763.mp4&play_token=J1EhOWaVdP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ENG MOVIES 2022",AR┃ Pushp The Rise - Part 1
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428762.mp4&play_token=COLe0wxdwK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q3mfUM33iSCme1iLWc2eRMqOyFy.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Project Eden: Vol. I
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428761.mp4&play_token=hPC2lS1oS8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2FKjLRt7oK1bRRIrxgWmthbBdFh.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Prey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428760.mp4&play_token=I4TylLxnCC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2FKjLRt7oK1bRRIrxgWmthbBdFh.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Prey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428759.mp4&play_token=Bsw8wv4JuT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dnyWreS4fGHRtoykSzxiGd3SHP3.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Presence
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428758.mp4&play_token=MHoCv7x1ke&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428757.avi&play_token=AQHBjPRV05&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428756.mp4&play_token=S9E33uLMSM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d0As8PxiKHtXfenwuwB9Wj3mh5v.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Possession
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428755.mp4&play_token=acjzDlaePb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vLqGbBMeg46obPNQEKOursmmaxQ.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Poser
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428754.mp4&play_token=PYyVG35Kzh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fwV69EqnyDqNkGsNNSWu80mCvAh.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Pipeline
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428753.mp4&play_token=K62Y6vKgeH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428752.mp4&play_token=RnpJuSzUF8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h6SKfeWBLCojtf3UxI6mPaG4TKz.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Pieter Konijn 2: Op de Vlucht
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428751.mp4&play_token=JJ4LyzrMr9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2wrFrUej8ri5EpjgIkjKTAnr686.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Perfume: The Story of a Murderer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428750.mp4&play_token=EGkrIfuX5B&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428749.mp4&play_token=gFtj4GvNJg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wRy3SwJFE55iL2bfKqECzP2qyrd.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Paranormal Activity: Next of Kin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428748.mp4&play_token=MSqnggo5KX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428747.mp4&play_token=h5ewUjryaH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1byVzNV5AZCuQWijqtVbFqsDgBF.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Paint
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428746.mp4&play_token=X1TQbUYc2v&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428745.mp4&play_token=lZKtR6JPBu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428744.mkv&play_token=6BcKq8F5Wb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jHh0hkCjIAEicS1vMaOu4fdHpuP.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Overdose
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428743.mp4&play_token=QO9cyMjplG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sIdczpaO0XXBe6OEIL8NbWMqQrO.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Outside
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428742.mp4&play_token=C1iO8s6Aqy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ePxVAsdDqZAgJjVDs5Qc3Ji2zTq.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Out Of My League
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428741.mp4&play_token=vurKnSkJcV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cgW0LxywWhbuZNgTj2VXqC96fBk.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Outlaws
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428740.mp4&play_token=kWh9KctbI9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428739.mp4&play_token=8JLrvjT6aE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428738.mp4&play_token=ZG4fNihEPn&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ENG MOVIES 2022",AR┃ Maghrib Time
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428737.mp4&play_token=feD3DIgjaZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/irz7aLl87kGnwzdHoYs4iObLdFa.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Maggie s Plan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428736.mp4&play_token=BxhOjCztUs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Maggie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428735.mp4&play_token=bSeek5VQQo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kxj7rMco6RNYsVcNwuGAIlfWu64.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Maestro
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428734.ts&play_token=RmQqYaYvEE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dm06L9pxDOL9jNSK4Cb6y139rrG.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Knock at the Cabin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428733.mp4&play_token=w2OCe8v5Mi&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ENG MOVIES 2022",AR┃ Kiss  Kiss!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428732.mp4&play_token=nnU8EUhIsh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kEyi52oFS45X5sb78kAMnfrenxm.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ King
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428731.mp4&play_token=1EAHj4NrAZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q9TvhsNCcmyUls2OiMYtt6xkh1X.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Killers of the Flower Moon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428730.mkv&play_token=W9p6QlIzGK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qj6PCnvmhlrF6AFJN0UhjYSCWB.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ A Mother's Love
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428729.mp4&play_token=RFmdcI0dFK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428728.mp4&play_token=7kaPTYlSD8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428727.mp4&play_token=HesLuZ5pJi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3BO6pPa7qDcpPYct061Luh9fvst.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Always Be My Maybe
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428726.mp4&play_token=s0EoUKMgwQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aQhFoqby8UYq4uGQXOtV7P8JLBl.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Alvin and the Chipmunks: The Road Chip
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428725.mp4&play_token=ZFAo3wDYQN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hDyRA2qPS9iR2elCxjOsQFnGYGs.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Alpha and Omega: The Big Fureeze
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428724.mp4&play_token=IWEXJV1BFg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428723.mp4&play_token=raMA2Ha3me&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428722.mp4&play_token=jVUBJOiZ28&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428721.mp4&play_token=WoZ9I9iQA2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rhwfoNRrTTLbdkkqjjC6yCDZXte.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Ali Wong: Don Wong
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428720.mp4&play_token=eeY1bNGQwH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9t53ZxEyWW3hUhYX7TgaXM0FdsM.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Alive
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428719.mp4&play_token=63URlx6JFb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428718.avi&play_token=BxdqhTmjqL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428717.mp4&play_token=MIwVUfOxD9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hOJasWaXiIz3qZMDAhhvredudHl.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Alien Colony Earth: Human Harvest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428716.mp4&play_token=UbTAwBqanX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428715.mp4&play_token=jUZWtS6tbD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oBl7jUR6U55q9p7EWibTkdWv8Gh.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Alien: Battlefield Earth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428714.mp4&play_token=iSghQzPu1H&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428713.mp4&play_token=aSXjNhUMFC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sEXqVh0VaRY845NZZIhbHCzgRcM.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Alena: Anak Ratu Iblis
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428712.mp4&play_token=z42KqeFrQn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3a6p9PnqD5ksDWiHkwWbkl6Jz7G.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ A Jazzman's Blues
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428711.mp4&play_token=VpCcVfyfYt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ekp4SX4ZLAH61Ly0Ex2fG2rg2K3.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Air Force The Movie: Selagi Bernyawa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428710.mp4&play_token=wpYIcdjvL8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hA0AHnUGhQz0ssDHJvOXs8l53j2.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Ainbo: Heldin van de Amazone
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428709.mp4&play_token=mChBM8faiD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9g1ZUcVDEOTsS9U1ifRMCgSVoH6.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Aileen Wuornos: American Boogeywoman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428708.mp4&play_token=fG0jat2i8A&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Ava2AcueSV1qwlH2BbTJr6Fh5OD.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ A Haunting in Venice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428707.mp4&play_token=RsPzPl5QX6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/twpDGu7iYakhJ0IfY0ESNooC6kS.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Revenge Best Served Chilled
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428706.mp4&play_token=7Q1y0bN2i0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6FSGYvPEhIx3ThOikGqHmKxeyNN.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Against the Ice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428705.mp4&play_token=f9LEYFjXLk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428704.mp4&play_token=tuJExCIvJ6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428703.mp4&play_token=ePYvkd5Iyp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sCnWHYwuVNIX2nSYNCxcgOD4qRS.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ A Cut Above
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428702.mp4&play_token=4tJRDfSGvB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJC74J2QgAwIy53AK1DHtJDaZUi.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Scary Movies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428701.mp4&play_token=jbzdVIHOmk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qxjYb8rV36BnRiqwL7D78upW6J7.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ A Christmas Carol
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428700.mp4&play_token=QBLFsITTbS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rI1ikNMmbeMDZiDDVATYaOeFEHL.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ A California Christmas: City Lights
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428699.mp4&play_token=mIReRMhAYi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nAK839maBC4QdWSymeUXYXIGZ49.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Unlocked
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428698.mp4&play_token=0N5mSwdvaQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qHbH6hGbzT5XQdpvQd7JItLfpr3.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Next 365 Days
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428697.mp4&play_token=TwXVTZLaG6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8cXbitsS6dWQ5gfMTZdorpAAzEH.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Gray Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428696.mp4&play_token=fs4pNVdvB7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Zfv4Ap1e8eKOYnZPtYaWhLkk0d.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Het zeebeest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428695.mp4&play_token=x9DMs3h5v5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wFjboE0aFZNbVOF05fzrka9Fqyx.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ The Adam Project
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428694.mp4&play_token=tbMN16AFVa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yAoVy3hgZQJuRibPwV0PrJ9PQ79.jpg" group-title="AR┃ ENG MOVIES 2022",AR┃ Sweet Girl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428693.mp4&play_token=H8zVFJNtsy&type=movie

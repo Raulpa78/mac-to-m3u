@@ -1,85 +1,1075 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gykyp8xf40WR8bSCUJjqV2JXxUf.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",Κρουαζιέρα στη Ρόδο (1960)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2462262.mkv&play_token=nFotFWGcjg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AdPSHm7UAPJhaodUfbxHe1x1duy.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κάθε Κατεργάρης Στον Πάγκο Του (1969)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2462261.mkv&play_token=ZFC4ZvZawh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ai3kI7XoqAlir0g7hChhJzRY9cC.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η ταξιτζού (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2445106.mkv&play_token=TIBNlIkAZm&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6zyq2ACLQuasHLcv961fwkyU1kv.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μετέωρο και σκιά (1985)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426628.mkv&play_token=HNOWz3Ilnh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426628.mkv&play_token=8VBM6WsF4l&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z4zqHptUoK39wIaZ6lpxAlQRqZ8.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Παριζιάνα (1969)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426627.mkv&play_token=bkyI36HaeX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426627.mkv&play_token=0zND6VlLUS&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/etj4FBjI4iteFeyCom833gzH0GB.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η νύφη το 'σκασε (1962)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420541.mkv&play_token=Ha2fGAZuyH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420541.mkv&play_token=qGs972ItfI&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6uGgMRxQrBp4bfQOfq4GlGgNj9l.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Λίμνη των Στεναγμών (1959)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420540.mkv&play_token=GnGKEdAotm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420540.mkv&play_token=6QIeL5obgQ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7aY2gDlyl0JdAloPPXTEcWdg7WT.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Λίμνη Των Πόθων (1957)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420539.mkv&play_token=1MVrRe7vbV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420539.mkv&play_token=6fUg2SkCXv&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nUqgXIfNr2pGn4KOwIb1PbLEvfh.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Βίλλα Των Οργίων (1964)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363835.mkv&play_token=BA4y1gXQrS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363835.mkv&play_token=0YbmpeMBau&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oPi2w83rttCK1t9hm5yF98AWgu5.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Αριστοκράτισσα Και Ο Αλήτης (1970)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363834.mkv&play_token=WZXuQbxzqy&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363834.mkv&play_token=eUjXOul2AK&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cDeuMsKWHFFrHC51UKGqACuuBT5.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τελευταία πτήση (1978)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361443.mkv&play_token=NExZGC88oo&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361443.mkv&play_token=pBDRN9IpyM&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kuDqDiXx3xoAIHnodAZoAqu2wR.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Επιστροφή (1965)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361442.mkv&play_token=7Cnpg6o5lQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361442.mkv&play_token=fXrDJe4J85&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k3Ioj5tIyRyiOQSXwh6bKiTECY5.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ποια Είναι Η Μαργαρίτα (1961)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351277.mkv&play_token=PfCRnA3R10&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351277.mkv&play_token=oDY5COKdTz&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lz0B46JYNhurERFpuocKxBoYemH.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Παλικάρι στα Θρανία (1987)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351276.mkv&play_token=1tw23yCsls&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4OjlHZdIEUXYm3Os8Wsif6S2SyU.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο τυχεράκιας (1968)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351275.mkv&play_token=o2x7ZnYjp7&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fU5j4aOl2sbYNhrw6hK4zNxUj1v.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Πιο Καλός ο Μαθητής (1968)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2344211.mkv&play_token=tzjQVeVGfj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/czf1KhMR1A1rt9oBNbdUsmgt23k.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι παράνομοι (1958)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2344210.mkv&play_token=lk12eZbXfC&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bzJcn2k6rbgfaf2zSlm8ItOqdbb.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Παραγιός Μου ο Ραλίστας (1971)g
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336236.mkv&play_token=HxeDId3OYR&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iReaufBxJOtWAWkEvy5ombXTW2Q.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Σφαίρες Δεν Γυρίζουν Πίσω (1967)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336235.mkv&play_token=UwHfBQ4Xlp&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gN71GG3c1qzAemLIZ2N8Km3bgVK.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Μαρία της Σιωπής (1973)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336234.mkv&play_token=SybvxKRGE2&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t9636Hapol4C77mSgNTCRFu07Hk.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Όταν οι γυναίκες αγαπούν (1967)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2313716.mkv&play_token=zvv2QkD7QV&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/862QQ7zMmVwtLLMWbH5D3lObPQF.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο νάνος και οι 7 χιονάτες (1970)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2313715.mkv&play_token=uXFzMHvHU3&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q4LJrqMIleYgb4XB7X7Qncav94V.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Στεφανία (1966)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2308543.mkv&play_token=9y1wDUbg9L&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m35ZtCOzQmxxCzqghZ5WbAbVov9.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Μπαμπάς Μου Ο Τεντυμπόυς (1966)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2308542.mkv&play_token=UZQhGUVkx0&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uJORp1SGrtimzmqdO2rF0SAqRo4.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θηλυκή Εταιρεία (1999)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2308541.mkv&play_token=EvOBPWIJfy&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d1zdZm1qmxDTtTeC9z9CCZJMGou.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένα Αστείο Κορίτσι (1970)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284911.mkv&play_token=TiRdyTDZbJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sxKGOTIP1aMif2vULCkh8VpR7Ir.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ζούσα Μοναχός Χωρίς Αγάπη (1971)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2279015.mkv&play_token=hvokcwOC5m&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dMUzPHZfoVXXP86WdwpofikBa4n.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένα Καράβι Παπαδόπουλοι (1966)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2279014.mkv&play_token=mEC1RQ31ib&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351276.mkv&play_token=bJ1SFanYtJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο τυχεράκιας (1968)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351275.mkv&play_token=5bkLkQna53&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Πιο Καλός ο Μαθητής (1968)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2344211.mkv&play_token=7LdEKq0KzZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι παράνομοι (1958)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2344210.mkv&play_token=lZF1DorKO1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Παραγιός Μου ο Ραλίστας (1971)g
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336236.mkv&play_token=lk4cvTDUCH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Σφαίρες Δεν Γυρίζουν Πίσω (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336235.mkv&play_token=5jbTN7VUh4&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Μαρία της Σιωπής (1973)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336234.mkv&play_token=fCAhUcKYQF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Όταν οι γυναίκες αγαπούν (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2313716.mkv&play_token=InRGgZK9ha&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο νάνος και οι 7 χιονάτες (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2313715.mkv&play_token=cI6cPSbloq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Στεφανία (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2308543.mkv&play_token=vLJVS8qj2B&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Μπαμπάς Μου Ο Τεντυμπόυς (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2308542.mkv&play_token=KUCkb1xy9H&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θηλυκή Εταιρεία (1999)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2308541.mkv&play_token=X0cJR8z7gK&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένα Αστείο Κορίτσι (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284911.mkv&play_token=IZmasNQQvq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ζούσα Μοναχός Χωρίς Αγάπη (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2279015.mkv&play_token=CZZLEzvbOK&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένα Καράβι Παπαδόπουλοι (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2279014.mkv&play_token=2zb9wRVled&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oebFhbWg2bh66n3TPYSiOTuADA4.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Υπάρχει Και Φιλότιμο (1965)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2259130.mkv&play_token=2AiHl1maCm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2259130.mkv&play_token=E2T2PUPcT9&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yU2H7Ehklgl90MCdddNH5TkC3Vg.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ταξίδι του μέλιτος (1979)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2259129.mkv&play_token=QN2pDE3TZu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2259129.mkv&play_token=opmoEGJ6me&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uN6ghzdqU0UitjM21OBMXA0Ya0F.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πανίδα (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2259128.mkv&play_token=kQS7DolsOF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2259128.mkv&play_token=oItp8ajHsY&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ywpmqYwi7GRvMTHXQgCivC14bjJ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Δύο Κόσμοι (1949)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2259127.mkv&play_token=2PHR6ydGLx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2259127.mkv&play_token=oaBb7s2mqB&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8bi5paxTmFDPIomPsxpTcPMDfiE.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Κλάμα Βγήκε Απ' Τον Παράδεισο (2001)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219150.mkv&play_token=eFUtX79j9r&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219150.mkv&play_token=3oBrbtpu5a&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6OZXji03kW0J0UGzJhOLuA8nUyx.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Διχασμός (1965)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219149.mkv&play_token=HvqOQzQTa5&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219149.mkv&play_token=9ZuX0die5w&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yq6rmGxkfS8McsG8TXmVrtpjKWa.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Διαβόλου κάλτσα (1961)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219148.mkv&play_token=m176uQ8Ic2&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219148.mkv&play_token=BEJXpyXQgJ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9FCQCAonG9tWUHIbSMyiacMbuVW.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ψηλά τα χέρια Χίτλερ (1962)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2150048.mkv&play_token=oaOikXG6Rs&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2150048.mkv&play_token=yMizA4oA0E&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aQHaHLfjLKK0eGmuoSJJUij1zyp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Υποβρύχιον Παπανικολής (1971)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2150047.mkv&play_token=Jr7pIjy4Fi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2150047.mkv&play_token=DaK9pW1i7p&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lbvTnHzsozPQwDdTB7J9Y0fpSky.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τελευταία Αποστολή (1949)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2150046.mkv&play_token=8auQw9uNJN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2150046.mkv&play_token=hQrahVb7r0&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ePTFxKbmzGPNcvdaTDHwFqHDBdw.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Στη μάχη της Κρήτης (1970)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2150045.mkv&play_token=4WCqCYarNh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2150045.mkv&play_token=3Hd4ZQvH7J&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3SSvIzh6rbgVMkCeuEBTAT28hwu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Δεκαεπτά σφαίρες για έναν άγγελο (1981)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2150041.mkv&play_token=s4FZ8VuYWa&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2150041.mkv&play_token=WxrJ1cyGea&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xei538EdR2Zr9hi42mAYWv7HNec.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Προδοσία (1964)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149057.mkv&play_token=RdPm2kNIOc&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149057.mkv&play_token=fCy39BTcbd&type=movie
 #EXTINF:-1 tvg-logo="https://mpellas.me/data/torrents/torrent_images/m/oxi.png" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΟΧΙ (ΤΟ ΕΠΟΣ ΤΟΥ 1940) (1969)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149056.mkv&play_token=JQCgPrpyT7&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149056.mkv&play_token=XKFECYxmeT&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r5OyJNlqUNPHZqFFwRGvvzBUYMX.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ουρανός (1962)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149055.mkv&play_token=mNMApgnsni&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149055.mkv&play_token=gvEJnNfi0T&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/QKlzvOGnJYlaPMcS9htGz1G9se.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Γενναίοι του Βορρά (1970)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149054.mkv&play_token=CD5m03GMRA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149054.mkv&play_token=m0CyqWnAjZ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pFvuq5HOMlPu228U5UTXU0tPKkk.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι τελευταίοι του Ρούπελ (1971)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148354.mkv&play_token=wCbGusfLRr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148354.mkv&play_token=DID0nrf5w4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7HeLByxITOBNpMRvsWwkhrejHWR.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Πολεμιστές της Ειρήνης (1973)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148353.mkv&play_token=oARDERIHEh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iMJ42V3U9y9Xhj5yMAzoIhtpZJQ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Γερμανοί Ξανάρχονται (1948)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148352.mkv&play_token=4IvGTfzAkM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c45JqeQohnMdXCEeDkJ4jaNDfQT.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Με Τη Λάμψη Στα Μάτια (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148351.mkv&play_token=KOheXnbjec&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xhMje5Fq8J75OY8tvLEDeup7xt2.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένας Γερμανός Στα Καλάβρυτα (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148350.mkv&play_token=iPk3Mfi1yC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oGoxp0vgrAqu5sq9K6ACGFhwW2u.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αδούλωτοι Σκλάβοι (1946)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148349.mkv&play_token=QoDtyPekhG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dzVbMIWPIFoAX1Vi7PDDOiAWWjO.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο τελευταίος των κομιτατζήδων (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147552.mkv&play_token=J7jjtXQCoB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lszHSfIMy6GilPuNNfwFRI51MtA.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Γενναίοι Πεθαίνουν Δύο Φορές (1973)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147551.mkv&play_token=CzeePrCSaY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/azkJDUW3OQpjcabFxTyRmAeBJLr.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο γυρισμός του στρατιώτη (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147550.mkv&play_token=FbzJIqSXgO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/azkJDUW3OQpjcabFxTyRmAeBJLr.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο γυρισμός του στρατιώτη (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2145908.mkv&play_token=zi91GQgvga&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/91v81bbZK5s8izEoZivEq5lf2ok.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο αντιφασίστας (1972)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2145907.mkv&play_token=irT1kM1aOb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iWvfb9NyxSo7c61nb5eWIEtuOjO.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ξεχασμένοι Ήρωες (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2145906.mkv&play_token=u8jKUjHsjN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μια Γυναίκα Στην Αντίσταση (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144879.mkv&play_token=4BSqdME2La&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κοντσέρτο Για Πολυβόλα (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144878.mkv&play_token=wPKNEbRnLS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Χαραυγή Της Νίκης (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144877.mkv&play_token=ESUXXKNt4e&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η ΔΑΣΚΑΛΑ ΜΕ ΤΑ ΞΑΝΘΑ ΜΑΛΛΙΑ (1969)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2143652.mkv&play_token=Wqq2A1VU9O&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΕΠΙΚΙΝΔΥΝΗ ΝΥΧΤΑ (1976)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2143651.mkv&play_token=vXfasGNKiB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΕΓΩ ΡΕΖΙΛΕΨΑ ΤΟΝ ΧΙΤΛΕΡ (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2143650.mkv&play_token=JHoW0eqZnh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Άννα Ροδίτη (1948)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2142672.mkv&play_token=BHwpPur3lB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΑΡΚΟΥΔΟΤΡΥΠΑ (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2134048.mkv&play_token=lPGKxG6ww1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Σχολή για Σωφερίνες (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2131912.mkv&play_token=AdodOUbJNh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Πεθερόπληκτος (1968)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2131911.mkv&play_token=p7kznCdvsU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Καποδίστριας (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2131910.mkv&play_token=UUkAd7KiSo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένας Τρελλός Γλεντζές (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2131909.mkv&play_token=lBIFmhzOUH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Μουσίτσα (1959)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2118846.mkv&play_token=keC7sBp8ER&type=movie
+#EXTINF:-1 tvg-logo="" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Μουσίτσα (1959)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2114595.mkv&play_token=lSiDziTVKi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u8ojPUe7fbXsVTmEABc9qruyjft.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Θόδωρος και το δίκανο (1962)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2108724.mkv&play_token=vGJpOGbQfl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qySKGV5FCeRO28Gy31em1my1F15.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΑΓΑΠΗ ΜΟΥ ΟΥΑ-ΟΥΑ (1974)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2108723.mkv&play_token=BD1fv7EYET&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wRs8hlY0MfuUhKMW1lu0r4iutde.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πέντε: Το Ολοκαύτωμα της Σαμοθράκης (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2074299.mkv&play_token=z657GSVl0K&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7VjeWL8KQQFnURC9JZvS5EFLG0j.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θανασάκης ο Πολιτευόμενος (1954)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2074298.mkv&play_token=A1PtbYjC8s&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iOQJfvQ6DR4zaOa6DYRjZNpCiAp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το παραστράτημα μιας αθώας (1959)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2063627.mkv&play_token=vT10bnXAtv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xENoEhUI9xwYhDr8pBJAN2dJm2C.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Παπατρέχας (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2063626.mkv&play_token=XqnpJEHS4z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n9an8iqcWuLNNeRqhgHzZ1cGR2T.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μέντιουμ (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2063625.mkv&play_token=FBT8IrL6uV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/27hTbHivabTuKDJaqz9pLTYalmW.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Μοδιστρούλα (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2063624.mkv&play_token=uBZ5ad7xAN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fqwoxIxNjWgmpgYE3DPFFU3RQRm.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Ποτάμι (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2030163.mkv&play_token=meU531Qxjb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cLgbupB4xCyBnGeiDOfYXepM632.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τελευταία Κλήση (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2030162.mkv&play_token=wc43U2jzrT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zhklS2VC8ywpShsTBCUHyyirQ11.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο σπαγγοραμμένος (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2030161.mkv&play_token=FGrgPgGseA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cTIpXZC8pmEVhbbH9MJkIy8OSx.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΜΕΓΑΛΟΚΑΡΧΑΡΙΑΣ (1957)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1977541.mkv&play_token=Ein5KNexlt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sadPlgIdJl8RPFMlAqSUphqgsSu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ι-4: Λούφα Και Απαλλαγή (2008)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1977540.mkv&play_token=F3yUQzwyQz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fsa3qmiI7slbc1JinUTHQYspIgt.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Ατσίδας (1962)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936977.mkv&play_token=Hwp49dS2Ey&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ozEBYShc8glFRzLlkJpEsWLc1LH.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ραντεβού Στην Κέρκυρα (1960)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936976.mkv&play_token=8ov2To5fbD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yZnNTphdBqR13hzZqE4m6FoKNQL.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Άκουσέ Με (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936975.mkv&play_token=taikmLWpgy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xfTtxsaUG0NzCMcmWkUeNrycC6F.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΤΟ ΤΡΑΓΟΥΔΙ ΤΟΥ ΧΩΡΙΣΜΟΥ (1940)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1900152.mkv&play_token=oHguUAYLso&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bsbyYMkp0n8KvmwSXbIueHx4F0W.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Όχι κύριε Τζόνσον (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1900151.mkv&play_token=dz2tqbQy9u&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tLpneQB7F41zMVVuQRaJxBbkSkQ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΜΑΝΩΛΙΟΣ ΣΤΗΝ ΕΥΡΩΠΗ (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1900150.mkv&play_token=GMqXalFcY6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o1sVOGFvmastUs6LApZWusSTuVu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Ρουτίνα (2015)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1860572.mkv&play_token=UjAdDhPOOV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/peJBBhhqRS3JBAEgbCQdW6s8V6A.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΕΤΕΡΟΣ ΕΓΩ (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1840787.mkv&play_token=i5SUETBpAU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r8Ps8x6soCS3aX3zwTzjB1r4hHO.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μια Ζωή την Έχουμε! (1958)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1834326.mkv&play_token=y2cb9ltk4M&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dXN89cdSCzm9r77sWxqIrcKaBuA.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΚΑΤΑΙΓΙΔΑ (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1834325.mkv&play_token=4WNun3wb9S&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yQ5rnBTZqwudrClfqndvzgC8mcA.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΔΕΣΜΑ ΑΙΜΑΤΟΣ (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1834324.mkv&play_token=tpB7Jnbafq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zrr8kibQErzrHbjAw92FyaF7IqI.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Νοτιάς (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1821216.mkv&play_token=qQTssR9pAx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AssgmaK619u686PCN0iHI10kwD4.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΨΥΧΗ ΚΑΙ ΣΑΡΚΑ (ΕΣΥ ΚΑΙ ΕΓΩ ) (1974)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1814212.mkv&play_token=NlO0W2GnIU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/slI4IThQpga60XdaWcwHyhHUEXd.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Λαμπρούκος μπαλαντέρ (1981)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1814211.mkv&play_token=Xkwya8FPI8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hvJZl9oHFAyLCUvMyEn2VN3FekP.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κιούκα: Πριν το τέλος του καλοκαιριού - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810849.mkv&play_token=bS21NIzaPd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bmoMEhM0PsgYx93e2ajSx7Vuu4p.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το πλοίο της χαράς (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1805529.mkv&play_token=sffsM90Spr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tJL6uBFugMvDLeJY6NZvB2qfVXg.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΤΟ ΠΙΟ ΛΑΜΠΡΟ ΑΣΤΕΡΙ (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1805528.mkv&play_token=R55De2E5EC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8fSaFTVLyrOA8uTYUzBFQ2cCnCb.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το κορίτσι της γειτονιάς (1954)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1805527.mkv&play_token=lpAum88Cjg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kZdcNtRmElayvXHDHQRaQ8zVBXw.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τα Χριστούγεννα Του Αλήτη (1962)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1805526.mkv&play_token=W7hMaCjBU2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x2NmcPhoToBk4VRxo40i0xMzFkh.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΑΓΑΠΗΤΙΚΟΣ ΤΗΣ ΒΟΣΚΟΠΟΥΛΑΣ (1955)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1795079.mkv&play_token=mNEdxhepi1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vD5vsWgRCPuhf6X7mKDGkc7Y64t.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ξύπνα Βασίλη - 1969
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1795078.mkv&play_token=wAViBD50je&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7giOX46H7I6t31lOyVs2PkAIs2n.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Μανούλα  το Μανούλι και ο Παίδαρος (1982)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1795077.mkv&play_token=IEKFo2WACw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1xrVyLWrc25vjCYs3P8PYxc0Xcc.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Επαγγελματίες ρεμάλια (1976)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1795076.mkv&play_token=ECAqA4iMPg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i5w9TjE5tXHjBImcgaEZ2M9fzzQ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΕΛΛΗΝΙΣΤΙ  ΚΥΠΡΟΣ (1974)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1787357.mp4&play_token=x24HYMfk9n&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yzSdN8r7VYdKgAwDbK8MKOlDYvV.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΤΑΥΡΟΜΑΧΟΣ ΠΡΟΧΩΡΕΙ (1963)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781538.mkv&play_token=JKiYTdQ9oB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oGvmHAu5Bqe3ZDs3SNtxAPtT5kX.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΝΑ ΖΕΙ ΚΑΝΕΙΣ Η ΝΑ ΜΗ ΖΕΙ (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781537.mkv&play_token=cVdQ2K9PuK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kAQrGDNH51RUDvGHuEzmt5isIDY.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μοντέρνα Σταχτοπούτα - 1965
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781536.mkv&play_token=eWJCbJtAs9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lbvTnHzsozPQwDdTB7J9Y0fpSky.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΤΕΛΕΥΤΑΙΑ ΑΠΟΣΤΟΛΗ (1949)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1778837.mkv&play_token=EjyZWplNTM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lhnD9xtmVRBO7Cu1wfd0coJnMSR.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο φαντασμένος (1973)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1778836.mkv&play_token=mmPDPGVtvn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gkHBS7gu7RmJ6ATqgSW2LU3L5Hp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Δολοφόνος Αγαπούσε Πολύ... (1960)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1778835.mkv&play_token=oeDLp8DasU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yhMSOub1iFOeE7SXMpqPVaGNczl.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Έχω Κάτι να Πω (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1778834.mkv&play_token=m13Ammn803&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dT7JMKFOJPi3SaZuMxzsIfVK6N5.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το σωφεράκι (1953)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760282.mkv&play_token=PtPvGYVJnE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dfs434vKXItZjVSa3jKJ7onlzPO.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΠΟΤΕ ΔΕΝ ΣΕ ΞΕΧΑΣΑ (1962)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760281.mkv&play_token=wYnak6brvT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s5VjPsEs03InCXAtTLXdntFkLV0.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πεινασμένος και τζέντλεμαν (1989)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760280.mkv&play_token=5EmD3c4p60&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Abu99Za4WZPzsXTvbT90PId0Pc4.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Μιμίκος Και Η Μαίρη (1958)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753764.mkv&play_token=6KofCpw1gt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1TR7L5HS2WlOQVp7hGLJfTKtciv.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μια Τρελλή Τρελλή Οικογένεια (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753763.mkv&play_token=78wto1tbeJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vFcQ9zvQ07eNxvk0SaycPMYyiWq.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μην Ερωτεύεσαι Το Σάββατο... - 1962
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753762.mkv&play_token=BPkuvn10ED&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cDuiXwUzeR0sdi09A2RNJJqaP3.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Τανγκό των Χριστουγέννων - 2011
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1752824.mkv&play_token=qW6TrQYSzF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dDTWQRpVS1oYzxwz44WRQe7zg5e.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Μόνον Της Ζωής Του Ταξείδιον (2001)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1752823.mkv&play_token=PTmChxQWfO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2RI497Myhdc23vF1cjwNbwCebnH.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Θανάσης στη Χώρα της Σφαλιάρας (1976)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1752822.mkv&play_token=ruZuLckfbi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/df3yYz5d3oXZT7RB63O6YR2pMdT.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Άνθρωπος που Γύρισε από τη Ζέστη (1972)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1752821.mkv&play_token=OjqpDxpc6X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xWGEooABYFysoBa3e6cK2V3pAqG.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΤΑΓΚΟ (1973)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1746709.mkv&play_token=CFoNXGlDzu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/moGM5NUpjknl2k4Hkf1Dw8ZHmbV.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΑΓΙΟΣ ΠΡΕΒΕΖΗΣ ΚΑΙ Η ΠΑΠΑΔΙΑ(1982)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1746708.mkv&play_token=xVRz67Oizc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i6kxsnPCgH8AdGU35r3qNgAkeSV.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",Μια Ιταλίδα στην Ελλάδα - 1958
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1746707.mkv&play_token=kVOmSxNK94&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sAK3iKslN77lmc8zRIXNUdUSLGk.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μακρυκωσταίοι και Κοντογιώργηδες (1960)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1746706.mkv&play_token=q1biubkTCI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2pxfKkyLVreqlT4R5WCuOhr6Kvc.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μαγική Πόλις (1955)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1746705.mkv&play_token=cJ5BJrc7m4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fV0LWXXnfUVFVdgZBsXAqopCfoK.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θανασάκης ο Πολιτευόμενος (1954)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1741517.mkv&play_token=tixV2S5YaQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/szCVeIbJ9Yxl1Ls4jSEI1QCiZ0l.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Δόκτωρ Ζι-Βέγγος (1968)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1741516.mkv&play_token=aSIHiWjPMF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/teE4RYubNKN59VxqkTOolAYklyx.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αστέρω (1959)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1741515.mkv&play_token=2h0Ms6oNh4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dFULnVs0T6oj1ribfttQOQyJP0z.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κομάντος και μανούλια (1982)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1740272.mkv&play_token=vmDL3AGdBP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lNZ7GWKvtkZyBZ1ZzNRgFOWn6Gs.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΚΑΤΗΓΟΡΩ ΤΟ ΚΟΡΜΙ ΜΟΥ (1969)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1740271.mkv&play_token=gM7xHoTheV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o4aPu6lu7lG00E2yP4FsfYhOzKz.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένα Γελαστό Απόγευμα (1979)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1740270.mkv&play_token=eHS19iKUmm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kaROqFdYcDaOeXXbWQdM9MrYvQz.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",Καλημέρα Αθήνα - 1960
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1736568.mkv&play_token=9K4tuoY3aS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ugTkxnb0J8VHC7TQ12riZpRhKbx.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",Η Ψεύτρα - 1963
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1736567.mkv&play_token=fafMixofNM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rcmMG4hE3zK0vXEuPO175I5eIsr.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΠΙΚΡΗ ΖΩΗ (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732547.mkv&play_token=DjzhXDzFnc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oD5Q5ZbshCtw9rgFMUmEhw4LHS.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Δε Γυνή Να Φοβήται Τον Άνδρα (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732546.mkv&play_token=PRWCXLkPQD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dxkTLUn6hqFF5CmfSJKQHb2lQWP.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΕΝΑΣ ΜΑΓΚΑΣ ΣΤΑ ΣΑΛΟΝΙΑ (1969)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732545.mkv&play_token=HkDvuHnT3P&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8axiIu33K7b7KivKrN1gbSpFROe.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένα αγόρι αλλιώτικο από τ' άλλα (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732544.mkv&play_token=j5mrhkQrNl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqIDDbMYxuAwdyCLbpFHJz0qhZp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΔΙΩΓΜΟΣ (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732543.mkv&play_token=x6huxqQQxZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iLsyP227j0pV83ua6oGRzSYGOna.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΕΓΚΛΗΜΑ ΣΤΟ ΚΑΒΟΥΡΙ (1974)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1727608.mkv&play_token=VmJcCLs5OL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/slkEpViuytoG0zKw52oXQY50nEH.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΓΥΦΤΙΚΗ ΚΟΜΠΑΝΙΑ (1983)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1727607.mkv&play_token=tY47LsppH8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eL8TwetppJIIJkutuoouVfdK6Vq.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΑΠΟ ΠΟΥ ΠΑΝΕ ΓΙΑ ΤΗΝ ΧΑΒΟΥΖΑ (1978)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1727606.mkv&play_token=vp7A4IeV19&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yXZ8XRY5TqJwFT9Z5Hr0i3YdVte.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ 2000 ναύτες κι ένα κορίτσι (1959)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1727604.mkv&play_token=SFHNlODbx4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yMR0xycs0JvnZuZdMAQiZj18ua8.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Φωνάζει Ο Κλέφτης
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1721780.mkv&play_token=qoX4z8s3We&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1n26CBxsJEhcHHrWvFc949VJxtw.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Έλα στο θείο (1950)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1721779.mkv&play_token=WVKa9gaKRI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aQHaHLfjLKK0eGmuoSJJUij1zyp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Υποβρύχιον Παπανικολής (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719346.mkv&play_token=xHBkLqUW1L&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AaJEUTdMhbYugbMSiYTCLOrbAXr.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τον Καιρό των Ελλήνων (1981)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719345.mkv&play_token=tz5sHN8F3F&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/duNLM7qlfHLDUxKsxuUaUZNalPV.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τζαμάικα (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719344.mkv&play_token=WrqmAqFAe2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5KCiksCW8CSSNoZSnb0i1bAhsA1.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΣΤΟ ΤΕΛΟΣ ΞΥΡΙΖΟΥΝ ΤΟΝ ΓΑΜΠΡΟ (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719343.mkv&play_token=i4Hd0MeLOA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xx3nrWwuiKjMFQZRdwMviDjeXGF.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Προδομένη αγάπη (1962)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719342.mkv&play_token=7m9DkV0w2w&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/448k4i1cwHJef9qOniUXryychbc.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο-ΚΕΫ ΦΙΛΕ (1974)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719341.mkv&play_token=kPwTXmjgFl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ybbJtuUM5T2mEjL8vplcUGmkkr6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τα 201 Καναρίνια (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1714595.mkv&play_token=wlqkqZoAbV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uT9eV4oPu3iVS8w8V5Q0loAvMry.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΣΥΝΝΕΦΙΑΣΜΕΝΗ ΚΥΡΙΑΚΗ (1959)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1714594.mkv&play_token=UvfhbEQXq3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zcdfkJ3Goa0bdA9OslDfm8EO16F.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Δάκρυα Για Την Ηλέκτρα (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1714593.mkv&play_token=bJLkyMNrn3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k6qYAUXHGutzSB5RskA9hJxX8HA.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Γκαρσονιέρα για δέκα (1981)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1714592.mkv&play_token=vDZkRfLjpA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hoFuBYLWa9KwYAwflHlXvls5wld.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τα Σαΐνια (1982)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1713765.mkv&play_token=gtIPJjLKfJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aIw8zFNB8mttEh09QwTcqdwKjtR.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΠΑΡΤΥ ΓΙΑ ΤΡΕΙΣ (1986)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1713764.mkv&play_token=QILKZ4lEUw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xOoYrHyyDX3OuJ6qxeTVcBzhEQp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΘΕΡΜΟΚΗΠΙΟ (1985)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1713763.mkv&play_token=ifVbQLMuLy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/K4QMUsIP5Gixe9FzGKBI6XQoqK.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τα αρραβωνιάσματα (1950)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1713762.mkv&play_token=uovktjg30E&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5tacyPF36MrUcLXXksko22qvOl3.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Λίζα Και Η Άλλη (1961)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1706683.mkv&play_token=ZXTVeB7UYm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r8LnhgusjKp3Y92WKEG7dxFMa3S.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Έξω οι Κλέφτες! (1961)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1706682.mkv&play_token=dRDaASKZnZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cBZL5djY8E4MCAgjF4ZaGGnDkyc.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κλασική Περίπτωση Βλάβης (1987)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1706013.mkv&play_token=lYwLAdP0vz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lgKo3FI8eoQnDAI1tPPZUzSE36m.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αλαλούμ (1982)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1706012.mkv&play_token=7p08Gy6oMR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2WKKIQlAXlaWYF1gpLl0oNucqY7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οταν Λείπει η Γάτα! (1962)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1701776.mkv&play_token=GQuD5ucDQI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/DZ53WD1h13mtkQKcoJlU6YKrVY.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Καταφερτζής (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1701775.mkv&play_token=U4JRixTjNI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rVtDRVKAZGP8sohUH4h9LybMxoU.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αλλοίμονο στους Νέους (1961)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1701774.mkv&play_token=FUK3wMVIKA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sryxboiDmtuMyFq5Kw7iBHb5fCO.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μην Είδατε τον Παναή; (1962)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1701071.mkv&play_token=LROsVJNptz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gbVJWBjwhTWbhT7jwQ0Mj8JYlgQ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θα κάνω πέτρα την καρδιά μου (1968)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1701070.mkv&play_token=pkSp94gxut&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9IeBi1xMIBUqbU3GaGlXuYAdkcW.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένας Βλάκας Και Μισός (1959)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1701069.mkv&play_token=veNVUyUmhd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c23QllMidMcpQmYqUAMmigNAcN9.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Φτωχό μου σπουργιτάκι (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1679458.mkv&play_token=8LwwykyupY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ewO15nOWu0FLCs4vmkvnC8QKlx7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τζένη Τζένη (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1679457.mkv&play_token=2Cl5CT3Bb1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iJfJ6eoFZhLvLmAKrnpsOOjnPnA.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΟΙ ΑΔΙΣΤΑΚΤΟΙ (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1679456.mkv&play_token=yvkua5WtHQ&type=movie
+#EXTINF:-1 tvg-logo="https://www.athinorama.gr/Content/ImagesDatabase/p/600x900/crop/both/69/6921bdb6d67340cf97b8d32d0c63207b.jpg?quality=81&404=default&v=4" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θολός βυθός (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1679455.mkv&play_token=qhSlaK70Fl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5dyrhSE81lc94Ynsc7ZZiK7NyzJ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θα Σε Κάνω Βασίλισσα (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1679454.mkv&play_token=hvUEfcvobC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5NYci3xOL3uHgwjhtCD682N9gNp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η ΜΟΝΟΚΑΤΟΙΚΙΑ (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1679453.mkv&play_token=JRJxKR85ur&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sajCurFSWbC6dH5YCLB9Yf4gapi.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τον παλιό εκείνο τον καιρό (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1647414.mkv&play_token=cJ1PldTCb9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tvJ6yurV6YuPYJEXpGrwDQHYrrz.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η ΚΑΤΑΡΑ ΤΗΣ ΜΑΝΑΣ (1961)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1647413.mkv&play_token=1n4zBzPwMa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1zQwDFhP99JhVik0aPzxDuvOtxX.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΓΑΜΠΡΟΣ ΑΠ' ΤΟ ΛΟΝΔΙΝΟ (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1647412.mkv&play_token=NBoY8tkKO1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nf5vNCNpG5KPBAyIPWtQ1k4Cn4x.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΑΝ ΕΧΕΙΣ ΤΥΧΗ (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1647411.mkv&play_token=YwDZyH6z9w&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o8nrPhkYYU3DmpqRUdbOotnwSVp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΕΘΕΛΟΝΤΗΣ ΣΤΟΝ ΕΡΩΤΑ (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1620049.mkv&play_token=anrnjR9qzQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xxobBWcKAPUz6N9rE3dvbw9z9YV.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Λούφα και Παραλλαγή: Σειρήνες στο Αιγαίo - 2005
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1597169.mkv&play_token=zGU4c5bxCZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1NqrBL3qV6VU2XGd87dsMHivnh3.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Λούφα και Παραλλαγή - 1984
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1597168.mkv&play_token=aVi7QxPhNE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sadPlgIdJl8RPFMlAqSUphqgsSu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ι-4: Λούφα Και Απαλλαγή - 2008
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1597167.mkv&play_token=4tATlmcFfT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/etBkxUHvMafgXFMTicO9w0QfobG.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ The Bachelor 2 - 2017
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1597142.mkv&play_token=aFC5zFEwY7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4N28Bt0hccf2fZiCIJVqsAfRqSE.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ The Bachelor - 2016
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1597141.mkv&play_token=yZQhx6MQSP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6j8ibxJuZJP1vxy6q6rhqb4NyRo.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ The Bach3lor - 2018
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1597140.mkv&play_token=uJEzTt1oBc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fmsUHABC3PIRy3UkmcDWOulHkdN.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΤΟ ΜΕΓΑΛΟ ΚΑΝΟΝΙ (1981)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1584184.mkv&play_token=kfpaDzhm8p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mJiBftoy6bRhVZNA0l79X1PU1Ia.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΤΕΡΜΑ ΤΑ ΔΙΦΡΑΓΚΑ (1962)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1584183.mkv&play_token=bMEJ2fVhZs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Htn1IDjowqC6yTkERUiPKbnNG5.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΔΙΨΑ ΓΙΑ ΖΩΗ (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1584182.mkv&play_token=iNKwSaZ0qW&type=movie
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/dW7QCmKw_ak/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDe6AnlYLKlNhiwj1-NSy-_cehvmA" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αφιέρωμα στον Γιώργο Παπαδάκη (2026) [Afieroma Ston Giorgo Papadaki]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1535367.mkv&play_token=5j1TIthXPk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lzrCaprZEkulfRfFN5guY9zWpqs.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Και Ο Πρώτος Ματάκιας [O periergos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1364625.mkv&play_token=SOUbnbNvGe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gXg8BByfbgWkPs4yBEK408sA0Pq.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Κόμησσα Της Κέρκυρας [The Countess of Corfu]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1364624.mkv&play_token=oZxIvQIvce&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tXeMrj7A9n5gN9HrDPL2GMRRAJi.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τρεις άντρες στο κρεβάτι μου [Treis antres sto krebati mou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1281010.mkv&play_token=zsTNewpFtY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uF6TXIoDPxeYPNF0RoMquUTyvu9.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Κορίτσι Του Λούνα Παρκ [To koritsi tou louna park]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1281009.mkv&play_token=MFOg69YgXp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7PMyNM7rHrU4Yyqp24Mgy5jWr1O.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ησαΐα  μη Χορεύεις [Isaia... mi horeveis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1281008.mkv&play_token=ssgNxjcCHa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o4okPieaj56vIe0lrKih5Dpdxdl.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Καφετζού [H Kafetzou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1281007.mkv&play_token=obad3xP9pQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aYYGH1MXtB7azN6ERhFhpEBS4Ej.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Τίμημα της... Λόξας [To timima tis... loxas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256806.mkv&play_token=vn3bb2Cve8&type=movie
+#EXTINF:-1 tvg-logo="https://movieposter.gr/4193-large_default/serifis-o-michanofagos.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Σερίφης ο μηχανοφάγος [Serifis o mihanofagos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1242058.mkv&play_token=LjowbP9lU6&type=movie
+#EXTINF:-1 tvg-logo="https://videorama.gr/images/virtuemart/product/cl_545.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πολυτεχνίτης και ερημοσπίτης [Polytexnitis kai erimospitis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237809.mkv&play_token=wMCzvf7OGf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xENoEhUI9xwYhDr8pBJAN2dJm2C.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Παπατρέχας [O Papatrexas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237808.mkv&play_token=GJDRYXKgpN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fsa3qmiI7slbc1JinUTHQYspIgt.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Ατσίδας [O Atsidas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237807.mkv&play_token=IwR5nrIuKe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uBUNCPMmreUwfPExNMq9wCUCFcK.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο άνθρωπος που έτρεχε πολύ [O Anthropos pou etrexe poly]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237806.mkv&play_token=j0B3w13FRt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sryxboiDmtuMyFq5Kw7iBHb5fCO.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μην Είδατε τον Παναή; [Min Eidate ton Panai]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237805.mkv&play_token=Y3puJV0H92&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q0Q0nzrD9ioTSogwfS01KMcWzXw.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θου-Βου Φαλακρός Πράκτωρ  Επιχείρησις: Γης Μαδιάμ [Thou Bou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237804.mkv&play_token=Hd02ho1Cqd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5dyrhSE81lc94Ynsc7ZZiK7NyzJ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θα Σε Κάνω Βασίλισσα [Tha se kano Basilissa]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237803.mkv&play_token=ZU4s7dKYjA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/obzOgemcDmWdvEWv1FFalIxoJg.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θανάση σφίξε κι άλλο το ζωνάρι [Thanasi sfikse ki allo to zonari]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237802.mkv&play_token=KsRPEgGKo0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aiYvN9qVOEuSBQjg1F4FOfYUMeo.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θανάσης Ο Αισιόδοξος [Thanasis  o aisiodoxos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237801.mkv&play_token=bu47hc6bPD&type=movie
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/el/e/e5/%CE%9F_%CE%98%CE%B1%CE%BD%CE%AC%CF%83%CE%B7%CF%82%2C_%CE%B7_%CE%99%CE%BF%CF%85%CE%BB%CE%B9%CE%AD%CF%84%CE%B1_%CE%BA%CE%B1%CE%B9_%CF%84%CE%B1_%CE%BB%CE%BF%CF%85%CE%BA%CE%AC%CE%BD%CE%B9%CE%BA%CE%B1_%28%CE%B5%CE%BE%CF%8E%CF%86%CF%85%CE%BB%CE%BB%CE%BF%29.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Θανάσης  η Ιουλιέτα και τα λουκάνικα [O Thanasis  I Ioulieta Kai Ta Loukanika]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237800.mkv&play_token=rtngCUCFzr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1irrpQRsNDy8fPrqC2eQAFkigpT.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θανάση  Πάρε Τ' όπλο Σου [Thanasi pare to oplo sou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237799.mkv&play_token=H9axWdeYFY&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BN2QzMTVkMTUtMGZlYi00ZDgyLWJhOTEtYmE0MGVkMDFhMjNkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θανασάκης ο πολιτευόμενος [Thanasis  the Politician]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237798.mkv&play_token=jnGe0JPyz8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/SPtdWXVQdzAFroohsNwPLoYLFQ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Έξω Φτώχεια και Καλή Καρδιά [Exo ftoxei kai kali kardia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237797.mkv&play_token=5lTIltXDvx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3mxWIaTNAzmlHza3llZZtme1M1T.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένας Τρελλός Γλεντζές [Enas trellos glentzes]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237796.mkv&play_token=y2R2CkKu9T&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGQ0ZWM5ZDktMGZjYS00YTU5LWE0NzktZmYxN2I3MDkyM2JkXkEyXkFqcGc@._V1_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Βέγγος  ο τρελός καμικάζι [Vengos  O Trelos Kamikazi]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237795.mkv&play_token=4Kna3DQODi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dWYdp3otWen5VxIs8ThN0s64TqR.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τύφλα Νάχη ο Μάρλον Μπράντο [Tyfla na'hei o Marlon Brando]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1236822.mkv&play_token=myEd6CUsOA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eFTgXGKBzFIulbaOkVMK36Ee0Oc.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Καβαλάρης Των F.M. Stereo [O kavalaris ton F.M. Stereo]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1236821.mkv&play_token=O4e0YupAqv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/27EzsentnfjMuWwjVUcZpm49k7G.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Αγκαλίτσας
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1236820.mkv&play_token=gd9aomgDI6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/revTazKrDlOHj7s5tQweLwZnAvv.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Μεγάλο Κόλπο [The Big Trick]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1229316.mkv&play_token=v84eMLGpIY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bhJVw7rGVOgsJygDwhEIJmVWGpY.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Λαλάκης ο εισαγόμενος [Lalakis O Eisagomenos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1229315.mkv&play_token=UfkAgzN6hn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/79vuE49jVGrxEdP12uqoV6VhbtR.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Σωφερίνα [The Woman Driver]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1229314.mkv&play_token=0GXkAYkm05&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6XrzzMNaZr5id1XqGrg59NTLwd4.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κιούκα: Πριν το τέλος του καλοκαιριού [Kyuka Before Summers End]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224115.mkv&play_token=8Ho6bSbHJb&type=movie
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/el/d/da/%CE%9A%CE%B1%CF%80%CE%B5%CF%84%CE%AC%CE%BD_%CF%86%CE%AC%CE%BD%CF%84%CE%B7%CF%82_%CE%BC%CF%80%CE%B1%CF%83%CF%84%CE%BF%CF%8D%CE%BD%CE%B9_%28%CE%B1%CF%86%CE%AF%CF%83%CE%B1%29.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Καπετάν φάντης μπαστούνι [ΕΓΧΡΩΜΟ] [Kapetan fantis Mpastouni]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1213221.mkv&play_token=MMKnO0dzEI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9LDox0FW6Kvf40U2HYqFSnbe2Da.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Περάστε Την Πρώτη Του Μηνός [Peraste tin proti tou minos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1204103.mkv&play_token=TpkRm88TWt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/luSV9rgs3Lo7adf2IRQZBj5Hqhh.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Μικές Παντρεύεται [Mikes Is Getting Married]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1204102.mkv&play_token=Q3PzTXHDkl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xOkb0ymIYnDpFp0OdgBoexPtV7G.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Θεία Απ' Το Σικάγο [I theia ap' to Chicago]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1204101.mkv&play_token=ahqOHEWT0E&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g6nwGv9w0AUBNkjY8TBMW8cxI8Z.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Στρίγγλος Που Έγινε Αρνάκι [O Strigglos pou egine arnaki]]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1192089.mkv&play_token=6Lq5czCF4J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aU3FuYsQkW2Sxq0tVbVz4E3HQFv.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Εξυπνάκιας [O Eksypnakias]]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1192087.mkv&play_token=ydLcbOrd5n&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BODNiZTBhZTAtNTdhZC00ZmUzLWFlODctMzhhOWUzODVkYzJhXkEyXkFqcGc@._V1_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΤΟ ΤΥΧΕΡΟ ΠΑΝΤΕΛΟΝΙ [To Tyxero Panteloni]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183252.mkv&play_token=ukGO9sl936&type=movie
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/FvSGNC2bAA8/sddefault.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΣΩΣΤΕ ΜΕ ΑΠ' ΤΙΣ ΓΥΝΑΙΚΕΣ ΜΟΥ [Soste me ap tis Gynaikes mou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183251.mkv&play_token=E084GurBlQ&type=movie
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/el/1/12/%CE%A0%CE%AD%CF%83%CF%84%CE%B1_%CF%87%CF%81%CF%85%CF%83%CF%8C%CF%83%CF%84%CE%BF%CE%BC%CE%B5_%28%CE%B5%CE%BE%CF%8E%CF%86%CF%85%CE%BB%CE%BB%CE%BF%29.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΠΕΣ ΤΑ... ΒΡΩΜΟΣΤΟΜΕ [Pes Ta Bromostome]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183250.mkv&play_token=XC9h9XM1c7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vaOfYBBh1tzGpvInKfPwROffbIo.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Υπερήφανοι [oi Yperifanoi]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183249.mkv&play_token=aNELZskqZf&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZDc5NGUzMmEtM2E4YS00ODViLWFiMDQtZWQwMWFmODBhYzE1XkEyXkFqcGc@._V1_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΜΠΛΟΦΑΤΖΗΣ [O Mplofatzis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183248.mkv&play_token=oJXb1rfF23&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zktoDgm472l9ERliVW74ZVfMwD3.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Με Αξιοπρέπεια [Me Aksioprepeia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183247.mkv&play_token=IwkNKP1g2Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/grxnLXshKxBDcMrD9ocQChmsaOg.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Καραγκιόζης [O Karagiozis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183246.mkv&play_token=fEC2VFmEYC&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNDJmN2ZhYWYtNjkxYS00MzkyLTlkMzctZTRmYTMzZWMzZTBhXkEyXkFqcGc@._V1_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η ΣΦΡΑΓΙΔΑ ΤΟΥ ΘΕΟΥ [H Sfragida Tou Theou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183245.mkv&play_token=78CtQhPguD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lwd2SNLZX21xebmSjaQnF004Pc7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Εξέλιξη [Ekseliksi]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183244.mkv&play_token=Fs5d2imONk&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTI4ZTQxNTEtZDQzMi00NzAyLWJiYTItZWY4MThkNDQ0OWY5XkEyXkFqcGc@._V1_QL75_UY281_CR154,0,190,281_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Eurovision 2025 ΤΕΛΙΚΟΣ
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183241.mkv&play_token=Twfk4UWvgp&type=movie
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/x0JBLdMm5wU/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDkTf8hLUoPHpsNizHW9NxanrM9eg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Eurovision 2025 Β ΗΜΙΤΕΛΙΚΟΣ
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176092.mkv&play_token=yLbt5KNFOQ&type=movie
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/YE_u67YE6L0/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAzsbt653KrxfJMgtJYJZMfn8yegg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Eurovision 2025 Α ΗΜΙΤΕΛΙΚΟΣ
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176091.mkv&play_token=KlOPCTCFgO&type=movie
+#EXTINF:-1 tvg-logo="https://movieposter.gr/10850-large_default/%CE%BF-%CE%BA%CE%BB%CE%AD%CE%B1%CF%81%CF%87%CE%BF%CF%82-%CE%B7-%CE%BC%CE%B1%CF%81%CE%AF%CE%BD%CE%B1-%CE%BA%CE%B1%CE%B9-%CE%BF-%CE%BA%CE%BF%CE%BD%CF%84%CF%8C%CF%82.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Κλέαρχος  η Μαρίνα και ο κοντός [O Klearchos  I Marina Kai O Kontos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1163107.mkv&play_token=e0bEZIjvOn&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMTE3OTJiZjgtYjkwMS00MGZjLWEyNGEtZDczYTMzMzk0NmU1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΚΑΝΟΝΙΕΡΗΣ [O kanonieris]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1162411.mkv&play_token=i1iftSy6F8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ysRL6LMYr8oyxTAUlQh4MbgukFi.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Καμικάζι  Αγάπη Μου [kamikazi Agapi mou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1162410.mkv&play_token=2LKZ1sUUTw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/olo0I2NzaNDwzx7QKQdhHwqW2fB.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η ζηλιάρα [H Ziliara]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1156648.mkv&play_token=Fms9cyV5YY&type=movie
+#EXTINF:-1 tvg-logo="https://www.filmy.gr/wp-content/uploads/2024/07/Listes-Asfalistes-50.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ληστές και ασφαλιστές [Listes kai asfalistes]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153325.mkv&play_token=QPgWwJIEd8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/loUTqvUlkhfSsOStEU7cOYAhlcG.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ράκος... Νο14 Και Ο Πρώτος Μπουνάκιας [Rakos No 14]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141864.mkv&play_token=0Ik630NFzt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/OfFM46AmyYe6TVkzpEioeOJHWS.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Εύα δεν... αμάρτησε [H eua Den Amartise]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141863.mkv&play_token=4XcHuVVytx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aR1saJiGhYYv6HSXJaQlM3vIpsc.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ρένα  Τα Ρέστα Σου [Rena Mou Ta resta Sou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1124022.mkv&play_token=0uV4DAboaj&type=movie
+#EXTINF:-1 tvg-logo="https://www.filmy.gr/wp-content/uploads/2024/07/O-Teleftaios-Houligan-50.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΤΕΛΕΥΤΑΙΟΣ ΧΟΥΛΙΓΚΑΝ [O Teleutaios Xouligan]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1124021.mkv&play_token=8Sna3tGGfD&type=movie
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/el/thumb/7/7c/%CE%9F_%CE%B8%CE%B7%CF%83%CE%B1%CF%85%CF%81%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%BC%CE%B1%CE%BA%CE%B1%CF%81%CE%AF%CF%84%CE%B7_%28%CE%B1%CF%86%CE%AF%CF%83%CE%B1%29.jpg/275px-%CE%9F_%CE%B8%CE%B7%CF%83%CE%B1%CF%85%CF%81%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%BC%CE%B1%CE%BA%CE%B1%CF%81%CE%AF%CF%84%CE%B7_%28%CE%B1%CF%86%CE%AF%CF%83%CE%B1%29.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΘΗΣΑΥΡΟΣ ΤΟΥ ΜΑΚΑΡΙΤΗ [O Thisayros tou makariti]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1124020.mkv&play_token=Y4IaBYibjt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9fVfzHJllHTylBFNtJWn9bnbqIo.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ησυχία [Hsyxia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121674.mkv&play_token=cTKlGAS0ds&type=movie
+#EXTINF:-1 tvg-logo="https://www.athinorama.gr/Content/ImagesDatabase/p/600x900/crop/both/84/843fe5d0f580482da6082608567374a6.jpg?quality=81&404=default&v=4" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΔΙΑΚΟΣ ο Ηρωομάρτυς [O Diakos O Hroomartys]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1116066.mkv&play_token=L0hbPMq9ej&type=movie
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/fvx_WMsrVAg/maxresdefault.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΑΚΟΥ ΠΟΙΟΣ ΜΙΛΑΕΙ [Akou Poios Milaei]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1116065.mkv&play_token=RAnuH0oAOU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sEn7fl6JYrQhDj2Lp9ObYah3kD8.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τα Δίδυμα [Ta Didima]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1113456.mkv&play_token=rExamqx0sF&type=movie
+#EXTINF:-1 tvg-logo="https://cityportal.gr/wp-content/uploads/2024/09/Clipboard-52-211x300.jpg.webp" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η τρέλλα πάει στα σχολεία [I Trella paei sta sxoleia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1113455.mkv&play_token=KtRZmUfLJJ&type=movie
+#EXTINF:-1 tvg-logo="https://www.filmy.gr/wp-content/uploads/2024/10/Return-from-the-Front-1959-50.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Επιστροφή από το Μέτωπο [Epistrofi Apo to metopo]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1113454.mkv&play_token=r2QHOjoI2f&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tF67Xws680QXQ6icELRUCa8nAYg.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Παίζω... και Πολύ Αντρας [to Paizo kai Poly Antras]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107908.mkv&play_token=tQTcDpBBgT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hZomIHHmynPRhHEjEKJ754XOkXp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Της Νύχτας τα Καμώματα [Tis Nyxtas ta kamomata]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107907.mkv&play_token=DhpIroUsyb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aHYSS4z37sBmDVW2YrWIaCptTKp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Επικίνδυνοι [Oi Epikindynoi]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107906.mkv&play_token=0oXGKrhQ77&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1kxbd1YrmpmqYNlHMVPYTTzLDAE.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Ωραία Των Αθηνών [H Oraia Ton Athinon]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107905.mkv&play_token=eLBLe4VGQs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tUgiYtr7ZIE3uMrJCkd0mNISlWV.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Ρένα Είναι Οφσάϊντ [H Rena Ofsaint]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107904.mkv&play_token=HrvC5AeGuI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kTne1VYPgVL6JBSk1LsxOMn48Sy.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Βουλευτίνα [H Bouleutina]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107903.mkv&play_token=fg7OOaBJ45&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bcA5SmNCpQd9aIVYibccF1qj9az.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Ψώνιο [To Psonio]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092283.mkv&play_token=oYFE19bzoZ&type=movie
+#EXTINF:-1 tvg-logo="https://www.retrodb.gr/wiki/images/d/d1/Kobrapogiannena.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Κόμπρα απ' τα Γιάννενα [I kobra apo ta Giannena]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092282.mp4&play_token=ug4Z6LmjRm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jGDkBD2ucutmUnubpdA7Uvdg7Oi.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Αρχόντισσα κι ο Αλήτης [H Arxontissa kai o Alitis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092281.mkv&play_token=JwqUBdkFSc&type=movie
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/h8Q3Hk1BOFQ/sddefault.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Χτυποκάρδια στο θρανίο» [έγχρωμη] [Xtypokardia Sto thranio]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1067698.mkv&play_token=5rpHUAPIy9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vV3Kwc0kSeRYPJwPKTgO9bdDFm5.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Πρωτάρης Μπάτσος και η Τροτέζα [O protaris batsos kai i troteza]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1067697.mkv&play_token=BBn2K5caV2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rgg6QGklSVZLP55TUuWTEge1jZo.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Θεία Μου η Χίπισσα [I theia mou  i hipissa]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1067696.mkv&play_token=tDN0ZNOvOS&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BODgyZDg3ZWYtZjk2NC00ZDZkLTgwNWUtMDVjN2IwOWZjODU4XkEyXkFqcGc@._V1_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ζήτω η τρέλα [Zito I Trela]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1067695.mkv&play_token=4UWBOoHSZu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bTm5hrCepu8CNQfMRkFHJ3EjFKe.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τρελλάδικο Πολυτελείας [Trelladiko Polyteleias]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055594.mkv&play_token=KgLJ9oGj7w&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Mkc0RXMMTZxtWMvMMy8BayCW5m.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Νεράιδα και το Παληκάρι [H Neraida kai to palikari]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055593.mkv&play_token=L0mLcRYSBI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xdWwb12XsYJoYf1URsb8uK4xvD.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ζητείται Επειγόντως Γαμπρός [Ziteitai epeigontos gabros]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055592.mkv&play_token=iAyKk36615&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eDxRzxmCMfryf4nSwYePGI7E2Hb.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Mira
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055577.mkv&play_token=lgiOhxe3Is&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zyzUc2zfgqrddZy82AmMet9wpos.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κλεφτρόνι Και Τζέντλεμαν [Kleftroni kai tzentleman]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1041362.mkv&play_token=an9jfnfFhp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2UUSgmKKeNF3X3KxsuJj1DK87qu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ήταν όλοι τους κορόιδα [Itan oloi tous... koroida!]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1041361.mkv&play_token=Tb0EK4eeBZ&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNDQ2NDEzMzktZTRmOS00YjA3LWEwOTQtYTdlMWRjY2U5MDg3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Ρίτα Και Το Ριτάκι [I Rita... kai to Ritaki]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1041360.mkv&play_token=hgGlatRuOW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yqxFsxq03GMntw0weiq113Nt8xq.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένας Ξένοιαστος Παλαβιάρης [Enas xenoiastos palaviaris]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1041359.mkv&play_token=ncSDpjoZgk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tWOljMDihVC4q5HXSoyhgU8mJj5.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Λαχειοπώλης [O laxeipoleis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1027121.mkv&play_token=0KclDkPEwJ&type=movie
+#EXTINF:-1 tvg-logo="https://www.filmy.gr/wp-content/uploads/2024/09/Teeears-At-School-52.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Και Κλάααμα… στα Σχολεία [Kai Klama Sta Sxoleia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1023550.mkv&play_token=b68LMuJ5wo&type=movie
+#EXTINF:-1 tvg-logo="https://www.filmy.gr/wp-content/uploads/2023/02/An-Earnest-Man-1960-50.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένας Άντρας με Φιλότιμο [Enas Antras Me Filotimo]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1023549.mkv&play_token=vlpFtdZ2ko&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjAKtz0FG17-look_JDrULdyuCYnnun_l_wQ&s" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένα κορίτσι για δύο [Ena Koritsi Gia 2]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1023548.mkv&play_token=Q9U05iOetK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pkytJbBm4O4RNPUUzijm340IOyu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κρεβατοκάμαρα Με Θέα [Krebatokanara Me thea]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1013673.mkv&play_token=M8pUGmlDF4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y5P2FesrHksOy3FCWs1GdD4p95v.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένα ασύλληπτο κορόιδο [Ena Asyllipto Koroido]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1013672.mkv&play_token=Oe3ma5EkLU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j0kKTbCybxyE8jaP2T4sk4aX9XY.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Εγώ... και το Πουλί μου [Ego kai To pouli Moy]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1013671.mkv&play_token=O7bIhksMjP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qhjonkT8IER4rwKgjatF5EH0XOA.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κουραμπιέδες από Χιόνι [Kourampiedes Apo Xioni]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1005379.mkv&play_token=VjeSxaKwmw&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTExZTc0MjItODM0NC00NmYyLTljNDYtNTI4ZjcwYzcwNmRhXkEyXkFqcGc@._V1_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Και δειλός και τολμηρός [Kai Deilos Kai Tolmiros]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1005378.mkv&play_token=tJqTgIr3LY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5SIuTlmwFpgpjJxZGJ7mIMetlId.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Εχει Θείο το Κορίτσι [Exei Theio To koritsi]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1005377.mkv&play_token=dDwqRpg94K&type=movie
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/el/8/81/%CE%93%CE%B9%CE%B1_%CE%BC%CE%B9%CE%B1_%CF%87%CE%BF%CF%8D%CF%86%CF%84%CE%B1_%CE%A4%CE%BF%CF%85%CF%81%CE%AF%CF%83%CF%84%CF%81%CE%B9%CE%B5%CF%82.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Για μια χούφτα Τουρίστριες [Gia mia xoufta Touristries]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1005376.mkv&play_token=EgdRXmKqj3&type=movie
+#EXTINF:-1 tvg-logo="https://greek-movies.com/icon/movie/%CE%A3%CF%84%CE%BF%CE%A4%CE%AD%CE%BB%CE%BF%CF%82%CE%9E%CF%85%CF%81%CE%AF%CE%B6%CE%BF%CF%85%CE%BD%CE%A4%CE%BF%CE%93%CE%B1%CE%BC%CF%80%CF%81%CF%8C2023.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Στο Τέλος Ξυρίζουν Το Γαμπρό
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1002357.mkv&play_token=SXhhWjTWcH&type=movie
+#EXTINF:-1 tvg-logo="https://greek-movies.com/icon/movie/%CE%9F%CE%A3%CF%84%CE%B1%CF%8D%CF%81%CE%BF%CF%82%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9%CF%80%CE%BF%CE%BD%CE%B7%CF%81%CF%8C%CF%821970.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Σταύρος Είναι Πονηρός [O stavros einai poniros!]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1002356.mkv&play_token=n00ui0moif&type=movie
+#EXTINF:-1 tvg-logo="https://www.filmy.gr/wp-content/uploads/2024/08/A-Father-by-Accident-50.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κατά λάθος μπαμπάς [Kata lathos Mpampas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1002355.mkv&play_token=teMi7QIkHu&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BM2FmMjE3NjgtMDBhOC00MDBjLTk2OTktYjJiMmMzZWNhZTA0XkEyXkFqcGc@._V1_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Κωμωδία του Έρωτα [H komodia tou erota]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1002354.mkv&play_token=CTrH97Ksjg&type=movie
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/el/1/17/%CE%A4%CF%81%CE%BF%CF%87%CE%BF%CE%BD%CF%8C%CE%BC%CE%BF%CF%82_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%28%CE%B5%CE%BE%CF%8E%CF%86%CF%85%CE%BB%CE%BB%CE%BF%29.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΤΡΟΧΟΝΟΜΟΣ ΒΑΡΒΑΡΑ [Troxonomos Barbara]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994454.mkv&play_token=qmCxK9nkyF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rbTWLuCowsMB2ysauN9VesXKIg3.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Βοήθεια! Ο Βέγγος Φανερός Πράκτωρ "000" [Faneros Praktor]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=987830.mkv&play_token=3v9AxBLnWb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7sXLbcppg5Ot7Xj0lNuG6MNsxYm.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τα Τσακάλια [Ta tsakalia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=987829.mp4&play_token=LxfIBAPKX6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pSPXuUsmOgA6oMoYm5VdCWollKs.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πρωτευουσιάνικες περιπέτειες [The Girl from Corfu]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=987828.mkv&play_token=tN0TMm6ZEy&type=movie
+#EXTINF:-1 tvg-logo="https://www.filmy.gr/wp-content/uploads/2024/10/I-Gynaika-mou-o-Andras-tis-ki-Ego-50.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η ΓΥΝΑΙΚΑ ΜΟΥ Ο ΑΝΤΡΑΣ ΤΗΣ ΚΙ ΕΓΩ [H Gynaika mou O antras tis kai Ego]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983264.mkv&play_token=SKq1NtvQC3&type=movie
+#EXTINF:-1 tvg-logo="https://production-metabook-covers-8.ams3.digitaloceanspaces.com/files/6b/86/e6b393a8-f835-4f63-a72d-3636e24154f7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΕΝΑΣ ΑΝΘΡΩΠΟΣ ΠΑΝΤΟΣ ΚΑΙΡΟΥ [Enas anthropos Pantou Kairou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983263.mkv&play_token=omvaSyPu5n&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9qNAYyzasfYEVpbViEtrEFTuhSn.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΒΙΒΑ ΡΕΝΑ [Viva Rena]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983262.mkv&play_token=MM02AUhl3Q&type=movie
+#EXTINF:-1 tvg-logo="https://www.filmy.gr/wp-content/uploads/2021/06/Elsewhere-the-Cackling-2.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΑΛΛΟΥ ΤΑ ΚΑΚΑΡΙΣΜΑΤΑ [Allou Ta Kakarismata]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983261.mkv&play_token=788uhpwgV5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hxcsnpkajONpov4lMdJZIddWfyb.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Επάγγελμα: Γυναίκα [Epaglelma Gynaika]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=972977.mkv&play_token=so8bjhOkCI&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZTdmNmNjZmEtNTc2My00N2UyLThhYjgtZTIxNjlhNGI1NzAwXkEyXkFqcGc@._V1_.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΕΙΝΑΙ ΕΝΑΣ ΤΡΕΛΛΟΣ ΤΡΕΛΛΟΣ ΒΕΓΓΟΣ [Einai Enas trellos Beggos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=972976.mkv&play_token=J4v3uOVbHN&type=movie
+#EXTINF:-1 tvg-logo="https://www.filmy.gr/wp-content/uploads/2021/06/Stark-Mad-Astronauts-51.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αστροναύτες για Δέσιμο [Astronautes Gia Desimo]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=972975.mkv&play_token=vHzIB5xFiC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uCZ8FGA6BGtSPaH6gSNgfnwHufy.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένα τρελό τρελό μούτρο [Ena Trlo Trelo Moutro]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=961898.mkv&play_token=E7KWz6CWXb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sF8mpeO0g00kwXYXh2K2nPZGZqU.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Δυναστείας [O Dynasteias]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=953140.mkv&play_token=aQ3lDkVcy4&type=movie
+#EXTINF:-1 tvg-logo="https://www.pgcosmos.gr/thumb.php?fn=uploads/vhsfront/8398.jpg&mw=220&co=100&ai=uploads/no_img.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Γλυκιά Σαν Τίγρις [Glykia San Tigris]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=953139.mkv&play_token=xtCzuja0T9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oi22tG0OsLzJIgFRKYF6FGJOq0U.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Έλα Να Γυμνωθούμε Ντάρλινγκ [Ela Na Agapithoume Ntarlink]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=953138.mkv&play_token=JuuCNGOeiy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bCQBFaM3HQomC3fuwhK16JsdFg6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Smac
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=953118.mkv&play_token=iiruvK2Adt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/akcnteauo8c9sn7HcPEuMNMLog0.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Βαρύς γλυκός και... μερακλής! [Baris Glykos Kai Meraklis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=947012.mkv&play_token=TTYEljNaTb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ls3P7go4EA9LGatrTxmYMN3BZQ6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μήτσος ο Ρεζίλης [Mitsos O Rezilis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=937692.mkv&play_token=S5CEBF8xH7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbtuLLHt9p3B5Vk9GEWnXMxGUH1.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Στροφή [H Strofi]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=937691.mkv&play_token=0RRIqLXbf0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dC6yOsXGWUyXLzyRjJ8OJBVYgnV.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Χριστίνα  ο Μεγάλος Έρωτας [Xristina O Megalos Erotas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=930240.mkv&play_token=5cjYa60CZK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yLUJJqjMc8SkRxdpzFrwxiR2YHW.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τρελλός Είμαι Ότι Θέλω Κάνω!.. [Trellos Eimai Oti Thelo Kano]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=930239.mkv&play_token=DKeqkfgiiw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7SulUlw75e4SU7JVNrfBvJOFeJ7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Κυβερνήσεις Πέφτουνε Αλλά Ο Ψάλτης Μένει [Oi Kyberniseis peftoune]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=923662.mkv&play_token=jitYFmNqE4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AdPSHm7UAPJhaodUfbxHe1x1duy.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κάθε Κατεργάρης Στον Πάγκο Του [Kathe Katergaris Ston Pago Tou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=923661.mkv&play_token=UQ8UXJTD80&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2qIMS8U9uEqlahqkk8iN4Rrde8Q.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Γυναίκες στα όπλα [Gynaikes sta opla]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=923660.mkv&play_token=1IgjxAIIBV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lJv9N56oyCESV8d1dApLe0IxxN7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ψηλός  Λιγνός Και Ψεύταρος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=917341.mkv&play_token=cINtXdKAjW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yNDOHHkgKJsVCen9ZLsKxu6ZAoo.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΤΟ ΑΦΕΝΤΙΚΟ ΜΟΥ ΗΤΑΝ ΚΟΡΟiΔΟ [To Afentiko mou Itan Koroido]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=917340.mkv&play_token=RhwtQFNOC5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gnLKPGmAnWHvzEAscrAP33HjZkX.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Όταν οι ρόδες χορεύουν
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=917339.mkv&play_token=v1DWLtW9o6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gxuUVh9OqwFUOFBJz0pQ0WD6fEF.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Εραστής [O Erastis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911104.mkv&play_token=19ZsDfxMxA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7yn1RJXnBlntUjKbptR1aOeS7Ye.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγάπησα μια πολυθρόνα [Agapisa Mia Polithrona]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911103.mkv&play_token=IucX7feEpY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qc20FvGv3OdIgg4vdjWt5s0i2Mk.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πάτερ Γκομένιος [Pater Gomenios]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=905887.mkv&play_token=ogE8vedJlW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o1geBFfM8MaYcDcgEojy5x1Oeyd.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μπίζνες στα Βαλκάνια [Biznes Sta Balkania]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=905886.mkv&play_token=kFdtHLP1j8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pXtdhD3z9ttdaX5qKw0QJYmsl4h.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Αθήνα Τη Νύχτα [H Athina Tis Nyxtas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=905885.mkv&play_token=TmRCAWylRG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1Bx57JBERwNoDF0ff2lZ911rJup.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Θεός Αγαπάει το Χαβιάρι [O Theos Agapaei To Xaviari]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=900187.mkv&play_token=ZyWPxi0b5z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gpSh51zNDfvbPFg4lInWlMOmYdc.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ιφιγένεια [Ifigeneia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=893685.mkv&play_token=mzf5jIHFcK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kAhVD7tFdfsjfFmA1tWdcyuwnBB.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Για Ποιον Χτυπά η Κουδούνα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=893684.mkv&play_token=9xdeT1sjyh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fZ0vPsDIqDP62zK80sdCi8cdx6s.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Ροζ Γάτος [O Roz Gatos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889109.mkv&play_token=9LH19FiHMB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vTo0cwgm6DfgMnb6G1wNMdDWJxK.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Εφάπαξ [Efapax]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889108.mkv&play_token=9lI9UcV5Cf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iua5unkhBl2lAXGFT2OIFLnhvq7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αν Ήταν το Βιολί Πουλί...[An Htan To Bioli Pouli]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883410.mkv&play_token=3jeYWnC35F&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ipN0l4O1oU3I3hAXo4kJLAIBJws.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Και Πετάει... Και Πηδάει [kai petaei Kai Pidaei]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=879615.mkv&play_token=sei1UCMURj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγία Χρυσή - Μια ηλιαχτίδα στα χρόνια της σκλαβιάς
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=871113.mkv&play_token=qTQC9hcPyS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/foh4gD8nbVXXP8kuVOkhaLSaxOZ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αδελφή μου... αγάπη μου [Aderfi mou agapi mou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=868356.mkv&play_token=IqBstPfaMY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tF67Xws680QXQ6icELRUCa8nAYg.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Παίζω... και Πολύ Αντρας
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865122.mp4&play_token=WNhmwgoUVz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hoFuBYLWa9KwYAwflHlXvls5wld.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τα Σαΐνια
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865121.mp4&play_token=GEth174Bau&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jhmtKbV1IejTnbvINBQ48LHXap1.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τροχονόμος Βαρβάρα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865120.mp4&play_token=SuJ1eJBZqL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yLUJJqjMc8SkRxdpzFrwxiR2YHW.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τρελλός Είμαι Ότι Θέλω Κάνω!..
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865119.mp4&play_token=77tq0Qrw0y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ExH8dL8Dp0z3E5hQkKu5JBa9tP.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το συνδικάτο των μπατήριδων
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865118.mp4&play_token=S7c3P4zXvj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j0kKTbCybxyE8jaP2T4sk4aX9XY.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Εγώ... και το Πουλί μου
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865117.mp4&play_token=E3TE1coe6P&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bcA5SmNCpQd9aIVYibccF1qj9az.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Ψώνιο
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865116.mp4&play_token=TjnLXJkyUc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Σωτήρης Μουστάκας - Ο ροζ γάτος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865115.mp4&play_token=L4iTw8CPQa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qc20FvGv3OdIgg4vdjWt5s0i2Mk.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πάτερ Γκομένιος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865114.mp4&play_token=s1tlbbL1dw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbyoVdMdwqpenABKr3Gyh2J3rpz.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πέστα... Βρωμόστομε!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865113.mp4&play_token=lmUpq0w96Y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7SulUlw75e4SU7JVNrfBvJOFeJ7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Κυβερνήσεις Πέφτουνε Αλλά Ο Ψάλτης Μένει
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865111.mp4&play_token=31LkNkWSue&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uUCMKRTOUSW9f0hkFsLxhY07zxM.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Παρθενοκυνηγός
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865110.mp4&play_token=GhcahYqPti&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xzMz61C7d0M5H1gvOWCd5XZqsZl.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο τρελλογιατρός
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865109.mp4&play_token=ZkpVBf5zkc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iRxeGCzfsrRVrHN7L0s3QZ4uhY0.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Τζογαδόρος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865108.mp4&play_token=9yJ1n9L7xH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ubIwlKYjvZeEEg99u9aHaLQ7lx6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Πανταχού Παρών
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865107.mp4&play_token=a2EWP1bDNk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Y9rdG5ipRNb3L21o6idso6D8uE.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Καμικάζι Τσαντάκιας
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865106.mp4&play_token=1HGdEA6Hlq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilhXzFE0xstAaazKqaHyt3YjZ82.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ερωτοχτυπημένος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865105.mp4&play_token=TQ80ZexkkX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sF8mpeO0g00kwXYXh2K2nPZGZqU.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Δυναστείας
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865104.mp4&play_token=I871SJG461&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ls3P7go4EA9LGatrTxmYMN3BZQ6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μήτσος ο Ρεζίλης
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865102.mp4&play_token=JKi5hEJrMC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iua5unkhBl2lAXGFT2OIFLnhvq7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αν Ήταν το Βιολί Πουλί...
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865100.mp4&play_token=bmKA6vjr76&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zyzUc2zfgqrddZy82AmMet9wpos.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κλεφτρόνι Και Τζέντλεμαν
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865099.mp4&play_token=hIQhwHKgBe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6xg8MH8PRMIYvZykdIdxTSxCYrp.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Και δειλός και τολμηρός
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865098.mp4&play_token=DZqR4cVDIO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ukw99mMtXsUieHaSI9LSWB6jtKR.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ερωτιάρης Από Κούνια
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865097.mp4&play_token=4PWaMSvglG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oi22tG0OsLzJIgFRKYF6FGJOq0U.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Έλα να αγαπηθούμε ντάρλινγκ
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865096.mp4&play_token=21C5eRMbrN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2x7KvpuU7fR620MhfEti8ZmrNyi.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Απαγωγή Στα Τυφλά
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865094.mp4&play_token=GwQjiILdqu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nKsgL9pmAZfpNtsvrpZZvMOqm5M.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πέντε Λεπτά Ακόμα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=851728.mkv&play_token=8fuBpdCJpH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gZidpdNm2z9wZZmPtipeON1lvOo.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο τελευταίος... άντρας
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=847953.mkv&play_token=hOVvcO4Er6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mWW53XGo52Y1IdOgXgaDG2puXXk.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ 18
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=847945.mkv&play_token=Sho2hVZDZ0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Χαιρέτα μου τον πλάτανο - 5η Τηλεταινία
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=841348.mkv&play_token=ODLXI6Qea7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Χαιρέτα μου τον πλάτανο - 4η Τηλεταινία
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=841347.mkv&play_token=rAahX0kyPO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Χαιρέτα μου τον πλάτανο - 3η Τηλεταινία
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=841346.mkv&play_token=E5fdYob5zo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Χαιρέτα μου τον πλάτανο - 2η Τηλεταινία
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=841345.mkv&play_token=lpuWSRwKYE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Χαιρέτα μου τον πλάτανο - 1η Τηλεταινία
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=841344.mkv&play_token=ATtdLZfj6s&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pDH6QuzSeytYjzzYoLktgWRzm13.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Βασικά... Καλησπέρα Σας
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=834685.mkv&play_token=xyRTV7sjve&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΑΛΚΗΣ [O Alkis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=829738.mkv&play_token=AtCNHiw8oj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oTQN2MwBB9dQoAFFRcm0gGZSpfz.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο ΠΑΠΑΣΟΥΖΑΣ ΦΑΝΤΟΜΑΣ (ΑΠΟ ΜΗΧΑΝΗΣ ΘΕΟΣ)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=802127.mkv&play_token=9ROhOQp8AF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oTQN2MwBB9dQoAFFRcm0gGZSpfz.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Παπασούζας φαντομάς
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=797256.mkv&play_token=2IG85hg2Dn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q6GLHZCGFr5v6RErM4C7O8v4v6C.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Φόνισσα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=781573.mkv&play_token=ituIhhYa9G&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aN39Qs675hQWFQpfebvWchlXVHT.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πίσω από τις Θημωνιές
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=756151.mkv&play_token=TPEcW27SCr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vcxRXz2feaKCyuXst4adDdiqJfX.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ I Love Greece
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=756144.mkv&play_token=emP5JsZLLR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3biKIC1en01KwJILsNs6mo8zKwi.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μόλις Χώρισα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=751985.mkv&play_token=JEg2wFe7wK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nFgQmxsRZxLfCjOvu2wLJrH0cC9.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πλατεία Αμερικής
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=738314.mkv&play_token=AsD35KXaj6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/68iPQRPRNE1WLLBFY7EiTQM5OxD.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Λάρισα Εμπιστευτικό
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=728848.mkv&play_token=ZoE9FyIlxr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rLyZfoE0rJXsTE94pKYB5vEZSBH.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Λιμουζίνα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723951.mkv&play_token=jBZlE5KjeZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/shzcAsnvVfwo3E5V422Lk88RXei.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αμφιβολίες
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723950.mkv&play_token=7vXJk6BDKj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/unZ9tZJJc8dCpNqpUN9SZnA8SuW.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αλτ! Και Σ'έφαγα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723949.mkv&play_token=jKInLBsP8U&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3DTlIZFYrfxCxHq1Kse2AAUoCft.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αλλού παπάς αλλού τα ράσα του
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723948.mkv&play_token=OTeOKufSU7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iOF1FZ7Csh5O84AcXMtiwPBU54U.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αληθινή ζωή
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723947.mkv&play_token=Fzj0QqQXXB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ipN0l4O1oU3I3hAXo4kJLAIBJws.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Και Πετάει... Και Πηδάει
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723946.mkv&play_token=lDnjcgteXi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A79zd0zY9N6Wqx5WkteBJTBGSW1.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ακαδημία Πλάτωνος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723945.mkv&play_token=bLhWQUGgMy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xzhXhqGXvpQRVNSAWLbSrELnY69.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αιχμάλωτοι Του Μίσους
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723944.mkv&play_token=AxUgP2zwfm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bPnSo2xNl9e2nXbgIBAxeRECvJh.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Άδικος Κόσμος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723943.mkv&play_token=9ipwlobsAF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ojAW6TBaEx19jKMQ7NfdfWm4XY4.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Αδικημένη
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723942.mkv&play_token=lP9Zw0k7Fx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dY6L4QP4xaMwafb0L2T51BQlej1.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αδέρφια μου αλήτες πουλιά
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723941.mkv&play_token=ScxKBEZum7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Άγνωστος Πόλεμος 2: Ο Άνθρωπος με τα Δυο Πρόσωπα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723940.mkv&play_token=KlpFOvAPM0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2TjKowC2tp2DDiksGXiESKvBW25.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Άγνωστος Πόλεμος Καταδικασμένη Σε Θάνατο
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723939.mkv&play_token=cDztPr8bin&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zhBDEnReRc8B5x7EcFQq7qlkXIQ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Άγγελος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723938.mkv&play_token=8bCeGTsoRA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iLU4bzqFar36zOq6LWHKFyDgFj6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγαπώ Τη Μαμά Σου
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723937.mkv&play_token=iZwSMaauxm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yoUHgK7wXpdwIdamYRc0t2hbjur.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αλεξάνδρεια
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723875.mkv&play_token=KHZ8trUNDn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/afXszrwNy27mZ1HmauWDtW5cvb9.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγωνία
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=723874.mkv&play_token=0XjSlVNir5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2I5Wv2qhZiGY00Iv2LWDf7ohhPu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Καθένας Με Την Τρέλλα Του...
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722545.mkv&play_token=eWOHhpmqw2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AdPSHm7UAPJhaodUfbxHe1x1duy.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κάθε Κατεργάρης Στον Πάγκο Του
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722544.mkv&play_token=kedmEJdQOj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oH5lmVxALjxNoh4r18Fq1qhsk6P.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ευδοκία
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722543.mkv&play_token=crJbgFXpxx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7yn1RJXnBlntUjKbptR1aOeS7Ye.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγάπησα μια πολυθρόνα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722542.mkv&play_token=nWcuyl2zTM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dwWqURX97cO6nkWgj8PEIf1Lcu7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγάπησα και πόνεσα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722541.mkv&play_token=Onv7Wb7G8X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6gDhQbkeBN7lJL8JovzY8L63OFM.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγάπη στα 16
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722540.mkv&play_token=7DYZmxyhCX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qySKGV5FCeRO28Gy31em1my1F15.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγάπη Μου Ουά-Ουά
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722539.mkv&play_token=X0nCcC49Jb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hju3Q2CC9E8XcQmhirZazsrdG2j.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγάπη Και Αίμα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722538.mkv&play_token=H3SZxOECS4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8IQFmBHHl4VlM2QN9b8at4l3mAG.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγάπη Για Πάντα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722537.mkv&play_token=c53mtlOhqh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7rZJYmsByokAIXyK60j1fcmTCGn.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πεθαίνω για Σένα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=721155.mkv&play_token=Sk4OrS928i&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/865KSb7sGXuVODOC4bpG4x8wUOD.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Φυγή
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720276.mkv&play_token=p9rqG6KcVw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/73g9aXijbBQouei29gunjUSFRXj.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Φως που Σβήνει
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720275.mkv&play_token=FZC0Pp3Hgf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/59badr0OVT9Pd4e54JTtjlIw1tO.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Δάσος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720274.mkv&play_token=cYS8zSFjIx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2dhfxM2z1KOo18CXHtFC8DcNRJS.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Σώσε Με
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720273.mkv&play_token=X0j9gR1H7I&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wt9jDF5KL3iVn1OfD5NXt4mquZe.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Τεμπέληδες της Εύφορης Κοιλάδας
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720272.mkv&play_token=PvCUQ4qjoD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uV4KtLojQDnUGC8mvKnhfMT688j.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μια Λατέρνα Μια Ζωή
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720271.mkv&play_token=CvwKOfow4K&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4yTxgAQID4qFVIjW2SY15yNrtNF.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Λάβετε θέσεις
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720270.mkv&play_token=EbpsVOgSeR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pHkuUmNhx4CZ8jEgzQHJmwUGSqE.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Καρτ Ποστάλ από το Τέλος του Κόσμου
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720269.mkv&play_token=oFhi6qrck7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wDPlEOhgblr47LLTZsGD9jzagiF.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Pendulus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720268.mkv&play_token=ZGMHsRarDM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nwyLV2P2G3HaE0ktqfomaBPHEZu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένας Ήσυχος Άνθρωπος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720267.mkv&play_token=MFGVM8loZY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Tsoulakia
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720266.mkv&play_token=L4U44H83sJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ The Deadly Treasure of Lake Kivu
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720265.mkv&play_token=CwSJDHCcEo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αγάπη  Αγάπη  Αγάπη
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720260.mkv&play_token=Pv3SNvvVno&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8XlA28Suax2OuoGm4CNGzWR1biY.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μια Νύχτα στο ΘέατροA Night at the Theater
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=720259.mkv&play_token=LoCelqS0pj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2KrBDpIdr34f49xphbiNrFSbDx6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το στραβόξυλο
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=719248.mkv&play_token=V10GIZvH8X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/92Vredl6m0mbeq0qbo4Kla4XyeL.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το αίνιγμα της Κέρου
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=715996.mkv&play_token=PKfHiREWCa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w7oMNGzyTjD4t2234onT9rqDdSo.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οικόπεδο 12
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=715995.mkv&play_token=JWSGaUsWWK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Νήsos
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=715994.mkv&play_token=pTx43KGBVF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wCPnqEjiOVlxnnpxuMcKlfF0EZ7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Νήsos 2: Το κυνήγι του χαμένου Θησαυρού
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=715993.mkv&play_token=sGxKPf1kLU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8IK6L9jrSDqFByvc27zuvgYd0l1.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Λιούμπη
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=715992.mkv&play_token=AsTDRC66iw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/58kYK4YPmCjMheXIqAFVf3sky1h.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Καύση
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=712807.mkv&play_token=bBOWG6GB3f&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/KjX7h6ZBti3UNnloSUQ54QKfk6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Χορωδία του Χαρίτωνα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=704993.mkv&play_token=4SeJvdIREx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z9O7ZAfWqaW5qNISqUhPkwEYhMI.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Silent
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=704990.mkv&play_token=n3kTLrF9a6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pALWWSpFCVeStIowL8kxTTcbS4B.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Κληρονόμος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=699493.mkv&play_token=u1y4IC93DA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ys9SU9wYDECYPIVdrbMqc4Knuex.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ζητείται Ψεύτης
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=699492.mkv&play_token=8U90zHVgiK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6mrgRq3FwtIsZYJD4jZIK3zb9Uz.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Dodo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=693482.mkv&play_token=YUyv4vL6TE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vKKDhzFhzDxt8tO9PsrnPypbY22.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Εκεί που Ζούμε [Ekei Pou Zoume]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=674545.mkv&play_token=dMrJYVzyCO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w1xv9Fbxg6DV0mNakfFTgquGzjB.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Απόψε Τρώμε στης Ιοκάστης [Apopse Trome Stis Iokastis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=674544.mkv&play_token=wtQ3F00EIR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tREcRnSBUadvE9b0QdzoL69857B.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Smyrna
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=673868.mkv&play_token=qIAhfOlAFe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g2RkpK30Sv2wFBEgTSm7D08gAhX.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Καζαντζάκης [Kazantzakis ]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=649469.mkv&play_token=Kxx8SwbpB2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b3MDCbum27Odz8ZRkhYP2Jn5LPu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Αγάπη Είναι... Ελέφαντας [H Agapi Einai Elefantas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=635871.mkv&play_token=4XSgHuzJeJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sW44aFVfrnDMXbmqcL5forkfpjF.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Υπολοχαγός Νατάσσα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626553.mkv&play_token=3klDVmVyhj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kRnGLzkS1eCPwWqPTpgZuJsVcPB.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Καθαρτήριο [kathartirio]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622706.mkv&play_token=3xsMTnd5N5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ou50fth8FzSezuEUISNFnRXg4F.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Ρόζα της Σμύρνης
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=591412.mkv&play_token=rsEtFNsagq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ij5qH1EDViEGwSvc4dZLVPaKGLg.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ My name is Eftyhia
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=584779.mkv&play_token=60jCNNH6o3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pCev2LOYPZD3Z5ZDtSPzpvTrsqc.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Τρελοπενηντάρης
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=562465.mkv&play_token=qOyVvKSqua&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6TMWyJvEt3s7JBbxQnrXCp14EPG.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο τετραπέρατος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=562464.mkv&play_token=gJnt5wyFAz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ 10 Degrees of Sex
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=541436.mkv&play_token=57OLc2R120&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tn0uA7YsgwcV5CCz53kuq7MBmBx.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Madame Mayor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540932.mkv&play_token=X8PTIBbdVh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pwbORYnKhLFpRXo1Q4ZWeTYodMF.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Φτωχαδάκια και Λεφτάδες
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540927.mkv&play_token=HNzWJnGBHb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4j5rObbM4Dny4mPh2xJm3k3ZZP4.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Company of Miracles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540925.mkv&play_token=i7iqOwSHmE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apmAxJjNGksVxzxJT7m5osUtP7s.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Χρυσός και ο Τενεκές
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540884.mkv&play_token=M8qLeWZFiV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lzrCaprZEkulfRfFN5guY9zWpqs.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Και Ο Πρώτος Ματάκιας
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540883.mkv&play_token=l0RQAYFwYl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tsquN82uXi1g42WWVlRU6NgM2Ha.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ The Money
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540882.mkv&play_token=lSZNvrkba8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μια Ιταλίδα στην Ελλάδα
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540876.mkv&play_token=OMKFfGKgQO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zyzUc2zfgqrddZy82AmMet9wpos.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Kleftroni Kai Tzentleman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540851.mkv&play_token=oodxj3Nvg8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d1V3v1wTkvuS1CcjqjeajuBNj1a.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κακός  Ψυχρός και Ανάποδος
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540848.mkv&play_token=EHIIOp8WI6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lJv9N56oyCESV8d1dApLe0IxxN7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Tall  Thin and a Big Liar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=540821.mkv&play_token=R49ZbEc3fk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dFDTa2xGBbGgbIXezB3mKb8zPS2.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τεστοστερόνη [Τestosteroni]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378816.mp4&play_token=GwewM3OghP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ys9SU9wYDECYPIVdrbMqc4Knuex.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ζητείται Ψεύτης [Ziteitai Pseutis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378815.mp4&play_token=XvySMYexZ2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5V828Z8nG5ABfc5h8Vu15PHCV1y.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ύψωμα 33 [Ypsoma 33]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378814.mp4&play_token=vbtrcll0Lb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5F4NOG54K4f9543PQzDiiiPknA0.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Βαλκανιζατέρ [Valkanizater]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378813.mp4&play_token=eBga81djcR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lj3pmqiy15O1KyljPRb4k2rb5XO.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το βλέμμα του Οδυσσέα [To Vlemma Tou Odyssea]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378812.mp4&play_token=CHnIQo0SAx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cDuiXwUzeR0sdi09A2RNJJqaP3.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Το Τανγκό των Χριστουγέννων [ To Tango Ton Hristougennon]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378811.mp4&play_token=miyPgw1RLX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uJORp1SGrtimzmqdO2rF0SAqRo4.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Θηλυκή Εταιρεία [Thilyki etaireia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378810.mp4&play_token=hClw9mgpi7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vvUrTQpgVmbtMDQsyQYJOFkiQx6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Βασιλιάδες της Μυκόνου [The Kings of Mykonos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378809.mp4&play_token=1fl5aTmFoY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lHdeVQZy2l1zSkmUhlHKP1kjz1e.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τετάρτη 04.45 [Tetarti 4.45]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378808.mp4&play_token=R1zForowmW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τέλειοι Ξένοι [Perfect Strangers]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378807.mp4&play_token=NIyz5vo4yS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wxu6t70VH04zuMtyLb2lzKZWS3o.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Suntan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378806.mp4&play_token=NL9wWSOcPq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ke9waalaVjLgY0VD43G48LD7k8K.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Στο Βάθος Κήπος [Sto Vathos Kipos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378805.mp4&play_token=CRXcshOhXw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fVJwerlASjEbHjBnAR2Atxwjlx.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Σούλα Έλα Ξανά [Soula ela xana]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378804.mp4&play_token=8sgabtRf9f&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iTxgwrDFT0vPae5TlNiYMd9oWZu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Safe Sex
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378803.mp4&play_token=nmEAKTUJtB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pAZfjq8sQzS9MqkIwNobgLIaSVd.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ρόδα Τσάντα και Κοπάνα [Roda  tsanta kai kopana]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378801.mp4&play_token=d1C416IE4B&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yW9Y5Cu6qQ4AbCG6CmOWLuJ9YVu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Risotto
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378799.mp4&play_token=crZYu1wXON&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xe0xZwVRTvh3NbHQJxWOhNYVZ5.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πρωινό Ξύπνημα [Proino Ksipnima]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378798.mp4&play_token=byvgXswCrf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1h70pZ0PIYqooSEn0GIuxZo2UUN.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πολυξένη: Μια Ιστορία Από Την Πόλη [Polyxeni 2017]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378797.mkv&play_token=2p391CyQp7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nFgQmxsRZxLfCjOvu2wLJrH0cC9.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πλατεία Αμερικής [Plateia Amerikis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378796.mp4&play_token=tbA7fSWXPb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ysE3CDlCTE5iiXjnIqyNs26SwAz.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ ΠΑΝ.δη.ΜΙΑ [Pandimia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378795.mp4&play_token=A9nD1MvWt6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sJ2hwtxfqImbHr3n9N1gTUJDemv.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πάμπτωχοι Α.Ε. [Pamptohoi A.E]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378794.mp4&play_token=hUODhfuePt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/30qgJW6ZxlKJAwlYnRsaraOhfPw.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οξυγόνο [Oxygono]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378793.mp4&play_token=s79GMx7Qbq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xrUic9oheDDVhCxxzEgfXTTjhBC.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ουζερί Τσιτσάνης [Ouzeri Tsitsanis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378792.mp4&play_token=MMyHwzmXEj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wnvQp9kiMRW9T6pGOKujzsgogFI.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Γενναίοι της Σαμοθράκης [Oi Gennaioi Ths Samothrakis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378790.mp4&play_token=LjcIRfev1g&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kffbK4ZpefUwX0SdeCPtol5WIaW.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Οι Γαμπροί της Ευτυχίας [Oi gennaioi tis Samothrakis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378789.mkv&play_token=581ZVqIBr8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q5FYFVeTE0hWpccDqr8RCbnMeVQ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Θησαυρός του μακαρίτη [O Thisavros]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378788.mkv&play_token=tWz8cSyUNq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7KJchDlgJwpgwez3y7FINdaJSiu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Μαγικός Καθρέφτης [O Magikos Kathreftis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378787.mp4&play_token=17ZGwvxwOO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cWQM8cjcKjgXzAt4qwYYkLCGI7t.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Κλέαρχος η Μαρίνα και ο κοντός [O Klearhos  i Marina & o Kontos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378786.mp4&play_token=psD3eDG8lT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gI9OYjdIUFJhzYgSZE0BHlS8rDS.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Ηλίας Του 16ου [O Ilias Tou 16ou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378785.mkv&play_token=nP1xw2Pfl0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zrr8kibQErzrHbjAw92FyaF7IqI.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Νοτιάς [mythopathy]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378784.mp4&play_token=75TZbRU5SB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wCPnqEjiOVlxnnpxuMcKlfF0EZ7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Νήsos 2: Το κυνήγι του χαμένου Θησαυρού [Nisos 2: To kynigi tou hamenou thisavrou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378783.mp4&play_token=VMA5CDX3ki&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Νήσος [nisos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378782.mp4&play_token=duMBUMS4Pb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ynVMtAn3rE0tCAGBEx4rUG1qEC6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ο Νέος Μου Μπαμπάς [O Neos Mou Mpampas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378781.mp4&play_token=GknitwOsim&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/47l16p6LXVaqpMI6oVJIwMJa8NI.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Να Κάθεσαι Και Να Κοιτάς [Na Kathesai Kai Na Koitas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378780.mp4&play_token=Wsdm0xCrdA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3biKIC1en01KwJILsNs6mo8zKwi.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μόλις Χώρισα [Molis Xorisa]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378779.mp4&play_token=NRqnEZ1ucm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k5p5aBEw7zDSlcZLre2owZ9RXyh.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μαζί Τα Φάγαμε [Mazi Ta Fagame]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378778.mkv&play_token=5sIKWgYEEo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rLyZfoE0rJXsTE94pKYB5vEZSBH.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Λιμουζίνα [The Limousine]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378777.mp4&play_token=q6JQzaaMTp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/68iPQRPRNE1WLLBFY7EiTQM5OxD.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Λάρισα Εμπιστευτικό [Larisa Empisteftiko]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378776.mp4&play_token=VpndCfUaOy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aAxBrZLh5mxXtFRRCekHtZRx997.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Γεύση της Αγάπης [the taste of love]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378775.mkv&play_token=BsjlQ9H2UJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aGWXslNvuz7eN8mdsG4yyq9U4dv.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κόκκινος Ουρανός [Red Sky]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378773.mkv&play_token=adBMPsq1fX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yldpZEihAfm7XSHrkm7naILycCj.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Κοινός Παρονομαστής [Koinos Paronomastis 2014]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378772.mkv&play_token=DBuMYi1Wis&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2oBMSDkMiBXMxMek7Xevn0zkPQR.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ In Search of Kazantzakis
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378771.mkv&play_token=rA3U5L3ras&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/chEJ8Oo1EfvjTKcc3GZ2I3FEL1H.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ιωάννα Σ' Αγαπώ [Ioanna i love you]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378770.mp4&play_token=SkdcWTIApL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/76wk7EZ2zn9Cscwpah76f4aLru6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ I Love Karditsa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378768.mp4&play_token=5xmipRboNU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oQHF1cIHoYETs424xpz5okY3dok.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η ζωή ενάμιση χιλιάρικο [I zoi enamisy hiliariko]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378767.mp4&play_token=JE5OUxistq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ou50fth8FzSezuEUISNFnRXg4F.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Ρόζα της Σμύρνης [Roza of Smyrna]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378766.mp4&play_token=LQSkSGJuEz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b3MDCbum27Odz8ZRkhYP2Jn5LPu.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Αγάπη Είναι... Ελέφαντας [Love Is an Elephant]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378765.mp4&play_token=h81ULECvFT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fJzQs1SXgPOty32hitp2AeKwpkZ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Έξοδος 1826 [Exodos 1826: A Road of No Return]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378764.mkv&play_token=olg8ENcRYV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bMqxFnQpBYASZYUfLAjpST8zovF.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Έτερος Εγώ [Eteros Ego]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378763.mp4&play_token=bGqxZSRWNR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aylgeNdcrhBiKNlfAXXI6KywfMw.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένας Γάμος  Μια Κηδεία Και Μια Βουλγάρα [Enas gamos  mia kideia kai mia voulgara]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378762.mp4&play_token=n7ByvozBIV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vTo0cwgm6DfgMnb6G1wNMdDWJxK.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Εφάπαξ [Efapax]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378761.mp4&play_token=La4ztZCvTC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o1geBFfM8MaYcDcgEojy5x1Oeyd.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μπίζνες στα Βαλκάνια [Biznes sta Valkania]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378760.mp4&play_token=wpDV99EvoE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Bang Bang
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378759.mp4&play_token=tcELEyzWfy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eoabhflaBPT97rFwEtQPoh44SkM.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αυτή η Νύχτα Μένει [Afti i nyhta menei]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378758.mp4&play_token=D3ojzGpyWj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4QRjeYAwge7apWocbxsJYjfkVE3.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αυστηρώς Κατάλληλο [Afstiros katallilo]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378757.mp4&play_token=kaW5S18dUd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w1xv9Fbxg6DV0mNakfFTgquGzjB.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Απόψε Τρώμε στης Ιοκάστης [Tonight We Dine at Iokastis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378756.mp4&play_token=Q8bZnMRN8u&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nNWVNeQYfN7mYDl5R0xhvyru0BA.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Γεύση από Ερωτα [Apo Erota]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378755.mkv&play_token=DU6M9KDWoN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7qcfdBe6Pp1iel9ODWqjEkK41GF.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ακάλυπτος [Akaliptos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378751.mp4&play_token=Xw8cUhVnHV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/axEOEzESYJpsM6QFZB9EC2DASA6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Δεκαπενταύγουστος [One Day in August]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378749.mp4&play_token=EJ2OEDVBCm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Me ton Orfea ton Avgousto
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378791.mp4&play_token=sZHFA5IXC5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Invisible
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378769.mp4&play_token=4sPCdhxjzu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Αμα δεν σε Θέλει [Ama Den Se Thelei]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378752.mp4&play_token=XZWXuyXg3y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2EC326mrhXDyQz5uL4y9CyvkkV0.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Short Fuse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378603.mkv&play_token=W6inxd5Xvi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4TwVl3ejQvMOiASm8zWwMibHPDD.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Robogirl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=378602.mkv&play_token=aTs8aLwWU5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jQthqM0mS6XI1DdYhA4hBAwNtUh.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Φίφης ο ακτύπητος [Fifis o aktypitos]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345006.mkv&play_token=dX6RtuBWJG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wY8YbJDHE5X6At1NvYr2KGJFONs.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Τέσσερις Νύφες κι ένας Γαμπρός [4 Nyfes kai enas gambros]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345005.mkv&play_token=tj6X4Pe9zV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/avDULLkqzfOsLw5xv8dSdSPIhEM.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ταξίδι στη Μυτιλήνη [Taksidi sti mytilini]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345004.mkv&play_token=1sa94PGrsq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mTmuAo4VKQWCfXqN8FLLgePez39.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Συμμορία Εραστών [Summopia Eraston]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345003.mkv&play_token=UV3BkfOlau&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πίσω από τις γρίλιες [Piso Apo tis grilies]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345002.mkv&play_token=8ndKsvVvu5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cRSl1Xq3s5Y24UKbb6HZWNwlN7c.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Πιάσαμε την καλή [Piasame tin kali]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345001.mkv&play_token=GKw8wfqjCv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oFgAvO5Av5tWgx9ROksiyDy6FU3.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Παπαφλέσσας [Papaflessas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345000.mkv&play_token=8P74SRwWqG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p0bk9raiEpR2Qm0nE9kk3F3YO7v.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Να ζει κανείς ή να μη ζει [Na zei kaneis i na min zei]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344999.mkv&play_token=mM8QU4pXZY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xsDsWzgQZf0WhNakn0NI2sNgZNH.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μπουμπουλίνα [Mpoumpoulina]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344998.mkv&play_token=zvNiTNGaIN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ewcF3TjF6GtwsJL1ryFSeorOF2I.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μαντώ Μαυρογένους [Manto Maurogenous]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344997.mkv&play_token=lJUePO5t0S&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AR1uPUSP16KXISS1ujKlyRPfL7.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Λούγκερ [Louger]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344996.mkv&play_token=cLYcL1gcj9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4yTxgAQID4qFVIjW2SY15yNrtNF.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Λάβετε θέσεις [Labete Theseis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344995.mkv&play_token=oLibLybMco&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AiWo1tx6Lmk80ohmIgqH0xt45JZ.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η Νάνσυ την... ψώνισε! [H Nansy tin psonise]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344994.mkv&play_token=eV3PvQ1RpD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A5eJhSpvoVYZH7SEUrV9HECGdB6.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Η ΑΛΙΚΗ ΣΤΟ ΝΑΥΤΙΚΟ [Alice in the Navy]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344993.mkv&play_token=OCeNGd64Td&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ij5qH1EDViEGwSvc4dZLVPaKGLg.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ευτυχία [Eytyxia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344992.mkv&play_token=Bm0nD6YQNM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4j5rObbM4Dny4mPh2xJm3k3ZZP4.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Εταιρία Θαυμάτων [Etairia Thymaton]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344991.mkv&play_token=rSUKqWDU6i&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iWVpE8SP5jI0FTF3ZjLFC4KskzP.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Ένας τρελός τρελός αεροπειρατής [Enas Trellos Aeropeiratis]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344990.mkv&play_token=WGuCnzqCjb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dlMyq1fWup8rTbuVXAIvmnzwdAb.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Έκλεψα τη Γυναίκα μου [Eklepsa Ti gynaika mou]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344989.mkv&play_token=sB0J3QssqC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w58hFH24M7xfb3mtIkMoldKoCax.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ 20 Γυναίκες Κι' Εγώ! [20 Gynaikes Ki ego]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344988.mkv&play_token=0OsjY5HJc0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r8fuV6CZa21cCXqZt8iwAYlED6K.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Γυναίκες Δηλητήριο [Gynaikes Dilitirio]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344987.mkv&play_token=w0YqJmcmJy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5OZREONo8bE0zg9H5sOvFEVSEIv.jpg" group-title="GR┃ ΕΛΛΗΝΙΚΕΣ ΤΑΙΝΙΕΣ ┃ GREEK MOVIES",GR┃ Μικροί και μεγάλοι εν δράσει...
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344833.mkv&play_token=UliCaktubX&type=movie

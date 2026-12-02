@@ -1,17 +1,17 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8dkJn5VQjrlFesrZas6rvmdzo1C.jpg" group-title="┃NL┃ HARRY POTTER (NL SUBS)",┃NL-SUB┃ Harry Potter en de Steen der Wijzen (2001)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459280.mkv&play_token=gC4LbqwbX5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ntPmqtaG2V9z4GNB0vo5XcxblH.jpg" group-title="┃NL┃ HARRY POTTER (NL SUBS)",┃NL-SUB┃ Harry Potter en de Geheime Kamer - 2002
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459281.mkv&play_token=u5iY5QiU6h&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/59Hf5wr27k3rFsICBdHvLdx0gpx.jpg" group-title="┃NL┃ HARRY POTTER (NL SUBS)",┃NL-SUB┃ Harry Potter en de Gevangene van Azkaban (2004)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459282.mkv&play_token=1WyLh865vQ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/39juXThF3x1yVRrUtyjVvfIZ458.jpg" group-title="┃NL┃ HARRY POTTER (NL SUBS)",┃NL-SUB┃ Harry Potter en de Vuurbeker (2005)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459283.mkv&play_token=xDUiVFGBXf&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l5rnKXVyNatFMa4S5FjAuBig8BS.jpg" group-title="┃NL┃ HARRY POTTER (NL SUBS)",┃NL-SUB┃ Harry Potter en de Halfbloed Prins (2009)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459285.mkv&play_token=pw5GA7kpRX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el9v9pRFzERDPcuqJoQE9KpLLMr.jpg" group-title="┃NL┃ HARRY POTTER (NL SUBS)",┃NL-SUB┃ Harry Potter en de Relieken van de Dood - Deel 1
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459286.mkv&play_token=mQrDpNXlgX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1j0gTWElSC0Hxqhe3bqpLzvKSfG.jpg" group-title="┃NL┃ HARRY POTTER (NL SUBS)",┃NL-SUB┃ Harry Potter en de Relieken van de Dood - Deel 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459287.mkv&play_token=ICmzLVYnLS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l0Ec665FZBEifZpgFUkol74V6L4.jpg" group-title="┃NL┃ HARRY POTTER (NL SUBS)",┃NL-SUB┃ Harry Potter en de Orde van de Feniks (2007)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459284.mkv&play_token=zhfyHWbqZ6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3822c67e9b10b53f.jpg" group-title="NL┃ HARRY POTTER (NL SUBS)",NL-SUB┃ Harry Potter en de Steen der Wijzen (2001)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459280.mkv&play_token=V2ZkdLsTUj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7ee33006536a9d2e.jpg" group-title="NL┃ HARRY POTTER (NL SUBS)",NL-SUB┃ Harry Potter en de Geheime Kamer - 2002
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459281.mkv&play_token=N7YcrDsQrj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/278472b6ce2d6d55.jpg" group-title="NL┃ HARRY POTTER (NL SUBS)",NL-SUB┃ Harry Potter en de Gevangene van Azkaban (2004)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459282.mkv&play_token=bCZEA2lFjt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/35b0d7b79e0fd846.jpg" group-title="NL┃ HARRY POTTER (NL SUBS)",NL-SUB┃ Harry Potter en de Vuurbeker (2005)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459283.mkv&play_token=B2lXB9Obxt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/add06b6f7240a5da.jpg" group-title="NL┃ HARRY POTTER (NL SUBS)",NL-SUB┃ Harry Potter en de Halfbloed Prins (2009)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459285.mkv&play_token=ydmRM5noOV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4a348c4d9a39f7c9.jpg" group-title="NL┃ HARRY POTTER (NL SUBS)",NL-SUB┃ Harry Potter en de Relieken van de Dood - Deel 1
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459286.mkv&play_token=UWlTTg2yhO&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2b0ff2f55c40cce0.jpg" group-title="NL┃ HARRY POTTER (NL SUBS)",NL-SUB┃ Harry Potter en de Relieken van de Dood - Deel 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459287.mkv&play_token=RyzJm8mzhB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/222d52dbfe05b051.jpg" group-title="NL┃ HARRY POTTER (NL SUBS)",NL-SUB┃ Harry Potter en de Orde van de Feniks (2007)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1459284.mkv&play_token=d0HDd3fR8N&type=movie

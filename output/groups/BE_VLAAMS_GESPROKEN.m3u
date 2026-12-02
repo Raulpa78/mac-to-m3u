@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sSaGkwmAN5UbsfDlx95R8DHtcH6.jpg" group-title="BE┃ VLAAMS GESPROKEN",Weekend aan zee - 2012
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1758709.mkv&play_token=XRQ3eLSIP7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pKXMRSjucy6xmrJyEnPeX5roOx7.jpg" group-title="BE┃ VLAAMS GESPROKEN",BE┃ Net als in de film
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=724095.mkv&play_token=IJqjVjOyEA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9gbVQnsszWluvv0e13oEsGjiC8P.jpg" group-title="BE┃ VLAAMS GESPROKEN",BE┃ Het smelt
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=724067.mkv&play_token=TB1UB3cTeC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q3ZMyQLwldazvuBhk5Ik74FJVN8.jpg" group-title="BE┃ VLAAMS GESPROKEN",BE┃ Close
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=717228.mkv&play_token=ck1OFi6ZZx&type=movie

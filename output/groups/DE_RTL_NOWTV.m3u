@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a2rxqyFfj6brYXoCeIcy4YULOSs.jpg" group-title="DE┃ RTL+ ┃ NOWTV",DE┃ Catherine Deneuve – Ein Leben auf der Leinwand
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=792500.mkv&play_token=E2Yymq6hqD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8HeIkwkk0lZww4HqXlafJ0bEf6r.jpg" group-title="DE┃ RTL+ ┃ NOWTV",DE┃ Graciano Rocchigiani – Das Herz eines Boxers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754162.mkv&play_token=2681UJ6tAP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/IGcAAhIggmT5ilLJewh5bTYlMe.jpg" group-title="DE┃ RTL+ ┃ NOWTV",DE┃ Traummann fürs Weihnachtsfest gesucht
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=657063.mkv&play_token=2hfiP1elNU&type=movie

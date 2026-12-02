@@ -1,197 +1,281 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fCocPDUFuKswY2GxDdfYsT9BXMd.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Lost in Space - 1998
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1602971.mkv&play_token=cJckQ8IM1b&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iYayQahkghlbAsfOQX8b5eBzGVy.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ The Time Machine - 2002
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1598945.mkv&play_token=tYiPrMGFaE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fZXSwgZknp81vmciTb86rw0MejV.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Galaxy Quest - 1999
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595366.mkv&play_token=k0vKKpV8a4&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/evjpqWPUY4VpOdyLpeRfkGU8DiR.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Fortress - 1992
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595365.mkv&play_token=mRmJo0wKO3&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7dgmpcDatHjHndJpSZ9JNW2P0fi.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ 10 000 Days - 2014
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1463096.mkv&play_token=1yXqKtqIFF&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b1ku6nZmy3XEtPWA3HnrQ4zuJRk.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Project Ithaca
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1321017.mkv&play_token=qQEV0dVNXc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iPDkaSdKk2jRLTM65UOEoKtsIZ8.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ I Am Legend
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256591.mkv&play_token=GYq208toRa&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iEG4NZqZ00NzuOBSJuzscjupxhX.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Break the Cycle
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224119.mkv&play_token=NVrBOQ75G0&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vCjaL0KXxcHYq2tMLncceE8m6S1.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Renner
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191518.mkv&play_token=yGyC7YO7k2&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8FxyXMIt7seeAeXgkI28VmWKNPM.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ S.T.A.L.K.E.R. Shadow of the Zone
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1188729.mkv&play_token=DZYHfWk0SG&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xRS7923o4YoByRPdK1D7QxJJF6Q.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Jupiter's Moon
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1184420.mkv&play_token=fUKIpcTOXN&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aIEHU271nOo4WOpZ3vr1hGQOqpK.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Loosideu Deurim [Lucid dream]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1180033.mkv&play_token=9O6HDyI2o8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7ARbqk8SqABU8QqANvpJCpMQ5nj.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ The Arrival
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1158562.mkv&play_token=33suzm6nRs&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eM2zipCkAXhp0BZF2noDp7bRFgV.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Revolt
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1115263.mkv&play_token=9CGA1U9Pkc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dKKyRvWoDAJuSocOXtE0cJ2JYfN.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Trapped Inn
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1091222.mkv&play_token=KqmTnNU0Et&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5szPceoDBlWf5T1LEJSY0WRX3BM.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃Planetquake
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1039900.mkv&play_token=VbZFSVe5SR&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kc2cvuqESIiRX5QoZOoMTBq18kQ.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Freaks
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1029391.mkv&play_token=gBrKaFhJOD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kdyrdFIt29FUmLIKvedAc2j4rpo.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Chronicle
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1008355.mkv&play_token=dRUZDdM9f4&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hhPBTAn9b4TYOxc1JYNsX4BFAlW.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Replicas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1001178.mkv&play_token=iqR09XeUt2&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qndubIQalyxBJI5EBNZKGXEX74q.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Y2K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994513.mkv&play_token=dtFIcY4o02&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mtab55cpOA5xq9OcW626oR8ZXyj.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Ape X Mecha Ape: New World Order
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994487.mkv&play_token=lrRo0Yfjly&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4T6Po0XnZlevmhfPh3ZfEs5butR.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Stargate
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994474.mkv&play_token=emnzL65whh&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z6tn72UHX6bypVGmGwicZbBv1wF.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ L’Empire
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=993679.mkv&play_token=49Q2ckKTj7&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cHoeg3gAD5w63Et5DImY1Jb7HaO.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Event Horizon
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983610.mkv&play_token=H6KPUeDmph&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/llKbKViMrfXsHGOB2GBAmYxtE5L.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Venom: Let There Be Carnage
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=982022.mkv&play_token=N6HpD19Nta&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dpaexomgoNF3ZtlSLfwNxnzfvvG.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Night of the Skinwalkers
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=982001.mkv&play_token=ZUoVAogDeG&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hQdsjMnSjB5IY1uMViG8B6HdiKn.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Attack On Titan
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=981989.mkv&play_token=JNfLJIe55G&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6H7WSV1ecBWauj0XqWYl8BiGQ2L.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Venom
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=970082.mkv&play_token=ELt3wQ31an&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A5muc6PtApC9ubfmJW3ADRnIIfi.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Contagion of Fear
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=970068.mkv&play_token=a3QZ2gejBl&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rRnfyLBZFC505OEfSVd36RzIrSO.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Aire Just Breathe
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=950144.mkv&play_token=LfK1sYVw1O&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kvFygJwHapMPjRv2jI3qODpmbJS.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Eve of Destruction
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=919273.mkv&play_token=TqhKJQnx6e&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1f3qspv64L5FXrRy0MF8X92ieuw.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Monsters of Man
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=907158.mkv&play_token=fYgnV78KqD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/txrQtd9q6iaSQcwZiAgQhhH52Jk.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Escape Pod
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=901004.mkv&play_token=7iEg8LvxLJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qnngKqAcqfH2pBxDoKu5lxzSbTo.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Hulk
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=899588.mkv&play_token=ZVh0tHJteX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bArhvjRHl535XMaSh9VjInF2mSZ.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Resident Evil: Welcome to Raccoon City
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883423.mkv&play_token=vTMigrp2oo&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7glPlA0xPpxPxBu0TnY4ulQVCV1.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Resident Evil: The Final Chapter
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883422.mkv&play_token=fXf8MvVfSj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ohdUDWVlcbuWphaLu6wS91xdJ73.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Resident Evil: Retribution
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883421.mkv&play_token=ORqeucOYjs&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qZHDnt8bnsD2cSJfIbjWbCkIq3G.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Resident Evil: Afterlife
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883420.mkv&play_token=ctzXonCWBM&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6yaLr7Ymg5cvbtSVi5hHwBKx35I.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Resident Evil: Extinction
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883419.mkv&play_token=3tvBrgXPwS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yiMtTyknjbyudzUluQigjaxVtQF.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Resident Evil
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883418.mkv&play_token=377e30joAu&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/way9dOm4dM2sm9UMcu2PEXMTX0q.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Resident Evil: Apocalypse
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883417.mkv&play_token=7gYpEdImdd&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/54LZIRznS0Zjn7ZDXrsGVe3HXei.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Predators
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882212.mkv&play_token=ivo2J5PWef&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3eWGF6YPF7No5Rbtjc8QpDvz7l.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃  The Predator
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882211.mkv&play_token=d8XrakZLWj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/83X4VwY9sdSJykskmsplIVG0a4h.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃  Predator 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882210.mkv&play_token=EbIHyg7JKz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k3mW4qfJo6SKqe6laRyNGnbB9n5.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Predator
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882209.mkv&play_token=ctHstvAFm3&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jCyJN1vj8jqJJ0vNw4hDH2KlySO.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃  Aliens vs Predator: Requiem
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882207.mkv&play_token=UDPNmIMOAC&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ySWu5bCnnmgV1cVacvFnFIhgOjp.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ AVP: Alien vs. Predator
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882205.mkv&play_token=T5ms4SaRFI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xh5wI0UoW7DfS1IyLy3d2CgrCEP.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Alien 3
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882204.mkv&play_token=oOpS94ppjF&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9aRDMlU5Zwpysilm0WCWzU2PCFv.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Alien: Resurrection
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882202.mkv&play_token=dJHMK9e62J&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lWwaW9Nt3u4zs61AnKiktgrD2jU.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Ice Storm
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=877552.mkv&play_token=0ghMX4n32d&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4jDlmsBB9i8vc10SVxgHfcrjE8t.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Teleios
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=866378.mkv&play_token=EM1DOFtvSP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dLb9NTP9myZfS1hTf1TOso9gyNI.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Blood and Snow
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854941.mkv&play_token=1ylTlQiXVU&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fHStfRjQGstuqtUz4Q22lbFU58M.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Push
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=849400.mkv&play_token=2KRrKEkai4&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tWYM9LJ5Y8clU60E70Ip2Amuotk.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Creepozoids
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=844483.mkv&play_token=uKht8I9yyk&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/55tDLQZBlYsqu0zt5SqEOwHkW3l.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Kingdom of the Planet of the Apes
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=843382.mkv&play_token=eWAatHgGnz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/atOgZMJpMrTdpqvPiHVPfBhR61l.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ What Happened to Monday
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=834135.mkv&play_token=M6bAv0ZwKT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mxcvshnizr7frjN8WMKPQRJ3LmY.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Cloud Atlas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=814789.mkv&play_token=v9Up38Gu1Q&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kTS91njoMALTZh2nckLPr4y8GDa.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ The Last Scout
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=787918.mkv&play_token=0JxgkRMjwg&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oS7tDlUHsL4SPS2g1elmacLWUnt.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Arcadian
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=786385.mkv&play_token=y1XkZwwMI1&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8luuxpom0e0u8q3x4MtvKR0tozA.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃  Mad World
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=779270.mkv&play_token=pddd7kHkI7&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ngnybFTuopfbfmmEeX9jjBQQmF6.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ They Live
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=762252.mkv&play_token=UBXgAaDOsO&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3QhMxLttc8P00VmNZMwwbuKcT6k.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Blade Runner: The Final Cut
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=760044.mkv&play_token=uuaJjmotbb&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nhaJGTfYNaof7uxSsUEyeH01NKB.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Jonah
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=756693.mkv&play_token=k0x5y92Z3T&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k7t8HNrZcOQAEUHSaSsirBngnXf.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ 20.0 Megaquake
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=718365.mkv&play_token=Q8ooQNoTzq&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A0GrGE3GylrZ6GrkSQWqiMfFLzz.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ The Marvels
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=699480.mkv&play_token=2EZSQDztXw&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oKGGeJ8qvm0UmClz43VJ31fzPP7.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Sunshine
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=660234.mkv&play_token=9F2UVBWNi7&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cfSnKn8NDU3m8UxihjVcYprA0Aq.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Judge Dredd
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=660230.mkv&play_token=bZEQKrmViN&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aRjuJuPXHtVs6YegfeeQWXGRs1E.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Elysium
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=642397.mkv&play_token=rzO4foArXT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3SCV6GqtQ4QFvzxS0YxPNYgdHLk.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Death Valley
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624586.mkv&play_token=rcgLt42wwK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3rWIZMzTKcCtV0eHJ70Z4Ru659f.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ G.I. Joe: Retaliation
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=609058.mkv&play_token=RTarn92jqJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/meaaTIQd3ylYa9Fx4JhPnsLmNdM.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ The Stratum
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=600389.mkv&play_token=P2K8AjByJo&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iqQkG4TfxZs8SfUxErusTyZylKM.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ The 6th Day
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=600387.mkv&play_token=Hx20a51ajV&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ALDdje4SLdZCEWTIxWpAqMEFZX.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ The Adjustment Bureau
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=597345.mkv&play_token=00Ide9RZxW&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4aqCrMCWJaIKuiD7JPRnDCfYZ2g.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Jules
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=596042.mkv&play_token=xnSxl1kPaX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/RSEWZD65hUkfl4vwx75DYiVcet.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Alien Invasion: S.U.M.1
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=596026.mkv&play_token=l77TDwOX61&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tbVITeytclB4JKx2LxxasrCCmZx.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Arrival
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=595329.mkv&play_token=LMGcrRWP0x&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nQLdzYYB71sUugtSR7e7YdjF6Vx.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Devil In Dune
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586515.mkv&play_token=PcStMkE5yt&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vE82J9L3tPPf6icrSCl1OBsURkf.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Warning
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578525.mkv&play_token=9fPMar0MxT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Blade Runner 2049
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=575567.mkv&play_token=n7aFSA5lk2&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zD81lzAEsTeEDl8f1C6t4USRihg.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Serenity
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=568778.mkv&play_token=uhDsW5bqdU&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/imuYGNcXgv6rmZBtwWRypGc7TqH.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Gemini Man
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=568775.mkv&play_token=XQZrsI2Hv5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5xhkwMRBwaGyzYRdySv2VOSNUXY.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Tides
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559954.mkv&play_token=C2HIJpY62j&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7o5WVpjAffERCTkrAmpqNlieAMz.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ The Last Boy
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524067.mkv&play_token=lTweWFTPpu&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m4x34vGGzHCdXEc1a3RqnER7cGr.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ The Dustwalker
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524039.mkv&play_token=fOWHoYTorC&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ZH78OjgMqFAFovraJ0uagr9JW6.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Forgotten Experiment
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518144.mkv&play_token=AxdMVdbjqx&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hiq4IIZzcD5a15ZkrvbCJxnA7jm.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ The Alpha Test
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518102.mkv&play_token=0bVFINaeVQ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p55DBjjWnU421XqEDQhnP512UiK.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Superman: Red Son
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511907.mkv&play_token=pCscdECUeP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/101kemQtied9Ny7SjC4i0oGFvKV.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Sea Fever
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511859.mkv&play_token=57zoCqDVdA&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/byvJImlUrJv9l0FNSeaSGgbqNYw.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Psycho Goreman
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511829.mkv&play_token=KLuMp2Szjh&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/37SrSDIozBNTQLKv7tI5T5XFmuX.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Proximity
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511828.mkv&play_token=79lKKPZaI7&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q4VMyavCoXxN9U8AONE2YryQDVz.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Little Joe
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511437.mkv&play_token=W3PLDHMBi8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cW0fOIZONkgeiMJDYzqUcgl4MUn.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Iron Man 3
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511397.mkv&play_token=QPtBILj6ti&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3gkAyLCMbqolDynUfJXN0vK7Ony.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Vivarium
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509866.mkv&play_token=0j0CkArStr&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4av4Muj50N3fHUocLDO8rUbfk1.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Valentine
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509859.mkv&play_token=ncZvts2EcD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kDAr2tO1hfZKeDBunuK6hnBFSPY.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Cosmos
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509763.mkv&play_token=QY5sQwylxz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o0KzHaunBBkCpSHTfyBSwdwsqib.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Contact
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509756.mkv&play_token=GHQLL0HgsZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yZP8tg2yX0RGqFwknfCYWuy6bpp.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Coherence
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509746.mkv&play_token=cYggWLZq3m&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t672jao1kbbjay7Hohbhq2KYe4V.jpg" group-title="┃NL┃ SCIENCE FICTION",┃NL┃ Black Garden
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509650.mkv&play_token=EHfBf6FHsx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a1d5b937bfc3540f.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Lost in Space - 1998
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1602971.mkv&play_token=MLZeU2fgVc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a1b5cb6f0d1800ce.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Time Machine - 2002
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1598945.mkv&play_token=a6EEFYd3cT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/48d64feb973bf7ee.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Galaxy Quest - 1999
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595366.mkv&play_token=MFyyEPY4jh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ad83753bf4fce8cf.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Fortress - 1992
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595365.mkv&play_token=05KbOafPMO&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0b188556f9f23fb1.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ 10 000 Days - 2014
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1463096.mkv&play_token=HOmbdpjIlF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d00ebb37fbf940dd.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Project Ithaca
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1321017.mkv&play_token=vht0q6RQvV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/14bfbb64c55e020f.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ I Am Legend
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256591.mkv&play_token=KIpEsAVony&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fab3552ad295fc85.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Break the Cycle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224119.mkv&play_token=vsAPCQqBdK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6d9af2d658b67ffe.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Renner
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191518.mkv&play_token=xOoJJKj8BD&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/770242589f4cba70.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ S.T.A.L.K.E.R. Shadow of the Zone
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1188729.mkv&play_token=igAFvuVGVu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d25abba19fc32cfe.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Jupiter's Moon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1184420.mkv&play_token=vVSxq25ZMl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2d8acb247b208a25.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Loosideu Deurim [Lucid dream]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1180033.mkv&play_token=FOS5LU8qLQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7ARbqk8SqABU8QqANvpJCpMQ5nj.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Arrival
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1158562.mkv&play_token=mVcSlFa0bZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/992a44a31d3e7842.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Revolt
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1115263.mkv&play_token=cdL0tbfybQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5c599ba6f6a976b2.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Trapped Inn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1091222.mkv&play_token=FWRYqEOIWW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cb7ebe758af5f713.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Planetquake
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1039900.mkv&play_token=pYoqXDPCR3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f16de5577e584d97.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Freaks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1029391.mkv&play_token=XgZ77gr7sC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5474761d061c1b90.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Chronicle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1008355.mkv&play_token=smfAUOJJLy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0fafbac34dc63bf3.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Replicas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1001178.mkv&play_token=r8nMINZDfa&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3ff53d10903bfcf9.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Y2K
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994513.mkv&play_token=dQRNnJYUro&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c8adcefeca4fe564.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Ape X Mecha Ape: New World Order
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994487.mkv&play_token=ttUeBRSFJl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/840d37287cbe9318.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Stargate
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994474.mkv&play_token=ut5G15evtd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/97d91fb45d9dfcdf.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ L’Empire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=993679.mkv&play_token=t5n7eUyOrS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/17faf8ea27b6dd03.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Event Horizon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983610.mkv&play_token=8H3EbRf69R&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6b88dd2359fd72e4.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Venom: Let There Be Carnage
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=982022.mkv&play_token=0WwBHqc5ey&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4ce2ccba423d8f5e.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Night of the Skinwalkers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=982001.mkv&play_token=yWcd8EU7nw&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dfeb9d868883e210.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Attack On Titan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=981989.mkv&play_token=I8JTdZOQOi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/53fce5d93c674090.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Venom
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=970082.mkv&play_token=wKxv7PF1yK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dbcb62f34b94b31e.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Contagion of Fear
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=970068.mkv&play_token=4KaQhdni97&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc2277887b8d7f8d.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Aire Just Breathe
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=950144.mkv&play_token=Rcluip2A9B&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e9bd0a368c4b2495.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Eve of Destruction
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=919273.mkv&play_token=q0zdKFZjuJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/009aae35ebf4d87e.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Monsters of Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=907158.mkv&play_token=wNvJQ4eWyq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fba24cf0b81d88c4.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Escape Pod
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=901004.mkv&play_token=QdBQ5uTFiV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f94c145ab13c46e6.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Hulk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=899588.mkv&play_token=dwnxbC672S&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b8fdb1b2e35a0006.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Resident Evil: Welcome to Raccoon City
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883423.mkv&play_token=0o2kLpZpq3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f21e1334e4c44566.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Resident Evil: The Final Chapter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883422.mkv&play_token=Ticv5NrSrr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cfec4c762df959bc.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Resident Evil: Retribution
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883421.mkv&play_token=ENK4I8uVp6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/14a101cf00e4dcfc.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Resident Evil: Afterlife
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883420.mkv&play_token=zAOPeni74Q&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9c576510228a74ed.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Resident Evil: Extinction
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883419.mkv&play_token=CiNbyya8fj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8d431dd75588cf71.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Resident Evil
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883418.mkv&play_token=R0L8k7rh0f&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a9f3f74d0b0edaff.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Resident Evil: Apocalypse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883417.mkv&play_token=94X7xWto4S&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/06d71679859a7f2c.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Predators
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882212.mkv&play_token=RYhO4gN00k&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/18ec28e4bd39546f.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Predator
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882211.mkv&play_token=NgpZ8YiUeY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/af917ef3b40fcd4b.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Predator 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882210.mkv&play_token=vFLCEpczEJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/80f92c04963a8780.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Predator
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882209.mkv&play_token=g7BAqDJGVc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/57259a88bf2a2a02.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Aliens vs Predator: Requiem
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882207.mkv&play_token=v5HEMapZ9u&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0b2ee6404611ee11.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ AVP: Alien vs. Predator
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882205.mkv&play_token=JJu4QV8GVx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ec822d2a75f82bf4.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Alien 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882204.mkv&play_token=Zi9glQbVR9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/10fabb352485cbc9.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Alien: Resurrection
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882202.mkv&play_token=sOukaX4mQj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/87bcc0a92ff3f89a.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Ice Storm
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=877552.mkv&play_token=ssSUOTJduj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3188ca0a5e24ff76.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Teleios
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=866378.mkv&play_token=w7fe3wkQaY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b11ff1e70deff829.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Blood and Snow
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854941.mkv&play_token=NZemof1Ckb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e6b31fe5964f56cf.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Push
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=849400.mkv&play_token=tM2TPvVlXy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f06198d0e90a6503.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Creepozoids
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=844483.mkv&play_token=6W44JqBhjW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/55tDLQZBlYsqu0zt5SqEOwHkW3l.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Kingdom of the Planet of the Apes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=843382.mkv&play_token=xS9LHjDm1B&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1255849d6282d128.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ What Happened to Monday
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=834135.mkv&play_token=tlTxNqN4RW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3950587573a1232f.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Cloud Atlas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=814789.mkv&play_token=XGStxu74qL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cb52f3af8e7088da.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Last Scout
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=787918.mkv&play_token=8Pxr4XG0wM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4fea09c2ce69ad78.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Arcadian
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=786385.mkv&play_token=jZzGNiLUPz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/74c1b1d9b772b238.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Mad World
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=779270.mkv&play_token=ZYBcPMl0Hr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/393a582864681db8.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ They Live
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=762252.mkv&play_token=hnMgTzln14&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c9739692317ebb7c.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Blade Runner: The Final Cut
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=760044.mkv&play_token=Cs8eJtaxMA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f20b6c0754bcc812.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Jonah
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=756693.mkv&play_token=fooKC3AybR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c817f60751ad0df7.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ 20.0 Megaquake
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=718365.mkv&play_token=q2AZ4Cwk0G&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/27ef4e423d9fef1a.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Marvels
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=699480.mkv&play_token=S4aYnbQT2g&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/64f2b50bdddfa875.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Sunshine
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=660234.mkv&play_token=oIuKiJdEmm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/63f6a260b851bc66.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Judge Dredd
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=660230.mkv&play_token=KXCPliHs7D&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1db144007ef18785.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Elysium
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=642397.mkv&play_token=xY3Kzhe3zf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/80f58cb1b7491d77.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Death Valley
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624586.mkv&play_token=VgUU7JG0Ef&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/820142c148eaecad.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ G.I. Joe: Retaliation
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=609058.mkv&play_token=qZJbfbxLU4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5d297d592a94680e.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Stratum
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=600389.mkv&play_token=OliFfkwR1t&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9b9c0cc23c535de9.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The 6th Day
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=600387.mkv&play_token=skDx227MAy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/751589da2ccf0a45.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Adjustment Bureau
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=597345.mkv&play_token=FvFf4XyDvr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/04088bc9a018f690.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Jules
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=596042.mkv&play_token=CZMzFCEIWL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0647090364f84b68.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Alien Invasion: S.U.M.1
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=596026.mkv&play_token=psbqOU6Ful&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aca0ee0e7db01e8d.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Arrival
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=595329.mkv&play_token=nVdS1M0sc7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b80f23eef7525020.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Devil In Dune
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586515.mkv&play_token=kb71HF33fH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8b3f331e14585f07.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Warning
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578525.mkv&play_token=fjmdhhIhHR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/af04f19e614ee0fb.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Blade Runner 2049
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=575567.mkv&play_token=AcR4ZPkI36&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/05eac5259d52ba5a.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Serenity
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=568778.mkv&play_token=5zjsPt4CQw&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5ad9cc95909d6895.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Gemini Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=568775.mkv&play_token=CuwWoMatmk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ab6cec929a83a2cc.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Tides
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559954.mkv&play_token=WOctEAaKv9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/089cad0c90caaae2.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Last Boy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524067.mkv&play_token=BTI9ly8kJO&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f286b490bf92873b.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Dustwalker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524039.mkv&play_token=0d7y9OpHf3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2755242f5376cd3e.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Forgotten Experiment
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518144.mkv&play_token=b8GnNYVUVz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8cd9b04e1aab6ca5.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Alpha Test
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518102.mkv&play_token=fXVb4UZohk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8bf921a4716a9e50.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Superman: Red Son
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511907.mkv&play_token=QIIju8wOH2&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f9399db80cec89c8.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Sea Fever
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511859.mkv&play_token=qnCCJDnXee&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c5078172a46849c6.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Psycho Goreman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511829.mkv&play_token=RBUSk47ZZm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/233187b11a9160e9.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Proximity
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511828.mkv&play_token=DUXfgB73Hf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d67e45ee3d06bbd5.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Little Joe
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511437.mkv&play_token=9NpIxxjK9r&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c856d2cd1ad0406b.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Iron Man 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511397.mkv&play_token=JducgqpixJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1490ee996d1c57b2.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Vivarium
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509866.mkv&play_token=iUXOw0GDGb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2993295c17208a3d.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Valentine
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509859.mkv&play_token=EqvDvTR6pP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e1c760c3389fab4b.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Cosmos
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509763.mkv&play_token=l9uwSMY6dn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/21c36f15cac45be7.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Contact
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509756.mkv&play_token=p8EDZ4k5x9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d7394b6046000ee1.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Coherence
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509746.mkv&play_token=qyHhu1XGuX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/43f6e1e3b877e81f.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Black Garden
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509650.mkv&play_token=Yo2q1NhPyq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5382003fe84cd930.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Identicals
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494951.mkv&play_token=FVo5zaSYcm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f35a1c551ab01d5d.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Harbinger Down
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494939.mkv&play_token=gHTs1YZCD4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9bda1a4ad113c624.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Fast Color
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494917.mkv&play_token=35rPBByqBn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d92306068b5f3761.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Shadow Effect
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494639.mkv&play_token=VeQy2byeW5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b4a07a96ef9ac9ca.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Real Playing Game
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494571.mkv&play_token=elE4AtKNdZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/344afb582b8d2b8d.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Flash
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=481001.mkv&play_token=GSRH0XVRED&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/601dbbe12d07cfb2.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Transformers: Rise of the Beasts
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=468680.mkv&play_token=UiSmgvdnSi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1e1720b44e82ef74.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ The Machine [2014]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=463716.mkv&play_token=Q7NE0guTGf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/744686bdc25f8c40.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Stealth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=463703.mkv&play_token=z696fVs6M7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ea7d0ff7821b1c20.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Freaks of Nature
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=453088.mkv&play_token=tNfpCtT11p&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ac0718275f988f38.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Kingsglaive: Final Fantasy XV
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=453085.mkv&play_token=YoflVHExBJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/53a6506cf0047032.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Guardians of the Galaxy Vol. 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=422989.mkv&play_token=yBL3bdJnkW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6c3ab4538987bb64.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Guardians of the Galaxy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=422988.mkv&play_token=jv1yWJXX0p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ SCIENCE FICTION",NL┃ Coyote
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=405491.mkv&play_token=MX1DtR2I4p&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/726a1b4a3156809d.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Iron Man 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393569.mkv&play_token=TsJtnzR4Zk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e428f64fe5212c77.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Iron Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393568.mkv&play_token=4gTpbv0m21&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/863b219592f8344b.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Alien Invasion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=390165.mkv&play_token=grDgEOOThF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9fa6962085a3c128.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Ad Astra
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=390161.mkv&play_token=8p1Zlz0Bsk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/07f9d17b0a055fdc.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ 3022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=389845.mkv&play_token=PaigCbCm6c&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f61381697e10373f.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Transformers: The Last Knight
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345497.mkv&play_token=qgnDd151Ip&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2da2a3f618acc4c5.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Transformers: Age of Extinction
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345496.mkv&play_token=csG7l6InAv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f799dc60875a2030.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Transformers: Dark of the Moon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345495.mkv&play_token=YI6w0CkzMH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/527b98e8cb1c5c6e.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Transformers: Revenge of the Fallen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345494.mkv&play_token=tB1fTAtSH1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ddfa73ddeea4bd19.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Transformers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345493.mkv&play_token=GIhvz3JcDR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/476b4f30923c537d.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Bumblebee
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345492.mkv&play_token=mzyUPHjNQH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f7fc4f67b5fc7791.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Prometheus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345491.mkv&play_token=yqcaiLpKkF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9282d447eee8fb86.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Ben 10: Versla alle aliens
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345490.mkv&play_token=E08MvbwTxY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/06da9dd4101275cf.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Alien Danger 3! With Raven Van Slender
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345487.mkv&play_token=X9i5DOEMcH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bb9b8a131e88297f.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Volition
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345466.mkv&play_token=r5Q8c5xRQH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8941added8018c6e.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Millennium
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335121.mkv&play_token=Go3m9uXfr1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aca4cf139c983fcb.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Iceman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335047.mkv&play_token=BAV0gUJCE6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/47b5efa121eaa4d6.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ G-Loc
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334988.mkv&play_token=7uvCa9ifQb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2aac8a7bade11db4.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Cube Zero
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334936.mkv&play_token=B5povkmZBa&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/13025a5c3bded54c.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Cube 2: Hypercube
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334935.mkv&play_token=Tml6TIMoHT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/669f86ccb92f6ab3.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Cube
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334934.mkv&play_token=CbGWbEWxlo&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/50285387bb4ef5d5.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Big Ass Spider!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334830.avi&play_token=xcrJaHvB33&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/19f449ec394cccdc.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Battle Earth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334821.mkv&play_token=X3veBx2mr6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3138ff3bd0ee7af1.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Archive
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334805.mkv&play_token=BsN7CXbeIG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e7c4556887dff10c.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Alien Outbreak
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334786.mkv&play_token=5uLulft6fv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/316a590cac9d1078.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Alien Conquest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334785.mkv&play_token=d3hCFrFJ3I&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8cbe4b20d8602bd6.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ 2067
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334732.mkv&play_token=JSZhvAnIz6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2f4245665849400d.jpg" group-title="NL┃ SCIENCE FICTION",NL┃ Night Raiders
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328956.mkv&play_token=8eIDEx6thZ&type=movie

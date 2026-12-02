@@ -1,29 +1,543 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qQFl8UBxGhLrPZDgFpPUKEWBsbP.jpg" group-title="EN┃ CHRISTMAS",EN┃ The Heist Before Christmas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=807333.mp4&play_token=POEQxoZcQB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nPBjJgbGxcWAOEdHpvT4m52ISvI.jpg" group-title="EN┃ CHRISTMAS",EN┃ Lucky Christmas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629977.mp4&play_token=P4OGoxuZTs&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3GwTYscLzIVimiLAlnEPSZS3mpf.jpg" group-title="EN┃ CHRISTMAS",EN┃ Love You Like Christmas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629954.mkv&play_token=f1AUnKkOOR&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ynWcaW8ZrtBeuzgUyEXR30A2TAT.jpg" group-title="EN┃ CHRISTMAS",EN┃ The Spirit of Christmas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629659.mp4&play_token=SaPuJmOQOs&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9lROVsoDycdPwfmD2hVDNkaChxj.jpg" group-title="EN┃ CHRISTMAS",EN┃ Girlfriends of Christmas Past
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629145.mp4&play_token=NitSGqol0a&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5RHaUdU6jtikZCNLQEjYTjFs6Nn.jpg" group-title="EN┃ CHRISTMAS",EN┃ Hope at Christmas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628552.mkv&play_token=y4JZOTKNYD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ww6Iu1FmXlVTMrW2Xx1U9QkRsWD.jpg" group-title="EN┃ CHRISTMAS",EN┃ Jingle Belle
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628308.mkv&play_token=4a2a9G7Wrq&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dz6Fp3TpIsmGughXqKy5iJW35me.jpg" group-title="EN┃ CHRISTMAS",EN┃ Jingle Around the Clock
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628307.mkv&play_token=ksuyD5npJ8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x4kgOZ3OAhwORbYhJRHlY3iy1rC.jpg" group-title="EN┃ CHRISTMAS",EN┃ Jingle All the Way [2011]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628306.mp4&play_token=a68zMis2a0&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x8JinWPxZIZY9HzJvvsC5puYsNu.jpg" group-title="EN┃ CHRISTMAS",EN┃ Jingle All the Way 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628305.mp4&play_token=RecojNNgK5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lHLOUt0ZIQLC5asHdIQBoTUvaEp.jpg" group-title="EN┃ CHRISTMAS",EN┃ Jingle All the Way
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628304.mp4&play_token=OI2tVtMBCL&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mzsJnE589sukgQaUnidAOntYmzw.jpg" group-title="EN┃ CHRISTMAS",EN┃ Twas the Chaos Before Christmas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628074.mp4&play_token=KWOIQo4PMS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJF9Di4foHkTT4ZATNfOVbjIzmh.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Vienna 2020
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625508.mp4&play_token=MtpFzNHd6V&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vrKqg5J2dsc0Jr85v3WVxlw1y8J.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas by Starlight 2020
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625507.mp4&play_token=uEWhCmaZ16&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ The Heist Before Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=807333.mp4&play_token=iY8bV6riPo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Lucky Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629977.mp4&play_token=gLOaVEt3oM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Love You Like Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629954.mkv&play_token=JLA1pm1NxP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ The Spirit of Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629659.mp4&play_token=amsDVVkQUt&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Girlfriends of Christmas Past
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629145.mp4&play_token=nTK4bLP9WR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Hope at Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628552.mkv&play_token=rFzT3oD8h3&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Jingle Belle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628308.mkv&play_token=xLlQpAgX6n&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Jingle Around the Clock
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628307.mkv&play_token=psxj4JnN8K&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Jingle All the Way [2011]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628306.mp4&play_token=BLS80hbKj6&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Jingle All the Way 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628305.mp4&play_token=wtTzfYMfPC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Jingle All the Way
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628304.mp4&play_token=MTZbuDDB7F&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Twas the Chaos Before Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628074.mp4&play_token=SbyCIi6PMf&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Vienna 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625508.mp4&play_token=fy49GqLkx2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas by Starlight 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625507.mp4&play_token=vcLepBMl3w&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas at the Ranch 2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625506.mp4&play_token=AAllFYChQN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Manger 2018
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625505.mkv&play_token=0pFYSaWYGw&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ We Need a Little Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625059.mp4&play_token=5nNmSGRaeX&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Lights  Camera  Christmas!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623364.mp4&play_token=h169VU3oRW&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Meeting Mr. Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614610.mp4&play_token=I2GJ8Yu8f7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Love at the Christmas Contest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614580.mp4&play_token=MsU63BOZz9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ I'm Glad It's Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614437.mp4&play_token=YRWi2NdQ2U&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Destined at Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614200.mp4&play_token=AaJKFWZwdx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Cloudy with a Chance of Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614134.mp4&play_token=lFmSY1Hf5a&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Pine Valley
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614122.mp4&play_token=4WnRhge83S&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Plus One
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614117.mp4&play_token=oyisjvU0cG&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Class Reunion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614116.mp4&play_token=TM67MDFrtd&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Mrs. Santa Claus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613023.mp4&play_token=5o79MXTgvI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Love's Christmas Journey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613001.avi&play_token=URTV3P2QZ9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6yc6GsJpaad5MRZ8155giAXcwwK.jpg" group-title="EN┃ CHRISTMAS",EN┃ Lost Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612995.mp4&play_token=WwbZG9KfjI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a5zF1kC0G5naNnlxz1C1PjB3Pcu.jpg" group-title="EN┃ CHRISTMAS",EN┃ Holiday Wishes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612892.mp4&play_token=1dEKffIk2f&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yrzN35hhN6k2IA3bd9fEcIoTR7S.jpg" group-title="EN┃ CHRISTMAS",EN┃ Fuhgeddabout Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612178.mkv&play_token=c884QTK9fo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fMfOYAniD7RhoxTBUywCQIZyTJr.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Cookie Catastrophe
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=611115.mp4&play_token=sbZUOD9rAT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wXLq886vVdKk6EgnhlszFXoXser.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Big Fat Family Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=611114.mp4&play_token=JYeIkc9p6S&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nOn7sHlP9m9SHvyhDm26npeLPlW.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Tiny Home Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593636.mp4&play_token=v3CDjBlTf3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q6VCRCPYpOvoLh4noG5OWbCrNts.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Golden Christmas 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593620.mp4&play_token=fmo3vLGfeo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/675FCHUSN10vzfW4V2BB2udHxdb.jpg" group-title="EN┃ CHRISTMAS",EN┃ #Xmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593597.mp4&play_token=Tug5CjeMwL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cUbjU9IGAPhWiwyITwjJ39u4IcA.jpg" group-title="EN┃ CHRISTMAS",EN┃ Stealing Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593441.mp4&play_token=WCnXVMOk6G&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wbfyXYcXWj72y6AAITaSSyXey8g.jpg" group-title="EN┃ CHRISTMAS",EN┃ Sit. Stay. Love.
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592652.mkv&play_token=vVGoBBqtKi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4jDe1ExYjyCSpRNRpk9fFvh5SWC.jpg" group-title="EN┃ CHRISTMAS",EN┃ The Christmas House
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592639.mkv&play_token=lAPvfbGJLK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sXOTaZi8uo6DLJ4G0qiL8lYgV6K.jpg" group-title="EN┃ CHRISTMAS",EN┃ The Christmas Club
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592638.mkv&play_token=nVXdVBNSzN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uggZYBj6gAkJn0tTmqYC2dRsOPn.jpg" group-title="EN┃ CHRISTMAS",EN┃ The 88th Annual Hollywood Christmas Parade
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592619.mkv&play_token=5wxvFYXmc9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qeceU9AsdHu9H6ZZax4MfeDj7A7.jpg" group-title="EN┃ CHRISTMAS",EN┃ You Can't Fight Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592529.mp4&play_token=9ks68vOguZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Write Before Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592525.mkv&play_token=bE7VLS26tJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Runaway Christmas Bride
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592341.mp4&play_token=xk0FUBvNf1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Rediscovering Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592325.mp4&play_token=HzUKdQwrNg&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Mystery 2022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=591886.mp4&play_token=eiVScmrR0S&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Operation Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=591130.mp4&play_token=iF5KRxXj4m&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ One Starry Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=591129.mp4&play_token=VfSEg1urd9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Marry Us for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=591036.mp4&play_token=3J0GYqMqm2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ I'm Not Ready for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590882.mp4&play_token=CL77Vz4lU2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Shoelaces for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590404.mp4&play_token=58DkUwqCWx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Santa Hunters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590391.mp4&play_token=7AwXygIkTl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Santa's Boot Camp
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590390.mp4&play_token=ULb2gd6bia&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Very Country Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590258.mp4&play_token=ZO1bTfCN0C&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Snow Capped Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590256.mp4&play_token=6zKv7LJvzW&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Husband for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590241.mp4&play_token=Crnv2Zd1tH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ My Santa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589434.mkv&play_token=Gyn52A7lPr&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ The Twelve Trees of Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589369.mp4&play_token=akqdQXCcda&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ The Christmas Switch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589313.mp4&play_token=ulrIWZuJAQ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ The Christmas Spirit
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589312.mp4&play_token=aKGgRsOpbr&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ The Christmas Parade
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589311.mkv&play_token=p9ZAfhO6Tb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ The Christmas Ornament
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589310.mp4&play_token=P7ZfEBK02i&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ The Callback Queen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589307.mkv&play_token=lLTUY17slc&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Baby's First Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589057.mp4&play_token=N1Qbi5DfpX&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Taste of Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588964.mkv&play_token=IdECdbUzVt&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Snow Globe Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588961.mkv&play_token=vzcC7RbbYc&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Nashville Christmas Carol
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588950.mp4&play_token=eO22TlvTw1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Magical Christmas Village
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587715.mp4&play_token=2nhVTMYAdF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Kismet Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587713.mp4&play_token=48nQ1EttT4&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Golden Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587711.mp4&play_token=aETunZFX0A&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gCdjZCWM9x9vAbtkvZiIIYL7tOB.jpg" group-title="EN┃ CHRISTMAS",EN┃ Return to Christmas Creek
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586310.mp4&play_token=ldzXwAUrOH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qpIzfn4rcqYAXXXF4z01EFUbCe0.jpg" group-title="EN┃ CHRISTMAS",EN┃ Rent-an-Elf
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586287.avi&play_token=MWIhRjs454&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ofVV2WG7P5qqo2hFoqMNNYZ4sI.jpg" group-title="EN┃ CHRISTMAS",EN┃ Miss Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585945.mp4&play_token=A2X4Ludark&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gtEBjPz7xGkmvWPdLLdiIq19fhg.jpg" group-title="EN┃ CHRISTMAS",EN┃ Merry & Bright
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585889.mp4&play_token=myXeTo6kRf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2pn1mKv7sFF5f7fZSGXy1nbLFcn.jpg" group-title="EN┃ CHRISTMAS",EN┃ Memories of Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585880.mp4&play_token=9kEQOAQd9j&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2F2WazfLgWjszwS5NNWZvoLxwge.jpg" group-title="EN┃ CHRISTMAS",EN┃ Marrying Father Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585824.mp4&play_token=oz18vtbvkd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aAzbrvZLiurV0i7rJdVCXlOmVOa.jpg" group-title="EN┃ CHRISTMAS",EN┃ Marry Me at Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585823.mp4&play_token=KIWLCohrgy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pvIYF6OBabs7PGntY3Toy2rJDvS.jpg" group-title="EN┃ CHRISTMAS",EN┃ Marry Me For Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585822.mp4&play_token=bZBvXpMi3R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/edgFNIEbDyKAmNrTDDy67AzNnnS.jpg" group-title="EN┃ CHRISTMAS",EN┃ Mariah Carey's Merriest Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585812.mp4&play_token=GNwusaQ19p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5jv1ZhB4H5SdlG9Q1dEL8WSIIGq.jpg" group-title="EN┃ CHRISTMAS",EN┃ Mariah Carey's All I Want for Christmas Is You
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585811.mkv&play_token=8fDbFODRGV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aSY8EsGoo9GmQrzOm0dEbQ3BYHX.jpg" group-title="EN┃ CHRISTMAS",EN┃ Once Upon a Christmas Miracle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585086.mkv&play_token=pFzzwJaYo1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4nbTHrFz2hPH1TkG3K92UkYPKyW.jpg" group-title="EN┃ CHRISTMAS",EN┃ With Love  Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=584993.mkv&play_token=cA9g2CGgqB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8UPHrKsAPY4mdOr1EiMLzTL161q.jpg" group-title="EN┃ CHRISTMAS",EN┃ Unwrapping Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=584955.mp4&play_token=1Pen1Pklwk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lSaQXmkskbmD6CPcqd0bZAMbUVZ.jpg" group-title="EN┃ CHRISTMAS",EN┃ The Last Christmas Party
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=584610.mkv&play_token=ql0HzN3QuP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Miss Me This Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=583981.mkv&play_token=rWArX2qaJs&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Heart of the Holidays
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=583287.mp4&play_token=y2oiGwEZxA&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Elfette Saves Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=583079.mp4&play_token=XS8uqM6ocR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ An Accidental Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582905.mp4&play_token=JIOhdKfIQB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Dog Named Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582856.mp4&play_token=6NPvY4fQC2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Child's Christmases in Wales
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582848.mkv&play_token=aofSsKtZ3s&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Almost Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582760.mp4&play_token=mbJrauMqNG&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Father Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582226.mkv&play_token=E2N5ehGeZo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Fred Claus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582071.mkv&play_token=9ajEKV8dUh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Four Christmases and a Wedding
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582050.mkv&play_token=4dq4gi05cg&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Four Christmases
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582049.mkv&play_token=DI02ZLpmU2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Finding Santa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581957.mkv&play_token=RB2FYixojx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Crafty Christmas Romance
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581937.mp4&play_token=IuuSyAeXf2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Country Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581936.mp4&play_token=YGHJd1OCCK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g5DJdu0Pm4YCaZXJUQR1r7ywiXL.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Wedding 2013
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581935.mkv&play_token=i1vRSm1ibh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oKsgzJsvMzfUuhQDaILY8Melxx5.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Tree Miracle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581934.mkv&play_token=hMgIsG4Smd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xFely4T1dPRLjkMEBqv4gQbqy04.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Love
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581933.mkv&play_token=wTc94kJ8BG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dXHIEr6cBSL88JNg2RN0YKQedba.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Hero
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581932.mp4&play_token=W9E1r7UQRs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h9FMJDgIdf325uwTSYz0mjp3FTQ.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Cancellation
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581931.mkv&play_token=G2JsDSr6wL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bymwVTRq0qFMa3zOXyRl16lGXTk.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Bride for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581930.mp4&play_token=skQkULsi3A&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5zHmgbWfqPBxhbzCdElryWek2OS.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas with You
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581929.mp4&play_token=dM8unR1K6R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/krM3rLSN9qWxChCpKYMb2wShNTe.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas on Repeat
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581927.mp4&play_token=pbajkQxFMV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fBPi8qnCmC8m8Xsx7SkFbvPEimt.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas on Mistletoe Farm
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581926.mp4&play_token=0MyMWTDhtW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJF9Di4foHkTT4ZATNfOVbjIzmh.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Vienna
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581923.mp4&play_token=ioGVijVZdD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nbXA4VmieyBUio1YWZFaiMonGY5.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Boston
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581918.avi&play_token=QXWLCkOHjW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vrKqg5J2dsc0Jr85v3WVxlw1y8J.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas by Starlight
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581917.mp4&play_token=R21ujbE7eM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ynYg2kSmXImV0xr6pxDluNB3tQl.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas at the Ranch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581916.mp4&play_token=I9feE2VCZT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vZFpoceWyjohOxs8BaHxob3A91M.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Vacation 2: Cousin Eddie's Island Adventure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581914.mp4&play_token=vAEV0ZpjJ9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Manger
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581913.mkv&play_token=Ca5HW4M80u&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Mail
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581912.mkv&play_token=tSysDEYqir&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Eve 1947
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581908.mkv&play_token=7KoCUZ6Cgu&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Country Christmas Harmony
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581906.mp4&play_token=i7vxeO7CEH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Story Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581905.mp4&play_token=CDo9qXiTK1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Open House
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581904.mp4&play_token=Df6IeJzYMg&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Number One
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581903.mp4&play_token=qhkWvdDbrj&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Mystery
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581902.mkv&play_token=whmYsTSENP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Masquerade
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581901.mp4&play_token=Aa36XIip6i&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Kiss
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581900.mkv&play_token=YDiYwZxxfT&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Eve Miracle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581899.mp4&play_token=FLwsM1VXw1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Detour
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581898.mp4&play_token=myrbzq18f7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Carol 2009
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581896.mkv&play_token=xs7kxVk1wB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Carol 1977
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581894.avi&play_token=GODWKAehth&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uhK2RkSV67DM0hfFEzCXAd4s4Bu.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Carol Christmas 2003
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581893.mp4&play_token=rXGYwYjD1s&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d5SJ3tz2ml2Sb2yE91qgLjE7eXJ.jpg" group-title="EN┃ CHRISTMAS",EN┃ Get Santa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581879.mp4&play_token=5cP0bnMJPN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4SIcl29jOLaiAHxXkHpBsfVZvlz.jpg" group-title="EN┃ CHRISTMAS",EN┃ Grounded for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581338.mp4&play_token=RZ6FpZWdIL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rxIYONWyyLVIMHsAOAToB9VqJ1z.jpg" group-title="EN┃ CHRISTMAS",EN┃ I'll Be Next Door for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581078.mkv&play_token=Xna1Er2RwM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jecVCKLA2rttDps4jiFdtd0pA3n.jpg" group-title="EN┃ CHRISTMAS",EN┃ I'll Be Home for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581077.mp4&play_token=biYOq3jtXU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/MNDbnWP5obRNdNc5krLuZxCmyN.jpg" group-title="EN┃ CHRISTMAS",EN┃ I'll Be Home for Christmas 1998
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581076.mkv&play_token=V5ka57j85A&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kMWRv6zYUmjAreAq2l1YU7je58A.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas with a View
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579588.mp4&play_token=Zmrp96iuqU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hOosAUuK8VaQ3PQ19ITUPtfdN5T.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas with a Capital C
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579587.mkv&play_token=o3PrioQlK2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6OUjPWqqRMqxPhTYeZ1loXuQDkI.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in the Smokies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579584.mp4&play_token=fa2wtniukx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/IsZ70nRcxS9rcWNq65IM65EsVY.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in the Heartland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579583.mkv&play_token=oEnzYVQRcK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ejEanMGoAQL28RUBT8s3tl1oOa4.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in the Clouds
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579582.mp4&play_token=6Mi3WXjHvg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iDK96L8yN092QuRbfVqFUmT2FnS.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Love
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579580.mp4&play_token=BEINMrYltI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6qY64kWWu7aIalm0pp5qloQGqcX.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Louisiana
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579579.mp4&play_token=hITVyTYuEU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hNBKzxHRQxFcaBxOQrB8xDPn8pu.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in July
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579578.mkv&play_token=RmMeqAOPV7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Homestead
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579577.mp4&play_token=KBs8AHcDWK&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Harmony
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579576.mp4&play_token=5J6P9aQ5F5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Evergreen: Letters to Santa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579575.mp4&play_token=GRcbY6O5gr&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Evergreen: Bells Are Ringing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579574.mp4&play_token=upvjE2fUJ7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Conway
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579572.mp4&play_token=EphE8runJq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Compton
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579569.mp4&play_token=0wLlJP0kmN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas for a Dollar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579567.mkv&play_token=3asi0QDrmt&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas at the Royal Hotel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579566.mp4&play_token=FOMpQYthdl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas at the Palace
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579565.mp4&play_token=E03oYdBh3w&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas at Pemberley Manor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579564.mp4&play_token=JusB9jviA1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas at Holly Lodge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579562.mp4&play_token=t52bgInvjJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas at Grand Valley
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579561.mp4&play_token=QVuoy95m8H&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas at Graceland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579560.mkv&play_token=xhzuYmyXmq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas at Cartwright's
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579559.mkv&play_token=Xd3VCvMBXc&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas a la Mode
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579558.mp4&play_token=U1htTsKl1F&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Wonderland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579557.mp4&play_token=XrC1apSQRU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Unwrapped: The History of Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579556.mkv&play_token=9IA7X7oMbn&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Under Wraps
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579555.mp4&play_token=Skp799Jnjh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Trade
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579554.avi&play_token=fS5brOU3q4&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Takes Flight
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579553.mkv&play_token=JEr7ARvGrJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Solo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579552.mkv&play_token=c5agMh70io&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Slay
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579551.mp4&play_token=M95Vv4DOIa&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Ranch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579550.mp4&play_token=lsAMTArL07&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Miracle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579549.mp4&play_token=zurNxysu8S&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Lover's Anonymous
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579548.mp4&play_token=PNoo3yH9Ch&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Land
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579547.mp4&play_token=gcJCVu0Cc0&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Is Canceled
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579546.mkv&play_token=30KDGje2JO&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Inheritance
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579545.mkv&play_token=3WIKOgbSI4&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Incorporated
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579544.mp4&play_token=tVwoDxzdMn&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas In Palm Springs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579543.mp4&play_token=PiydS5nH7Q&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Icetastrophe
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579542.mp4&play_token=hB3pNriP3V&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Homecoming
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579541.mp4&play_token=C87mkjBpqx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Harmony
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579539.mp4&play_token=ri84yhtsGc&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Getaway
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579538.mp4&play_token=RTLERnTmLF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Freak
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579537.mp4&play_token=rqpQ0qssYy&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Festival of Ice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579536.mp4&play_token=zbKS0A2Wfb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Every Day
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579534.mp4&play_token=TnrFbm6cnF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Everlasting
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579533.mp4&play_token=7rIvNm3wus&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Eve on Sesame Street
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579532.mkv&play_token=3zcrlfYmMM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Encore
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579531.mp4&play_token=QKY54PYEWh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Do-Over
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579530.mp4&play_token=4gJpK9m4Ii&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Cupid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579529.mp4&play_token=Z3KBq0L5UP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Crush
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579528.mkv&play_token=3SJBenhVsJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Crash
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579527.mp4&play_token=Ra4xuUePMi&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Cookies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579526.mp4&play_token=RtZu6tU7bI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Connection
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579525.mp4&play_token=O00UV7mnPN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Comes to Willow Creek
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579524.avi&play_token=79XgiUTo0c&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Collision
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579523.mp4&play_token=aeDuh1Z0uG&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Caper
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579522.mkv&play_token=u00I5ycwgn&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Break-In
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579521.mkv&play_token=oWsya5qFyY&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Beneath the Stars
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579520.mp4&play_token=eamzLSAlf7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Bells Are Ringing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579519.mp4&play_token=XKzbtdMRr8&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Bedtime Stories
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579518.mp4&play_token=NDxfh4xTy9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Around the Corner
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579517.mkv&play_token=UT1KVBh3Md&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Angel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579516.mp4&play_token=Om5ZYOUZAl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas All Over Again
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579515.mp4&play_token=wdyHMP676b&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas ...Again?!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579514.mp4&play_token=QY9askiQi8&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas 9 to 5
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579513.mp4&play_token=agmIrXLtrz&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas  Again
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579512.mp4&play_token=Lb0VrUE5Ik&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas to Treasure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579510.mp4&play_token=NCFHV4gYGT&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Spark
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579509.mkv&play_token=M7J3acgNb5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Karen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579508.mp4&play_token=Zo2ZExMtMX&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Fumble
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579506.mp4&play_token=n2DpA18bCz&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Carol 2004
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579503.mkv&play_token=mctVsQqjOk&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Carol 1954
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579501.mp4&play_token=6z7u5iCts7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Chasing Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579447.mp4&play_token=7zZgLPfWQx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Charlie's Christmas Wish
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579429.mkv&play_token=gwnE8LtHg5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas on the Bayou
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578614.mp4&play_token=65ZHyi7QCZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas in the Wilds
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578611.mp4&play_token=BIrXvjC6fo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas in the City
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578610.mp4&play_token=QwrX5Ne9t8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lM37y0Qf3onUzFy9GXbuftschPQ.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in the Air
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578609.mp4&play_token=dArK9rR163&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tLmDLwzBCJu1oID4EkiORECVrZb.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in My Heart
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578607.mkv&play_token=jQC6A75gJY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ApVMsIj4X9NYeN28QKi4cXN352.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Mississippi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578606.mp4&play_token=VXBQsWF2By&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eC0qRpFtMVOxtBcYq4V4WHquN4x.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Stars
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578605.mp4&play_token=uvaM8ikOEc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l1hEbHfFI4UCW3X5MBtommRcOcQ.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Sail
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578604.mp4&play_token=Wm6jmiGaRv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7c4cR7RbBwIhQ6WbZXJthIkbDFg.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Reservations
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578603.mkv&play_token=tIy5AlqIqv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hkgljCGltbAzwJ0Iu0PP10Ihefn.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Perfection
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578602.mkv&play_token=hVQSozzxGR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rvjtIyPABUZ72znleY52zDCuPvN.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Oranges
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578601.mp4&play_token=idwYF2kppO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/29O6qZuxhMP0aILJExK0rVh4WBa.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Next Door
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578600.mkv&play_token=jM9eXIjRq5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rTBbp2LfrAJdy0DNTHDNhcwbO9c.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Movie Magic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578599.mp4&play_token=S9mzKvZs3J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xPtGTM8ZAKrtKT2xnEy3b7FO5R8.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Magic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578598.mp4&play_token=UZVr8prGSY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zka5TJ5DXygvEOuoHyy2dhxKjW3.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Made to Order
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578597.mp4&play_token=KLjocMRkzz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xbrPP7lXsjLznFyYiGHiNtJWOt1.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Lost and Found
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578596.mp4&play_token=cWjPBZVnR1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zHb0FI0RrAkAUldcjIyHmVlHjyz.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Lodge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578595.avi&play_token=YCn79ntkzR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bKJZfzE86oW2ELAec7qR19i8aES.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas List
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578594.mkv&play_token=Xkld489Xfm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yZ8a52WVRoe6xniATthJkGFezwV.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Joy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578593.mkv&play_token=4xR0qrAJJm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zgZkugYgYqONzP5MC6hYzVtpIKa.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas with the Kranks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578407.mkv&play_token=tBt2uq3Qsn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cU4US0AuqHSZhSuaZybzXraXUrN.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas with the Andersons
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578406.mp4&play_token=KVpTF84jLo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gh9iUFpPkbS30bJFaek34JLDkls.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Wishes & Mistletoe Kisses
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578404.mp4&play_token=s6NdNHGK1c&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yRZ5oRF8ocgYGZ5iVmhDw4xlKOb.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Unleashed
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578403.mp4&play_token=b9RymGqjZO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vabgb1thXqZVQ70qV0wXKuIsIwf.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Thieves
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578402.mp4&play_token=6bqCiNWBii&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7FvB9ApKPRdaDExMTGD4PabMlWx.jpg" group-title="EN┃ CHRISTMAS",EN┃ Crown for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578321.mp4&play_token=Fwa7tDv2cI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h9yJPSjFuxC78r3LUhy7VaWCztx.jpg" group-title="EN┃ CHRISTMAS",EN┃ The Keys of Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577997.mp4&play_token=YelIfDsmBg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5qB6jGoMrRsRvRRxtw6C81eJCc3.jpg" group-title="EN┃ CHRISTMAS",EN┃ Our First Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577925.mp4&play_token=St3wrCOS9p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mAfeEGYIwEG4YmVk77pv8fk0Dpr.jpg" group-title="EN┃ CHRISTMAS",EN┃ My Dad's Christmas Date
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577736.mp4&play_token=yNrCoQiceC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kaux8gr6DcR5ELv84mR1qlghmz3.jpg" group-title="EN┃ CHRISTMAS",EN┃ My Christmas Prince
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577733.mp4&play_token=36VcQL0KSo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dDFPUIvGJHAb2Rnz7bsHBy3aYKK.jpg" group-title="EN┃ CHRISTMAS",EN┃ My Christmas Love
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577732.mkv&play_token=wrVxOqQew5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kyeDfMgGnZFsPCJDepY6Wma7vwH.jpg" group-title="EN┃ CHRISTMAS",EN┃ My Adventures with Santa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577719.mkv&play_token=JCirjIPCW5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Mr. Miracle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577687.mp4&play_token=ROZF37N3qk&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ His and Her Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577548.mp4&play_token=mdhP8qWzSR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Elf-Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577278.mkv&play_token=1HTQbSvcxp&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Coming Home for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577198.mp4&play_token=eXgeKH8YoS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Debbie Macomber's A Mrs. Miracle Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576465.mkv&play_token=VpRQDTYU01&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Trading Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576346.mkv&play_token=loHqWkHISv&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ The Year Without a Santa Claus 1974
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576326.mp4&play_token=IqSkHrnevs&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Different Kind of Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576135.mp4&play_token=aFBfm3e9qQ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Country Christmas Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576133.mkv&play_token=uVVadpth5a&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Wedding
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576132.mkv&play_token=Y24P7HFMiu&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ A Baby for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576127.mp4&play_token=yFZmM22HCC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ The Picture of Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=562603.mp4&play_token=ygWmxCUTYh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas Is Canceled
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=562578.mkv&play_token=isOdyfut0W&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ CHRISTMAS",EN┃ Christmas on the Coast
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=561864.mp4&play_token=qFslAbYgR4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3QwvhdOZSNJdHbHcL9aIwp3l9mD.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Wonderland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=561863.mp4&play_token=Knpk0uh4Xe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uzt7CvdRfFnjisrTyHdOu5su3U3.jpg" group-title="EN┃ CHRISTMAS",EN┃ The Year Without a Santa Claus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=561479.avi&play_token=cX3yaAlgSy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xvJMNDSizLT7cEyeJmnzKvMCRvJ.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas Inheritance
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560532.mkv&play_token=rwjbiXm0W1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jZeQT4Vzb8nVA6yTW8GVsXcOGyx.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Christmas Carol 2018
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560507.mp4&play_token=q40U225Uru&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xCibWxPyQ2m7hWpswVQFu1jEIno.jpg" group-title="EN┃ CHRISTMAS",EN┃ Wild Kratts: A Creature Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560493.mkv&play_token=Mc4KtG6WJB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gR5DOCDn5s4uCgTbcsaBBI1ci98.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Connecticut
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560368.avi&play_token=TxkYsBQrFj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/72ERMKvJx1kNOv8tJhq9CBPs0Um.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Canaan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560367.mp4&play_token=dEGHgkaOdD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i7VtcGeCoT5URdADF2gcFCTdS6w.jpg" group-title="EN┃ CHRISTMAS",EN┃ A Wonderful Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560333.mp4&play_token=ufjpZcvmfR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/61FOfAyNYENB9DFnqRSgLN7FhW7.jpg" group-title="EN┃ CHRISTMAS",EN┃ The Christmas Pageant
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560111.mp4&play_token=ngNiCWOXIv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg" group-title="EN┃ CHRISTMAS",EN┃ Home Alone 2: Lost in New York
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559963.mp4&play_token=DbPskY3os6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u81pMhXvKCrWlASg0fyGoW2h9pg.jpg" group-title="EN┃ CHRISTMAS",EN┃ Undercover Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=558606.avi&play_token=xdFTEyjsbg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1I76tYHSBZNBtgATJxbwTWxBsyn.jpg" group-title="EN┃ CHRISTMAS",EN┃ Secretly Santa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524426.mp4&play_token=47JdUzUrzi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xBR7C6Go9FsXmOWXx4R1bjIJiZY.jpg" group-title="EN┃ CHRISTMAS",EN┃ Saving Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524421.mkv&play_token=8kTUTggDDA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fIKM3Tw5pdSoL0pdcXpO5eyxGrk.jpg" group-title="EN┃ CHRISTMAS",EN┃ Maps and Mistletoe
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518812.mp4&play_token=BwZyFH46bj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3OxF7a1ghbdVNE6a67VlF7xQPnM.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas on Ice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=512095.mkv&play_token=nfFJUDQKDH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dQnHUSeELBLvKjt07KU314XEak3.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas in Evergreen: Bells Are Ringing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=512094.mp4&play_token=LyafjWHDK1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pmZ67ddANAEz0aTkDQRCT9FJlIo.jpg" group-title="EN┃ CHRISTMAS",EN┃ Christmas at Maple Creek
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=512093.mp4&play_token=2hULbyGNMC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ntQUstvQ3U5OZkmbF99SsX9QFqL.jpg" group-title="EN┃ CHRISTMAS",EN┃ Bush Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=512073.mkv&play_token=bt0pPT6qAo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/50SEuVmS3uK5amzHGzxJntYwY9r.jpg" group-title="EN┃ CHRISTMAS",EN┃ Angel Falls: A Novel Holiday
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511736.mp4&play_token=qT0V5tumg2&type=movie

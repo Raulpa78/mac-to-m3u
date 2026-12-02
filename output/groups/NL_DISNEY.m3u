@@ -1,113 +1,85 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zaUkndJP8IClB1gMsbw13PoVeLS.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Sleeping with the Enemy (1991)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2435523.mkv&play_token=7pftg34NFr&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5FkdTRRHqTgaySPgQDwVlqx4c6J.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Symphony of Dance - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426457.mkv&play_token=qE7F6BKnlZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ir7EsjwI0IBknrYt7JHaKGMIrqu.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Darius Rucker: They Called Me Hootie - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420979.mkv&play_token=MjmweKXnBm&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uVTEtFV01czYnVziWoR1QfoW9Wu.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Pursuit: F1 ACADEMY (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361470.mkv&play_token=hsBJYfEIGY&type=movie
-#EXTINF:-1 tvg-logo="https://www.disneycentral.de/wp-content/uploads/2026/11/META_Neuschwanstein_DIS_SOC_4x5_DE.webp" group-title="┃NL┃ DISNEY+",┃NL┃ Disney in Concert at Neuschwanstein 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361465.mkv&play_token=xcS9AS2ckS&type=movie
-#EXTINF:-1 tvg-logo="https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a110ba-9526-72dd-a50b-42176858c220/compose?aspectRatio=1.78&format=webp&width=1200" group-title="┃NL┃ DISNEY+",┃MULTI┃ Disney in Concert at Neuschwanstein 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361457.mkv&play_token=Ym9X2Njqxf&type=movie
-#EXTINF:-1 tvg-logo="https://i.abcnewsfe.com/a/d944e248-5c92-4818-b048-3a8f6cc0f02a/avengers-ht-gmh-261112_1794495201809_hpMain_square.jpg?w=384" group-title="┃NL┃ DISNEY+",┃NL┃ Avengers Endgame Encore 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2322597.mkv&play_token=Lf7VojWsNO&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2iMiErHxi3prW3J2ZjFiChfhptt.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ KATSEYE: Wild Hearts - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147353.mkv&play_token=8fTPLMLCZr&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bC15nPOGIOXohhqzC2GTg0DlqIy.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Jump In! - 2007
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2137401.mkv&play_token=BfiDrU0AT6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mcSniZ5VxNLSq3Y4a0Dl7yn0VqY.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Oasis: Don't Look Back in Anger - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113564.mkv&play_token=qQc5PYGcAe&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4uXL16pegV9mccBeUqB9VGos5hv.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ #SKYKING - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1980602.mkv&play_token=GDELC4Ns4q&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s06sbzsQd7WDxDUJC1ZVSWqGhml.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Hannah Berner: None of My Business - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1943472.mkv&play_token=RMgJz0OxAQ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8JDJWhPU2rfTal8xkESkxnZb5q0.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Öngörü [The Last Scene] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936948.mkv&play_token=eoxpb0faVp&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1zdGvJAuuXC7dA3eV61OtUJNyjQ.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Yellow Mirror - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1917107.mkv&play_token=6rvMSjToOJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ngHrgIt33g0IEjl7rvzGLQ8wpj.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Go Figure - 2005
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1917103.mkv&play_token=sXsXrSPqEj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5oacwf8O9w7lX9j5ghUyiXfU8YD.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ My Grandfather Charles Manson - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810032.mkv&play_token=PLdOB2Pbmr&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7rfJ8hbtneCYE63PRqceARgRdbw.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Day Diego Returned to the Azteca - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802257.mkv&play_token=fMBPOw2x7y&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xdhLAADGSse8KCrsDLBuM5b68Cg.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Descendants: Wicked Wonderland - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802251.mkv&play_token=zAMYs345WT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rO9L4pXE0ykAKGHOTPNGXcvh450.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ WHO - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763481.mkv&play_token=0CURpgFgBY&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lfFxXrQzZPY3LHkNhxwmGgTvWQj.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ A Spark Into A Flame: Hamilton & Hip Hop - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1758705.mkv&play_token=lBa7kiE2oG&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3S1f8REqAu3kUjN6M8hWAgdQh8s.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Cleopatra's Final Secret - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1736619.mkv&play_token=2IE7etSigA&type=movie
-#EXTINF:-1 tvg-logo="https://mcdn.tv.tele2.net/3rdParty/simply/10194626348287792739?aspect_ratio=2:3" group-title="┃NL┃ DISNEY+",┃NL┃ Spill the Tea Runway Meets Rutshire 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1733707.mkv&play_token=r0Eq8PxxcT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mN8Q0oVZi8nHA3eT6nf8fGeZ3tk.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Testament of Ann Lee - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1730508.mkv&play_token=jxbVaEvJAV&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wjcPbV53ovhlogVFYdmkTDBooqg.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ A Marvel Television Special Presentation - The Punisher: One Last Kill (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1729650.mkv&play_token=z7Arr0ZajZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i4UcgaHoQ0av5MAsORLZ2r38xm4.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Nikki Glaser: Good Girl - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1714182.mkv&play_token=eCH7KbN0an&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xwgy305K6qDs3D20xUO4OZu1HPY.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Night at the Museum: Secret of the Tomb - 2014
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699998.mkv&play_token=w5WpS9etRu&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zo5iCQFZRgpLldUnOHcCHT943Sq.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Night at the Museum: Kahmunrah Rises Again (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699997.mkv&play_token=ulnqMxVuX0&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l9yAQn6TyrA3gv5xZZkiMMoZsiw.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Night at the Museum: Battle of the Smithsonian - 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699996.mkv&play_token=ei9Ko9JsVi&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xVmh8a0TfTgKa5cSsjFYnXTnFQ.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Night at the Museum - 2006
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699995.mkv&play_token=LV7TqEVLJZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2c2ib9pS3BTIoMnYHi4z6t9nxuA.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Pizza Movie - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1693178.mkv&play_token=C66r0su4xM&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2BZ0bij5ORSvfDepCDD8CqVcpaG.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Hannah Montana 20th Anniversary Special - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1687659.mkv&play_token=3snrRxbVkY&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Mike & Nick & Nick & Alice (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1687548.mkv&play_token=QuW5xmfMig&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ecuJMYZM3HQ96mnWtmyXoHb7s7T.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Good Luck Charlie  It's Christmas! - 2011 [NL Gesproken]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646454.mkv&play_token=zTXxAFNwvM&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kA15KXpFHGKSqrRaJHAf0bhjQcT.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Cow Belles - 2006 [NL Gesproken]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646452.mkv&play_token=7jqZ4mcWve&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c6CrUZypAsBCaRWX0M3RVRDbhNS.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Sound of Music (1965)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595380.mkv&play_token=7jyIe3k4oA&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rMoMXfFrdKWhN446i4MpeKFxvdL.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Life-Size - 2000
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595368.mkv&play_token=oCgTmUvWRX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pr4kRAXsQE97CpHv3s5L0cW9w38.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Tale of Silyan [Приказната за Силјан] - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1552013.mkv&play_token=UUBavzIpvp&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bb8ym5zSRGmhNx3gyDnzSN2waS4.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Aliens in the Attic - 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1463097.mkv&play_token=aKTVy3ug7h&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jHG1biTFZ3QHdEAogrjqTVf59M1.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Search for Santa Paws - 2010
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452969.mkv&play_token=MI0UDt4p4K&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jHG1biTFZ3QHdEAogrjqTVf59M1.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Search for Santa Paws [NL Gesproken] 2010
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452968.mkv&play_token=AUr1PPeEMB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sqbtTl02wRkmLu7dVpI90T039wW.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Santa Pups - 2012
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452967.mkv&play_token=IDG4RxOg31&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sqbtTl02wRkmLu7dVpI90T039wW.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Santa Pups [NL Gesproken] 2012
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452966.mkv&play_token=v6fp3QD6t4&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8HDtN8Kjb8KzoVMgBjACzCz5Pyr.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Santa Buddies - 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452965.mkv&play_token=CRKYWbMLCZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8HDtN8Kjb8KzoVMgBjACzCz5Pyr.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Santa Buddies [NL Gesproken] 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452964.mkv&play_token=3PT6pbBfEz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b7cO3oVVgdtRBSMNLCpTVcCzlpX.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Straight Outta L.A
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1364896.mkv&play_token=q8nL2P85Iz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/utpWB1Obi5W2oicr87zQdx6hNvB.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Frankie Quiñones: Damn That's Crazy
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1364893.mkv&play_token=CFShHeslrm&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cq22eFveikR6JUlNS8TuUPKeQ8x.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Fly
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334646.mkv&play_token=RgauTlGjgD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/znxBfe14cefxx5Lu1tgNzggJagt.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Swiped
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1314287.mkv&play_token=asSWwpqTwy&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5TdQVUaMoasmWKiQddkk8QreQot.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Ruby Red Handed: Stealing America's Most Famous Pair of Shoes
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1277354.mkv&play_token=JS999J1B8h&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tdRgQWMximj0tL6OWu9kRTtePmI.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Flight of the Navigator
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1276731.mkv&play_token=LfQwCyGFtc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ajcRSuv1rYbrDxnlNN5xx5H44Ft.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ LEGO Disney Princess: Stop de Schurken [NL Gesproken]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1272458.mkv&play_token=RhsUtgOlqT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/JjH2KjQFF1blbnUS5ju6G4HN4U.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ The Making of Tim Burton's 'The Nightmare Before Christmas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1261230.mkv&play_token=CfD5KefXmG&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w1mlbtLX1mBcQuqPToQLMvhRTSX.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Miley Cyrus: Something Beautiful
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1260667.mkv&play_token=PaSjUXFXkd&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lXfETghKc1YTrGgOJfg1CdO3dio.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Lilo & Stitch
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1222303.mkv&play_token=kz5RtjptnR&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tDBlg4OaRBkKX7iM9Uin2awpqqQ.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Thunderbolts*
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1219991.mkv&play_token=a2E0ABZF9K&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7MtfJPrAEJlWhFNeW7NOVmSHs4k.jpg" group-title="┃NL┃ DISNEY+",┃NL┃ Sally
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1209564.mkv&play_token=1r6YrP0N9l&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jjnk4BLLtvMI1eDzqTTqd6BGeFK.jpg" group-title="NL┃ DISNEY+",NL┃ When in Rome - 2002
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470199.mkv&play_token=gQzU8nj0Xf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qrOwyD2mHc3bbHt0nZ220NgrWJ6.jpg" group-title="NL┃ DISNEY+",NL┃ The Challenge 2 - 2003
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470196.mkv&play_token=zaI8YTL3sj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qrOwyD2mHc3bbHt0nZ220NgrWJ6.jpg" group-title="NL┃ DISNEY+",NL┃ The Challenge 1 - 2003
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470195.mkv&play_token=o5GtuuQHZs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ostcLXSpg25JHbaUkoXIHblCmsV.jpg" group-title="NL┃ DISNEY+",NL┃ Switching Goals - 1999
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470194.mkv&play_token=i4ahALsZXc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/px9hV6w6XzAjGdxCRUAUasAHQsP.jpg" group-title="NL┃ DISNEY+",NL┃ New York Minute - 2004
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470193.mkv&play_token=bNXk1m5Dim&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4CptjFLiIJXtjc3dykS7vkEHMbw.jpg" group-title="NL┃ DISNEY+",NL┃ It Takes Two - 1995
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470192.mkv&play_token=qZDSSuDWAP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pJZF7RqItBs05TcnRh7ux3sTeAb.jpg" group-title="NL┃ DISNEY+",NL┃ Double  Double  Toil and Trouble - 1993
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470190.mkv&play_token=0iMgYRVPh7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/375c2c0665d874ea.jpg" group-title="NL┃ DISNEY+",NL┃ Sleeping with the Enemy (1991)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2435523.mkv&play_token=6HOuQPSEGd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2fbb67b473eef689.jpg" group-title="NL┃ DISNEY+",NL┃ The Symphony of Dance - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426457.mkv&play_token=IIQj1blFh0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/37538dcd63fdda89.jpg" group-title="NL┃ DISNEY+",NL┃ Darius Rucker: They Called Me Hootie - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420979.mkv&play_token=o4NkPX07LI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4e887fd70633fa32.jpg" group-title="NL┃ DISNEY+",NL┃ The Pursuit: F1 ACADEMY (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361470.mkv&play_token=vHw0PkgOkH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/13d0c2d81e4ce9db.jpg" group-title="NL┃ DISNEY+",NL┃ Disney in Concert at Neuschwanstein 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361465.mkv&play_token=pOzjnsVT2e&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/892b97379d693e98.jpg" group-title="NL┃ DISNEY+",MULTI┃ Disney in Concert at Neuschwanstein 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361457.mkv&play_token=MNvonJ9UrX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ffc4abe49171a3a5.jpg" group-title="NL┃ DISNEY+",NL┃ Avengers Endgame Encore 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2322597.mkv&play_token=NetET4FGwf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a88dbe214c11afa8.jpg" group-title="NL┃ DISNEY+",NL┃ KATSEYE: Wild Hearts - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147353.mkv&play_token=0fQGQk3bEK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/75802eeab7cdb98e.jpg" group-title="NL┃ DISNEY+",NL┃ Jump In! - 2007
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2137401.mkv&play_token=JC8CebwjYG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1f4a7ded313881c2.jpg" group-title="NL┃ DISNEY+",NL┃ Oasis: Don't Look Back in Anger - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113564.mkv&play_token=Up0CCtIrbS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c1087f08f84b9a56.jpg" group-title="NL┃ DISNEY+",NL┃ #SKYKING - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1980602.mkv&play_token=GcV1rMKrKP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1c055785856a5056.jpg" group-title="NL┃ DISNEY+",NL┃ Hannah Berner: None of My Business - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1943472.mkv&play_token=chRc2F8Bzi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8fd35eb866c7cb85.jpg" group-title="NL┃ DISNEY+",NL┃ Öngörü [The Last Scene] (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936948.mkv&play_token=Bdros30jhP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4b8e11c112c0c587.jpg" group-title="NL┃ DISNEY+",NL┃ Yellow Mirror - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1917107.mkv&play_token=iFq8Ybizfl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5d757ce57cd8583d.jpg" group-title="NL┃ DISNEY+",NL┃ Go Figure - 2005
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1917103.mkv&play_token=CW63eP9Vv1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/37c15af37474adcd.jpg" group-title="NL┃ DISNEY+",NL┃ My Grandfather Charles Manson - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810032.mkv&play_token=QYPNQLxRjW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d156d7e22dc71e9f.jpg" group-title="NL┃ DISNEY+",NL┃ The Day Diego Returned to the Azteca - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802257.mkv&play_token=a6G7qWQWny&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b0400558078e47a2.jpg" group-title="NL┃ DISNEY+",NL┃ Descendants: Wicked Wonderland - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802251.mkv&play_token=OOdGw8XhoC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1501f45bae0f5956.jpg" group-title="NL┃ DISNEY+",NL┃ WHO - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763481.mkv&play_token=ZJECB6W6Qi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/46dfb8cd35c734a8.jpg" group-title="NL┃ DISNEY+",NL┃ A Spark Into A Flame: Hamilton & Hip Hop - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1758705.mkv&play_token=m9Uav2d7wd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/227f9cd46be4347b.jpg" group-title="NL┃ DISNEY+",NL┃ Cleopatra's Final Secret - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1736619.mkv&play_token=gRwMpnhKkS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e6d33eb60c560cd3.jpg" group-title="NL┃ DISNEY+",NL┃ Spill the Tea Runway Meets Rutshire 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1733707.mkv&play_token=8WbqwJnpqY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/98cd6377dd9efa9f.jpg" group-title="NL┃ DISNEY+",NL┃ The Testament of Ann Lee - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1730508.mkv&play_token=vx9uAM9Trs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7b34ede972381e3e.jpg" group-title="NL┃ DISNEY+",NL┃ A Marvel Television Special Presentation - The Punisher: One Last Kill (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1729650.mkv&play_token=xCHqC0Tll0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/35a15e73cf2c0820.jpg" group-title="NL┃ DISNEY+",NL┃ Nikki Glaser: Good Girl - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1714182.mkv&play_token=42AvneqPlB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5a42d0d920aae28b.jpg" group-title="NL┃ DISNEY+",NL┃ Night at the Museum: Secret of the Tomb - 2014
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699998.mkv&play_token=NeOMrpye3s&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5e31959a33ba943e.jpg" group-title="NL┃ DISNEY+",NL┃ Night at the Museum: Kahmunrah Rises Again (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699997.mkv&play_token=3RaoQCsw4d&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/977d73b574360931.jpg" group-title="NL┃ DISNEY+",NL┃ Night at the Museum: Battle of the Smithsonian - 2009
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699996.mkv&play_token=bqH2lHJtwI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a048d0d9333f2a21.jpg" group-title="NL┃ DISNEY+",NL┃ Night at the Museum - 2006
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699995.mkv&play_token=LT1L3wlQ5w&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7286106fc2288826.jpg" group-title="NL┃ DISNEY+",NL┃ Pizza Movie - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1693178.mkv&play_token=1AKf6WMrY3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fa89b0ff8e8019ae.jpg" group-title="NL┃ DISNEY+",NL┃ Hannah Montana 20th Anniversary Special - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1687659.mkv&play_token=l7XcxgyqVo&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1bbef9051a406e8c.jpg" group-title="NL┃ DISNEY+",NL┃ Mike & Nick & Nick & Alice (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1687548.mkv&play_token=PLKawGNMR8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/02fc6ef88f9387a0.jpg" group-title="NL┃ DISNEY+",NL┃ Good Luck Charlie  It's Christmas! - 2011 [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646454.mkv&play_token=SurePwtVCL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d567c0e67704fa5.jpg" group-title="NL┃ DISNEY+",NL┃ Cow Belles - 2006 [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646452.mkv&play_token=YatLLgTWhi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9a1382d0b0fd6f29.jpg" group-title="NL┃ DISNEY+",NL┃ The Sound of Music (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595380.mkv&play_token=NU1L1ktnAW&type=movie

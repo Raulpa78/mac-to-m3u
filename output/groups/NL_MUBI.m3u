@@ -1,29 +1,225 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l1Lx8iRsml1JnPBY0qgn6IN5FQg.jpg" group-title="┃NL┃ MUBI",┃NL┃ Sleeping Beauty - 2011
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1677827.mkv&play_token=05MtYbABFN&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/beEBJGRnPB6nRH9l1UFvA0JFC7T.jpg" group-title="┃NL┃ MUBI",┃NL┃ Familiar Touch
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1402061.mkv&play_token=FrE6o3CZhL&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sXeCZsmpqRU0tsjvQu4rJ0zrw05.jpg" group-title="┃NL┃ MUBI",┃NL┃ Lurker
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1361144.mkv&play_token=AqRO41do7y&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lhfnMhwmaDT5F78HJXGwSoXWClq.jpg" group-title="┃NL┃ MUBI",┃NL┃ Duyster
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316056.mkv&play_token=lZAZnHvwX2&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mKRgJLmheRDTBbfY1zObgdhh40b.jpg" group-title="┃NL┃ MUBI",┃NL┃ Une belle Course
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316055.mkv&play_token=coMHSx7uO4&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6WcJ4cV2Y3gnTYp5zHu968TYmTJ.jpg" group-title="┃NL┃ MUBI",┃NL┃ Dragon Fury
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316054.mkv&play_token=WRdhBoJRlw&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7TwoFqLYjEXMqGbmlEzI8VEFSJj.jpg" group-title="┃NL┃ MUBI",┃NL┃ Door Mouse
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316053.mkv&play_token=xmWPznmhhj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fgQiMyarp2PCwJvVwGvOA7XcXVn.jpg" group-title="┃NL┃ MUBI",┃NL┃ Don't Look Deeper
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316052.mkv&play_token=mulZZocEi6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qgWezHXzGcE42VWFHdsdOsDTHWx.jpg" group-title="┃NL┃ MUBI",┃NL┃ Don't Fuck in the Woods 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316051.mkv&play_token=26Mfov1Heb&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eYWdLZCS9W1Xli9bynzFSddLx02.jpg" group-title="┃NL┃ MUBI",┃NL┃ Dog Gone
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316050.mkv&play_token=qYhSXsKiGI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mTU1vDsCYZzsvZMDh1dVeLreUiY.jpg" group-title="┃NL┃ MUBI",┃NL┃ Do Not Hesitate
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316049.mkv&play_token=IDQcXVu4lt&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cMTxgJcF8ZG7JIPd4ueJ5YP79uf.jpg" group-title="┃NL┃ MUBI",┃NL┃ Devotion
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316048.mkv&play_token=qgPDmuiLlR&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6yOXo0zWbR1HRKWO5Zn8CNl3Pac.jpg" group-title="┃NL┃ MUBI",┃NL┃ Devil's Workshop
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316047.mkv&play_token=LgEG0NyfFI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j85XcWULAc0VqA7K8DpVstetEMn.jpg" group-title="┃NL┃ MUBI",┃NL┃ Detective Bruno
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316046.mkv&play_token=UZQqYKpyp2&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/64e3ec54f277ac22.jpg" group-title="NL┃ MUBI",NL┃ Sleeping Beauty - 2011
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1677827.mkv&play_token=gWoTPUclwA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3deb5b10218a08c0.jpg" group-title="NL┃ MUBI",NL┃ Familiar Touch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1402061.mkv&play_token=rR52lEANbM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6398658117426d4a.jpg" group-title="NL┃ MUBI",NL┃ Lurker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1361144.mkv&play_token=XgzNzypUHG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7b10238a6476ba7a.jpg" group-title="NL┃ MUBI",NL┃ Duyster
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316056.mkv&play_token=42GgKFhWNW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fbb6736feb81847f.jpg" group-title="NL┃ MUBI",NL┃ Une belle Course
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316055.mkv&play_token=oRVVd2slXi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3a2e7a26da48cc27.jpg" group-title="NL┃ MUBI",NL┃ Dragon Fury
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316054.mkv&play_token=T7mB34KA3f&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1015f405b853aaed.jpg" group-title="NL┃ MUBI",NL┃ Door Mouse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316053.mkv&play_token=2m46pBxphg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/30dc3009dabe854a.jpg" group-title="NL┃ MUBI",NL┃ Don't Look Deeper
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316052.mkv&play_token=rU8px5sq8B&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7a52a940bf2d8089.jpg" group-title="NL┃ MUBI",NL┃ Don't Fuck in the Woods 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316051.mkv&play_token=kjTLafrPHE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/03eb58aca4592315.jpg" group-title="NL┃ MUBI",NL┃ Dog Gone
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316050.mkv&play_token=BeAwXoUDKm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2f867daf33fbe2cf.jpg" group-title="NL┃ MUBI",NL┃ Do Not Hesitate
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316049.mkv&play_token=4fGglbjFiX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8fa44b6bb2b15a6e.jpg" group-title="NL┃ MUBI",NL┃ Devotion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316048.mkv&play_token=bpy7EAjFrs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b9d9d14380b1b86d.jpg" group-title="NL┃ MUBI",NL┃ Devil's Workshop
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316047.mkv&play_token=De3FO52fO9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1a9b143082c54ec9.jpg" group-title="NL┃ MUBI",NL┃ Detective Bruno
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316046.mkv&play_token=Z0LBkPkeff&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/63b192cfe4946c45.jpg" group-title="NL┃ MUBI",NL┃ Bloedspoor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316044.mkv&play_token=k7yXct9pNf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4ddb6c88bf7d6a7b.jpg" group-title="NL┃ MUBI",NL┃ Jade's Asylum
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316043.mkv&play_token=Fy2spPUwa8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dbbdb45e5d52cc79.jpg" group-title="NL┃ MUBI",NL┃ Dear David
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316041.mkv&play_token=pdlh6fIG98&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dc227caf6f30127e.jpg" group-title="NL┃ MUBI",NL┃ Deadstream
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316040.mkv&play_token=yDPQ7IxEuY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/df909051937379fd.jpg" group-title="NL┃ MUBI",NL┃ De Zonen van Van As - De cross
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316039.mkv&play_token=Ayu70whiTC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3d5533b809cd5560.jpg" group-title="NL┃ MUBI",NL┃ De Tatta's
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316038.mkv&play_token=gP16wyBTcd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/950a08f6763d88b0.jpg" group-title="NL┃ MUBI",NL┃ De Spiderwick kronieken
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316037.mkv&play_token=9uqmw6UBtk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/df9398888c9dcae1.jpg" group-title="NL┃ MUBI",NL┃ De notenkraker en de toverfluit
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316036.mkv&play_token=wqcwZc0hWE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/263877d5dd30682c.jpg" group-title="NL┃ MUBI",NL┃ 20 Days in Mariupol
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316035.mkv&play_token=B4hkBrEh5I&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c468eba06db62a3b.jpg" group-title="NL┃ MUBI",NL┃ Dance for Me
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316034.mkv&play_token=4hQokpkRWs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3cff3e013e9dc348.jpg" group-title="NL┃ MUBI",NL┃ De Wraak van de Ninja 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316033.mkv&play_token=056EwpVluo&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/af80e540da839946.jpg" group-title="NL┃ MUBI",NL┃ Crimson Point
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316031.mkv&play_token=gECpp3tTti&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e21033ae2636b906.jpg" group-title="NL┃ MUBI",NL┃ Crimi Clowns: De Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316027.mkv&play_token=BA7ArP4jhb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/55dba5071b4b1ddf.jpg" group-title="NL┃ MUBI",NL┃ Creed III
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316025.mkv&play_token=cUB9JQszKu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4d332db0ef8b6045.jpg" group-title="NL┃ MUBI",NL┃ Crazy Sexy Cool: The TLC Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316024.mkv&play_token=HUwBaicNfN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7c06c4c63e11a945.jpg" group-title="NL┃ MUBI",NL┃ Crazy Tsunami
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316023.mkv&play_token=we8ki31a6n&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9e1964da885a2e28.jpg" group-title="NL┃ MUBI",NL┃ Crawlspace
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316022.mkv&play_token=k6jyISCII3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/629976d7215c3409.jpg" group-title="NL┃ MUBI",NL┃ Crawl to Me Darling
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316021.mkv&play_token=pAPearf6yd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e347b80320987906.jpg" group-title="NL┃ MUBI",NL┃ Corsage
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316020.mkv&play_token=LAX0NtbgNN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e29c5c076a32f43b.jpg" group-title="NL┃ MUBI",NL┃ Collide
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316018.mkv&play_token=JmwjYx2o5A&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9bb39527f9a65ec6.jpg" group-title="NL┃ MUBI",NL┃ Confess  Fletch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316017.mkv&play_token=EnfSdQnVZ1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cd3a12b9ed02664b.jpg" group-title="NL┃ MUBI",NL┃ Cocaine Bear
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316016.mkv&play_token=O6lhNZoSfl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a64bf78567ee0cc4.jpg" group-title="NL┃ MUBI",NL┃ Close
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316015.mkv&play_token=emMqVYPPvN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4166a0a28ff40937.jpg" group-title="NL┃ MUBI",NL┃ City of Angels
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316014.mkv&play_token=iWJEN4VZpK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e7229358a41f9055.jpg" group-title="NL┃ MUBI",NL┃ Christmas with You
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316013.mkv&play_token=0J0ER7H6fQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4630075384ac88c1.jpg" group-title="NL┃ MUBI",NL┃ Chernobyl: The Lost Tapes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316012.mkv&play_token=zIeqBsqDSV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c825bdacabe1441d.jpg" group-title="NL┃ MUBI",NL┃ Chariot
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316011.mkv&play_token=VYQa5eadrl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c2f2d21e42b78177.jpg" group-title="NL┃ MUBI",NL┃ Champions
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316010.mkv&play_token=Df7K4whZDP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/40cd82620256e953.jpg" group-title="NL┃ MUBI",NL┃ Catwoman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316009.mkv&play_token=X3i62nmrwj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/50726fbfed68bdf1.jpg" group-title="NL┃ MUBI",NL┃ Candy Land
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316007.mkv&play_token=dAq5wj4WA9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1db07719ed765143.jpg" group-title="NL┃ MUBI",NL┃ Call Jane
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316006.mkv&play_token=kAy5XVHX4G&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ffd9df5a60972b60.jpg" group-title="NL┃ MUBI",NL┃ Cairo Conspiracy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316005.mkv&play_token=VR9sGtFiAT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1714e1ed22f2d2e8.jpg" group-title="NL┃ MUBI",NL┃ Bursa Bülbülü
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316004.mkv&play_token=izJ7TTnlpV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/70eff67b51956540.jpg" group-title="NL┃ MUBI",NL┃ Bull Shark
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316003.mkv&play_token=ukifU17oKK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3e904514f24e634d.jpg" group-title="NL┃ MUBI",NL┃ Bronson
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316002.mkv&play_token=X9w9HLRi7f&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d997a6d106d6ba4c.jpg" group-title="NL┃ MUBI",NL┃ Bromates
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316001.mkv&play_token=rDLlyecbPB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/022fe74064419d4b.jpg" group-title="NL┃ MUBI",NL┃ Broker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1316000.mkv&play_token=NDGasxG1YR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b8302394673ff882.jpg" group-title="NL┃ MUBI",NL┃ Broken Halos
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315999.mkv&play_token=OXl15uGJ5y&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0de5a791f2a7c692.jpg" group-title="NL┃ MUBI",NL┃ Brian and Charles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315997.mkv&play_token=KkJ9Lt600S&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3fd4170aad851ce3.jpg" group-title="NL┃ MUBI",NL┃ Breakout
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315996.mkv&play_token=A6q7U4AMYs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6327b995d6c977aa.jpg" group-title="NL┃ MUBI",NL┃ Breaking
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315994.mkv&play_token=CDtJ59VJus&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6f624a55bed75a8c.jpg" group-title="NL┃ MUBI",NL┃ Boxing Day
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315993.mkv&play_token=M49KexGLuD&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f509e882d92204d8.jpg" group-title="NL┃ MUBI",NL┃ Het Uur van de Wolf: Moonage Daydream
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315992.mkv&play_token=tAyNmvs2xJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2093e30de24ce3fb.jpg" group-title="NL┃ MUBI",NL┃ Avec amour et acharnement
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315991.mkv&play_token=Y8MTyvRHTs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/32b981c26ed1b989.jpg" group-title="NL┃ MUBI",NL┃ Bones and All
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315990.mkv&play_token=FRLDZkAfRW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cd0e7689f3582714.jpg" group-title="NL┃ MUBI",NL┃ Boiling Point
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315989.mkv&play_token=Vu6eBl38ZN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eb30969fbc1bdf55.jpg" group-title="NL┃ MUBI",NL┃ Blood
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315987.mkv&play_token=fXpMsKOJB1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7a858c3c3117dce5.jpg" group-title="NL┃ MUBI",NL┃ Block Party
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315986.mkv&play_token=QNqe4XZ7Et&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b1bd4b9f53ffbd5d.jpg" group-title="NL┃ MUBI",NL┃ Blast!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315985.mkv&play_token=rul0cANCzA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/33fa0a33b497dcbb.jpg" group-title="NL┃ MUBI",NL┃ Blackjack Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315984.mkv&play_token=IIr38fXXL9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d5b2dd85dc991ae5.jpg" group-title="NL┃ MUBI",NL┃ Black Warrant
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315983.mkv&play_token=3OzyNtRbVl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2f7a2fda04fe6172.jpg" group-title="NL┃ MUBI",NL┃ Bixler High Private Eye
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315982.mkv&play_token=AJddOKo8MH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f8e4ade2866f73c8.jpg" group-title="NL┃ MUBI",NL┃ Birth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315981.mkv&play_token=Q7RpLR549m&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f619868d48af272a.jpg" group-title="NL┃ MUBI",NL┃ Big Trip 2: Een Beregoed Avontuur
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315980.mkv&play_token=oGXj2tmcbk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c92410851a17bac8.jpg" group-title="NL┃ MUBI",NL┃ Big George Foreman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315977.mkv&play_token=R70KJ6u2I4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1d84c0439ad46fd3.jpg" group-title="NL┃ MUBI",NL┃ Bid For Love
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315976.mkv&play_token=jWNMN7CP6r&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/144f0b2a9c2fde40.jpg" group-title="NL┃ MUBI",NL┃ Between Two Worlds
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315975.mkv&play_token=9KpCndwnul&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d6f3d5c86a129a0f.jpg" group-title="NL┃ MUBI",NL┃ Beste meneer Bouterse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315974.mkv&play_token=fSFVHx5Rjt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5b602f605113f144.jpg" group-title="NL┃ MUBI",NL┃ Best in Snow
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315973.mkv&play_token=VFBW65nIUu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c76d0554bcdf24e6.jpg" group-title="NL┃ MUBI",NL┃ Beneath the Surface
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315972.mkv&play_token=JQRfjLwxIO&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3bbde6e5a27168ec.jpg" group-title="NL┃ MUBI",NL┃ Belle en het Beest: 30-jarig jubileum
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315971.mkv&play_token=FFOcEUc4k0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/894c88e84733077c.jpg" group-title="NL┃ MUBI",NL┃ Belaagd
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315970.mkv&play_token=GSQdmYApS7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/90d58631adfc63bb.jpg" group-title="NL┃ MUBI",NL┃ Batman: The Doom That Came to Gotham
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315969.mkv&play_token=B2mBqb80vv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6b71775367d93797.jpg" group-title="NL┃ MUBI",NL┃ Barbie: Skipper and the Big Babysitting Adventure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315968.mkv&play_token=I3Lo9HXYBF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fdbfa61b869f8e36.jpg" group-title="NL┃ MUBI",NL┃ Barbie: Mermaid Power
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315967.mkv&play_token=w6oBhzC9Pd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/97604630490e983e.jpg" group-title="NL┃ MUBI",NL┃ Bad Movie Police: Case #1: Galaxy Of The Dinosaurs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315966.mkv&play_token=4J711UoUJC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9026d488951bed46.jpg" group-title="NL┃ MUBI",NL┃ Bad City
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315965.mkv&play_token=wWiafMoAYj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bbdae8971e8ab768.jpg" group-title="NL┃ MUBI",NL┃ Baby Boom
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315964.mkv&play_token=BYwPckq2Rs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ece1100110fefd8e.jpg" group-title="NL┃ MUBI",NL┃ Avatar: The Way of Water
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315962.mkv&play_token=zhrWZFMg86&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7c0eb5629c83a959.jpg" group-title="NL┃ MUBI",NL┃ Asterix & Obelix in het Middenrijk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315961.mkv&play_token=tL5AYfhlXx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/27aee7e1962e077e.jpg" group-title="NL┃ MUBI",NL┃ Assepoester en de Kleine Tovenaar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315960.mkv&play_token=4yx7joIZui&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/007d68ac33e5e676.jpg" group-title="NL┃ MUBI",NL┃ Assassin Club
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315959.mkv&play_token=h6taeF56Wd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2c8870d1368f5f87.jpg" group-title="NL┃ MUBI",NL┃ Armageddon Time
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315958.mkv&play_token=0fwbw2AaTo&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/968f1439e1b51c67.jpg" group-title="NL┃ MUBI",NL┃ Ant-Man and the Wasp: Quantumania
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315957.mkv&play_token=scqC5Wn5Jf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5c7b579b590e2df9.jpg" group-title="NL┃ MUBI",NL┃ Angry Annie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315956.mkv&play_token=5ltIKiXtyR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9265f8d767b409ff.jpg" group-title="NL┃ MUBI",NL┃ Louis
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315954.mkv&play_token=VjzzSQRp93&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c5ae6297b3891a61.jpg" group-title="NL┃ MUBI",NL┃ An Action Hero
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315953.mkv&play_token=JpJNghuPp7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ce85b4a9911241bc.jpg" group-title="NL┃ MUBI",NL┃ Amsterdam
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315952.mkv&play_token=jIyDGENtsv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e014c83915f44607.jpg" group-title="NL┃ MUBI",NL┃ American Murderer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315951.mkv&play_token=bC8jSXLRUx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cb1ce1a99beda232.jpg" group-title="NL┃ MUBI",NL┃ Ambush
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315950.mkv&play_token=JNY8fFgmpQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/38da74a05e6798e7.jpg" group-title="NL┃ MUBI",NL┃ Always Amore
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315949.mkv&play_token=JAu9LUp8Zn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/002c5928b5377654.jpg" group-title="NL┃ MUBI",NL┃ A Todas Partes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315947.mkv&play_token=nUHYvBEgZn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e164ecd455c0c0c5.jpg" group-title="NL┃ MUBI",NL┃ Alcarràs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315946.mkv&play_token=MVHy0JWwNY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/21e95d97154d8f2c.jpg" group-title="NL┃ MUBI",NL┃ Al wat je ziet
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315945.mkv&play_token=6RYJdc72yT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/57a4712ae9cfde4f.jpg" group-title="NL┃ MUBI",NL┃ Air Force The Movie: Selagi Bernyawa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315944.mkv&play_token=75MxxpDEjg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ca66ab073e9c9b26.jpg" group-title="NL┃ MUBI",NL┃ Aftersun
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315943.mkv&play_token=SoqP1VYzgG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b2610fb89d0967aa.jpg" group-title="NL┃ MUBI",NL┃ Indio Black  sai che ti dico: Sei un gran figlio di…
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315942.mkv&play_token=AvWrP1LNN3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/352b5d5f4159168d.jpg" group-title="NL┃ MUBI",NL┃ Abandoned
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315941.mkv&play_token=LCYZl3A2yd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0f68c5cd482f567b.jpg" group-title="NL┃ MUBI",NL┃ Aladdin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315940.mkv&play_token=x1MIL7v3fY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c7639bde407bb60a.jpg" group-title="NL┃ MUBI",NL┃ A Tourist's Guide to Love
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315939.mkv&play_token=WPR05LMRTf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/829a3f8c80e2d467.jpg" group-title="NL┃ MUBI",NL┃ A Small Fortune
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315938.mkv&play_token=3hLJTXDcQ6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d09839548358e8b0.jpg" group-title="NL┃ MUBI",NL┃ A Second Chance: Rivals!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315937.mkv&play_token=pKp0fIVYcZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/718eb8ee2e1689f0.jpg" group-title="NL┃ MUBI",NL┃ A Royal Surprise
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315936.mkv&play_token=ls5miVbBil&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e17f9afd32432383.jpg" group-title="NL┃ MUBI",NL┃ A Perfect Pairing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315935.mkv&play_token=Yp9bBKD19P&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8aef346c03f131b8.jpg" group-title="NL┃ MUBI",NL┃ A Man Called Otto
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315934.mkv&play_token=AaChiopVug&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7c54fd4cabcc2b88.jpg" group-title="NL┃ MUBI",NL┃ A Journal for Jordan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315933.mkv&play_token=dJGwNVTcc7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b81def642a1059db.jpg" group-title="NL┃ MUBI",NL┃ A Mother Knows Worst
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315932.mkv&play_token=evLZV5I7ZQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8621d62515b944c6.jpg" group-title="NL┃ MUBI",NL┃ A Christmas Tale
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1315931.mkv&play_token=3kAE41VxTB&type=movie

@@ -1,57 +1,533 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqnPtCdL0gF5MvexVeVN1aimWg2.jpg" group-title="┃EN┃ WESTERN",┃EN┃ The Outlaw (1943)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1626548.mkv&play_token=9S8NOjSagK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dWOpEeHS7ACISCdKE2k0N12zZyO.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Escape from Fort Bravo (1953)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612474.mkv&play_token=CuHQB7QMCC&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hhawsfZUMwLT1I2t4rRAs5pzO9D.jpg" group-title="┃EN┃ WESTERN",┃EN┃ El Paso (1949)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612465.mkv&play_token=87wz6YHH3l&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rFV5wxIQTWytlZQksRJMceEhV1L.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Horizons West (1952)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1610946.mkv&play_token=fN9KmWkt4m&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cPPeKrpYRjSrJMwSQMUv20aWbUO.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Quantez (1957)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1608415.mkv&play_token=HbQHnr7xLY&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jxjLpZseFdzMBvGfTscTTpM94Yk.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Meek's Cutoff (2011)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1608381.mkv&play_token=bIW4tkNUrL&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/svr5ADpjXTCOQv8hmuJnB7I14Qv.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Shane (1953)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1606297.mkv&play_token=XWNVhNYCUf&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uCxvQAKOltwQ7vPIocW6CVe2cxO.jpg" group-title="┃EN┃ WESTERN",┃EN┃ The Appaloosa (1966)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1605337.mkv&play_token=ZqTKX67R9E&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kqakl71MiIHvtStOBEyBejHdrtp.jpg" group-title="┃EN┃ WESTERN",┃EN┃ The Grand Duel (1972)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1604371.mkv&play_token=FRG3fTFDff&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n8F8MOwJ2PrexrHX20SgUIGK6HF.jpg" group-title="┃EN┃ WESTERN",┃EN┃ The Painted Desert (1931)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1602791.mkv&play_token=BNjcUbgfTl&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wGSv9mfHocleVwH4Q8d38SkwQP.jpg" group-title="┃EN┃ WESTERN",┃EN┃ The War Wagon (1967)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600117.mkv&play_token=EHO0IKFY0d&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zgMnfnwWZ3nkx4t0bUDEKtW24O8.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Stagecoach (1939)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595020.mkv&play_token=v0xpBqK5Q0&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ga6YIfpaXUaFs7x5NKPL3vsGYeQ.jpg" group-title="┃EN┃ WESTERN",┃EN┃ 4 Dollars of Revenge (1966)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1593511.mkv&play_token=tSFToCe24S&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qI5NcQHR0nsykPqlG2qnfFyMgW6.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Woman Walks Ahead (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1589957.mkv&play_token=3dhyEZ8pr5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tpA8zRTg3V6IXzzv7vgabJoQk6H.jpg" group-title="┃EN┃ WESTERN",┃EN┃ A Pistol for Ringo (1965)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1587797.mkv&play_token=Zrwr4RfoI5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9nRpZmvdEgq8hMu1rNyc90XQtH6.jpg" group-title="┃EN┃ WESTERN",┃EN┃ The Nightingale (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1587840.mkv&play_token=sOsofZAMPX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ljgMoPVJqDLHUm7FYs25aMBGlR7.jpg" group-title="┃EN┃ WESTERN",┃EN┃ American Mustang (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1584094.mkv&play_token=V2uhBwHFkB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jIzYnmd08igDPeVguhqPB0vppaZ.jpg" group-title="┃EN┃ WESTERN",┃EN┃ American Confederate (2019)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1584089.mkv&play_token=vUZhCUMpfX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uSSBXorkLSlAKNMdbpVPA2Ahx0r.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Ambush at Tomahawk Gap (1953)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1584085.mkv&play_token=BEH3ujrNAu&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w3TyqdywjVQPUBEXiAjXDqMa7OY.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Any Bullet Will Do (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1581150.mkv&play_token=uAIRBS5XpJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jLBmgW0epNzJ1N9uzaVCjbyT94v.jpg" group-title="┃EN┃ WESTERN",┃EN┃ The Searchers (1956)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1571135.mkv&play_token=zRnENepdwt&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xDSrLJcHJpMXISPdl6sPkS5Xbu6.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Blazing Saddles (1974)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1552845.mkv&play_token=XowhvHLKNz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yh0r0HlcpAgZFj17ngLgOEBaUHM.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Tombstone Rashomon (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1551367.mkv&play_token=dgx3O0w0T2&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o7kx4ppzsBvNU0QriESvslcpWve.jpg" group-title="┃EN┃ WESTERN",┃EN┃ BloodRayne II: Deliverance (2007)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1551307.mkv&play_token=3iugSpTsS8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4atyb5cZclgGgvkszWxIjkGhd2D.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Boss Nigger (1975)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1549019.mkv&play_token=eCzixnRzDl&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qZGFNo1W4FyOgxUIZZ2sfw7McNy.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Border River (1954)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1549009.mkv&play_token=6iCA9MwmsW&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pk2fA5Ek1zas2aeccIWwE3kmYNZ.jpg" group-title="┃EN┃ WESTERN",┃EN┃ The Stand at Apache River (1953)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1544953.mp4&play_token=Dez3CVwISI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hkPgmx39U5rWjyFMcYa3btZnh76.jpg" group-title="┃EN┃ WESTERN",┃EN┃ Chato's Land (1972)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1539455.mkv&play_token=iy7kdGkDmF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aTtl0QSP3LNS0jQtV8syZUxEuUo.jpg" group-title="EN┃ WESTERN",EN┃ Lonesome Dove Church (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2335976.mkv&play_token=qlWj5mmtn6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/88DTPi738IZD4epYGj58yCm3WTz.jpg" group-title="EN┃ WESTERN",EN┃ Lawman (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2335960.mp4&play_token=Kg852upYsU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lFN8h6gO3jMZikAErVVuPBcBrcu.jpg" group-title="EN┃ WESTERN",EN┃ Doc Holliday's Revenge (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2321089.mkv&play_token=pig17NiaiS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qI5NcQHR0nsykPqlG2qnfFyMgW6.jpg" group-title="EN┃ WESTERN",EN┃ Woman Walks Ahead (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2307519.mkv&play_token=NXy9F9Xwp5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3OdjC3Q98UFDBrvlaUiqmu7vsoK.jpg" group-title="EN┃ WESTERN",EN┃ Valdez Is Coming (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2292856.mkv&play_token=FNU595xmiA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wGSv9mfHocleVwH4Q8d38SkwQP.jpg" group-title="EN┃ WESTERN",EN┃ The War Wagon (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2287263.mkv&play_token=Rh2WI3mc8r&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pk2fA5Ek1zas2aeccIWwE3kmYNZ.jpg" group-title="EN┃ WESTERN",EN┃ The Stand at Apache River (1953)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284793.mp4&play_token=qQL1cR32dH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jLBmgW0epNzJ1N9uzaVCjbyT94v.jpg" group-title="EN┃ WESTERN",EN┃ The Searchers (1956)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284767.mkv&play_token=wlUDQLd88T&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/29J2vhwuQAbXLdKDaIfXfXWHs1B.jpg" group-title="EN┃ WESTERN",EN┃ The Savage (1952)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284766.mkv&play_token=vZYbio26St&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n8F8MOwJ2PrexrHX20SgUIGK6HF.jpg" group-title="EN┃ WESTERN",EN┃ The Painted Desert (1931)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282924.mkv&play_token=wqTmxa0sW5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wEzqFiatOJSbGBu6pb8z5sQuZt1.jpg" group-title="EN┃ WESTERN",EN┃ The Nightingale (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282916.mkv&play_token=kHq5LLy9xS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kqakl71MiIHvtStOBEyBejHdrtp.jpg" group-title="EN┃ WESTERN",EN┃ The Grand Duel (1972)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2276492.mkv&play_token=Es24b7mxUd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/16qBOtkbv9z8PE6pym3M4rgQ3yu.jpg" group-title="EN┃ WESTERN",EN┃ The Gambler (1980)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2276442.mkv&play_token=onjFdBtOCL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uCxvQAKOltwQ7vPIocW6CVe2cxO.jpg" group-title="EN┃ WESTERN",EN┃ The Appaloosa (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2254690.mkv&play_token=j6IPDfyEvp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/szJdZCSiEIYybmPymoP2UTEvOUC.jpg" group-title="EN┃ WESTERN",EN┃ Sweet Country (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2244303.mkv&play_token=Nmhz4rmOYT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rnxuS5tlwaDgJQpP94KcwcX9RN2.jpg" group-title="EN┃ WESTERN",EN┃ Sunset in the West (1950)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2217527.mkv&play_token=QlMhvIViKj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wsifrzutFIzt51FLVDbWW5AOTUG.jpg" group-title="EN┃ WESTERN",EN┃ Stagecoach (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2217487.mkv&play_token=PFqVZELg9X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zgMnfnwWZ3nkx4t0bUDEKtW24O8.jpg" group-title="EN┃ WESTERN",EN┃ Stagecoach (1939)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2217486.mkv&play_token=wvLW6kftFs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sYu99CYajML6epGjQWMufGLTGnU.jpg" group-title="EN┃ WESTERN",EN┃ South of St. Louis (1949)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2217464.mkv&play_token=qmp09WjzLh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/akxybiTgk4qH5Ccp8l5PxxAQdaq.jpg" group-title="EN┃ WESTERN",EN┃ Sierra (1950)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2194651.mkv&play_token=osXnMYuden&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dKnHRPL3NLAZujk6238yUgNsjtP.jpg" group-title="EN┃ WESTERN",EN┃ Showdown (1973)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2194650.mkv&play_token=Jz7I9KvNOw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8LOzmwPpqwBa2x2A266NAEiYaMK.jpg" group-title="EN┃ WESTERN",EN┃ Silver City (1951)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2180100.mkv&play_token=Tlk1FC5MQE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dVY3d7uVAMFSrFqlzrEMQlh3FFB.jpg" group-title="EN┃ WESTERN",EN┃ Seminole (1953)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2180047.mkv&play_token=vZRX7JaWKy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/svr5ADpjXTCOQv8hmuJnB7I14Qv.jpg" group-title="EN┃ WESTERN",EN┃ Shane (1953)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2166597.mkv&play_token=JwasWKodfV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6uO2nzbRAUNRUba2MaBIQS4gFGt.jpg" group-title="EN┃ WESTERN",EN┃ Seraphim Falls (2007)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2166565.mkv&play_token=Q4LOKIiWXU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uymeah3pn7Vzmt7qbMEeFuBraFW.jpg" group-title="EN┃ WESTERN",EN┃ Sacred Ground (1983)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2158127.mkv&play_token=pEKwMaNi68&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gmK6yhpwiestvvblxufMXqDsMa.jpg" group-title="EN┃ WESTERN",EN┃ Rough Night in Jericho (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149783.mkv&play_token=t79r2cBhYC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oBdJliz2o88ZLPulL5KLdbRsQuf.jpg" group-title="EN┃ WESTERN",EN┃ Ride the High Country (1962)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149753.mkv&play_token=TPUAz8CkEa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6S2ijGwVcomOMml4YkHuNDU14WR.jpg" group-title="EN┃ WESTERN",EN┃ Ride 'Em Cowboy (1942)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149752.mkv&play_token=0d5nzIEsw5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hDQyx0N8J5OJMJYpJLIX0SkKwT4.jpg" group-title="EN┃ WESTERN",EN┃ Red Sun (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148692.mkv&play_token=caNG3gnnm4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/duNfQGjVziKp9klrjb1tvTlj1d.jpg" group-title="EN┃ WESTERN",EN┃ Red River Range (1938)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148687.mkv&play_token=VGdLvkiAhf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mciMxUxCUlCEAvKDRoVG8FrU9FS.jpg" group-title="EN┃ WESTERN",EN┃ Posse from Hell (1961)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147955.mkv&play_token=xLVwnhAG4k&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vmgcz6KtHeRwAz60S3hPGNweItS.jpg" group-title="EN┃ WESTERN",EN┃ Posse (1975)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147954.mkv&play_token=mAD7ioEnEO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ySBqS0Fg9GyqJEunfm40zF6rpQt.jpg" group-title="EN┃ WESTERN",EN┃ Pecos Cleans Up (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2146543.mkv&play_token=w7JBgBrdmN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Abogj79mDzlNcFgrITkQHOgCViU.jpg" group-title="EN┃ WESTERN",EN┃ Pals of the Saddle (1938)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2145514.mkv&play_token=hoJM1l9HGj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Xe7AB0ffhGPSdBZ4qJ9AKJfllL.jpg" group-title="EN┃ WESTERN",EN┃ Old Yeller (1957)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2145467.mkv&play_token=6r5B7AelHh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hxrsKfgsPlQozvANkZy84lDRKFv.jpg" group-title="EN┃ WESTERN",EN┃ Navajo Joe (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144394.mkv&play_token=6Bn3N5LcLr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tJQEVI1p00Jh9TUgNEI623iu7ST.jpg" group-title="EN┃ WESTERN",EN┃ My Name Is Nobody (1973)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144377.mkv&play_token=8mt5I6IZ45&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2thgsNTcJ9sz6viuUe6kcRFBlIG.jpg" group-title="EN┃ WESTERN",EN┃ Man in the Wilderness (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2142462.mkv&play_token=hSLUUpQ3tU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9USuV1t7fouQ8ObLXJ86OnsbIGt.jpg" group-title="EN┃ WESTERN",EN┃ Light the Fuse… Sartana Is Coming (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2140897.mkv&play_token=QlRtsKslyU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kQzzmAyWanSdsErGMYjxa3IwA8z.jpg" group-title="EN┃ WESTERN",EN┃ Kill Them All and Come Back Alone (1968)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2140820.mkv&play_token=Dg5nSKo673&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A168bF52vmAIGkC2Qafj7M2EmaE.jpg" group-title="EN┃ WESTERN",EN┃ Hud (1963)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133793.mkv&play_token=Aa4qtRfLfI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/puqgDLxdIZSnodDJ6Q0KxofOebo.jpg" group-title="EN┃ WESTERN",EN┃ Hombre (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133760.mkv&play_token=qs91prpG1R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AjkJCFkqanK1OZqiHxc6Kl2wPQO.jpg" group-title="EN┃ WESTERN",EN┃ High Plains Drifter (1973)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133748.mkv&play_token=vm3dpaZ0iw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/52yGdedNMIsjb6C3wEM8CihHX7Q.jpg" group-title="EN┃ WESTERN",EN┃ Hell Bent (1918)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130560.mkv&play_token=4VdeppykHR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h4uQYbSlzKbS9joBck3d9lococr.jpg" group-title="EN┃ WESTERN",EN┃ Have a Good Funeral  My Friend… Sartana Will Pay (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130556.mkv&play_token=wiYWZRGoSz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jXvn4YIgvqVNr7GfTouTfXeKaOM.jpg" group-title="EN┃ WESTERN",EN┃ Hands of a Gunfighter (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130530.mkv&play_token=7XRDTFseAv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1kaOs63dlwsEWLtXLGyb09BPCW0.jpg" group-title="EN┃ WESTERN",EN┃ Half Way to Hell (1960)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130526.mkv&play_token=OkvcXmxUAL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/moFQCPRHvMGfvoFbF5lqEQw9ETX.jpg" group-title="EN┃ WESTERN",EN┃ Guns of the Magnificent Seven (1969)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130520.mkv&play_token=4fP4oEbEVj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s50qyWLirFzU8qI53aL1zO2REPM.jpg" group-title="EN┃ WESTERN",EN┃ Goodnight for Justice: The Measure of a Man (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130488.mkv&play_token=2kcB5plTgC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fvN7fvXNFTmN7ZLKj4iHlnCl4e1.jpg" group-title="EN┃ WESTERN",EN┃ Godmonster of Indian Flats (1973)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130480.mkv&play_token=Ex520VDXRO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hCpDMoBu9wuzy1G57QPWDnQffQ6.jpg" group-title="EN┃ WESTERN",EN┃ Geronimo: An American Legend (1993)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2127710.mkv&play_token=mNDgUxqHUm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hkPgmx39U5rWjyFMcYa3btZnh76.jpg" group-title="EN┃ WESTERN",EN┃ Chato's Land (1972)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2107988.mkv&play_token=WSaoU8mz6G&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gidVG34eeHsnPr4oQJSBuylDOri.jpg" group-title="EN┃ WESTERN",EN┃ Cassidy Red (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2107983.mkv&play_token=yOeeinfBAm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mX5UM9Fhp9tfQ6VXXO9cUWKPCRK.jpg" group-title="EN┃ WESTERN",EN┃ Cannibal! The Musical (1996)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2086538.mkv&play_token=n3Zut1PBXL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4atyb5cZclgGgvkszWxIjkGhd2D.jpg" group-title="EN┃ WESTERN",EN┃ Boss Nigger (1975)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2086484.mkv&play_token=7pxxXHrD4p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qZGFNo1W4FyOgxUIZZ2sfw7McNy.jpg" group-title="EN┃ WESTERN",EN┃ Border River (1954)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2086473.mkv&play_token=rgDQlfYBvb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o7kx4ppzsBvNU0QriESvslcpWve.jpg" group-title="EN┃ WESTERN",EN┃ BloodRayne II: Deliverance (2007)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2068782.mkv&play_token=1JlLbmLuI8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vNw1gOEDdYTDeNMuuq8OmiEHrfH.jpg" group-title="EN┃ WESTERN",EN┃ Blazing Saddles (1974)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2068754.mkv&play_token=yLWdrpQIRa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w3TyqdywjVQPUBEXiAjXDqMa7OY.jpg" group-title="EN┃ WESTERN",EN┃ Any Bullet Will Do (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2053178.mkv&play_token=k2QyLTzua6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ljgMoPVJqDLHUm7FYs25aMBGlR7.jpg" group-title="EN┃ WESTERN",EN┃ American Mustang (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2048180.mkv&play_token=59Xyk9anO7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jIzYnmd08igDPeVguhqPB0vppaZ.jpg" group-title="EN┃ WESTERN",EN┃ American Confederate (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2048175.mkv&play_token=hvogbXunRs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uSSBXorkLSlAKNMdbpVPA2Ahx0r.jpg" group-title="EN┃ WESTERN",EN┃ Ambush at Tomahawk Gap (1953)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2048169.mkv&play_token=kqMXZP6MSv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tpA8zRTg3V6IXzzv7vgabJoQk6H.jpg" group-title="EN┃ WESTERN",EN┃ A Pistol for Ringo (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2042633.mkv&play_token=QAq5cC0kph&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lBwOEpwVeUAmrmglcstnaGcJq3Y.jpg" group-title="EN┃ WESTERN",EN┃ A Fistful of Dollars (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2042599.mkv&play_token=wcCaAc77dp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ga6YIfpaXUaFs7x5NKPL3vsGYeQ.jpg" group-title="EN┃ WESTERN",EN┃ 4 Dollars of Revenge (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2028177.mkv&play_token=2ZCh0vXSzf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqnPtCdL0gF5MvexVeVN1aimWg2.jpg" group-title="EN┃ WESTERN",EN┃ The Outlaw (1943)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1626548.mkv&play_token=nBjGAdW3hp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dWOpEeHS7ACISCdKE2k0N12zZyO.jpg" group-title="EN┃ WESTERN",EN┃ Escape from Fort Bravo (1953)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612474.mkv&play_token=Hexv9BTmB9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hhawsfZUMwLT1I2t4rRAs5pzO9D.jpg" group-title="EN┃ WESTERN",EN┃ El Paso (1949)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612465.mkv&play_token=YYOvHuypUo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rFV5wxIQTWytlZQksRJMceEhV1L.jpg" group-title="EN┃ WESTERN",EN┃ Horizons West (1952)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1610946.mkv&play_token=4AZyzpEYdJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cPPeKrpYRjSrJMwSQMUv20aWbUO.jpg" group-title="EN┃ WESTERN",EN┃ Quantez (1957)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1608415.mkv&play_token=ums4r7i7Yy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jxjLpZseFdzMBvGfTscTTpM94Yk.jpg" group-title="EN┃ WESTERN",EN┃ Meek's Cutoff (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1608381.mkv&play_token=EQvaC8xtnk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tCrB8pcjadZjsDk7rleGJaIv78k.jpg" group-title="EN┃ WESTERN",EN┃ True Grit
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1420092.mkv&play_token=NuTRy02vCZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aTtl0QSP3LNS0jQtV8syZUxEuUo.jpg" group-title="EN┃ WESTERN",EN┃ Lonesome Dove Church
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1369297.mkv&play_token=KOlePCrCaZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3WGh8RtXOCG6Onrju1SBO67fCGb.jpg" group-title="EN┃ WESTERN",EN┃ Never Grow Old
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1353697.mkv&play_token=8VhVwrj3WY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/QtPp0S7hFTVte7v6Wo4crhIqd8.jpg" group-title="EN┃ WESTERN",EN┃ My Name Is Pecos
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1346271.mkv&play_token=XyOOVzS0KB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/voMB69AsLnPNmtfbrBl0lbeFKDH.jpg" group-title="EN┃ WESTERN",EN┃ 3:10 to Yuma
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1341465.mkv&play_token=X6BGzDYZCg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gEKJCDtsI7yrzvQwWmc1HvbPl6Q.jpg" group-title="EN┃ WESTERN",EN┃ Red Sundown
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1331028.mkv&play_token=csMhKkaiw9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z8PWdCTexteS26Eu1wt0YWiPy1i.jpg" group-title="EN┃ WESTERN",EN┃ Pillars of the Sky
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328062.mkv&play_token=lTgWjLfg67&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3rm0KEElXEWxFZpsyjgzTTaLEag.jpg" group-title="EN┃ WESTERN",EN┃ Apache Rifles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326980.mkv&play_token=mYaRq2Jw5W&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mciMxUxCUlCEAvKDRoVG8FrU9FS.jpg" group-title="EN┃ WESTERN",EN┃ Posse from Hell
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324596.mkv&play_token=I2lnbbHNcp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ahS9YKQSkckF5XSWkAJxpwLmuef.jpg" group-title="EN┃ WESTERN",EN┃ Yellow Sky
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323131.mkv&play_token=BphxWJAxAY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6Bjk8FJHchrSoDkbYD46YgHxFRj.jpg" group-title="EN┃ WESTERN",EN┃ Wyoming Renegades
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323130.mkv&play_token=45k7i7hNtS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p46uII7te9cwU5KSrgfz0s5SEbq.jpg" group-title="EN┃ WESTERN",EN┃ Whispering Smith
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323126.mkv&play_token=25wbHYHu7P&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/duNfQGjVziKp9klrjb1tvTlj1d.jpg" group-title="EN┃ WESTERN",EN┃ Red River Range
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1321415.mkv&play_token=lHzXnUwKYc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jNq6kcJ5bU9W3NLjjDjiHyN2UTQ.jpg" group-title="EN┃ WESTERN",EN┃ Django Shoots First
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1310434.mkv&play_token=8LjExdnpTR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rFV5wxIQTWytlZQksRJMceEhV1L.jpg" group-title="EN┃ WESTERN",EN┃ Horizons West
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1308071.mkv&play_token=yCuAinzlHW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bwi9EgwdcarZESdUtiCxjIilnOV.jpg" group-title="EN┃ WESTERN",EN┃ The Big Diamond Robbery
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1306850.mkv&play_token=Hs13FFyEb5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ySBqS0Fg9GyqJEunfm40zF6rpQt.jpg" group-title="EN┃ WESTERN",EN┃ Pecos è qui: prega e muori
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1306840.mkv&play_token=2i4Dor69FV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iynbZUsBsey2hb9THCNSfmL6hLR.jpg" group-title="EN┃ WESTERN",EN┃ Dead Man's Burden
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1303086.mkv&play_token=9uHmJ1wMh4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7mwxmt4Fn1Nw2teLLjhJd4bcZQV.jpg" group-title="EN┃ WESTERN",EN┃ Ride Clear of Diablo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1290403.mkv&play_token=DM7RQdYJVI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/14x3trG2gMUxIJ3Vca26JfXhwBD.jpg" group-title="EN┃ WESTERN",EN┃ The Man from Colorado
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1281187.mkv&play_token=IJUixFflL2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ycE2WBSczxBgM1vtRQ9KTtwGTMR.jpg" group-title="EN┃ WESTERN",EN┃ The Grey Fox
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1276298.mkv&play_token=CuyBT15Qe4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zGQ9vXdCwvPKtIszvYJbZ7MyND0.jpg" group-title="EN┃ WESTERN",EN┃ Assault on Fort Texan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1273408.mkv&play_token=21DVb4hvKU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lBwOEpwVeUAmrmglcstnaGcJq3Y.jpg" group-title="EN┃ WESTERN",EN┃ A Fistful of Dollars
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1261810.mkv&play_token=BDdWo3aHld&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/31rdEDTgxhEBB7byc9D45wB7rwE.jpg" group-title="EN┃ WESTERN",EN┃ The Rawhide Years
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256877.mkv&play_token=rndSPGTTwZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lL6y17DDsiO0NCcfFhUqApY9Bb5.jpg" group-title="EN┃ WESTERN",EN┃ Bandidos
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256848.mkv&play_token=oQRFYJAKkQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vPKTDltWmjWgKRLRVw8eV7Ntn0T.jpg" group-title="EN┃ WESTERN",EN┃ Seven Ways from Sundown
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1247019.mkv&play_token=yUwh4qQgMp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2vlpjEE5GxJr7CiURQ4e2DWybkw.jpg" group-title="EN┃ WESTERN",EN┃ Rio Lobo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1242286.mkv&play_token=X1MLlEeXdJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/krhonyWItfMWCEqu5lqvkar29GA.jpg" group-title="EN┃ WESTERN",EN┃ Evil Roy Slade
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1240668.mp4&play_token=z1HaB2Yzmr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8WWv4QNZbtSooHe9LywbD5ujMND.jpg" group-title="EN┃ WESTERN",EN┃ Fort Yuma Gold
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1235629.mkv&play_token=bBZG2xzn0Y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mBpo9Fe6WmtBNHjbm1S75D3okzz.jpg" group-title="EN┃ WESTERN",EN┃ The Redemption of Henry Myers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1234941.mkv&play_token=qEAdHjh2La&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ludHPUX7A5bT9B9XXjeu5ePpVc8.jpg" group-title="EN┃ WESTERN",EN┃ A River of Skulls
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1227958.mkv&play_token=3uGvgsBp2L&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h4uQYbSlzKbS9joBck3d9lococr.jpg" group-title="EN┃ WESTERN",EN┃ Have a Good Funeral  My Friend Sartana Will Pay
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1227935.mkv&play_token=HIzcfQSglF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg" group-title="EN┃ WESTERN",EN┃ The Hateful Eight
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1227219.mkv&play_token=oIceVXFzvx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oaTfnn5k1sckvixAWFI0pWJQy5p.jpg" group-title="EN┃ WESTERN",EN┃ Homesteader Droopy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1226079.mkv&play_token=TZmNd3svU3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg" group-title="EN┃ WESTERN",EN┃ The Good  the Bad and the Ugly
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1221940.mkv&play_token=aLjrgLBlef&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/khvURUTM5YMHOjlplljYeCq7MYD.jpg" group-title="EN┃ WESTERN",EN┃ The Adventures of Bullwhip Griffin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1214550.mkv&play_token=XMeaZVkh8A&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4atyb5cZclgGgvkszWxIjkGhd2D.jpg" group-title="EN┃ WESTERN",EN┃ Boss Nigger
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1211502.mkv&play_token=vQ9TtnEXRY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zJUDjrALNIlz9mmEr6UxLDmUrcK.jpg" group-title="EN┃ WESTERN",EN┃ Dio li crea... Io li ammazzo!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1210856.mkv&play_token=nx7cmUQ8el&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9qNbWvyxMhy4lwO4Jhwhewa8nJj.jpg" group-title="EN┃ WESTERN",EN┃ Pat Garrett & Billy the Kid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1207592.mkv&play_token=lPZCG4EIHw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zgMnfnwWZ3nkx4t0bUDEKtW24O8.jpg" group-title="EN┃ WESTERN",EN┃ Stagecoach
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1207578.mp4&play_token=jRaDckMtfB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5bRm0ALG9yPO53Y2kKuPPV3irdF.jpg" group-title="EN┃ WESTERN",EN┃ The Cheyenne Social Club
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1205621.mkv&play_token=cjOVXGBtB4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ym4WXjvRc2YB7C8BG2xCQV9njDt.jpg" group-title="EN┃ WESTERN",EN┃ Rockin' in the Rockies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1204743.mkv&play_token=LmQ61iCXjb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4C1R0LEivLjbv3swAzJfzh0tzXl.jpg" group-title="EN┃ WESTERN",EN┃ The Man Who Shot Liberty Valance
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1204726.mp4&play_token=BHKMjxcHEK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dUM48xaxoNcghPqQZ9NTemqXZw4.jpg" group-title="EN┃ WESTERN",EN┃ New Frontier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1204287.mkv&play_token=igYMslk0mb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ziHGGNGd9SEcrPgd1sdxJ9JPHWO.jpg" group-title="EN┃ WESTERN",EN┃ Hondo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1204283.mkv&play_token=xKKxL0rLAk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k3lNVBQkETQoki9ZKkN4iRL1pwt.jpg" group-title="EN┃ WESTERN",EN┃ Joe Dakota
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199746.mkv&play_token=vXENVRUNVR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/54KNQfJnYZwhI3sPYyjXtptWGfg.jpg" group-title="EN┃ WESTERN",EN┃ The Alamo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199735.mkv&play_token=9iTSvIRPoy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ji3ecJphATlVgWNY0B0RVXZizdf.jpg" group-title="EN┃ WESTERN",EN┃ The Revenant
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191582.mp4&play_token=SPFhOiM1Ak&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eGpuOhkm1wG2AxEJShazH5NVGAO.jpg" group-title="EN┃ WESTERN",EN┃ The Homesman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191579.mkv&play_token=LDd0Mf36s2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/54roTwbX9fltg85zjsmrooXAs12.jpg" group-title="EN┃ WESTERN",EN┃ Unforgiven
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1189458.mkv&play_token=DXceBUXSej&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/92BZIFPbyCPNhExyFScxA3xF1dy.jpg" group-title="EN┃ WESTERN",EN┃ The Outlaw Josey Wales
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1188500.mkv&play_token=SZbf2qhI4v&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kVqtdwp6S2wEIRoQXtc8EUjaxjJ.jpg" group-title="EN┃ WESTERN",EN┃ Little House: Look Back to Yesterday
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176720.mkv&play_token=oFtBy6afxR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d8L2MQy7iFG8V73dJL7utLcEVRl.jpg" group-title="EN┃ WESTERN",EN┃ The Saga of Hemp Brown
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1164010.mkv&play_token=1KD1ZfELm2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hx50kyVWreLuQiUUBlAviDyIhVi.jpg" group-title="EN┃ WESTERN",EN┃ Outlaw Posse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=881302.mp4&play_token=hDwk6exj11&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nEMNuHELBxPAglynxuc9ZvKOlpv.jpg" group-title="EN┃ WESTERN",EN┃ Last Man Standing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629746.mp4&play_token=zPkb64lT5T&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mftnQcqDDFEIOLc8M4rA626MaEC.jpg" group-title="EN┃ WESTERN",EN┃ Ulzana's Raid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629717.mkv&play_token=jWXhiRozgu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aVLItfggirK1Wl1EYgM3qqolgXW.jpg" group-title="EN┃ WESTERN",EN┃ The Redhead from Wyoming
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629645.mkv&play_token=aobfvjysaA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Q94ZpugICOlgqLLR0TmoH05uuI.jpg" group-title="EN┃ WESTERN",EN┃ The Proud Rebel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629642.mkv&play_token=2VAf3ZnCEW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9085eJIHF1LqoKgGWK74Z3dxXpo.jpg" group-title="EN┃ WESTERN",EN┃ The Unforgiven
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629677.mp4&play_token=yKgMNLetE1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a7qEi0ORq5B8J0e6PlRNcPTTqjj.jpg" group-title="EN┃ WESTERN",EN┃ The Last Gunslinger
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629590.avi&play_token=5lyvDEiT6A&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tTU9d2E3T94sxVkpzRagKct2PYr.jpg" group-title="EN┃ WESTERN",EN┃ Taggart
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629512.mkv&play_token=WDbwbnoONh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j3PmbRZvf5KpNbapSjn8b0CpD6a.jpg" group-title="EN┃ WESTERN",EN┃ Slow West
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629478.mp4&play_token=tPtEzglLTW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1eoX9LIRA1dhJzLSoVw7Oig0DSf.jpg" group-title="EN┃ WESTERN",EN┃ Rancho Deluxe
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629429.mp4&play_token=tmFZmMt0c2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ehFhR9FselqheUd2QqY6xSmoilc.jpg" group-title="EN┃ WESTERN",EN┃ Once Upon a Time in China and America
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629375.mp4&play_token=sf9dxcMrtJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lqajhCQhtyzDfj7vKAfpVVw68B8.jpg" group-title="EN┃ WESTERN",EN┃ No Name on the Bullet
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629356.mkv&play_token=8YbzhdXLcp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cnBw87wu31s6VM6LKilokFwgqZu.jpg" group-title="EN┃ WESTERN",EN┃ Lucky Luke
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629281.mp4&play_token=iTyI6vbV7p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b6bM8dmSbEHDv9hHIJCZjbgIkbV.jpg" group-title="EN┃ WESTERN",EN┃ Love Takes Wing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629277.mp4&play_token=YDQj3HKJ6Z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/loY0dsFGpmEumKl6zvmYCW3dyFR.jpg" group-title="EN┃ WESTERN",EN┃ Jesse James Unchained
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629222.mp4&play_token=ezKn8rBRk9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8skxwfZEige3QdnlrHFi2Ls31iO.jpg" group-title="EN┃ WESTERN",EN┃ How the West Was Won
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629190.mkv&play_token=vMk6cDK1mv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rMBhOicw9PxTN1MMvpohBdAYlNB.jpg" group-title="EN┃ WESTERN",EN┃ Hell Bent for Leather
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629166.mkv&play_token=qHtmK68Rwd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/usfHTrvVFLzhHWsvheG6CJVhgs4.jpg" group-title="EN┃ WESTERN",EN┃ Bad Man's River
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629071.mp4&play_token=bwfaNm5fCH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3g7ogx6Uj5gsvhYyFKPXxRSV0Jt.jpg" group-title="EN┃ WESTERN",EN┃ Destry
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629061.mp4&play_token=d679k61bYV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oR7L1RIgN8zHE83E4Z2MU6jYF8r.jpg" group-title="EN┃ WESTERN",EN┃ Decision at Sundown
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629055.mkv&play_token=MZ99Y26B5c&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oCCqseDgEVLcGpsoVT02AuO6KYT.jpg" group-title="EN┃ WESTERN",EN┃ Dead Man's Revenge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629044.mkv&play_token=eA4ymEagxC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ha6x7zXvJrgHiaXu5bQBcDaS7QS.jpg" group-title="EN┃ WESTERN",EN┃ Custer of the West
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629032.mkv&play_token=c2DLB0aHyj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g1GRXvaLqULSUWCHQnZU3PqpWe7.jpg" group-title="EN┃ WESTERN",EN┃ Dirty Little Billy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628858.mkv&play_token=8Yfbx4LxEc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/js4P9y1gyU9bqrzE8s49gSNljQX.jpg" group-title="EN┃ WESTERN",EN┃ Day of the Outlaw
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628830.mp4&play_token=uQEnAAVTBh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s85NggId22ntp4pbYwTbtHdalnY.jpg" group-title="EN┃ WESTERN",EN┃ Jesse James
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628646.mkv&play_token=KkJ6pVdgnW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nMAF5TuXGdg9j3zOP5o7jjRnHas.jpg" group-title="EN┃ WESTERN",EN┃ No Man's Land 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628474.mp4&play_token=I9SWDtxWnm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fYQCgVRsQTEfUrP7cW5iAFVYOlh.jpg" group-title="EN┃ WESTERN",EN┃ News of the World
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628444.mkv&play_token=k5gNxq1OAf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3WGh8RtXOCG6Onrju1SBO67fCGb.jpg" group-title="EN┃ WESTERN",EN┃ Never Grow Old
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628434.mp4&play_token=Uy4SMRKA3d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gwVL6a6ZPijqM5hB4n2Ztg1akWY.jpg" group-title="EN┃ WESTERN",EN┃ Joe Kidd
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628322.mkv&play_token=37Ea09DxLA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xBCc8BTHqXIL121s4l9NQ8pyV6I.jpg" group-title="EN┃ WESTERN",EN┃ Welcome to Death Row
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628109.mp4&play_token=g2JGEwL0se&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xGJSp233k8ru4PfhE0aca3d8TBl.jpg" group-title="EN┃ WESTERN",EN┃ Warlock
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628104.mp4&play_token=o8nXjCe8f8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z7JtlEV1AywMXA3iqPH9kuOUiJL.jpg" group-title="EN┃ WESTERN",EN┃ Walk the Proud Land
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628102.mkv&play_token=PGMnpEUnb4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o3jOhhHO9WAZSCVZzeRAIJ5sqww.jpg" group-title="EN┃ WESTERN",EN┃ Thunder Over the Plains
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628045.mkv&play_token=Gr6pDj4PGi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sfBafWsaC2UNNfqgCR1EIzbGSjJ.jpg" group-title="EN┃ WESTERN",EN┃ The Young Land
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628031.mkv&play_token=AL8awui6Gk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8TA3dpdpmJHxvs1BrYrwApIAENV.jpg" group-title="EN┃ WESTERN",EN┃ The Wild and the Innocent
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628027.mkv&play_token=F2VUsL6Xya&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6RX4GfCawXHtd0WMrHz5nSzXv7i.jpg" group-title="EN┃ WESTERN",EN┃ The Virginian
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628020.avi&play_token=sMa3krDLe2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iSHX392kCF3AH27dHbamIkpTcMv.jpg" group-title="EN┃ WESTERN",EN┃ The Train Robbers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628011.mkv&play_token=7xtJvNieaE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sH4Clw7QrtH23xl9o4sOpHNkRIz.jpg" group-title="EN┃ WESTERN",EN┃ The Professionals
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=627956.mp4&play_token=8HZTJWoPO2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dksd3As6CRbhwpdeWwNwd39TyNp.jpg" group-title="EN┃ WESTERN",EN┃ The Man from Monterey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=627901.mkv&play_token=sn8Mleq4h6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/128Di2hUSU9o5pbA5Yzu8Qc5jks.jpg" group-title="EN┃ WESTERN",EN┃ The Man Who Loved Cat Dancing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=627899.mp4&play_token=q6D4QlTy3X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ZSuSuWco0aCyKv8xD8X8VSaFs4.jpg" group-title="EN┃ WESTERN",EN┃ The Legend of Zorro
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=627867.mp4&play_token=BMKBjMq7v9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4EFp20oGR4FBRxWHKKl3uqXPc2O.jpg" group-title="EN┃ WESTERN",EN┃ The Legend of 5 Mile Cave
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=627865.mp4&play_token=JapPoDoKo3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A6QezyupjtlFdEazInKtujn6eAH.jpg" group-title="EN┃ WESTERN",EN┃ The Last of the Mohicans
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=627863.mp4&play_token=2HKd1zuJ4D&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iFSnCctWdxHdS6jMjm4Snnzo1nx.jpg" group-title="EN┃ WESTERN",EN┃ The Gunfight at Dodge City
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626287.mkv&play_token=5ZPMf5A3d8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iK2oj0p0CFFV4rvozXZlLaAy5sP.jpg" group-title="EN┃ WESTERN",EN┃ The Far Horizons
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626253.mkv&play_token=MK1liM774L&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xNC9av3DgKnNm3Ly5P44blqspOg.jpg" group-title="EN┃ WESTERN",EN┃ The Desperadoes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626234.mkv&play_token=lDFIrA0Qnr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jqYi6f2R2STpKNeahhYSc1dGXWT.jpg" group-title="EN┃ WESTERN",EN┃ The Dawn Rider
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626230.mkv&play_token=WihqGUs27L&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iTTY8vHk034q4inHual8ExIEKUn.jpg" group-title="EN┃ WESTERN",EN┃ The Cariboo Trail
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626194.mkv&play_token=D9khmkVdr9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ibRCvORgozhzRb0X4uPDkaA89fG.jpg" group-title="EN┃ WESTERN",EN┃ Terror in a Texas Town
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626146.mkv&play_token=uK2pR1eNmN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/768q6hR1gZIBZnZfNSZs7113ybZ.jpg" group-title="EN┃ WESTERN",EN┃ Station West
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626075.mp4&play_token=AgAkoPVgia&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nmvePM95FtjB8m2tDD8K6mMZXV5.jpg" group-title="EN┃ WESTERN",EN┃ Springfield Rifle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626069.mp4&play_token=vIdwfzYRld&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5UjUTgSGytAYsU4WCXmaBXLtlSY.jpg" group-title="EN┃ WESTERN",EN┃ Pursued
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625990.mp4&play_token=K4Q8xY61Zd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eDxmL7CCHWCcFpbdS6yVnspOjV1.jpg" group-title="EN┃ WESTERN",EN┃ Love Comes Softly
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625828.mkv&play_token=9R6WzxtV4D&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bap37yOCwcR9x4YDsNUaSo9nIp9.jpg" group-title="EN┃ WESTERN",EN┃ Johnny Guitar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625753.mp4&play_token=h6BCa0bbvd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lSWoCa2dhC4VvATPmmKiEV33uRz.jpg" group-title="EN┃ WESTERN",EN┃ Badman's Territory
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625655.mkv&play_token=KXtn5ID814&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xOmOmiZMKoFtmWYZHECbomcT9cY.jpg" group-title="EN┃ WESTERN",EN┃ A Town Called Hell
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625561.mp4&play_token=xLx0vYDhwq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/asfWzH6aN6zQB2JGOiLn0a3QNX.jpg" group-title="EN┃ WESTERN",EN┃ Colt Comrades
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625519.avi&play_token=tTIPDv773o&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eQk2JSVfC1iskVEUUURs2gi0ANM.jpg" group-title="EN┃ WESTERN",EN┃ Blood on the Moon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625432.mp4&play_token=aWAhde8Odc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kElgIdPt8cCjrbR6qOSjgJ4LE8Q.jpg" group-title="EN┃ WESTERN",EN┃ 4 for Texas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625403.mkv&play_token=Yk2k8tWuXW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yJ4lecM6go4ZNQ6bF5giLk1hrBa.jpg" group-title="EN┃ WESTERN",EN┃ Gun the Man Down
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625363.mkv&play_token=W1bam6nGUX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cQDchEtq6OBRYN1wfAZrbNiz3De.jpg" group-title="EN┃ WESTERN",EN┃ Grayeagle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625359.mkv&play_token=OcXiOLdlad&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7tJ83se0djTzIQ4pSs1LuebtPV.jpg" group-title="EN┃ WESTERN",EN┃ Forty Guns
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625315.mp4&play_token=LuZSUhvXWR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fbTpSiqGn6ImqSAyawHlLf7goat.jpg" group-title="EN┃ WESTERN",EN┃ Forsaken
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625314.mp4&play_token=FVrbo8L2xZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tvMX9de89OXkbn0aLOd1DjIU5fA.jpg" group-title="EN┃ WESTERN",EN┃ The Tall Men
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625211.mp4&play_token=5ESAWBh3cz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oiumXeVmlft8cGAAOFWCdBDWv18.jpg" group-title="EN┃ WESTERN",EN┃ The Second Time Around
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625176.mp4&play_token=bSatXZYs3R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pkTz0NgUxn4bbNLBXPpjHlVbCgP.jpg" group-title="EN┃ WESTERN",EN┃ The Revengers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625165.mkv&play_token=blRoJL9zEW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zLmmAfWiCf4XSov9YYtzEsuh95W.jpg" group-title="EN┃ WESTERN",EN┃ The Proud Ones
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625149.mp4&play_token=GKIMHVoCEx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2smJb7ceUoF9BVgg7XJJmA7vgcW.jpg" group-title="EN┃ WESTERN",EN┃ The Man Who Shook the Hand of Vicente Fernandez
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625096.mp4&play_token=uHSduMwwHZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ys78QNYypeTxhJKQVL78JzO6Faq.jpg" group-title="EN┃ WESTERN",EN┃ Westward the Women
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625068.mkv&play_token=A51XmJtWLj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lSk1CWl7EaHKBNMPaDWGnhRO598.jpg" group-title="EN┃ WESTERN",EN┃ Union Pacific
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625028.mp4&play_token=XWuzLRsdAx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2psanhsRyBxZOlg9zg9uE54M32w.jpg" group-title="EN┃ WESTERN",EN┃ Tom Horn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624984.mkv&play_token=9dkNFldYz4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1JBtbRmuf8B73pxYlTdAwr9T9C3.jpg" group-title="EN┃ WESTERN",EN┃ The Lusty Men
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624936.mp4&play_token=GjghgQ6ybj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2FHbwL1RZCeAsBRSBVuxYRj9Mhl.jpg" group-title="EN┃ WESTERN",EN┃ The Last Wagon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624906.mp4&play_token=lZYxKLeSbH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mw6WJu91gK2QYwOlU3wIx7xZSUi.jpg" group-title="EN┃ WESTERN",EN┃ The Last Hunt
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624903.mkv&play_token=3SsL5Q5GwX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fKGgDmIh5BHPMKGK8dmsbJXBckI.jpg" group-title="EN┃ WESTERN",EN┃ The Last Frontier 1955
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624901.mkv&play_token=HAQrR6Mf0Y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w6lTWootXbnAH0HwPcEkShId9jH.jpg" group-title="EN┃ WESTERN",EN┃ The King and Four Queens
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624890.mkv&play_token=E44P31wlPG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/atYzXs2gdfKRKvVlP0Gj4hEsmuU.jpg" group-title="EN┃ WESTERN",EN┃ The Iron Horse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624881.mkv&play_token=FRzaY0WeDl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8lArH3bKaQbTZgmD91SnZ1YhqKx.jpg" group-title="EN┃ WESTERN",EN┃ The Hard Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624854.mp4&play_token=is4X5ykxYy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/txDbgWLTRdXB2cmMqBbixruC80Y.jpg" group-title="EN┃ WESTERN",EN┃ The Gunman From Bodie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624851.mkv&play_token=cmJ9KsdiES&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1qiDqaJEUc2mCqErJ5V7N40mgoN.jpg" group-title="EN┃ WESTERN",EN┃ The Great Scout & Cathouse Thursday
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624846.mkv&play_token=EqW6KKvU59&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gz0zcPq6oG27v23abgeZD5NzCW0.jpg" group-title="EN┃ WESTERN",EN┃ The Frozen North
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624822.mkv&play_token=905w1Ulscq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eWxRLhxMSTbvgGgENfxKW98kZRD.jpg" group-title="EN┃ WESTERN",EN┃ The Dude Goes West
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624789.mkv&play_token=mHkmghogqU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/seVTrdTW5gyBOEHNBa39sStlU74.jpg" group-title="EN┃ WESTERN",EN┃ Susannah of the Mounties
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624786.mkv&play_token=EnIz4JqmYS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d3D3E0sRkRI7r3OMO77mjIHiacj.jpg" group-title="EN┃ WESTERN",EN┃ The Cimarron Kid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623886.mkv&play_token=BFHIOIgdoI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cS6P6nBVrm4PMUAjCEVd1SXQyYy.jpg" group-title="EN┃ WESTERN",EN┃ The Bronze Buckaroo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623864.mp4&play_token=mc6fm4qrrU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qKWu7yUqG4QAY9FuIiBDLGjQWRm.jpg" group-title="EN┃ WESTERN",EN┃ The Bravados
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623856.mkv&play_token=j0vQZLVU71&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/38j31YEpiw33a85zOBn51d0CfMx.jpg" group-title="EN┃ WESTERN",EN┃ The Big Sky
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623840.avi&play_token=kTLns806iV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aTjIUBmo7qbiu5FuvSoBA0UONWk.jpg" group-title="EN┃ WESTERN",EN┃ The Big Country
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623838.mp4&play_token=huFHWAqnhs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/exQBHadvEXRa3o3XOrfqmiS6faw.jpg" group-title="EN┃ WESTERN",EN┃ Take a Hard Ride
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623772.mp4&play_token=RcntwIaL37&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wsifrzutFIzt51FLVDbWW5AOTUG.jpg" group-title="EN┃ WESTERN",EN┃ Stagecoach 1966
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623742.mp4&play_token=0tnMw328es&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/os1oEOxH8wuVNk1JlsWPyhPcjNk.jpg" group-title="EN┃ WESTERN",EN┃ Sitting Bull
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623695.mkv&play_token=y6sAXjXTe4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bokYG6lyhedMbkoWTwkH62RT2vf.jpg" group-title="EN┃ WESTERN",EN┃ Shoot First And Pray You Live
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623685.mp4&play_token=4qQsSmVHRu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jAB8UFwpoKPdgJlCuYZiF1hyn9E.jpg" group-title="EN┃ WESTERN",EN┃ Shenandoah
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623679.mkv&play_token=1Tjjdlvvx4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3uXbc6pXPOrgpW10ZxU6VOwvV2p.jpg" group-title="EN┃ WESTERN",EN┃ Shalako
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623671.mp4&play_token=GRg0MyqlNb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jEfZ1SIDuETY7GslzSQ8904yWEI.jpg" group-title="EN┃ WESTERN",EN┃ Sal
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623641.mkv&play_token=I7tW5arfv6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Afx1Wigd0sr9nM1Unq2MkVd2RT1.jpg" group-title="EN┃ WESTERN",EN┃ Ride in the Whirlwind
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623614.mp4&play_token=F0vICweiLh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hOwKUmyVhmvPdOudF9S3vde0Ky6.jpg" group-title="EN┃ WESTERN",EN┃ Pardners
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623548.mkv&play_token=ihQUmWRWVy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1HSf0NsKtEy2w5qIJqpP5BppZkL.jpg" group-title="EN┃ WESTERN",EN┃ North to Alaska
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623494.mp4&play_token=TxjvR7wq5i&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4QJLqSZRnhAb9pezEEIxidVINes.jpg" group-title="EN┃ WESTERN",EN┃ Nevada Smith
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623459.mp4&play_token=LxZtFEyexf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bB0ewfiQCrtpdRTd5DQs3cLSigg.jpg" group-title="EN┃ WESTERN",EN┃ My Little Chickadee
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623444.mp4&play_token=GSsqb9dBPt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oiLRunFsrftkOoy7hhAZM727gIv.jpg" group-title="EN┃ WESTERN",EN┃ Man Without a Star
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623423.mp4&play_token=qJ9AB8zCyX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/afdhdupMyfn3tDoL3XosgQF82gX.jpg" group-title="EN┃ WESTERN",EN┃ Major Dundee
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623417.mp4&play_token=gp6xOyKdp4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g6wKfhwGPsKgPI77ZiLhL6argMQ.jpg" group-title="EN┃ WESTERN",EN┃ Lonely Are the Brave
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623380.mp4&play_token=9WYxyE5y5m&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/88DTPi738IZD4epYGj58yCm3WTz.jpg" group-title="EN┃ WESTERN",EN┃ Lawman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623338.mp4&play_token=3Jfp0wIop1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hXbBkFAcJZBHH629Kj4Ujrq1r2l.jpg" group-title="EN┃ WESTERN",EN┃ Last Train from Gun Hill
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623333.mp4&play_token=44by0QOzGN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yVZF6jWHY7E043duTPfE5B1MMUe.jpg" group-title="EN┃ WESTERN",EN┃ King of Texas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623309.mkv&play_token=lPsdDvG6a4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wQfP0juGwqU6ZiXvC0MsnSwnQld.jpg" group-title="EN┃ WESTERN",EN┃ In Pursuit of Honor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622434.mp4&play_token=tLCkiJ1B9g&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A168bF52vmAIGkC2Qafj7M2EmaE.jpg" group-title="EN┃ WESTERN",EN┃ Hud 1963
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622403.mp4&play_token=l3hajvQrwO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4DBbnP3pweR3SLHsthvzD0Sf0Jz.jpg" group-title="EN┃ WESTERN",EN┃ Gun Glory
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622343.mkv&play_token=6DEAkpIWZj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ik2DvCkFwyRX3iIeYcuCuNpNAiy.jpg" group-title="EN┃ WESTERN",EN┃ Westbound
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622327.mkv&play_token=Ro9OjsJInt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ojPhdxrC00j0zN2hUrgn0kDdZT0.jpg" group-title="EN┃ WESTERN",EN┃ Greaser's Palace
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622292.mp4&play_token=69Bo7uY8Iw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rjdJN48tBaLB7HdmyzBnlypXvPj.jpg" group-title="EN┃ WESTERN",EN┃ Frontera
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622254.mp4&play_token=CkNesD7AFO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5DpDg1GYiqAKoCozbunCqPYvRPD.jpg" group-title="EN┃ WESTERN",EN┃ The Westerner
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622103.mp4&play_token=WMveuldoQA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nTVZAsEOkibDyuNlyuExKpwOdfH.jpg" group-title="EN┃ WESTERN",EN┃ The Tall T
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622068.mkv&play_token=METLDLXqP6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/934fk9OnRo0YVMJRlFMg9AATziN.jpg" group-title="EN┃ WESTERN",EN┃ The Tall Stranger
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622067.mkv&play_token=MJ4EjGVHFQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kDkPT4fPQA70eRdWel6G4VGtHSG.jpg" group-title="EN┃ WESTERN",EN┃ The Shootist
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622042.mkv&play_token=uuJjvThW9R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sa7D7ThFCvvRTk4J0UocAjFuX1O.jpg" group-title="EN┃ WESTERN",EN┃ The Sea of Grass
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622027.mkv&play_token=v0kqG6fG5n&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/77bL5Cy5kr51UKMEZy5vu8Z4i1S.jpg" group-title="EN┃ WESTERN",EN┃ The Rainmaker 1956
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622000.mp4&play_token=mFVo2Z0Z2q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cj9TqJPfcIvdgEVRd0Faqde5YDL.jpg" group-title="EN┃ WESTERN",EN┃ The Plainsman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621972.mkv&play_token=B2yvV0pXJK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ka6BADguVn6ZNYhbwMqDONhbcfR.jpg" group-title="EN┃ WESTERN",EN┃ The Plainsman 1936
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621971.mkv&play_token=iS2BIUXVOQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/psFOVcpTJRv0lYGirE5HEa26ZXd.jpg" group-title="EN┃ WESTERN",EN┃ The Paleface 1922
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621960.mkv&play_token=Y7BOhzxVbh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hHezig8cJK9tvkvT1ORU4gfL8X2.jpg" group-title="EN┃ WESTERN",EN┃ The Mountain Men
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621933.mkv&play_token=CCczHuvEtH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3fbAVOm9w66jt1TMbeTO8wLyqxO.jpg" group-title="EN┃ WESTERN",EN┃ The Missouri Breaks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621930.mp4&play_token=vreMdq9pQS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wRDQDbILK8rDxzpasuBrjR1XeCC.jpg" group-title="EN┃ WESTERN",EN┃ The Mercenary
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621921.mkv&play_token=MuX9NmP544&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yz95fa7KEMjtSOyUnpJnidyUuIc.jpg" group-title="EN┃ WESTERN",EN┃ The Master Gunfighter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621919.avi&play_token=v6bOvVQSx8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dgZlYTYVCT4DPJxjLW4n4zOn9lZ.jpg" group-title="EN┃ WESTERN",EN┃ The Man Behind The Gun
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621908.mp4&play_token=9Lj8VY3mQ2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pbQLht5Wu6gOeJPd04yaG9HEmT8.jpg" group-title="EN┃ WESTERN",EN┃ The Law and Jake Wade
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621900.mkv&play_token=0xBZN8Z9ID&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/95Bn6HZBBJcG7LOBMAzNH0gmLih.jpg" group-title="EN┃ WESTERN",EN┃ The Last Manhunt
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621894.mp4&play_token=ogGGmrLsOB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qE1fgjbtQinQXvSA2ADnOj5SRdl.jpg" group-title="EN┃ WESTERN",EN┃ The Hired Hand
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621843.mp4&play_token=BuHzEcvnJd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7IFK76jpZPHlxRBquQSViQERzP2.jpg" group-title="EN┃ WESTERN",EN┃ The Cowboy and the Lady
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621733.mkv&play_token=uuU2FQsAzv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nh9bKNDtMbOQVM8OZpK6PAdQ6eM.jpg" group-title="EN┃ WESTERN",EN┃ The Conquerors 1932
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621729.avi&play_token=fWgGG1nAkq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5ZgZXeTRboUW94cMfT0zflEpEvs.jpg" group-title="EN┃ WESTERN",EN┃ The Big Stampede
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621684.avi&play_token=zYNrn7YP3n&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8aeZafBKK7NwohLoOiG4vyaj8hz.jpg" group-title="EN┃ WESTERN",EN┃ The Big Land
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621680.mkv&play_token=l4XERx3HzC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/54KNQfJnYZwhI3sPYyjXtptWGfg.jpg" group-title="EN┃ WESTERN",EN┃ The Alamo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621654.mkv&play_token=1fP2q7EWYd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/69tMHlxiCYlYKGZm1aPH1u7hY88.jpg" group-title="EN┃ WESTERN",EN┃ Texas Rangers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621636.mkv&play_token=3GZMukhO4t&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/844Gez3RtTvbAgb3b9SGWp24H1V.jpg" group-title="EN┃ WESTERN",EN┃ Tap Roots
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618877.mp4&play_token=CqIrliGptf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gV2J63w6xg4CfCLIhAnG8Wb64q8.jpg" group-title="EN┃ WESTERN",EN┃ Something for a Lonely Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618794.mp4&play_token=7jlI94L0M8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rsKawnj4soIbfogebmip8hp5C8y.jpg" group-title="EN┃ WESTERN",EN┃ Something Big
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618791.mp4&play_token=ORVhT0OtCa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aL0tTtAQFkJH3H6cFDjQpQKeyiG.jpg" group-title="EN┃ WESTERN",EN┃ Soldier Blue
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618782.mp4&play_token=bY8DzlH25f&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jpi9dXkF4ZHUVxRDHjh6jJlrdun.jpg" group-title="EN┃ WESTERN",EN┃ Sergeant Rutledge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618723.mp4&play_token=VjWkz4Jfdx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vwLq4HsUrjnfaQq1cwYzUCKnZ60.jpg" group-title="EN┃ WESTERN",EN┃ San Antonio
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618693.mp4&play_token=o2i58TekCy&type=movie

@@ -1,29 +1,45 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Yarabbim
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407842.mkv&play_token=9be4XCOWSW&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Şoför
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407841.mkv&play_token=8oL5euvvZX&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Sev Gönlünce
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407840.mkv&play_token=xAv7HM3mNn&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Sev Dedi Gözlerim
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407839.mkv&play_token=fTNZKnZjkQ&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Sensiz Yaşıyorum
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407838.mkv&play_token=m99K1g9xdL&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Leyla ile Mecnun
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407837.mkv&play_token=Y02oWRCWCV&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Kır Gönlünün Zincirini
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407836.mkv&play_token=Vy9otTTUSg&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Kaptan
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407835.mkv&play_token=N3nQETd2F1&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Hatasız Kul Olmaz
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407834.mkv&play_token=1zxdb1fxyy&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Feryada Gücüm Yok
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407833.mkv&play_token=m1wS0z5Dow&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Doruk
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407832.mkv&play_token=jttiuDi4Mc&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Dil Yarası
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407831.mkv&play_token=h6GRAXeE5Q&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Dertler Benim Olsun
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407830.mkv&play_token=rWZW88eLL5&type=movie
-#EXTINF:-1 tvg-logo="" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Çilekeş
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407829.mkv&play_token=wHXRK8Nrer&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pScPQRrflaJht6MhQfKKAuguI0h.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Yarabbim
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407842.mkv&play_token=OZhMI3Us2g&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/afhU0OPkeuAxReVaaibqIQVvLak.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Şoför
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407841.mkv&play_token=4N4fnRXtSJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ymLjMov6jY43Wjt9skLQY3ZfI4s.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Sev Gönlünce
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407840.mkv&play_token=ps8Du0o0qo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/601NZ3yy7DccCgpMFe3MelDGl61.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Sev Dedi Gözlerim
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407839.mkv&play_token=Bmy5wOOsF1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nUSnLlqbNnTBeLfogYczoFIt4tO.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Sensiz Yaşıyorum
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407838.mkv&play_token=iYMzbzti6o&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nGf8TB5V0ZUaZwutqsFQmJPTRRg.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Leyla ile Mecnun
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407837.mkv&play_token=EO8eMdlHqa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ontpypZXqZBJsR1sQCCX1l6vd2o.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Kır Gönlünün Zincirini
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407836.mkv&play_token=Lw9J9JRu8L&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/twiXK1ckExEEKroXv11hl8qbg3h.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Kaptan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407835.mkv&play_token=ARxp5L2s5V&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kEUoMYCfv4CPMwih8DtIS0Fxh7K.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Hatasız Kul Olmaz
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407834.mkv&play_token=RJxMOqhSe6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rqe7PZwdouFWwSdPXkIx16tr43W.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Feryada Gücüm Yok
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407833.mkv&play_token=BYsgP3XQ1a&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/27ThMFdO2l9ab8FiwvRm3lr1G98.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Doruk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407832.mkv&play_token=6fKENWevzO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6U4urgIJyqdAvkDz3RfHgAKblaR.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Dil Yarası
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407831.mkv&play_token=AdvlyZ29Fi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8XmOVU5oDGjfeVwp6CYiWaaGLDZ.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Dertler Benim Olsun
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407830.mkv&play_token=B6eAdOh3HZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5MHSVoQ0E5nayFee4xwNa3kML2e.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Çilekeş
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407829.mkv&play_token=tlsBpyRbBq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5a8BcH8bdLLkFJKv4sR5BiAuPHp.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Cennet
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407828.mkv&play_token=lOnO2sxB6R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3IGLig6zp7GGlrhypJv1kdM2XNe.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Bir Teselli Ver
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407827.mkv&play_token=domvRsZz6J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eqsxe7n20euPO8nqlXh6mAXDAEW.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Bir Araya Gelemeyiz
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407826.mkv&play_token=YyoPUEk6ti&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yTRkMxcneniNwOMJP1XJPPLuUbL.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Bıktım Her Gün Ölmekten
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407825.mkv&play_token=7OyZ1vH8tY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rsuQIBJVn9tfgOoqhHxc7HRo4lj.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Ben Topraktan Bir Canım
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407824.mkv&play_token=QGbOswh8kE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oYo9M8vF3U2bj1b78ZpVGzt6mAz.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Ben Doğarken Ölmüşüm
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407823.mkv&play_token=XN3H8oqvJL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iOjOAu42tBywmMX7LIubcdXNrH0.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Batsın Bu Dünya
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407822.mkv&play_token=vcYFofTPiD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yL2qa9UbFuabKWEDnZaQAvFgYFo.jpg" group-title="TR┃ ORHAN GENCEBAY FILMLERI",TR┃ Aşkım Günahımdır
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1407821.mkv&play_token=v3vl5iDNqV&type=movie

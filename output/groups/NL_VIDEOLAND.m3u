@@ -1,169 +1,29 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/96d9e157283f815d.jpg" group-title="NL┃ VIDEOLAND",NL┃Boxing Gladiators 28-11-2026 Main Event
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470167.mkv&play_token=5KwOfs72dS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/96d9e157283f815d.jpg" group-title="NL┃ VIDEOLAND",NL┃Boxing Gladiators 28-11-2026 BonusCard
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470166.mkv&play_token=UxHCYWDAPd&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/96d9e157283f815d.jpg" group-title="NL┃ VIDEOLAND",NL┃ Boxing Gladiators 31-10-2026 Main Event
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2200470.mkv&play_token=LFCE2HKqO9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2200470.mkv&play_token=Ggmx6PU8I7&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2721fe67760a6e4c.jpg" group-title="NL┃ VIDEOLAND",NL┃ Boxing Gladiators Bonuscard 31-10-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2200469.mkv&play_token=ADqfwFCYMg&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2200469.mkv&play_token=rgdhPuhAma&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8ef62f9aa2fbd1f1.jpg" group-title="NL┃ VIDEOLAND",NL┃ Rene Froger I Am A Singer 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148581.mkv&play_token=p8vGiWN80c&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148581.mkv&play_token=KlFBHPbU7c&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/454b0a40f1509f46.jpg" group-title="NL┃ VIDEOLAND",NL┃ Boxing Gladiators 19-06-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1986905.mkv&play_token=Ko63P3NiWZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1986905.mkv&play_token=LU6K4yIGvp&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b4e8f79d7b90ca36.jpg" group-title="NL┃ VIDEOLAND",NL┃ RTL Nieuws 11 september 2001 (2026) Videoland
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1980828.mkv&play_token=MsUMcvyc7v&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1980828.mkv&play_token=wyNqgeatdD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f119514aa1ec5b7e.jpg" group-title="NL┃ VIDEOLAND",NL┃ Evil On The Web The Murder Of Elianne Andam 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1980825.mkv&play_token=XqmL45u1Le&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1980825.mkv&play_token=rFLjNQhwCZ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/797c8a96139d42b2.jpg" group-title="NL┃ VIDEOLAND",NL┃ 9/11: The Unseen Tapes (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1973932.mkv&play_token=N2d7VYxTrp&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1973932.mkv&play_token=zyxcg6Dtd1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/93787ae296f7a1af.jpg" group-title="NL┃ VIDEOLAND",NL┃ Evil On The Web Lyne Barlow The Holiday Scammer 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1972465.mkv&play_token=iQ20BuO63l&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1972465.mkv&play_token=fgJS8PLfAr&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/750e3212c9f67daf.jpg" group-title="NL┃ VIDEOLAND",NL┃ 911 Phone Calls from the Towers 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1972458.mkv&play_token=VwkqOfyWrf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1972458.mkv&play_token=qV0oCaccmP&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fcc4415ad2199484.jpg" group-title="NL┃ VIDEOLAND",NL┃ Claudia de Breij: Best Of - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1832432.mkv&play_token=09SzWnXJFM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1832432.mkv&play_token=KHDk5K9Vny&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/366fe8aba66a02f0.jpg" group-title="NL┃ VIDEOLAND",NL┃ My Roommate  My Murderer The Death of Stephanie Hansen 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1820360.mkv&play_token=Jgnkk0eiDn&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1820360.mkv&play_token=nexXyAn10M&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4ae2577c82a17ac0.jpg" group-title="NL┃ VIDEOLAND",NL┃ Lover  Liar  Predator - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810030.mkv&play_token=RyzQbWJL4T&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/73b4f6c709086b14.jpg" group-title="NL┃ VIDEOLAND",NL┃ Killed by a Rich Kid - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1794677.mkv&play_token=7WGh45eku9&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/881c9af7601a254f.jpg" group-title="NL┃ VIDEOLAND",NL┃ Qmusic Foute Party The Big One 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779794.mkv&play_token=XZKZplQyw3&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a6efb94d79f6c94a.jpg" group-title="NL┃ VIDEOLAND",NL┃ Suzan and Freek We Vieren Het Leven (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1752647.mkv&play_token=694xT4yOhU&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ef900a4fd460fe46.jpg" group-title="NL┃ VIDEOLAND",Suzan & Freek Live in Gelredome - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1747157.mkv&play_token=2o1L9k3pi7&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/776c748de5723298.jpg" group-title="NL┃ VIDEOLAND",NL┃ De helaasheid der dingen - 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732278.mkv&play_token=4ATJ576AK2&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/51aed738882b7cce.jpg" group-title="NL┃ VIDEOLAND",NL┃ The Crossbow Murders: The Killings That Shocked Britain - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732277.mkv&play_token=4ZEObYPfws&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0609cfb0998d8219.jpg" group-title="NL┃ VIDEOLAND",NL┃ The Broken Circle Breakdown - 2012
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732276.mkv&play_token=pIkYTBoQR9&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/905ca231139af44f.jpg" group-title="NL┃ VIDEOLAND",NL┃ Des Teufels Bad - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732274.mkv&play_token=lDVXSHDFgh&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/03cfb10482358ad6.jpg" group-title="NL┃ VIDEOLAND",NL┃ Body of Deceit - 2017
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732271.mkv&play_token=pWavJdvIzl&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a723cf8791a116f7.jpg" group-title="NL┃ VIDEOLAND",NL┃ Aristotle and Dante Discover the Secrets of the Universe - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732270.mkv&play_token=HeBFOhfzSW&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f97c62469f6b5e3d.jpg" group-title="NL┃ VIDEOLAND",NL┃ Boxing Gladiators 09-05-2026 Main Event
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1726393.mkv&play_token=Q1G74q4Dru&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6bdcbc3b5abb91ac.jpg" group-title="NL┃ VIDEOLAND",NL┃ Boxing Gladiators 09-05-2026 Bonuscard
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1726392.mkv&play_token=onxcBiz8wk&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ecc3e1e8d532e316.jpg" group-title="NL┃ VIDEOLAND",NL┃ The True Story Of The Tattooist Of Auschwitz
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1722119.mkv&play_token=cZdTHmJ1x8&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/31eefccf6a2b9dd2.jpg" group-title="NL┃ VIDEOLAND",NL┃ Sergio Over De Grens Marco 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1701634.mkv&play_token=4eCaOfiOZ2&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4f398647c0f2c4a2.jpg" group-title="NL┃ VIDEOLAND",NL┃ Breastfeeding My Boyfriend - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1672803.mkv&play_token=rUdFHDzz4n&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b3553ff6f63e9067.jpg" group-title="NL┃ VIDEOLAND",NL┃ Becoming Madonna - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1671060.mkv&play_token=i0pNK6MxYh&type=movie
-#EXTINF:-1 tvg-logo="https://pics.filmaffinity.com/het_magische_leven_van_kazan-320576554-large.jpg" group-title="NL┃ VIDEOLAND",NL┃ Het Magische Leven Van Kazan (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1608731.mkv&play_token=kUw8pNE0TH&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/872175d0846588dd.jpg" group-title="NL┃ VIDEOLAND",NL┃ JENSEN Special 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1586094.mkv&play_token=WbzSxuHZy5&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/379d9446979e335f.jpg" group-title="NL┃ VIDEOLAND",NL┃ De Vrienden van Amstel LIVE 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1577838.mkv&play_token=oyJmrMzxR3&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e69ce1cee7df0671.jpg" group-title="NL┃ VIDEOLAND",NL┃ Dakar: Race Against the Desert - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1527199.mkv&play_token=uzRL0tqaL2&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5a0b0c3233dfdbd5.jpg" group-title="NL┃ VIDEOLAND",NL┃ The Pianoman De Grootste Pianobar Van Nederland
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1518646.mkv&play_token=P6KR6LlDnR&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7f3baaef4aa03d1a.jpg" group-title="NL┃ VIDEOLAND",NL┃ Het Dorp Van 60 Miljoen 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1511045.mkv&play_token=qQNqLpGhtR&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7c7348abe5131fee.jpg" group-title="NL┃ VIDEOLAND",NL┃ Staand Verder Leven Na De Moord Op Peter R de Vries 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1510098.mkv&play_token=1yivuVKrgR&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/19b496215d58f289.jpg" group-title="NL┃ VIDEOLAND",NL┃ Het Onvergetelijke Koor
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1510091.mkv&play_token=gB7PTYZ93k&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e8d1f25ca33efa83.jpg" group-title="NL┃ VIDEOLAND",NL┃ London Zoo at Christmas (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1499902.mkv&play_token=Nf6j3ogjIZ&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e582bb6afd6504ea.jpg" group-title="NL┃ VIDEOLAND",NL┃ Kerst Bij Marks Spencer 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1499901.mkv&play_token=zLGSMjc9Yo&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d6ba9b1d46cfa60a.jpg" group-title="NL┃ VIDEOLAND",NL┃ John Lewis At Christmas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1499900.mkv&play_token=MqO8zVfqYj&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/54c1e20ee6ac54a9.jpg" group-title="NL┃ VIDEOLAND",NL┃ Wij zijn GTST 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1497783.mkv&play_token=kUKvg5XvzW&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d4862a8eac6611d2.jpg" group-title="NL┃ VIDEOLAND",NL┃ B&B Vol Liefde De Aftrap 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1497778.mkv&play_token=zzcOHkiGEx&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bd4186bbfd5403dd.jpg" group-title="NL┃ VIDEOLAND",NL┃ Kerstfabrieken Een Jaar Lang Kerst 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1496008.mkv&play_token=LjO7fa27st&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b80a4ef22c5b8f45.jpg" group-title="NL┃ VIDEOLAND",NL┃ RTL Boulevard: Astrid Holleeder - Wie Praat  Die Gaat 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1467495.mkv&play_token=jRbDQWhG3h&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f2c6cd42561df89d.jpg" group-title="NL┃ VIDEOLAND",NL┃ RTL Boulevard Astrid Holleeder herdenkt Peter R de Vries 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1464497.mkv&play_token=i4RjNnU3Yh&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/039a6dc4e5c96f13.jpg" group-title="NL┃ VIDEOLAND",NL┃ Wat Het Pentagon Weet Van UFO's
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1408915.mkv&play_token=nlA4Yo1qKW&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f7dbe3f23e636d2d.jpg" group-title="NL┃ VIDEOLAND",NL┃ Surviving My Father: The Rachel Jeffs Story
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1408909.mkv&play_token=sr2ngJzdV2&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3e8e0935a933acea.jpg" group-title="NL┃ VIDEOLAND",NL┃ ASOS: How Do They Really Do It?
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1408891.mkv&play_token=gvUeUfgr97&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cfc2c7b3c4f50d95.jpg" group-title="NL┃ VIDEOLAND",NL┃ Boxing influencers 05-10-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1346343.mkv&play_token=UKliM0sjTz&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/50ed35e66001037d.jpg" group-title="NL┃ VIDEOLAND",NL┃ Pathological: The Lies of Joran van der Sloot
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334665.mp4&play_token=vpJCbr0piO&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e61adc897248bbaa.jpg" group-title="NL┃ VIDEOLAND",NL┃ Koning Charles III
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334655.mkv&play_token=9dYPP1RMSL&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/31ecb7d5581a8e7c.jpg" group-title="NL┃ VIDEOLAND",NL┃ Kingdom of the stump-tailed macaques
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334654.mkv&play_token=zuFD8zxhQF&type=movie
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9K6v-bS4QNvrfj-ogozGBruxHuzNKEaanfw&s" group-title="NL┃ VIDEOLAND",NL┃ Harry & Meghan Is America Turning Against Them
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334650.mkv&play_token=uwA1pbSDWA&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/39540dc9cdff3072.jpg" group-title="NL┃ VIDEOLAND",NL┃ Efteling Grand Spectacle
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334643.mkv&play_token=JI8ZFDiPFG&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c2f25a95349f99c7.jpg" group-title="NL┃ VIDEOLAND",NL┃ De Bijna Perfecte Moord
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334637.mkv&play_token=TBhSIYXomh&type=movie
-#EXTINF:-1 tvg-logo="https://nieuwdezeweek.nl/media/cache/fd/ce/fdce534dd39077e15e99ab2adb62b56a.webp" group-title="NL┃ VIDEOLAND",NL┃ Moordzaken Dodelijke Liefde De Burgemeestermoord
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1314281.mkv&play_token=rghBqu4kvA&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6414b71c7e10b8af.jpg" group-title="NL┃ VIDEOLAND",NL┃ The Murder of Bianca Devins
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1268289.mkv&play_token=Jnv2f2o11V&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a70ac5ebfa421c45.jpg" group-title="NL┃ VIDEOLAND",NL┃ The Mega Brothel
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1262067.mkv&play_token=LOApMPxMKb&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e5381fdb61fae229.jpg" group-title="NL┃ VIDEOLAND",NL┃ My Massive Cock
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1262063.mkv&play_token=GArm0xaiIl&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/beeed7d06a0e1257.jpg" group-title="NL┃ VIDEOLAND",NL┃ 1000 Men and Me: The Bonnie Blue Story
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1262054.mkv&play_token=k9PAfhD6Is&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/19a8ed21f2176195.jpg" group-title="NL┃ VIDEOLAND",NL┃ The Murder of Ashley Wadsworth
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256605.mkv&play_token=kG8jfOnmLA&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4583b3c0e6e53687.jpg" group-title="NL┃ VIDEOLAND",NL┃ When Luxury Cruises Go Horribly Wrong
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1238978.mkv&play_token=eVpFJLa96r&type=movie
-#EXTINF:-1 tvg-logo="https://nieuwdezeweek.nl/media/cache/bf/d8/bfd8acf26a7bff9221073e138b93eb92.png" group-title="NL┃ VIDEOLAND",NL┃ When Hotel Holidays Go Horribly Wrong
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1238977.mkv&play_token=jk57Tbol20&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/00940fc74562c410.jpg" group-title="NL┃ VIDEOLAND",NL┃ Kees vliegt écht uit
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1200544.mkv&play_token=on6VpIhTrX&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a12422f8a80e7ce2.jpg" group-title="NL┃ VIDEOLAND",NL┃ Why Bridges Collapse
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1187889.mkv&play_token=R1ypP9dwUr&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a2a4886ead206af5.jpg" group-title="NL┃ VIDEOLAND",NL┃ When Day Trips Go Horribly Wrong
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1187888.mkv&play_token=50gEbawLe4&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/57082ec7676ba03b.jpg" group-title="NL┃ VIDEOLAND",NL┃ De Verhulstjes Special
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1185329.mkv&play_token=0ukvtZdvLh&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4512cea413bfa9c2.jpg" group-title="NL┃ VIDEOLAND",NL┃ Peter R De Vries liever Staande Sterven Dan Op Je Knieën Leven
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1182299.mkv&play_token=GwE06ttsPf&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eeba60ba0f0124ec.jpg" group-title="NL┃ VIDEOLAND",NL┃ The Man Who Definitely Didn't Steal Hollywood
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170305.mkv&play_token=kbTbGNPSWc&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/54784e6e7acab314.jpg" group-title="NL┃ VIDEOLAND",NL┃ Celebrity Save Our Sperm
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160550.mkv&play_token=MRPsFPncfH&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/26480609136bb6c6.jpg" group-title="NL┃ VIDEOLAND",NL┃ The Secret World Of Looksmaxxing
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153234.mkv&play_token=lfkmK96qwe&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7c55100f52171e51.jpg" group-title="NL┃ VIDEOLAND",NL┃ Supersterren Conor McGregor
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153231.mkv&play_token=unaXmOydfN&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/85e748c3e171fdac.jpg" group-title="NL┃ VIDEOLAND",NL┃ Stacey Dooley: Inside the Undertakers
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153230.mkv&play_token=9BJRhUBTLJ&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8678f01c75e3f983.jpg" group-title="NL┃ VIDEOLAND",NL┃ The Murder of Abi Fisher
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121772.mkv&play_token=44dt49rfvC&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/04c07ca445f85c43.jpg" group-title="NL┃ VIDEOLAND",NL┃ NIKKI
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121764.mkv&play_token=IFET3uuLgG&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/99be973874c9db0d.jpg" group-title="NL┃ VIDEOLAND",NL┃ Ben X
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121750.mkv&play_token=bKmG1RXIgr&type=movie
-#EXTINF:-1 tvg-logo="https://nieuwdezeweek.nl/media/cache/92/d5/92d5eac7ba158e287cf0643dcca6a6de.png" group-title="NL┃ VIDEOLAND",NL┃ Alison Hammond in at the Rich End The Riviera
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121745.mkv&play_token=HqLrKxeqk5&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/480136b4319d4e65.jpg" group-title="NL┃ VIDEOLAND",NL┃ Akwasi
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121744.mkv&play_token=GFzvOXbPO4&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6e3759eaf5f92399.jpg" group-title="NL┃ VIDEOLAND",NL┃ The Murder of Alex Rodda
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1115265.mkv&play_token=IhBZZNplkF&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/48dc31becf500dc5.jpg" group-title="NL┃ VIDEOLAND",NL┃ Why Buildings Collapse
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104468.mkv&play_token=RXM3BtRW1j&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b6fc8fedf348a389.jpg" group-title="NL┃ VIDEOLAND",NL┃ Turbulence: How Safe Is Your Flight?
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104467.mkv&play_token=3dvP3bADEY&type=movie
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Elizabeth_line_roundel.svg/800px-Elizabeth_line_roundel.svg.png" group-title="NL┃ VIDEOLAND",NL┃ De Aanleg Van De Elizabeth Line
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104466.mkv&play_token=7dPqvAedKJ&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f246cbd48bc1bc5c.jpg" group-title="NL┃ VIDEOLAND",NL┃ TMZ Investigates: 9/11 - The Fifth Plane
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104465.mkv&play_token=gGeVqcysjZ&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cd865925b11844f0.jpg" group-title="NL┃ VIDEOLAND",NL┃ Prince Harry: Secrets of His Hollywood Life
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1097993.mkv&play_token=VOnbv8YBl1&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9244d25bba77055d.jpg" group-title="NL┃ VIDEOLAND",NL┃ Kate: Our New Diana?
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1097988.mkv&play_token=hpgqc2yrDE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810030.mkv&play_token=2nGbWR8Asj&type=movie

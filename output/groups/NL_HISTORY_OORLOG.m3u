@@ -1,29 +1,449 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/twPQYBNDTAmOa9x8fNdKYMFSxQD.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ A Bridge Too Far (1977)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149819.mkv&play_token=HxcNXP3Lbs&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sTsmkEMezkbmWHggQJT0o9lb1Wv.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Der letzte Zug - 2006
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936811.mkv&play_token=wuCoWph82Q&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5gGkt84bCPt7XRo35FcsrOeer78.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Journey's End (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1738126.mkv&play_token=f1kgzVCcmM&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mTpmZORhYswd9YinB23wV9QE2cx.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Hurricane (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600259.mkv&play_token=JNGXEEZkw6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ie90XGgW5sJWUlsfByGMhqgkiko.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Image of Victory - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1458735.mkv&play_token=eLEFntkrqj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xzP0WmdTac9Pl9hgBqwii9iuTlZ.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Gold Run - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1458734.mkv&play_token=d2Ak1XNZkC&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7fU5dSqKRL4XHeEUz62rCKBfYok.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Black Hawk Down - 2001
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1458728.mkv&play_token=tzXB0uqKC3&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jdANR1WXRQ56jPe2jTEArB4zzXI.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ When Trumpets Fade
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1339769.mkv&play_token=pbiPYDAZyj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Troy
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1306604.mkv&play_token=GGJugrieyC&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lDlgMqpWrZ6w3MAFi3I1JPubuu9.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Enid - 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1306575.mkv&play_token=D6LdPfjXpJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3nag9eCEMIo4yVZD7sKLodEPe8T.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Т-34
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1275910.mkv&play_token=MQkq5wAoJu&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9sKz431cn7NYksyJZfikH4dhxW4.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Ema a smrtihlav [The Hungarian Dressmaker]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191520.mkv&play_token=A7DALmB2hR&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nJmWPdreWnbdjMpmXB5rnJMvsK1.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ The Final Countdown
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1180344.mkv&play_token=GbNV5vRjRT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/547q4HXlvEcS06lujfb2yzsTP3H.jpg" group-title="┃NL┃ HISTORY ┃ OORLOG",┃NL┃ Windtalkers
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176935.mkv&play_token=nWwkkdQEDm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/889fb9ea464a290a.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Act of Valor - 2012
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2455790.mkv&play_token=8Dd9jRdogH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/194294576317d61f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Bat★21 - 1988
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2303435.mkv&play_token=caiuHzhqYC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aadd373fc695497c.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ 2000 Meters to Andriivka - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219806.mkv&play_token=MX7RL7mGZ6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c290ec47eee07e60.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ A Bridge Too Far (1977)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149819.mkv&play_token=XRwCVYUriH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc0d94f287b5b579.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Der letzte Zug - 2006
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936811.mkv&play_token=gvMh0CTL39&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/53e656ca4542da96.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Journey's End (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1738126.mkv&play_token=7WVIhJFp6d&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3aa49cc90043ee86.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Hurricane (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600259.mkv&play_token=QIVt9dUqBc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e3033019622a486b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Image of Victory - 2023
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1458735.mkv&play_token=dzcTDyoymO&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e3425df2a8b522c3.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Gold Run - 2022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1458734.mkv&play_token=kiznOdAngW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/af844e19e661531b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Black Hawk Down - 2001
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1458728.mkv&play_token=tLrjTcj37C&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/423d204af72d8fe2.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ When Trumpets Fade
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1339769.mkv&play_token=7cXGTdCjll&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2ea1060be3881b68.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Troy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1306604.mkv&play_token=hxh0mDzAnF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9fc7a33e9b5d9c68.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Enid - 2009
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1306575.mkv&play_token=5kIWIa9eys&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1b07a6666f40aeb0.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Т-34
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1275910.mkv&play_token=yVT3pAA40N&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/58b4f4697bf3db4f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Ema a smrtihlav [The Hungarian Dressmaker]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191520.mkv&play_token=H7PkZ5QZR9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2f3d9f18138365a6.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Final Countdown
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1180344.mkv&play_token=iMsNczwcOI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d075fe2eede350db.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Windtalkers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176935.mkv&play_token=TvT1zMY34F&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7f13f8345eb549ab.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ War Horse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176934.mkv&play_token=K9yOTe8fZU&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bcb4178c2f4ff20b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Imitation Game
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176932.mkv&play_token=6tMozi5rOv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7137126478bf3266.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Flowers of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176931.mkv&play_token=Iavbtp4c31&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c4bb13711711ce0f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Boy in the Striped Pyjamas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176930.mkv&play_token=toBdYKWo2Z&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0698f795292cd6ec.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Rescue Dawn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176928.mkv&play_token=cMLbuX0Vsf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/65cac6a9bc7b91b5.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Company of Heroes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176926.mkv&play_token=ogoQnQPxdK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6051543a597268d5.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Allied
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176925.mkv&play_token=wrAO236L9O&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b62a9a75e43fcfda.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Da Hong Zha [Air Strike]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176924.mkv&play_token=VhXlmMfdgc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/91c7f34b82567d20.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Act of Valor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176923.mkv&play_token=5AVc8PXAGv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/024f2c0f3a14651b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ 13 Hours
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1176922.mkv&play_token=931su0IlbN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/829d25309a326b65.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Warriors of the Dawn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1173283.mkv&play_token=ofV0qviVPP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5e3e692335baefac.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Wipers Times
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1173279.mkv&play_token=iiTihOyxVk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9a4058d5fb73e070.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Mountain [DAG]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1173278.mkv&play_token=1GPcwKIGQc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f7e84045f690c3ff.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ De Oost
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170304.mkv&play_token=FMzjxn69FM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/47b6969710aaa2b6.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Mending the Line
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170296.mkv&play_token=YQhkGE7uO5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c390075ae86deb2f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Leaving Afghanistan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170293.mkv&play_token=vqnhkI4Jaf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c07a546347e8c78b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ For Sama
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170292.mkv&play_token=Nve72OjYNE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/75619a6e52306cb1.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ he Battle at Lake Changjin II Water Gate Bridge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1162418.mkv&play_token=54U9pAmdRi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bd47f44c7b5777ac.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Windermere Children
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161809.mkv&play_token=DjQWiKG4ju&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/72f836ad99230539.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Kongens nei
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161806.mkv&play_token=1tjbwyMTBL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d56b2e362fb781d2.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Battle Roar to Victory
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161804.mkv&play_token=bsiX5rY6Rg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c48387f870386362.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Stella. Ein Leben
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161803.mkv&play_token=csiFPsgS0E&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/08ac9735374d5ffa.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Au revoir là-haut
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161801.mkv&play_token=9Ld38rOEQP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9f857df24b9a6e4b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Sarajevo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161800.mkv&play_token=qfe5DBX2p2&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/14afce77d40ae87a.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Saints and Soldiers: The Void
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161799.mkv&play_token=hYABttB4YW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3b97844b45120b37.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Saints and Soldiers: Airborne Creed
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161798.mkv&play_token=Z4hOwTmmdB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/87cb131eaf051104.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Lauf Junge lauf
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161797.mkv&play_token=hqWrcz1xy5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/37b500d6ec6e17fd.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Rogue Warfare
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161796.mkv&play_token=2oJ7upotci&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3cba9a028331fea5.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Farha
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161794.mkv&play_token=sGY4iSZsRC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bbed4d05a472f9ac.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Dauntless: The Battle of Midway
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161792.mkv&play_token=s0T7ErSZzt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ad5cd51ad1d44c8a.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Battle for Haditha
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161790.mkv&play_token=JPHHEEPnoB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a819f65a68ef7b23.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ We Stand Alone Together: The Men of Easy Company
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160579.mkv&play_token=oT1K5D2DYP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5ac90682e1c1b24f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Tora! Tora! Tora!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160577.mkv&play_token=glHFgSsn9L&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5417a42646b6e9ff.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Thin Red Line
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160576.mkv&play_token=r5KDvyIvWC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/507fa68508db85ce.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Monuments Men
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160575.mkv&play_token=zDcLvfYj2Q&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/740b3776046b05da.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Deer Hunter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160573.mkv&play_token=tD9tcSlm4L&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/caca331a962ca2d6.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Pearl Harbor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160561.mkv&play_token=xtu99YHvB8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1adb9d368070924d.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Patton
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160560.mkv&play_token=WVCdKpRUQL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9093ecfa64f1e76f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Conspiracy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160551.mkv&play_token=jYJDirlHoh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/222227f716fb4ea4.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Hacksaw Ridge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1158544.mkv&play_token=MnVf88XzbT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f3635168c7ec8dfb.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Ghosts of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1158543.mkv&play_token=zbWEcVDWR9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/13eab581876e0641.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Emperor 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1158538.mkv&play_token=fIvKxMgn8X&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2b9d5e426cc7e985.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Bonhoeffer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1158527.mkv&play_token=ZHZUwWWKJc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d45ab7a0dba29f79.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Anonyma - Eine Frau in Berlin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1158526.mkv&play_token=MwZkPiYt3S&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/813b5bf6a08a67cb.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Murder Company
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1157454.mkv&play_token=4Hzi3rnehr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e16102f5761ea085.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Wolf Hound
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1154002.mkv&play_token=o06oFU0UoW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/05b6c78679b12aa0.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ La Rafle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1154000.mkv&play_token=QJKbPyDFti&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9329b78e806aae69.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Pilot A Battle for Survival
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153999.mkv&play_token=rHfGCGQxcc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8759ebb3f529cc9f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Match
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153998.mkv&play_token=aMvNIqmAAt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1903fe663af9c9b8.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Last Frontier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153997.mkv&play_token=5KBcsznLjg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/309237585e7a14f4.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ De Slag om de Schelde
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153995.mkv&play_token=i8bBIIm1Z3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d67596c4cdb9614d.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Caine Mutiny Court-Martial
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153992.mkv&play_token=FyAWcfq23A&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/239f9f197255ea31.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Margrete Queen Of The North
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153990.mkv&play_token=B5vrxIP0je&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/739ab606c2404788.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Dirty Angels
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153974.mkv&play_token=wXFJ61ttzw&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7aec41a548aac71b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Ayla: The Daughter of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153225.mkv&play_token=dLUpdAx29X&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d31d7fc16f3545a1.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ A Private War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153223.mkv&play_token=6UmNeXLsNi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/632134cd181a2097.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ 3 Days in Malay
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153222.mkv&play_token=kXG35qGuu9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c5f1bda780d39f7f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ 11 Rebels
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153006.mkv&play_token=jbpZdti2Bw&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f2e7bd42ab028bb4.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Wind That Shakes the Barley
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141425.mkv&play_token=4j88CDZcb7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cc9b2887ed6df0ac.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Submarines
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141423.mkv&play_token=1Gz3k3qFtr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8fb13c039e266190.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Red Sands
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141422.mkv&play_token=iouDGnkCaF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1cd67438faefd6dc.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Passchendaele
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141421.mkv&play_token=VNkfh0CzN3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1bb2c9526a2fc317.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Night Watch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1123616.mkv&play_token=10xUKVBHW8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8ee3982f3c219e4b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Nackt unter Wölfen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1123615.mkv&play_token=4Dw30mSZWd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aa8ee982217eb643.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The World Will Tremble
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1123251.mkv&play_token=bTrioTSCWH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3c36935aac8aee47.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Saints and Soldiers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1110139.mkv&play_token=HLOCUBtGfl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3060c89e659e0cfa.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ La Dernière Reine de Tahiti
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1091216.mkv&play_token=SAmgoUsB0q&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/68366df8a757320a.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Quo Vadis  Aïda?
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1089453.mkv&play_token=kpCDh3UGuR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/596c8df068f669c8.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Escape from Germany
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1081552.mkv&play_token=0ohW18vMgc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/245db6daf89bf1a0.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Fortunes of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1059323.mkv&play_token=gk6skwwGhT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/55914409859022c3.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Apocalypto
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1042630.mkv&play_token=zFvHO4yYAR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8b26000e46242a06.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Megan Leavey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1039899.mkv&play_token=HyrTHUdfC8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/30921f81e65cadfe.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Exception
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1034018.mkv&play_token=kY7AEhleud&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c04a67b135fb1024.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Taking Sides
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1034015.mkv&play_token=XQUHN2Xc0g&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d6087a9c1f11f697.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Image of Victory
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1034006.mkv&play_token=jubK7W6jWs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9a23403e48179667.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Pigen med nålen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1029410.mkv&play_token=Hjqw6fYa5D&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f029817755861121.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Fury
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1029381.mkv&play_token=m9BL2NzsUb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2f649d06a92b5e3b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Civil War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1001157.mkv&play_token=wOdZ4ntQO6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/215ab0f7043102ff.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Bonhoeffer: Pastor. Spy. Assassin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=997664.mkv&play_token=hTEkxhrcUe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/145274ac3c0f1ef8.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Lonesome Soldier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=987839.mkv&play_token=piTr4yh9HU&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2ed53a0949107f8a.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ U-571
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=982021.mkv&play_token=nyc383IWEh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8857297247c574ac.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Bitva za Sevastopol
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=981990.mkv&play_token=AGtWidc2ly&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d4c8e1642dbf26a5.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Amistad
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=981987.mkv&play_token=wQGNEh7a0m&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/310f7fb16051943c.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ L'Accompagnatrice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=978290.mkv&play_token=pMsa3a34Mg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e008a0383b6ed50f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Wolyn [Volhynia]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=973002.mkv&play_token=rJFDFduURj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1e6a1fd457027b11.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Blitz
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=957010.mkv&play_token=w3lRqEH0kC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/010de913dee17d0d.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ 1917
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=954324.mkv&play_token=KOOaAQzpcl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/967d599e39c755e0.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ De leeuw van Vlaanderen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=943513.mkv&play_token=J0InsW5kUg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4717a582032fe6ab.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ War Blade
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=933687.mkv&play_token=cuItooPqX5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/27088cb594f2b347.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Lee
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=922156.mkv&play_token=LWjL2bDL9n&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d65ebf4a667f7b40.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Danger Close: The Battle of Long Tan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=917350.mkv&play_token=QRvJZGpbAu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/897d2e975a5be7e0.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Alexander
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=916330.mkv&play_token=C6fuWvt2nK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/044b3e66436e1dc0.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Man Down
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=915770.mkv&play_token=ouB6XLRymA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/660cd9fbb2785c0c.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Jiang Hu Er Nü [Where Hands Touch]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883428.mkv&play_token=lSsRhf7WTu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b140d0c20250ce10.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Stella A Life [Stella. Ein Leben]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=879924.mkv&play_token=uPIyX4AX1z&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/22b667b905376f3b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Angels Fallen: Warriors of Peace
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=867158.mkv&play_token=lUwgLynsLi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/37c753eecfa8e48c.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Mine
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=866375.mkv&play_token=oZzWGeCSeB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/466884559bde8252.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Talvisota
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865827.mkv&play_token=90lQupqQle&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/23a4609e79f3e39a.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Snowden
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=858907.mkv&play_token=bBbioeDBNs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8ca03a808a90f34a.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Born on the Fourth of July
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=843580.mkv&play_token=XgM5CpaVy8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7eec056dc956ff67.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Escape to Victory
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=843385.mkv&play_token=hSm4inahMS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f9ee88455649ee57.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ God afton  herr Wallenberg
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=821428.mkv&play_token=89maxk2WHP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c0ad408adbc25cb9.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Iron Lady
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=804371.mkv&play_token=3YmvbuvyFW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bb1bd4fe37c14d83.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Konvoi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=803078.mkv&play_token=WD59NhbC8z&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d945e70e4746a14e.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Novecento
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=800407.mkv&play_token=JfC4alAVh7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0cb296244de6e849.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Cabrini
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=795061.mkv&play_token=xhdTCVC5Ov&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/259505b2cc8ea5b0.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Ambush [Al Kameen]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=794033.mkv&play_token=D4nmIxrfnI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f84ebf6da174eb29.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Blind
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=793755.mkv&play_token=nUfiKWXpEr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3f5f235b43ae8b5d.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Soldaat van Oranje
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=788928.mkv&play_token=OMOPWeIUkv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9183e3fdffbf0615.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Gordel van smaragd
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=784725.mkv&play_token=jGH5dfdORl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/48d8ebc92d4f0e50.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ L'Abbé Pierre : Une vie de combats
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=738320.mkv&play_token=i7LwaUUGcP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cdebcdb725d24c3c.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Siberian Sniper (Рядовой Чээрин)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=735513.mkv&play_token=pTMmWdIgM8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5ddb9a79248bfc3b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Gulltransporten - Gold Run
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=726657.mkv&play_token=J97DChtfS9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f60f44fbcca61a1d.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Wil [NL GESPROKEN]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=718374.mkv&play_token=wmqgMnf8OR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0d4b4d3d8842af08.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Ferrari
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=715894.mkv&play_token=loXlQMPS1N&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/88588d54ed0d5821.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Der Untergang
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=704601.mkv&play_token=j4YAuz6olj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e597df4e12ed977c.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Race for Glory: Audi vs Lancia
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=702122.mkv&play_token=09j5tpVtlB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c8c75cc531b177b1.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Promised Land
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=675029.mkv&play_token=0Y8kgta64T&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1d3564e6271f9910.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Longest Day
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=663355.mkv&play_token=zAVmonpLvW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/48a7545f3e0b38db.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Uprising
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=653493.mkv&play_token=Ye0Vs7DXQL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/35eb8c92e2e90360.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ I Heard the Bells
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=653457.mkv&play_token=hHrC83zQ8I&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6a9beba3b0532e81.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Resistance 1942
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=653444.mkv&play_token=RvqmKpy75g&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5d2cf75871357af7.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Evita
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=646651.mkv&play_token=Ehd5qUq2ni&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/38d6fbedab2b6045.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Malcolm X
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=636058.mkv&play_token=ZdYGVUWJMh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/332bc33ea9468c5b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Chariots of Fire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=636057.mkv&play_token=tosH0dGNiF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/934166fda420386d.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Schindler's List
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=627701.mkv&play_token=mSAHjjbycu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1cee7a8c9a3c12eb.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Neprijatelj
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624588.mkv&play_token=mRCPnXyxWP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/913c1fd1fa4ba550.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ A Royal Affair
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=607750.mkv&play_token=PtNCV0zpTk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c24ebc50a915ff72.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Golda
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=603378.mkv&play_token=9oOw9A4sLX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f24f5615bc787b23.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ American Sniper
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=595112.mkv&play_token=1xdq0QT8fJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cb077706f08ad7b1.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ K-19: The Widowmaker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=594189.mkv&play_token=Lzmb6guGCC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/31c275ee9363dffd.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Jeanne du Barry
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=591416.mkv&play_token=5kOzAOqQEm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b1b835ce0939cf86.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Sniper. The White Raven
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587176.mkv&play_token=3cBkYsdpXc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7fe6df4c6b9c1094.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Frantz
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586897.mkv&play_token=SKYFM1ZPea&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/23200615f36f65e0.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ 5 Days of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=573959.mkv&play_token=SAjPBLsU7j&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d1dfe499bd09d6d.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ 12 Years a Slave
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=573958.mkv&play_token=dcbYQIL0BN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dbe25bf97976a0ad.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Elizabeth: The Golden Age
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559940.mkv&play_token=Bvwkoncb5c&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5b0292a4f1bed83a.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Eismayer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=538758.mkv&play_token=HVhiRvvDQi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ce821a254d71559e.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Die Wälder sind noch grün
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524171.mkv&play_token=QBFePoEn6p&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1473d36496a864c7.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Brest Fortress
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518116.mkv&play_token=kIe117pkoe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9e5f07bba57ffe2c.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Battle of Jangsari
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518110.mkv&play_token=e35xntkYKH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ccdd59aa77cb187d.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Invictus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511394.mkv&play_token=3AePMb6uVf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/42676fb4d6ca7b56.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ L'Ennemi intime
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511388.mkv&play_token=CifTJpoXvu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/55cf09abffcca97b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Victor Young Perez
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509863.mkv&play_token=cJCyf3tVn9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/43436f3101de0f0b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Unbroken
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509854.mkv&play_token=SLjeeuOKie&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1ac7ec10917e26fb.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Coach Carter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509743.mkv&play_token=W56qaLchAF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/886e700d6d9fa474.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ 71 Into the Fire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509565.mkv&play_token=yWhfAM1XZZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3d1e97ac00dc3130.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Rising Hawk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=508930.mkv&play_token=PjxC5DKCNj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f24311a93922d256.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Der letzte Zug
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494966.mkv&play_token=vAEhIqbITV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/da71c4006cccebd3.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Land Of Mine
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494965.mkv&play_token=hgBFcl4U3N&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dfa0ff4055cb83bf.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Zookeeper's Wife
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494634.mkv&play_token=sCGexkoBMt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7b5d20b1153f4a8b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Sand Castle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494587.mkv&play_token=nGdeQSrZ7k&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4a6e004449b9991f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Cold Mountain
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=485655.mkv&play_token=L7dJ5HI3pg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c597498344a6aa20.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The lost Bladesman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=463712.mkv&play_token=kfZM6AJbid&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ed264ca1a5e65a51.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Krigen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=454767.mkv&play_token=d8B5va4gvx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5a12c5d42ee7e30a.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ King Richard
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=453123.mkv&play_token=gcYpCBN5mh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f785d1e9c03981bf.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Tirailleurs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=436105.mkv&play_token=4qCsmqReum&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/845aae3a96c06c11.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Hunley
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=423000.mkv&play_token=85O8sLwbYG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/baa9ad1113b83547.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Ask for Jane
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393546.mkv&play_token=MqvSb7LNLZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/227230ea89f41a53.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ All Is True
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393537.mkv&play_token=2EXGEBsyoL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3ce4bfd308617019.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Grenzeloos Verraad [NL GESPROKEN]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=389870.mkv&play_token=MOvK4sfUb9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d5c1abe3364d215.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Son of Saul
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=388507.mkv&play_token=FJXKcSocNT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5e2f8f95eb27a4f4.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Waiting for the Barbarians
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345467.mkv&play_token=5W3Zmflekk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/98f7c00d619e4a15.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Tesla
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344279.mkv&play_token=G9tBQSQ3bG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/15028a273db68a71.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Лепа села  лепо горе
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344209.mkv&play_token=GepwY04rZj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/20473d2621bd61e0.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Niet Schieten
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344174.mkv&play_token=VdlIliOyFP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6073f212772593f8.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Несокрушимый
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344171.mkv&play_token=O20r0roEQj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cf6ce21dabf422f9.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Moffie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335125.mkv&play_token=LYfhWiDHEl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/06a5e55ab919e836.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Greyhound
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335003.mkv&play_token=bOrUaqrFEB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6eed62cbae3a3f17.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Emperor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334964.mkv&play_token=JnK5Fji1OM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a4e61bad984ba8a4.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ A War Within
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334766.mkv&play_token=nj9OFfK72M&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ab6a8391cfaba429.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ A Call to Spy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334748.mkv&play_token=WnDJRBkoZe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d514103b028a64a7.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Good Traitor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329423.mkv&play_token=HcP5bkPLMb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3901cd2c7cb579e7.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Doors
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329416.mkv&play_token=zCpSU72dHg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f9d1ee76eda64618.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Wolves of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329042.mkv&play_token=9sQciRHl5E&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/41da1cf8c6182d6e.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Battle at Lake Changjin: Water Gate Bridge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329027.mkv&play_token=SXwT9dQ6dI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/acfb68d98db14afe.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Merry Christmas  Mr. Lawrence
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328948.mkv&play_token=acOHuOBWfT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc34d97314aba9ad.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Lost Transport
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328924.mkv&play_token=BPJ70p3h72&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f3eb489b090a73f9.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Leave No Traces
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328918.mkv&play_token=O62H9mmSHr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7a931f1062625a20.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Delicious
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328831.mkv&play_token=LgT3w6yRIe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9599e439683a740b.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Sisu
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322819.mkv&play_token=46gYu16Rtp&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b147b0ae399fd3a0.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Saltwater: The Battle for Ramree Island
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322800.mkv&play_token=pF7xcQLyAN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ab57d044290f72da.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Radium Girls
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322774.mkv&play_token=uE60Uzpd8M&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5787310d240e4b01.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Once In The Desert
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322736.mkv&play_token=Nd6LEDJCmu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/62b5767f605b6d4c.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Lost Transport (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322129.mkv&play_token=jwbUdSpDOl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/934e555d8cf66f92.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Lamborghini: The Man Behind the Legend
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322109.mkv&play_token=5Y9LEc0hyY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b181a02cc9de6b2e.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Jarhead 3: The Siege
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322070.mkv&play_token=9Egh8vQO46&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/903f3278617c5277.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Jarhead 2: Field of Fire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322069.mkv&play_token=qOvpaJTpWO&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5beb45daa614c4ef.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Jarhead
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322068.mkv&play_token=eTD9swJHLa&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6f7d2506d2910ee1.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Photographer of Mauthausen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=318605.mkv&play_token=ksAwBtd5MZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b4431d205fbc871e.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Legend of Tomiris
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=318576.mkv&play_token=bSaxXEDkOE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/172bf7e6e67dae11.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Eternal Road
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=318538.mkv&play_token=nglc7ij0rb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ab72746fdf8ddd71.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Sully
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=317451.mkv&play_token=sRqkQTc4n1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d85fb532504502e4.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Minamata
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=313956.mkv&play_token=1OqWz3axYv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fc19e2e36b147f0c.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Warsaw 44
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=313949.mkv&play_token=m5mlHnlVMp&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4b6070bd701472fe.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Margrete: Queen of the North
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=313939.mkv&play_token=a3QbLCrRmr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3855a79247ce0cdb.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Laugh or Die
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=313908.mkv&play_token=HP6275XVCL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0e8a66ec6cb087da.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Ploy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=313901.mkv&play_token=8uhofeBdmC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ac0119d8baa3c6cf.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Kalashnikov (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=313883.mkv&play_token=ktePaRj5AX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9c0a099a58c6302f.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Judas and the Black Messiah
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=313865.mkv&play_token=JzeSQ1fnyn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8586246bacf5949e.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Bitter Herb
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312621.mkv&play_token=EJ4ojmmRLs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/969d8e4a7e789846.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Mother at War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312520.mkv&play_token=k8A9bFA6Wn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4d803cc12aa7dcbb.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Downfall
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312477.mkv&play_token=UGVOrT7wJn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ee07c5c713ffee7d.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Betrayed
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312476.mkv&play_token=2Mevbgk5xp&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f92045cc9b64b806.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ The Silent Raid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312456.mkv&play_token=X22xzjSnBF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/07cf5d8ceb6358bd.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ Chernobyl: Abyss
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312383.mkv&play_token=4XvsAWixxM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5b5c47ce8b8f6a39.jpg" group-title="NL┃ HISTORY ┃ OORLOG",NL┃ 12 Mighty Orphans
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312240.mkv&play_token=4s6Lm4JYra&type=movie

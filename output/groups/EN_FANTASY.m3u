@@ -1,29 +1,997 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ogsjMXr9xzi0sZ8BcgiaJAg85n6.jpg" group-title="┃EN┃ FANTASY",┃EN┃ You Wish! (2003)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646348.mkv&play_token=3txOy2vOR3&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xinf6K25syd6NxcMGnkpwRm6fFq.jpg" group-title="┃EN┃ FANTASY",┃EN┃ Tales of Beatrix Potter (1971)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646337.mp4&play_token=14qhic4XjY&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vNzWJwVqjszWwXrA7ZfsrJmhgV9.jpg" group-title="┃EN┃ FANTASY",┃EN┃ A Monster Calls (2016)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646278.mkv&play_token=7iaUNYtMNW&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rp5JPIyZi9sMob15l46zNQLe5cO.jpg" group-title="┃EN┃ FANTASY",┃EN┃ A Ghost Story (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646274.mkv&play_token=whVd3J2Ope&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yDHwo3eWcMiy5LnnEnlGV9iLu9k.jpg" group-title="┃EN┃ FANTASY",┃EN┃ Blade II (2002)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1644474.mkv&play_token=PbIYdnkszS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1BBzsThIZ06UmjZ3rChYGZhJtFQ.jpg" group-title="┃EN┃ FANTASY",┃EN┃ Bedknobs and Broomsticks (1971)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1644450.mkv&play_token=BhFbjs8uIo&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AdbQsFB8pS090l0NO3uBtLZy2zw.jpg" group-title="┃EN┃ FANTASY",┃EN┃ Carnival of Souls (1962)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1639850.mkv&play_token=SvCkjay5mn&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nR45cHDKIU0mCtWS6emVskYjBai.jpg" group-title="┃EN┃ FANTASY",┃EN┃ Adventures Into the Woods: A Sexy Musical (2012)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1639805.mkv&play_token=A3RxtgRwOc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4r1cHzhksHO3u1QS1Ct9mId7kQL.jpg" group-title="┃EN┃ FANTASY",┃EN┃ Xanadu (1980)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613526.mkv&play_token=zvG0EOF2hS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/92CHDYkCMV4tfNoViWyKl8SFoK3.jpg" group-title="┃EN┃ FANTASY",┃EN┃ Donovan's Echo (2011)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613497.mkv&play_token=mnR57OkHwa&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg" group-title="┃EN┃ FANTASY",┃EN┃ Doctor Strange (2016)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613493.mkv&play_token=BMjoG4FoZz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h6SF7r9z7hbWTJW1GM0VRUIvwUn.jpg" group-title="┃EN┃ FANTASY",┃EN┃ The Crown and the Dragon (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613467.mkv&play_token=bM7OAUutQN&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AgezMjwwGt9bgSagC64W6C4o4xs.jpg" group-title="┃EN┃ FANTASY",┃EN┃ Etoile (1989)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612477.mkv&play_token=yohzOgX94q&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5ciO16x4LQ7uhy854YHvQuQvHU9.jpg" group-title="┃EN┃ FANTASY",┃EN┃ DragonHeart (1996)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612453.mkv&play_token=DA7z5CipMZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ctDK5B0uR2gre2PxQSSkJZFmh.jpg" group-title="EN┃ FANTASY",EN┃ Twitches (2005)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2357947.mkv&play_token=fZUvOREJga&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v1ciDCWMG47gdT4kMyjyQbnLQQn.jpg" group-title="EN┃ FANTASY",EN┃ Underworld: Blood Wars (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351535.mkv&play_token=Vam3MesuHK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/inTKQni4YW8syrfgnXHwzmNeSo4.jpg" group-title="EN┃ FANTASY",EN┃ Turbo (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351532.mkv&play_token=vGTwEAIi04&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l8cwuB5WJSoj4uMAsnzuHBOMaSJ.jpg" group-title="EN┃ FANTASY",EN┃ The Tree of Life (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351495.mkv&play_token=zNoEga2ARU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oC1wcIY9VECwRkRd6nS4DSHVrMR.jpg" group-title="EN┃ FANTASY",EN┃ The Princess and the Pea (2002)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351474.mkv&play_token=j0xAmV1Gji&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oMgBX4uqF1VIz95tD4iJggz6Ceh.jpg" group-title="EN┃ FANTASY",EN┃ The Cobbler (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2347530.mkv&play_token=3ApujFlvs7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gWebyRvPFChtDBk14QJ7HFv4APo.jpg" group-title="EN┃ FANTASY",EN┃ The Borrowers (1997)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2347510.mkv&play_token=jCO0gy4dvT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pvGkoNV0WnfcmJq3iJMNLFGoeZj.jpg" group-title="EN┃ FANTASY",EN┃ The Amazing Transplant (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2347489.mkv&play_token=Te60o8Devk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f8lxrcMx98AuvlLSb2hPkz0CuH0.jpg" group-title="EN┃ FANTASY",EN┃ Santa Claus Conquers the Martians (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2343649.mkv&play_token=Wgn37t453y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5G3q3OvulFTnFdiouaZdD8wjtIc.jpg" group-title="EN┃ FANTASY",EN┃ Seconds (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2343590.mkv&play_token=zHQO3w3bvW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AiJRCzcZSVs9xPHoEKZRp80TyTA.jpg" group-title="EN┃ FANTASY",EN┃ My Little Pony: Equestria Girls - Legend of Everfree (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336004.mkv&play_token=wdJdEJmBdN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8AYQ7vyUI2HVLEKH7niFvJ1AdZp.jpg" group-title="EN┃ FANTASY",EN┃ Little (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2335972.mkv&play_token=Gi50ljGU95&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/21hS8mD8uxBVvf8xVYR30LbbmPO.jpg" group-title="EN┃ FANTASY",EN┃ Hellboy (2004)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2331595.mkv&play_token=cQs6viqWiM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zO0Wdrxnhx3KoJEvychSmnY3urC.jpg" group-title="EN┃ FANTASY",EN┃ Hellboy II: The Golden Army (2008)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2331594.mkv&play_token=MDc3ex7lw0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1pNOm8XQbzbXiRbNVqHpzjPtN3d.jpg" group-title="EN┃ FANTASY",EN┃ Wound (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2307527.mkv&play_token=9DeUGLgGtQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ktooqDA03w6miqXSVeC0lZsnUNM.jpg" group-title="EN┃ FANTASY",EN┃ With A Kiss I Die (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2303833.mkv&play_token=zvUPvuw6rf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1yb89Er5FyBoAWR1RUIA1p3BNid.jpg" group-title="EN┃ FANTASY",EN┃ Wishmaster 2: Evil Never Dies (1999)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2303828.mkv&play_token=qa77a4PL48&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wXymWZpjkeHUIi0G2YZYdcO1OH0.jpg" group-title="EN┃ FANTASY",EN┃ Wicked Little Things (2006)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2303813.mkv&play_token=7aK41ZijcF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b5pIUsGll0418NyfNA5eYCI9aoK.jpg" group-title="EN┃ FANTASY",EN┃ The Sorcerer's Apprentice (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2292795.mkv&play_token=j1VfLZUWfQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5UYFGPDGFIPGlO4vU1dqzJi3MNd.jpg" group-title="EN┃ FANTASY",EN┃ The Void (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2287260.mkv&play_token=lk8wOm4Z0e&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rZovzd9Oz3fQChXdKo3aT7EUVkj.jpg" group-title="EN┃ FANTASY",EN┃ The Spirit (2008)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284787.mkv&play_token=spFaIlSHFo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5Y9lOzZGbQk09menTCBNGJDxVaP.jpg" group-title="EN┃ FANTASY",EN┃ The Singing Ringing Tree (1957)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284777.mkv&play_token=uCj5lFFcNx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wcZ21zrOsy0b52AfAF50XpTiv75.jpg" group-title="EN┃ FANTASY",EN┃ The Seventh Seal (1957)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284772.mkv&play_token=uh9UXkA6q7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9jpDjrRyvv9Nw0piXOpHHQTfxw9.jpg" group-title="EN┃ FANTASY",EN┃ The Rescuers (1977)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284759.mkv&play_token=z0kA96XyPJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yprv5PbnEksoVj2v6XEnDBg9joR.jpg" group-title="EN┃ FANTASY",EN┃ The Princess and the Frog (2009)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284750.mkv&play_token=jpJagaTpnX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kdAuVFP63XXxnb983ry2pLCKd9S.jpg" group-title="EN┃ FANTASY",EN┃ The League of Extraordinary Gentlemen (2003)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284735.mkv&play_token=FUXMtcKu8C&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2FC9L9MrjBoGHYjYZjdWQdopVYb.jpg" group-title="EN┃ FANTASY",EN┃ The Princess Bride (1987)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284729.mkv&play_token=8e5GEygbEa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sqbtTl02wRkmLu7dVpI90T039wW.jpg" group-title="EN┃ FANTASY",EN┃ The Santa Pups (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284727.mkv&play_token=icQIwN3LdO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9vPDY8e7YxLwgVum7YZIUJbr4qc.jpg" group-title="EN┃ FANTASY",EN┃ The Nutcracker and the Four Realms (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282921.mkv&play_token=ahZndAKfWO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lbjFWKfe8WdS8Pj6WVPlyEKeVEo.jpg" group-title="EN┃ FANTASY",EN┃ The Medallion (2003)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282903.mkv&play_token=DWjlB3ygwy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dwXmOYJVM1VIkkSXHY5zYSaLJLC.jpg" group-title="EN┃ FANTASY",EN┃ The Lighthouse (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282885.mkv&play_token=Vnf6TYfQrP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1O9jUvqkHaGBMVRyOJz1AlkmALW.jpg" group-title="EN┃ FANTASY",EN┃ The Illusionist (2006)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282860.mkv&play_token=picQUJENRe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lGi5yio4pdDz5PkSeZCbnMQz5vK.jpg" group-title="EN┃ FANTASY",EN┃ The Haunted Mansion (2003)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2276500.mkv&play_token=YCLTbFroEV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/suQ6zQGOWRWjWKWMoxFlAVcwBjQ.jpg" group-title="EN┃ FANTASY",EN┃ The Gaelic King (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2276476.mkv&play_token=z580lDgFMp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/grAI6PofWfdW41bNUY5uKRiLn4z.jpg" group-title="EN┃ FANTASY",EN┃ The Asphyx (1972)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2254696.mkv&play_token=7jhhZ9LM4u&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5sAxThhLhsQSf4mjrIGHqfKlaAy.jpg" group-title="EN┃ FANTASY",EN┃ The 5 000 Fingers of Dr. T. (1953)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2244374.mkv&play_token=A6lOna7mtr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yd2MN9zA30eGjf89DaaNoUXbRNp.jpg" group-title="EN┃ FANTASY",EN┃ Stay Tuned (1992)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2217510.mkv&play_token=ZamtT0gghb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dnQRqMY9Gtujp8ZxHOZxBWj9zau.jpg" group-title="EN┃ FANTASY",EN┃ Skinford: Chapter Two (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2194730.mkv&play_token=H1LsLIdkMB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ehXtB1jlMx8FBlsX9JLhSQkvlZp.jpg" group-title="EN┃ FANTASY",EN┃ Southbound (2015)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2194707.mkv&play_token=aM9TRXNnCr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4SexGGQzI26E269tfpa80MZaGV.jpg" group-title="EN┃ FANTASY",EN┃ Shrek the Third (2007)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2180087.mkv&play_token=ApTNgt3BXx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q4lZrHWTWuybb6pzMucj1c0ngCW.jpg" group-title="EN┃ FANTASY",EN┃ Shallow Hal (2001)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2166595.mkv&play_token=v7ApQupP2h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8BYZEKB0BQkbniS1WRzPaU38cmp.jpg" group-title="EN┃ FANTASY",EN┃ Santa Claus Is Comin' to Town (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2158136.mkv&play_token=CFsWcOqH79&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aXASsMZ96szEoK593ZNcYqHAd65.jpg" group-title="EN┃ FANTASY",EN┃ Santa Baby 2 (2009)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2158135.mkv&play_token=K4AkMIJ4Ht&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYyE0CGacE_Q23JnlZlus6YmKncHYFr-z8c0Olj1Rjh5kVJEHQw5tLZnA&s=10" group-title="EN┃ FANTASY",EN┃ Sacred Earth (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149804.mkv&play_token=xSjiyulEwX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/betExZlgK0l7CZ9CsCBVcwO1OjL.jpg" group-title="EN┃ FANTASY",EN┃ Roald Dahl's The Witches (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149764.mkv&play_token=32DnWniQbE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/udfo8pGNTPYYvdirGZveam0SZYg.jpg" group-title="EN┃ FANTASY",EN┃ Red Sonja: Queen of Plagues (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148690.mkv&play_token=jAF9Xk7iGP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kZq20LaX1WyVAuBem3zKhK9vh5j.jpg" group-title="EN┃ FANTASY",EN┃ Red Roses of Passion (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148688.mkv&play_token=19tvEnZd7T&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rS0kByPD4YF8pQ85KjzMdGiu7Xf.jpg" group-title="EN┃ FANTASY",EN┃ R.I.P.D. (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148654.mkv&play_token=DWR1kpdF6e&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/soOH148Wi2nrjT3NYiPhFHuKeZ1.jpg" group-title="EN┃ FANTASY",EN┃ Queens of Evil (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148651.mkv&play_token=gdiuCSQEB3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gx7Gej5Srp3E13oqy1Kghtox2VZ.jpg" group-title="EN┃ FANTASY",EN┃ Pumpkinhead (1988)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148641.mkv&play_token=t6uWa1Aibj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/blUFdldqZ4JXqlhITXnzJ1eEjhh.jpg" group-title="EN┃ FANTASY",EN┃ Puffs: Filmed Live Off Broadway (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148640.mkv&play_token=MaG6mUDnFY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/95rYK0G003rj8WDavXslmTO4pRE.jpg" group-title="EN┃ FANTASY",EN┃ Photographing Fairies (1997)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2146570.mkv&play_token=EDVfcGeFcy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kUThHZFYM6mEH3REIQ76BGMdkAi.jpg" group-title="EN┃ FANTASY",EN┃ Pete's Christmas (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2146560.mkv&play_token=0FlwNA3Jmj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fJJOs1iyrhKfZceANxoPxPwNGF1.jpg" group-title="EN┃ FANTASY",EN┃ Peter Pan (1953)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2146557.mkv&play_token=kXAeLWodBC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7V1N8vMPNDw6be3MDiA4DC0s4Bv.jpg" group-title="EN┃ FANTASY",EN┃ Paradise Hills (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2146521.mkv&play_token=TMlmn3mbaU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w8i0mZR7MEL7c3bXSsuYg7VJsew.jpg" group-title="EN┃ FANTASY",EN┃ Pan (2015)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2145515.mkv&play_token=l6TYdz8igw&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Orgy of the Dead (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2145496.mkv&play_token=ZpevjuP9oI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Ninjago: Masters of Spinjitzu - Day of the Departed (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144433.mkv&play_token=6bqhNGz2ZG&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ n[eon] (2002)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144429.mkv&play_token=3AqQiqmqTo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Ninja III: The Domination (1984)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144427.mp4&play_token=VoHbDA6E6H&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Neither the Sea Nor the Sand (1972)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144397.mkv&play_token=DQ4NpwIjbY&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Mutant War (1988)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144368.mkv&play_token=eYflnXxLr7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Mr. Destiny (1990)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2143353.mkv&play_token=gQTRl17Jqt&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Morning Star (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2143346.mkv&play_token=VFRCARutt8&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Miracle on 34th Street (1994)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2143321.mkv&play_token=VdyHxgZ8GT&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Magical Mystery Tour (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2142454.mkv&play_token=Ptudo3qaLw&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Look Away (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2142408.mkv&play_token=WZQJiasQhe&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Like Father Like Son (1987)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2142383.mkv&play_token=BDkbS6kC43&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Larger Than Life (1996)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2140864.mkv&play_token=DouH14OFre&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Lara Croft: Tomb Raider - The Cradle of Life (2003)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2140863.mkv&play_token=MFVQIhHyNw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lHlnxKL5GbgRibyRFI7n1Ey850i.jpg" group-title="EN┃ FANTASY",EN┃ King Kong (1933)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2140829.mkv&play_token=cRFho4uwNq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3vvf9PwkvuwjkLh1KCupw7wXEIc.jpg" group-title="EN┃ FANTASY",EN┃ Jungle Woman (1944)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2139676.mkv&play_token=uWszp4Gf0J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mCO4gU1lkViGXTkoRBEYrvjDIJu.jpg" group-title="EN┃ FANTASY",EN┃ Idle Hands (1999)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2138188.mkv&play_token=GBfT1Wwg9p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cvit6HDbXHE6W5kGPd47jd0wthQ.jpg" group-title="EN┃ FANTASY",EN┃ I Kill Giants (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133807.mkv&play_token=5kcbqcNmZh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg" group-title="EN┃ FANTASY",EN┃ How to Train Your Dragon (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133784.mkv&play_token=fGy7FD2Vjo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d13Uj86LdbDLrfDoHR5aDOFYyJC.jpg" group-title="EN┃ FANTASY",EN┃ How to Train Your Dragon 2 (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133783.mkv&play_token=Olscscm5ab&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lNccd2pcBxbWe6bbe0HmrrcToQu.jpg" group-title="EN┃ FANTASY",EN┃ Hell-Bound Train (1930)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130559.mkv&play_token=EEwp80d9hi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iGoXIpQb7Pot00EEdwpwPajheZ5.jpg" group-title="EN┃ FANTASY",EN┃ Harry Potter and the Deathly Hallows: Part 1 (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130549.mkv&play_token=vr83WGJaad&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4brb3rtSdafSXV1QMS75gbqcl3W.jpg" group-title="EN┃ FANTASY",EN┃ Harmony (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130543.mkv&play_token=s01mJ1oFs4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/12DpWfDhBacOE09wJgR75rwCVUH.jpg" group-title="EN┃ FANTASY",EN┃ Griff the Invisible (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2130501.mp4&play_token=rUx8v890pk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6s62vGYV5PJhGTKWirG7AKPsQ7s.jpg" group-title="EN┃ FANTASY",EN┃ Ghoulies III: Ghoulies Go to College (1990)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2127722.mkv&play_token=JAI2OM9cdo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w9RaPHov8oM5cnzeE27isnFMsvS.jpg" group-title="EN┃ FANTASY",EN┃ Ghost (1990)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2127713.mkv&play_token=aJtCh0FeXM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gADRX5uks0nIsgEzwNpkCIHukBN.jpg" group-title="EN┃ FANTASY",EN┃ G.I. Joe: The Movie (1987)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2127697.mkv&play_token=iIhAzylxAg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bx8OVOBn5WP9TJJuOpRzyMCdzzb.jpg" group-title="EN┃ FANTASY",EN┃ Futurama: Bender's Game (2008)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2127692.mkv&play_token=SSuqKR4983&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jo6ItNdatsIJuIN6WNXI94q74Yq.jpg" group-title="EN┃ FANTASY",EN┃ Freedom Fighters: The Ray (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2127538.mkv&play_token=wPbPHohysC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8kHZmN4Ao70LTgaiUti23Zl7fFq.jpg" group-title="EN┃ FANTASY",EN┃ Freaky Friday (1976)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2127535.mkv&play_token=0dw0G5OeWy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/RvUPLEJ3oRJnu9xhY73kBC31o3.jpg" group-title="EN┃ FANTASY",EN┃ Felix the Cat: The Movie (1988)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2118565.mp4&play_token=mnX7dQr3Gd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4UnME3icxSspwL0UoGZNSyyp7Xs.jpg" group-title="EN┃ FANTASY",EN┃ Every Day (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2118534.mkv&play_token=yiZzBjhj0J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Z4dAOxjAHTUZO6DJ2WVAsxzwe3.jpg" group-title="EN┃ FANTASY",EN┃ Elektra (2005)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113710.mkv&play_token=YevOlGiqJN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tLCsyHLHhTbzKzsL3IcBNyDKlZm.jpg" group-title="EN┃ FANTASY",EN┃ Dungeons & Dragons (2000)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113690.mkv&play_token=jkNElDJtQv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sgOXOQyPIjeMi1bnWu1r0CzLsZD.jpg" group-title="EN┃ FANTASY",EN┃ Dragons: Dawn of the Dragon Racers (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113674.mkv&play_token=vt73n2zqqT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wdHFzsyPWl9Qk6nAkSDeZdfsC6A.jpg" group-title="EN┃ FANTASY",EN┃ Dr. Caligari (1989)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113670.mkv&play_token=kCEYVtHGCa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iQey3UeqU4uQzr82GQJ1pZMwe40.jpg" group-title="EN┃ FANTASY",EN┃ Don't Kill It (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113667.mkv&play_token=HvcZHLkKny&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oxhHl2YokTqcP44QK5tiTgjgLgk.jpg" group-title="EN┃ FANTASY",EN┃ Dogma (1999)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113661.mkv&play_token=TW81yyvpaW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wqkWrOFtYnZSvIMu8Lsmz7WIvKC.jpg" group-title="EN┃ FANTASY",EN┃ Bruce Almighty (2003)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2086525.mkv&play_token=AllqYIyL0l&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1XAuDtMWpL0sYSFK0R6EZate2Ux.jpg" group-title="EN┃ FANTASY",EN┃ Brave (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2086500.mkv&play_token=w0VFvb4JLk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j3Rs1fT2bpGTs1cRVtA1AlG9rNi.jpg" group-title="EN┃ FANTASY",EN┃ Born of Fire (1987)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2086480.mkv&play_token=4My9suIoL8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pbwXXBWDk3XPAZL61GCLVzl7yKt.jpg" group-title="EN┃ FANTASY",EN┃ Bloodstone: Subspecies II (1993)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2068786.mkv&play_token=yIJXbUg1Dt&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Bloodlust: Subspecies III (1994)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2068784.mkv&play_token=NPIocY1HMM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Black Moon (1975)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2068740.mkv&play_token=8h7qrLQF70&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Black Magic (1975)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2068738.mkv&play_token=8IzLRE4vTI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Beetlejuice (1988)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2062310.mkv&play_token=gEw9rFTOB0&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Beasts of the Southern Wild (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2062304.mkv&play_token=bMqvmQ3Xxb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Dear Babe (1995)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2053211.mkv&play_token=8bahidkro5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ All of Me (1984)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2048149.mkv&play_token=TOWIQFI8KG&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ A Midsummer Night's Dream (1968)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2042620.mkv&play_token=yb4mO3GbpD&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ 20 Years After (2008)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2028152.mkv&play_token=NUQHOalIf1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ 16 Wishes (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2028147.mkv&play_token=5kRUCOcP3P&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ You Wish! (2003)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646348.mkv&play_token=So5Pn32lkL&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Tales of Beatrix Potter (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646337.mp4&play_token=9VxmTJ2hvh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ A Monster Calls (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646278.mkv&play_token=cRoMmYNB1p&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ A Ghost Story (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646274.mkv&play_token=t6t2eIJ9jC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yDHwo3eWcMiy5LnnEnlGV9iLu9k.jpg" group-title="EN┃ FANTASY",EN┃ Blade II (2002)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1644474.mkv&play_token=ro7FTwvrd7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1BBzsThIZ06UmjZ3rChYGZhJtFQ.jpg" group-title="EN┃ FANTASY",EN┃ Bedknobs and Broomsticks (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1644450.mkv&play_token=1n8W3wXwxZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AdbQsFB8pS090l0NO3uBtLZy2zw.jpg" group-title="EN┃ FANTASY",EN┃ Carnival of Souls (1962)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1639850.mkv&play_token=0hKSnVszvY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nR45cHDKIU0mCtWS6emVskYjBai.jpg" group-title="EN┃ FANTASY",EN┃ Adventures Into the Woods: A Sexy Musical (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1639805.mkv&play_token=EnIxQRSf2K&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4r1cHzhksHO3u1QS1Ct9mId7kQL.jpg" group-title="EN┃ FANTASY",EN┃ Xanadu (1980)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613526.mkv&play_token=xLCWxnFBQa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/92CHDYkCMV4tfNoViWyKl8SFoK3.jpg" group-title="EN┃ FANTASY",EN┃ Donovan's Echo (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613497.mkv&play_token=j2c3BD7PEj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg" group-title="EN┃ FANTASY",EN┃ Doctor Strange (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613493.mkv&play_token=R4vNAdjh4h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h6SF7r9z7hbWTJW1GM0VRUIvwUn.jpg" group-title="EN┃ FANTASY",EN┃ The Crown and the Dragon (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613467.mkv&play_token=kTsR4srk7X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AgezMjwwGt9bgSagC64W6C4o4xs.jpg" group-title="EN┃ FANTASY",EN┃ Etoile (1989)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612477.mkv&play_token=H7qXFVKMBd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5ciO16x4LQ7uhy854YHvQuQvHU9.jpg" group-title="EN┃ FANTASY",EN┃ DragonHeart (1996)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612453.mkv&play_token=fOVMaoDiA1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ehsu0cjPtivGSHn0tuoFpRXKpuN.jpg" group-title="EN┃ FANTASY",EN┃ Monster High: Why Do Ghouls Fall in Love?
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1349804.mkv&play_token=czcoFTO4xZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5eKjZo8bGjzbEEw99Iy0hhLUQHF.jpg" group-title="EN┃ FANTASY",EN┃ Howard Lovecraft & the Frozen Kingdom
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1329835.mkv&play_token=N3ReQKNJQD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/brzpTyZ5bnM7s53C1KSk1TmrMO6.jpg" group-title="EN┃ FANTASY",EN┃ Percy Jackson & the Olympians: The Lightning Thief
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327018.mkv&play_token=XwY1GZ8oWn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1O9jUvqkHaGBMVRyOJz1AlkmALW.jpg" group-title="EN┃ FANTASY",EN┃ The Illusionist
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324621.mkv&play_token=dtTkth0MzS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2ohvyMPhvjftLrM6S6Ljr6QrL0u.jpg" group-title="EN┃ FANTASY",EN┃ The Hobbit
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324620.mkv&play_token=5OajmKUJLE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fSDOwpgG8WFB3rt4Fj7iJ0EQnNq.jpg" group-title="EN┃ FANTASY",EN┃ Tigers Are Not Afraid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1321420.mkv&play_token=Wxh2qEruUa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fhQoQfejY1hUcwyuLgpBrYs6uFt.jpg" group-title="EN┃ FANTASY",EN┃ Donnie Darko
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1319513.mkv&play_token=UurtFd2Un5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4SexGGQzI26E269tfpa80MZaGV.jpg" group-title="EN┃ FANTASY",EN┃ Shrek de Derde
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1306848.mkv&play_token=xt3qEnFztW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w8i0mZR7MEL7c3bXSsuYg7VJsew.jpg" group-title="EN┃ FANTASY",EN┃ Pan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1303097.mkv&play_token=V2fptGac6t&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zsnQ41UZ3jo1wEeemF0eA9cAIU0.jpg" group-title="EN┃ FANTASY",EN┃ Underworld
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1289438.mkv&play_token=bOUExGTAdT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/22YxmH8FHZGEVyBgKBNorVF4cqi.jpg" group-title="EN┃ FANTASY",EN┃ Alvin en de Chipmunks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1286794.mkv&play_token=JyHR5nesli&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hvV2rI60qOYELT7tHHLpxtafnBZ.jpg" group-title="EN┃ FANTASY",EN┃ The Santa Clause
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1286225.mkv&play_token=NkSWyC0Z2v&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vd0oIoWhEm8o7EpS0kV7RaV0Flf.jpg" group-title="EN┃ FANTASY",EN┃ Scooby Doo! Keert terug naar Zombie-eiland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1280193.mkv&play_token=0dOY81HuAv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b5pIUsGll0418NyfNA5eYCI9aoK.jpg" group-title="EN┃ FANTASY",EN┃ The Sorcerer's Apprentice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1275269.mkv&play_token=PRpfuIfE5M&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vjCdrK8gGRFnyuZb1j9BzgN2RaY.jpg" group-title="EN┃ FANTASY",EN┃ Strange Magic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1271760.mkv&play_token=2d9yqK9iWE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7IRy0iHdaS0JI3ng4ZYlk5gLSFn.jpg" group-title="EN┃ FANTASY",EN┃ Descendants 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1267633.mkv&play_token=icoOkw3Jks&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kiOc87AV2sDlZomxKQtJrvHETiZ.jpg" group-title="EN┃ FANTASY",EN┃ The Garden of Sinners: A Study in Murder (Part 2)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1259662.mkv&play_token=m9skTEALH3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lYfRc57Kx9VgLZ48iulu0HKnM15.jpg" group-title="EN┃ FANTASY",EN┃ Who Framed Roger Rabbit
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1257883.mkv&play_token=91EjOOu9AS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tlvwZ2s5OcLWzY0uYJ24GnrJMDJ.jpg" group-title="EN┃ FANTASY",EN┃ Because Men in Silk Shirts on Lagos Nights
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256886.mkv&play_token=UCr3VLZCr7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bQFFMMMupaCAdWcgnBjVVlbK5wq.jpg" group-title="EN┃ FANTASY",EN┃ Petey Wheatstraw
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256117.mkv&play_token=mvxysgwrHU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yn4ri4OJI29M6wvn2ziXhHd8EuX.jpg" group-title="EN┃ FANTASY",EN┃ The Heavenly Kid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1254713.mkv&play_token=n3yO8iPXuM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7uWSweoe5ykaxpEmXvzaEOHQFl7.jpg" group-title="EN┃ FANTASY",EN┃ Wolfhound of the Grey Dog Clan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1250530.mkv&play_token=qMXj9f5V9T&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/byRyjrldTk8HqvZZI6dJSOKzKIz.jpg" group-title="EN┃ FANTASY",EN┃ Café Midnight
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1247739.mp4&play_token=3uOOZoX8U6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kEq2JeXmaQGLxt8VmHCTe0lv46h.jpg" group-title="EN┃ FANTASY",EN┃ Max Magician and the Legend of the Rings
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1242280.mp4&play_token=Rc0qYtWUoE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eowzonDJMCuNXoJGVkP9Z7oCmiM.jpg" group-title="EN┃ FANTASY",EN┃ Before I Fall
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1240666.mkv&play_token=xTfw8r4Z80&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3kaWCY3pUNG7lHmjL6GM8FtATrF.jpg" group-title="EN┃ FANTASY",EN┃ Magic Candies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1235644.mkv&play_token=QEsw7HzNie&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ytaKNYpHdQnClTbWL2m19Xv6PXZ.jpg" group-title="EN┃ FANTASY",EN┃ The Beastmaster
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1232470.mkv&play_token=mbZlu4mqBM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1GuK965FLJxqUw9fd1pmvjbFAlv.jpg" group-title="EN┃ FANTASY",EN┃ Sleepy Hollow
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224781.mkv&play_token=hXzfL9bQ7m&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8T1UacG5YV063PDbaHH2RaqA6Wc.jpg" group-title="EN┃ FANTASY",EN┃ How to Get Ahead in Advertising
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224770.mkv&play_token=v6d7CB1q2d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pf0TdnITu380Zp8DMQx0jcwDsAS.jpg" group-title="EN┃ FANTASY",EN┃ Into the Woods
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1222533.mkv&play_token=5nw8xEBLQo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5sAxThhLhsQSf4mjrIGHqfKlaAy.jpg" group-title="EN┃ FANTASY",EN┃ The 5 000 Fingers of Dr. T.
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1221939.mkv&play_token=cIhJJk8S64&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7uWSweoe5ykaxpEmXvzaEOHQFl7.jpg" group-title="EN┃ FANTASY",EN┃ Wolfhound
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1218783.mkv&play_token=MQeYEmXTFq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uIO7iF6SQhLN7quQKFvmEB1gNca.jpg" group-title="EN┃ FANTASY",EN┃ When You Get to the Forest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1212456.mkv&play_token=i52wJmHuzZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dZM1tYuARngZdZMHSYPdU6zuA5N.jpg" group-title="EN┃ FANTASY",EN┃ Ninjago: Masters of Spinjitzu - Day of the Departed
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1210217.mp4&play_token=zawlqBFwGd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rQ7XUn0cxdA5EUh59yk4J6Nr87C.jpg" group-title="EN┃ FANTASY",EN┃ Warlock III: The End of Innocence
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1208476.mp4&play_token=0eatshrj2s&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5aOyriWkPec0zUDxmHFP9qMmBaj.jpg" group-title="EN┃ FANTASY",EN┃ Harry Potter and the Order of the Phoenix
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1208441.mkv&play_token=Vhqym49k5i&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3VAHfuNb6Z7UiW12iYKANSPBl8m.jpg" group-title="EN┃ FANTASY",EN┃ Snow White and the Seven Dwarfs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1201939.mkv&play_token=UzO5JCgc8q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xI5beD8Td79E2uZNAxgd1gWWOEd.jpg" group-title="EN┃ FANTASY",EN┃ Dogma
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1201429.mkv&play_token=6ClnteFAbC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mWRgBxm7twwntbrX0xZlY8lw3aV.jpg" group-title="EN┃ FANTASY",EN┃ Presto
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1190554.mkv&play_token=VLG2f4ofiQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wjdPrP08sC22mkdZF1wwLC7Uykm.jpg" group-title="EN┃ FANTASY",EN┃ The Blue Rose
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=847868.mp4&play_token=0nmc0s0sak&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8fa92FnbWJ1yBEpJwjdqCHII5D1.jpg" group-title="EN┃ FANTASY",EN┃ Thelma the Unicorn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=796952.mkv&play_token=Wvn22T4dcV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/paG0O9cVcoQcXpNG8Nf0AnL7VWE.jpg" group-title="EN┃ FANTASY",EN┃ Lost River
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629931.mp4&play_token=55ncBAA4n8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jCY8uJ80xlO2ApfrsB8s2gzyiBX.jpg" group-title="EN┃ FANTASY",EN┃ Lost Horizon 1937
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629930.mkv&play_token=L8zQozcNCB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/94g3Mt3qJxh6CmQ3J38CHUiMnJe.jpg" group-title="EN┃ FANTASY",EN┃ Under the Mountain
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629719.mp4&play_token=YlsHDTsjw6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="EN┃ FANTASY",EN┃ Voodoo Academy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629733.avi&play_token=KJqaRh2vEC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tZNMuNe5EQiV7VUNbDmE9ovBln.jpg" group-title="EN┃ FANTASY",EN┃ The Northlander
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629627.mp4&play_token=0VpAhp4Umq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ The Kung Fu Cult Master
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629588.mp4&play_token=41vDt5PKN3&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ The Hallow 2015
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629575.mkv&play_token=pX8OBGK6MR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ The Gingerdead Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629571.avi&play_token=2wS8aRZ2ui&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Son of Ali Baba
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629489.mp4&play_token=965LPCrMnF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Shanks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629461.mkv&play_token=6jAgaQQ3Ee&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Riverworld
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629444.mkv&play_token=QXB9OPwQNt&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Medium Raw
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629300.avi&play_token=MyQ41hANzc&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Hulk vs. Thor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629191.mkv&play_token=6jmRrQJ71x&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Heart and Souls
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=629163.mkv&play_token=YXVE6kZmNm&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ First Squad: The Moment of Truth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628925.mkv&play_token=XdO9RL4CFY&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Fire and Ice: The Dragon Chronicles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628923.mkv&play_token=f9COE4kdbD&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Dreamchild
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628879.mp4&play_token=92byJE9tzu&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Dagon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628816.mkv&play_token=qgL2Ag6ggP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Lady in the Water
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628766.mkv&play_token=Z10AN8NxsI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lHlnxKL5GbgRibyRFI7n1Ey850i.jpg" group-title="EN┃ FANTASY",EN┃ King Kong 1933
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628717.mkv&play_token=8O5TNxnGXw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mUvikzKJJSg9khrVdxK8kg3TMHA.jpg" group-title="EN┃ FANTASY",EN┃ Kate & Leopold
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628658.mkv&play_token=BCkO3t3y8P&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9jSI7saUX9Qz0JLh19jX2ulEwL7.jpg" group-title="EN┃ FANTASY",EN┃ Jack the Giant Slayer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628603.mp4&play_token=LFq2j1RWZg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xNIz1UpNUywSjecaPsJHJG6Ilb3.jpg" group-title="EN┃ FANTASY",EN┃ Howl's Moving Castle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628580.mp4&play_token=lp8NPG999b&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t6HqXGne1LkRShTot23Hhlm3z5e.jpg" group-title="EN┃ FANTASY",EN┃ Hogfather
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628526.mp4&play_token=z0MFLxZQjp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7HlhufckAoQb1yIu3FNu339Iuv4.jpg" group-title="EN┃ FANTASY",EN┃ Nutty Professor II: The Klumps
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628518.mp4&play_token=IOxjXOxFeZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1J0eisyWjmaZLXYDszjWbNpnKt9.jpg" group-title="EN┃ FANTASY",EN┃ Northpole
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628497.mkv&play_token=hbX8eLBp68&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m5prAaca3ioy8zXQyR9VPxH2RHb.jpg" group-title="EN┃ FANTASY",EN┃ Nine Lives
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628466.mkv&play_token=QoDa8FFwIg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ztWc4QvzEatqhGnQT98FsICc8rD.jpg" group-title="EN┃ FANTASY",EN┃ Ne Zha
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628422.mkv&play_token=U0T4sWGflb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j9zWPwaHDWE3K1Mb5RNahzwd3KY.jpg" group-title="EN┃ FANTASY",EN┃ Nanny McPhee
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628402.mp4&play_token=Nzui3uKPkl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8fT8cttGyXx36P24W0tum2QxsLf.jpg" group-title="EN┃ FANTASY",EN┃ Warriors of Virtue
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628105.mkv&play_token=NXxIvxX5Dk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5iVQbpRawfLg8hktqkAnZFAqnZp.jpg" group-title="EN┃ FANTASY",EN┃ Theresa & Allison
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628032.mp4&play_token=UuX5tRtR54&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/osMONnDvj0QLSOR0pQR3HwVCVSG.jpg" group-title="EN┃ FANTASY",EN┃ The Undead
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=628017.mkv&play_token=HhmV9cC4C7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/50UbuHsYlG03ULLW0Jw4PXxaMbT.jpg" group-title="EN┃ FANTASY",EN┃ The Muse 1999
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=627921.mp4&play_token=kVnBo9pzxe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yU4iGGvG51mHj8MOQICdw6ABXzQ.jpg" group-title="EN┃ FANTASY",EN┃ The Meteor Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=627916.mp4&play_token=rjkQwC3V3b&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/34IyXcl44VG9VVEps0rBgNo9jQb.jpg" group-title="EN┃ FANTASY",EN┃ The Keeping Hours
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=627845.mkv&play_token=K9cMecupAp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jqQfKmqR2qXjEjJ2F0cH5DbwIGv.jpg" group-title="EN┃ FANTASY",EN┃ The Haunting Hour: Don't Think About It
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626292.mkv&play_token=9Fa0Q87oTf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fPtlCO1yQtnoLHOwKtWz7db6RGU.jpg" group-title="EN┃ FANTASY",EN┃ The Fifth Element
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626256.mkv&play_token=FY7Lmqkvqq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/31ykUoOS2RNdARk3B8z3y25gD8b.jpg" group-title="EN┃ FANTASY",EN┃ The Adventurer: The Curse of the Midas Box
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626155.mp4&play_token=tRdirEkfHT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qvwl9p8UOKeRqVZaVCukFKj9zkf.jpg" group-title="EN┃ FANTASY",EN┃ Tamara
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626124.mp4&play_token=642Qt18ozB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mnAhpPUJKbb3HClRSN0mx8qIxtF.jpg" group-title="EN┃ FANTASY",EN┃ Sleeping Beauty 1959
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626035.mp4&play_token=PGUKkyxHPR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3wHzoF0C6taZ9gLz6NRnHdfpzTn.jpg" group-title="EN┃ FANTASY",EN┃ Skinwalkers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=626028.mkv&play_token=WN4oOAkbKo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dc70oCMrHE8hE9EOGdYZ7GjPZfn.jpg" group-title="EN┃ FANTASY",EN┃ One & Two
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625934.mp4&play_token=3d8xgN801F&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vQ6DTkuQn4rc1oYlOjcvL6xnCAx.jpg" group-title="EN┃ FANTASY",EN┃ Merlin and the War of the Dragons
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625876.mp4&play_token=S6TrrDhiKH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rLiYy3ipKeTk5YurD6nxFaZ1DIN.jpg" group-title="EN┃ FANTASY",EN┃ It Happened Tomorrow
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625736.mp4&play_token=NQPAO1RwdX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8wy0peTDb2Zrdecely80hOyAPv8.jpg" group-title="EN┃ FANTASY",EN┃ Alias Nick Beal
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625590.mkv&play_token=BNn0l1XTVj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oCDBwSkntYamuw8VJIxMRCtDBmi.jpg" group-title="EN┃ FANTASY",EN┃ Daredevil
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625554.mkv&play_token=hGwetzih1V&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/siFxgY4cxa9v1Q5WJdqfumiruEe.jpg" group-title="EN┃ FANTASY",EN┃ Cry Wilderness
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625540.mkv&play_token=zcSe4HWP7D&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Blood Tea and Red String
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625430.mp4&play_token=wO86MnRlKk&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Highway to Hell
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625388.mp4&play_token=hu9eQEE57q&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Hell & Back
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625379.mp4&play_token=i14ow2bcfg&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Dorian Gray 2009
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625246.mkv&play_token=KrX9JhewH9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ The Pied Piper 1972
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625132.mkv&play_token=IxvYwlW5Va&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Wilder Napalm
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=625092.mp4&play_token=zenlvRnpxe&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Transylvania Twist
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624998.avi&play_token=3TvgoMFLyo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Thunder Rock
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624970.mkv&play_token=PEupBjUtB8&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Theodore Rex
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624953.avi&play_token=Gg0srKZZci&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ The Luck of the Irish 1948
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624935.mp4&play_token=B4tx346k5L&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ The Love Letter 1998
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624934.mp4&play_token=Cr7rAxMh6I&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ The Ghost and Mrs. Muir
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=624829.mkv&play_token=ng3LoP2w4I&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ The Apple
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623813.mp4&play_token=WzyP49jB30&type=movie
+#EXTINF:-1 tvg-logo="" group-title="EN┃ FANTASY",EN┃ Teen Spirit
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623784.mp4&play_token=cALqUhJE7H&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i4D8d6cpEbqEwcSUNPDgWOB36Qz.jpg" group-title="EN┃ FANTASY",EN┃ Slipstream 2007
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623708.mkv&play_token=KwkVtCPrfQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/poCvHBAFdWwbZO7k8UEAw6SjmSx.jpg" group-title="EN┃ FANTASY",EN┃ Ninja III: The Domination
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623485.mkv&play_token=dISTbwqPbE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qJVHrTJtGsSrWFNzVmKaoC71v33.jpg" group-title="EN┃ FANTASY",EN┃ Neverwas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623462.mp4&play_token=YUFnldLDia&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2nt0095grCSepz6xU24a5yP5mwc.jpg" group-title="EN┃ FANTASY",EN┃ Leprechaun 4: In Space
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623348.mp4&play_token=jU7aScvf9M&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k6kXq27UVxf7zGCWSvygYYIp9eP.jpg" group-title="EN┃ FANTASY",EN┃ Kazaam
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=623294.mp4&play_token=sbf5qUDzeb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kprcqmFxWPU45L1ZnMXO5yPPMVA.jpg" group-title="EN┃ FANTASY",EN┃ Jabberwocky
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622471.mkv&play_token=DWDEwk4NVO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tVyc2qLdLBM67BLVah2VPm2tHsS.jpg" group-title="EN┃ FANTASY",EN┃ Invincible 2001
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622454.mkv&play_token=nGfSAUe2YE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qxKeykPNGbKAK0DJijMUaZ5cVPo.jpg" group-title="EN┃ FANTASY",EN┃ Highlander II: The Quickening
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622381.mp4&play_token=7Xt7Or2IVK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nssdDRa7yRXwIRHpiXuZaq42cTX.jpg" group-title="EN┃ FANTASY",EN┃ Were the World Mine
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622325.mp4&play_token=FM6jRGWeSQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bcbS7uheEY9kC23WxMnKlEIsHKC.jpg" group-title="EN┃ FANTASY",EN┃ Twice-Told Tales
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622190.mkv&play_token=pMee6GYM0x&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tpkdYglyMhTi1UkmgFn3jTAwPLz.jpg" group-title="EN┃ FANTASY",EN┃ The Wicked
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622106.avi&play_token=NbLqw3qUhX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5RP7yHpTHsLlQEP8V3gji743Sbh.jpg" group-title="EN┃ FANTASY",EN┃ The Valley of Gwangi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622091.mkv&play_token=OBSGWUBeX6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uQNsUtxDp5G3qq1a2Wc1ycjF5AL.jpg" group-title="EN┃ FANTASY",EN┃ The Ten Commandments
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622072.mp4&play_token=TnEvMtMnwD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w053b0MlwJttoXOuBQCY2kXsRNW.jpg" group-title="EN┃ FANTASY",EN┃ The Second Coming 2014
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=622028.mkv&play_token=KR7sdO360q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/totkDxL4QApB4xFr7gc1EdGkz7J.jpg" group-title="EN┃ FANTASY",EN┃ The Phantom Tollbooth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621967.mkv&play_token=U0E5UALmlh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lJjLtUOf18yI2ZMtFL8AUMwEJfA.jpg" group-title="EN┃ FANTASY",EN┃ The New Adventures of Pippi Longstocking
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621944.mp4&play_token=e73bC4v82d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h6SF7r9z7hbWTJW1GM0VRUIvwUn.jpg" group-title="EN┃ FANTASY",EN┃ The Crown and the Dragon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621740.mp4&play_token=tApDkJDLhf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ezbT2hvOHJJlhSg6JifhPf5ODBV.jpg" group-title="EN┃ FANTASY",EN┃ The Christmas Box
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=621723.mkv&play_token=9iqdeXLfTp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pQTLdJ46WXPIix05EkcHAMDKUIw.jpg" group-title="EN┃ FANTASY",EN┃ Son of Dracula 1943
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618797.mp4&play_token=ceKodfC5kl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6RPY9MVlPfALaw3rcZj2NEpEF1w.jpg" group-title="EN┃ FANTASY",EN┃ Solomon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618785.mp4&play_token=SNaLU7tPw6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dyJlxhY5WLcrlCm7Gjd2ztpCoay.jpg" group-title="EN┃ FANTASY",EN┃ Skellig
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618767.mp4&play_token=mrj5HpMQ26&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mpWf9g1B1PGhoatOBcC5r9RglEM.jpg" group-title="EN┃ FANTASY",EN┃ Sabrina the Teenage Witch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618685.mkv&play_token=LYP4RYDVvE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q6Uc7QtRPgzzeVAGgSeaZUR053Y.jpg" group-title="EN┃ FANTASY",EN┃ Oh  God!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618561.mp4&play_token=LywFEc6ewJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jb3qheP75UgVibpnfubotrBDY5v.jpg" group-title="EN┃ FANTASY",EN┃ Northfork
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618541.mp4&play_token=NQMuFde98d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ePAjGAhynpwEI5HbpIrB28ML6lg.jpg" group-title="EN┃ FANTASY",EN┃ Night of the Demon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618525.mkv&play_token=unD68Uf6SI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vlAda6yYXQXXrzSUQC4Wl9QyFV4.jpg" group-title="EN┃ FANTASY",EN┃ Mythica: The Necromancer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618500.mkv&play_token=Dxm1xAhPQL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8vxTrg2dik0DQdgGjzyUW321xlM.jpg" group-title="EN┃ FANTASY",EN┃ Metalstorm: The Destruction of Jared-Syn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618437.mkv&play_token=BsGxJv9I68&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pRLqidsUdxYM5pXLJ9mqm2n9U9K.jpg" group-title="EN┃ FANTASY",EN┃ Meshes of the Afternoon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618435.mkv&play_token=7XMPI47JI4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/78JPbuwea0WmeZgi0TaqUm5liUb.jpg" group-title="EN┃ FANTASY",EN┃ Menorah in the Middle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618432.mp4&play_token=2aEiGFlcmS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3a6kcPgxU7yTxEJ0MZoYqzJ2FOa.jpg" group-title="EN┃ FANTASY",EN┃ Hunk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618346.mkv&play_token=6pfzdq21XC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fd4SUdFRYBdGvbfGaweYSyE6Ihx.jpg" group-title="EN┃ FANTASY",EN┃ House of Last Things
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618336.mp4&play_token=mkZNwRhXQa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vUCrcikFCDsvA6IiS59kdfQkseU.jpg" group-title="EN┃ FANTASY",EN┃ Hellboy Animated: Sword of Storms
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618288.mp4&play_token=SbzPbry0YQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/itj3KXrYL6iSa7eBDLYIVWZuZtW.jpg" group-title="EN┃ FANTASY",EN┃ Hellboy Animated: Blood and Iron
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618287.mp4&play_token=xuVSveyBrU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uvb86wVCIqD3Rlbr0GTNgWDF7Zo.jpg" group-title="EN┃ FANTASY",EN┃ Heavenly Creatures
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618280.mp4&play_token=i2YqpNwzml&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wDYo6qgyrAkPDWYaKxXIxeMdki0.jpg" group-title="EN┃ FANTASY",EN┃ Hawk the Slayer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618274.mkv&play_token=5prcsBLz3H&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fp1Nx4FASTGldFuQyGXN0HF6Jgk.jpg" group-title="EN┃ FANTASY",EN┃ King of Kings
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618212.mkv&play_token=pTrqq885iD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uyaCUEil9nBQmnCtt5zGcmztLXB.jpg" group-title="EN┃ FANTASY",EN┃ Just in Time for Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618194.mp4&play_token=K5Sw3WRO29&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aMP6I5YTj3DWdb3n6yENzidIfmF.jpg" group-title="EN┃ FANTASY",EN┃ Jesus 1999
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618172.mp4&play_token=KGrHz0jGxV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hCUNW5gO1UzCAitZenA4YeKLW8D.jpg" group-title="EN┃ FANTASY",EN┃ Four Sided Triangle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618036.mkv&play_token=i7neEgLDJi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wSOiFy2Lo1B9nonYznofX0P8aZl.jpg" group-title="EN┃ FANTASY",EN┃ Finian's Rainbow
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=618002.mp4&play_token=BqHaW3XMxu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ure2QAvC84SvHzQAArg3ADQftuP.jpg" group-title="EN┃ FANTASY",EN┃ Fateful Findings
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617990.mp4&play_token=UA5WWmACx5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pmqMjP09ExnUQJePIEYElm9o9kc.jpg" group-title="EN┃ FANTASY",EN┃ Dreamkeeper
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617950.mkv&play_token=JBCX4yHvsy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7qVPonGPzJrxzu7Dnj1AD37qp8a.jpg" group-title="EN┃ FANTASY",EN┃ Daughter of Dr. Jekyll
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617867.avi&play_token=7Z1Rb74uG0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hPrsnuigEuHsFIqCs71Cu78RdMj.jpg" group-title="EN┃ FANTASY",EN┃ Blaze
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617534.mp4&play_token=GIV4eR88vm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yIPDDjtCQv8MPEmTFOD1n9WGOB2.jpg" group-title="EN┃ FANTASY",EN┃ Bad Biology
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=615556.mkv&play_token=ze4GN1rMag&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lItiYAN3Md0KFWSPvzw2TtB7pAE.jpg" group-title="EN┃ FANTASY",EN┃ Arthur & Merlin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=615521.mkv&play_token=7JdMAUoEqS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/79YcAqIQ3q29s7l1IuWBCyFvQ31.jpg" group-title="EN┃ FANTASY",EN┃ Adventures of Captain Marvel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=615450.mkv&play_token=CmbJXT6sle&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cEKr5x2EBeJ1gHnMJGWxgTORBEf.jpg" group-title="EN┃ FANTASY",EN┃ Adventures in Dinosaur City
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=615449.mp4&play_token=46a7wX2C0Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Xlj999Q9mMnMbsICMJbPXFVyfe.jpg" group-title="EN┃ FANTASY",EN┃ A Midsummer Night's Dream 1999
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=615411.mp4&play_token=N3in7H3kR0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9hIEmHraSssH6NOYzWPXGklVmc0.jpg" group-title="EN┃ FANTASY",EN┃ Toothless
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=615318.mkv&play_token=4dgvAxcDS0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2MhDPbadE2ha83qiFwUHPgmKLnV.jpg" group-title="EN┃ FANTASY",EN┃ The Last Unicorn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=615302.mp4&play_token=mWtsYUWBwj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/daQl68yTtTnFIwKJoI3rrYsyvTO.jpg" group-title="EN┃ FANTASY",EN┃ The Canterville Ghost
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=615043.mp4&play_token=8gfbyuFGfY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ddmOMoFWMpXJSU0YFddBU7d6kWT.jpg" group-title="EN┃ FANTASY",EN┃ Switch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614976.mkv&play_token=RqZhHKzNXu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8luP969ArnvGugmaJgkRbzLTLIx.jpg" group-title="EN┃ FANTASY",EN┃ Sorceress 1995
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614926.mkv&play_token=i4gfkD0A5v&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a2wDDPBysxe8vZ79yZx2n5yYr4V.jpg" group-title="EN┃ FANTASY",EN┃ Sleeping Beauty
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614908.mp4&play_token=Z514S9JTq8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lF9uNTBDtpQOGHrKGWc6rqDDwbM.jpg" group-title="EN┃ FANTASY",EN┃ Prospero's Books
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614794.mkv&play_token=hw9PHM3DTL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aMXn3sce4uHn7RGh1eagGgO2wiT.jpg" group-title="EN┃ FANTASY",EN┃ Paperhouse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614755.mp4&play_token=cACOLlNdTg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9bWLUjSYkrDcz0s7H4hHLkWhSix.jpg" group-title="EN┃ FANTASY",EN┃ Mosaic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614655.mp4&play_token=OzBzBb9NgI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3GwTPQkAcgDeAirRpEuJG8HDdRz.jpg" group-title="EN┃ FANTASY",EN┃ Moonwalker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614650.mkv&play_token=RNwfKkzl8w&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oW3OBsPEfN1QzxZ3mvRSR2xESoQ.jpg" group-title="EN┃ FANTASY",EN┃ Miracle Beach
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614629.mkv&play_token=7KgsOkSVro&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qSoYxWR1EFlCiEkVDQH1lpJfP6I.jpg" group-title="EN┃ FANTASY",EN┃ Legend of the BoneKnapper Dragon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614546.mp4&play_token=RRNVQFPxiZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u4R0xYkKIOInESYvQcnODukSz5t.jpg" group-title="EN┃ FANTASY",EN┃ Left Behind II: Tribulation Force
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614545.mp4&play_token=LitY9VM7pb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1KCgtq413cBz1qgMT0gkPX67xzZ.jpg" group-title="EN┃ FANTASY",EN┃ Kermit's Swamp Years
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614500.mp4&play_token=eNGmLer4jr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eYraZ2DsmATKhMBmMgzpdbApOfO.jpg" group-title="EN┃ FANTASY",EN┃ I Was a Teenage Werewolf
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614445.avi&play_token=qgeKpuJjsE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c0jKfLvvggNqvMDhOWxaBMGXkz7.jpg" group-title="EN┃ FANTASY",EN┃ Heaven Can Wait 1943
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614379.mp4&play_token=0HMzeC8X34&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oaM0RTIkhw0lCK9JowsIvdsJ1Pn.jpg" group-title="EN┃ FANTASY",EN┃ Generation X
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614323.avi&play_token=jWMbzZMOAf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kAhs7pNtwvPTVfOBGj23gceDWFJ.jpg" group-title="EN┃ FANTASY",EN┃ From Beyond the Grave
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614307.mp4&play_token=N7X8uPgm8I&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5H86i0qE8zCAbg0vTBKG7S7I2Vi.jpg" group-title="EN┃ FANTASY",EN┃ FairyTale: A True Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614267.mkv&play_token=S8uim6k2UL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tkzfAUEKoUp4YFNbZV9hfpZOz0z.jpg" group-title="EN┃ FANTASY",EN┃ Oz the Great and Powerful
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=614006.mkv&play_token=BlyRMcFyCO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/quyzMg8yF0zhTW3oLkfY5cV3hPI.jpg" group-title="EN┃ FANTASY",EN┃ One Million B.C. 1940
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613996.mkv&play_token=VzXJSoaadN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9NCi7SvwReCxQVbcppR7A0Cds4w.jpg" group-title="EN┃ FANTASY",EN┃ Naughty or Nice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613956.mp4&play_token=MFDrxcx34Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v21boSM424AT1J5dC5ugWr7zwqq.jpg" group-title="EN┃ FANTASY",EN┃ My Brother the Pig
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613939.mkv&play_token=eYfuSyLbdP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aVotlc03uy62YJUFGxlQUF7FZXV.jpg" group-title="EN┃ FANTASY",EN┃ Mortal Kombat 1995
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613913.mkv&play_token=ww1eTMdjPk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3wFa1ue5NDa3q04y2PGmq64gevZ.jpg" group-title="EN┃ FANTASY",EN┃ Jack Frost 2: The Revenge of the Mutant Killer Snowman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613781.mkv&play_token=chDJ8wi1Wl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5oGxZ9Itu8buWnB15p6sri3zh9n.jpg" group-title="EN┃ FANTASY",EN┃ Special
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613297.mkv&play_token=dMWKH7Recv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kynvOlKALNek7s0apLw9ThQzniz.jpg" group-title="EN┃ FANTASY",EN┃ The Sixth Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613212.mkv&play_token=BQlxG6gq9q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Aro69lxeXWZN0mKy5DYtFcfx2cX.jpg" group-title="EN┃ FANTASY",EN┃ The Queen of Spades
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613177.mp4&play_token=XaaytLkr5F&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jDPO6t870khwsnZLgJbDrL5DJwK.jpg" group-title="EN┃ FANTASY",EN┃ The Gnome-Mobile
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613050.mp4&play_token=NnxTfeV42h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uWq1FpVtDcf6HgSB6uo2qeoNnjO.jpg" group-title="EN┃ FANTASY",EN┃ The Glass Slipper
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613049.mp4&play_token=H6SOzGQxVq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A8hIU7niqS5klfkcRbFVSrC4UAk.jpg" group-title="EN┃ FANTASY",EN┃ The Gamers: Hands of Fate
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=613042.mkv&play_token=FPdBnAxUlc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5kT3kifA8Xwkjm1YmSubTw1GwK0.jpg" group-title="EN┃ FANTASY",EN┃ Left Behind: The Movie 2000
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612975.mkv&play_token=J10mlX4Qd9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t7jksGk7MEhT7xaVcRTh3EhbaEO.jpg" group-title="EN┃ FANTASY",EN┃ Journey to Promethea
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612948.mkv&play_token=x1QSiotRH9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/by4D4Q9NlUjFSEUA1yrxq6ksXmk.jpg" group-title="EN┃ FANTASY",EN┃ Hocus Pocus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612891.mkv&play_token=Erp8ICRqhO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r0EurK0b7mMeBsyqdxItHZHstKg.jpg" group-title="EN┃ FANTASY",EN┃ Shadowplay
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612787.mkv&play_token=P6aO9gjota&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q4cRqdKAPRxGdk6r150hQZv5EU2.jpg" group-title="EN┃ FANTASY",EN┃ Witchville
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612654.mp4&play_token=u18p6dO9rU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aNK9tib62Pq92tdsldO0lLNZxeb.jpg" group-title="EN┃ FANTASY",EN┃ WR: Mysteries of the Organism
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612611.mp4&play_token=BDMuqvsc7b&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j4kjHIwirSWsEUhmvAY7OLUbszM.jpg" group-title="EN┃ FANTASY",EN┃ The Watcher in the Woods
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612502.mp4&play_token=crnuJrq1WI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ljYMbuNeGvKf3xUto1quK2GUWSo.jpg" group-title="EN┃ FANTASY",EN┃ Ghosts Can't Do It
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612194.mp4&play_token=CWXQLeLSUb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Ag0Hb68U5vNK69LFHqbBP5JmIxp.jpg" group-title="EN┃ FANTASY",EN┃ Fishtales
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612158.mp4&play_token=0E3nxH1pte&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t6sjIJqa3ZwKxnh880ODuOCw12s.jpg" group-title="EN┃ FANTASY",EN┃ Doctor Mordrid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612089.mp4&play_token=ZfA65rcKHA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Irafvzuw1lkJfBrsPv7ahYOPq9.jpg" group-title="EN┃ FANTASY",EN┃ Delirious
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=612071.mp4&play_token=qQzaDdRvam&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7fvf4HHX6lcQRGrrlzAZzel4pWD.jpg" group-title="EN┃ FANTASY",EN┃ Back to the Secret Garden
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=611849.mp4&play_token=NwkKdzDUV6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AvIT5XHXrxeNHxTHmyRalm7tfSM.jpg" group-title="EN┃ FANTASY",EN┃ Baby: Secret of the Lost Legend
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=611842.mkv&play_token=Js9Sj07RrE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gu0K9gnvKpfJI9TzsbrJwZJWj41.jpg" group-title="EN┃ FANTASY",EN┃ A Family Matters Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=611121.mp4&play_token=31PKEbUJJ9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kGyUo0T8P4Nyr3sSz9PSSC6g01k.jpg" group-title="EN┃ FANTASY",EN┃ Youth Without Youth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593743.mp4&play_token=zV00tJ5NfH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eUZffAVsjEMGCQQFafhKE5AdVdi.jpg" group-title="EN┃ FANTASY",EN┃ Xanadu Hellfire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593740.mp4&play_token=B5zTlrT6kW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pY6mkRIZnU1qUWxPx26u2uJdLgz.jpg" group-title="EN┃ FANTASY",EN┃ Wolvesbayne
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593738.avi&play_token=4ldGGgDZI4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nIIUpF9EaSGsrXyuPBGxifSCgNe.jpg" group-title="EN┃ FANTASY",EN┃ Welcome to Happiness
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593713.mkv&play_token=p4jq5BhtHb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tGIMM7XAkZIEJ5vt5nh9QUIQgzj.jpg" group-title="EN┃ FANTASY",EN┃ Truly Madly Deeply
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593680.mp4&play_token=O1hU3PTI41&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7B7HqThili2vf5dBKBYY2vGb8tB.jpg" group-title="EN┃ FANTASY",EN┃ Troll
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593678.mkv&play_token=MGsVFMKzCn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wTUXluCY7SG9gsttgRka3XeSFwr.jpg" group-title="EN┃ FANTASY",EN┃ A Midsummer Night's Dream 1935
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593626.mkv&play_token=alMHW0DY74&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/posrSb1UQBfsoPb9U68vWqbGMOb.jpg" group-title="EN┃ FANTASY",EN┃ The Discovery of Heaven
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593525.avi&play_token=qbckHHJnOq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/O0Zh3SIeAonwDoC6cQF8En0inl.jpg" group-title="EN┃ FANTASY",EN┃ The Cloth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593512.mp4&play_token=H2zrMYLkiU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jCvpkqFhGeBHQG3B191wRPD3tQy.jpg" group-title="EN┃ FANTASY",EN┃ Puce Moment
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593333.mkv&play_token=Ntd09CCqLv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7rSarDJxbC9sNyaAczwzk8bNXKs.jpg" group-title="EN┃ FANTASY",EN┃ The Rainbow Thief
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593233.mkv&play_token=Do4WrQIEBw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wJlo9iuQrrC2V4U6kySyLqAbsH1.jpg" group-title="EN┃ FANTASY",EN┃ The Pit and the Pendulum
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593219.avi&play_token=vylu58Qe2U&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aAf6k3B98uyp50yEqTEJh9ZGyaX.jpg" group-title="EN┃ FANTASY",EN┃ The Man Who Wasn't There
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593190.mkv&play_token=jV0gDadOBI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3r1oKVYx8EbNzJNQTX48kjceiFX.jpg" group-title="EN┃ FANTASY",EN┃ The Inauguration of the Pleasure Dome
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593157.mkv&play_token=nPPv5Ddwjz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q9JKL5NFOTQEJ1mBaBIhWJrAoe3.jpg" group-title="EN┃ FANTASY",EN┃ Midnight Chronicles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=593107.avi&play_token=acFtqwhujq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g6PGzYqXNofrrGKS7dixoc2P5M7.jpg" group-title="EN┃ FANTASY",EN┃ Alice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592567.mp4&play_token=xYLHWFkT6h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/reo3gZ3ZafLtVvVD27lPn8WryUw.jpg" group-title="EN┃ FANTASY",EN┃ Sea Change
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592355.mp4&play_token=RY7PJPDvPL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5rgRK0Hwt6KcQzn5MEc34JlR5RV.jpg" group-title="EN┃ FANTASY",EN┃ Nightbooks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592259.mp4&play_token=wheUxzbc6U&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5qaVTcP2Sl0rxc3xY0UFK1QV2h6.jpg" group-title="EN┃ FANTASY",EN┃ Errementari: The Blacksmith and the Devil
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=592090.mkv&play_token=7djlM17p0Y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sKRYgOQwMOzKefC1INoLq9cXmTJ.jpg" group-title="EN┃ FANTASY",EN┃ Mythica: The Godslayer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=591097.mkv&play_token=U5uM2Rl0oO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ppYtPwSeLOFWtjx2epDVg97xZj0.jpg" group-title="EN┃ FANTASY",EN┃ Legs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590982.mkv&play_token=i2P0Lso8Gi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zbRQXLN90LOs7iTnJzNq15WFDn5.jpg" group-title="EN┃ FANTASY",EN┃ Horsehead
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590862.mkv&play_token=VRsO0kkPep&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w87HPrnouSDQsz5lXAz7xNwpRBH.jpg" group-title="EN┃ FANTASY",EN┃ Girl Asleep
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590780.mkv&play_token=1pK741id9X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4aqBJfqUGAVEr6HnCIdCStqBzls.jpg" group-title="EN┃ FANTASY",EN┃ Drink Slay Love
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590687.mp4&play_token=mcVYOOGSMl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3TYZyXg1cOY5YMjaCi5SCQdaGLo.jpg" group-title="EN┃ FANTASY",EN┃ Destined
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590666.mp4&play_token=y0tzh28G0y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sfdDiDzqDRltCfYrkIlqw1Hyt7P.jpg" group-title="EN┃ FANTASY",EN┃ Afterimages
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590278.mkv&play_token=0d81dV0gZL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/105stT9GkiENXiYqvWYKoAuHKQL.jpg" group-title="EN┃ FANTASY",EN┃ Mad God
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590208.mp4&play_token=nvYeyjnjLo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jPXkEkGmzHHS0jxe8vST7hcqYys.jpg" group-title="EN┃ FANTASY",EN┃ High Spirits
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590173.mp4&play_token=WXXWiBa5ug&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4shxtXtz18uitqM7PgvlHmAnp7O.jpg" group-title="EN┃ FANTASY",EN┃ Franklyn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590097.mp4&play_token=RJBYzh5FrW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jqanGqQ8EVETTarwflD84iVTZ3u.jpg" group-title="EN┃ FANTASY",EN┃ A Better Place
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590090.mkv&play_token=YPuNH2mUTD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/exF5Ovpr7hhw0dZFvyKmfXKYp3F.jpg" group-title="EN┃ FANTASY",EN┃ Knight of the Dead
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=590029.mkv&play_token=L4X4zDUjs4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/si6EM290HlZayLRjb3zduRLL2mQ.jpg" group-title="EN┃ FANTASY",EN┃ Imaginaerum
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589968.mp4&play_token=kO8nvcwNo9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/GIhkFjaPirlHbBn89SI343CH3r.jpg" group-title="EN┃ FANTASY",EN┃ Iconoclast
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589966.mp4&play_token=OYEpx2Gs5j&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1sgKfP8faDICgLgKVZanNfIMznm.jpg" group-title="EN┃ FANTASY",EN┃ Flying Monkeys
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589912.avi&play_token=4QWx7jjPre&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sTMVbIbtO2XhUiFWL6tb6XZ2eyv.jpg" group-title="EN┃ FANTASY",EN┃ Edge of the Garden
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589868.mkv&play_token=8piV2nzVUG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWj1Nm5WUNoASNNCmj4AQHGJak.jpg" group-title="EN┃ FANTASY",EN┃ Dudes & Dragons
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589854.mp4&play_token=ypNG3XTbax&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4BZiPsbRaRx4bS2mfQexKySzPC3.jpg" group-title="EN┃ FANTASY",EN┃ Dragons of Camelot
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589839.mkv&play_token=g0EKfgopvE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h1rKTJFOXFINZaW9XWHBe0ZudqC.jpg" group-title="EN┃ FANTASY",EN┃ Dracula: The Dark Prince
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589835.mp4&play_token=D08OF7moGM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lM5wL6x6vIhFDYOV9JT91wunUwx.jpg" group-title="EN┃ FANTASY",EN┃ Desperation
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589805.avi&play_token=TqHkzUxHlE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7L1RR3qx0DvKmqldb5P6DM9AMEt.jpg" group-title="EN┃ FANTASY",EN┃ Deadly Descent
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589787.mp4&play_token=PHfx3YNQUr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kUThHZFYM6mEH3REIQ76BGMdkAi.jpg" group-title="EN┃ FANTASY",EN┃ Pete's Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589522.mp4&play_token=yuSg6ThsCV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hbymrczsvUQgDa8BpMjKV41GPkv.jpg" group-title="EN┃ FANTASY",EN┃ Pegasus Vs. Chimera
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589516.avi&play_token=MDupHdSIgu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uWcRYM0GIAYPRvCoPEfI8RH3m7p.jpg" group-title="EN┃ FANTASY",EN┃ Nico the Unicorn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589450.mp4&play_token=ImqUtif290&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d22Y7NCl574aFtMvwOeRQcZgANE.jpg" group-title="EN┃ FANTASY",EN┃ WitchSlayer Gretl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589402.mp4&play_token=7PbKFMyalp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yIRMLmHCiDfR0c8qI2YwbccWlC2.jpg" group-title="EN┃ FANTASY",EN┃ The Drowning of Arthur Braxton
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589318.mp4&play_token=L7REHY2AMu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q7XNxsqiONJlFQNicLfpc3yrf98.jpg" group-title="EN┃ FANTASY",EN┃ The Brides of Sodom
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589304.avi&play_token=lYehI9YyRk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fnpoeoyj65JGs7PvT4cN6fX7AZq.jpg" group-title="EN┃ FANTASY",EN┃ Clay's Redemption
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589203.mkv&play_token=ZVqweNKrQg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jAt4ugebhXKmAnirHAWe5P6gnMi.jpg" group-title="EN┃ FANTASY",EN┃ Cirque du Soleil: Worlds Away
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589201.mp4&play_token=CN7YndPlew&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nLYTwQcnNpKrK7Ok1ZsG4c2eFW7.jpg" group-title="EN┃ FANTASY",EN┃ Churuli
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589199.mkv&play_token=BcATrMdr43&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Lb3bZNJBCKSdUm8lE4GbVCn1SR.jpg" group-title="EN┃ FANTASY",EN┃ Blast Vegas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=589119.mkv&play_token=d2rR2C4jFl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uwyvClqccWsilxCMbH3TDfAGPxJ.jpg" group-title="EN┃ FANTASY",EN┃ All She Wishes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588993.mp4&play_token=VFGmWgsbMW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/poW5CZdKZPPIkDdrFiMkAJoLlcR.jpg" group-title="EN┃ FANTASY",EN┃ Alien Origin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588988.mp4&play_token=kCLDnrEabB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8icK5oiUXbzOmYewdZ2ErufD81w.jpg" group-title="EN┃ FANTASY",EN┃ Albion: The Enchanted Stallion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588984.mkv&play_token=e4M2Pyjqxv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gHtSimQF8HLpTGrNPP4bOLol1Wq.jpg" group-title="EN┃ FANTASY",EN┃ Dreams That Money Can Buy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588209.mkv&play_token=5YNKbPDBHl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nRIbvvvrRKR0wJDWyXYQ4qWcn8K.jpg" group-title="EN┃ FANTASY",EN┃ Do You Believe?
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588185.mp4&play_token=Q8f6Cz01al&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wtJQiaqcPEPMOd0e4nRNLFwkLOx.jpg" group-title="EN┃ FANTASY",EN┃ Captain Sindbad
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588014.mkv&play_token=FgUXoZcHGo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/peuL3gyrAsLNiZLSr6SE0NJeBNv.jpg" group-title="EN┃ FANTASY",EN┃ Call of the Unseen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588005.mp4&play_token=guW4sNwFdK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2znTF1MPhhV5Ny1ggXDBxN3rjmk.jpg" group-title="EN┃ FANTASY",EN┃ Black Angel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587930.mkv&play_token=SgPJa9GEtd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gqmcAVNNUosB55RliecFYnkWT4M.jpg" group-title="EN┃ FANTASY",EN┃ Birdemic: Shock and Terror
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587927.mp4&play_token=rn45iT6EUS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jjOx2OkEKFsVsJMkOdjygZKn4WP.jpg" group-title="EN┃ FANTASY",EN┃ Arabian Adventure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587854.mp4&play_token=A6IZ12c1w9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/by7gDOAtcSIwLJ9oCbUfJAA6q0a.jpg" group-title="EN┃ FANTASY",EN┃ Rare Exports: A Christmas Tale
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587454.mkv&play_token=bdlj0bgmlz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iNbwe74Zn1reutmYTo5ZQStNUL.jpg" group-title="EN┃ FANTASY",EN┃ Pumpkinhead
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587400.mp4&play_token=oH3zEZyjh7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bQd3vwPBv8dVw0gwNFj3HJJBNY2.jpg" group-title="EN┃ FANTASY",EN┃ Pleasantville
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586375.mkv&play_token=oio8Qwi42h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4eDFRVFPGFVyjlR5fIpVnn1xAOk.jpg" group-title="EN┃ FANTASY",EN┃ Relaxer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586272.mp4&play_token=RZYJLngrcK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sTmY51bKxYdp4YyJYaZF3nzOQ5R.jpg" group-title="EN┃ FANTASY",EN┃ Rumpelstiltskin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586235.avi&play_token=lqI5K7qkjH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n2Ctn7QHTKggkGrcHM55KbmlU8s.jpg" group-title="EN┃ FANTASY",EN┃ Ron Hopper's Misfortune
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586197.mkv&play_token=oCKdHDC4J6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gV3bDhG5Vn8HX2nJUNYeUqGoXcI.jpg" group-title="EN┃ FANTASY",EN┃ Pan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586022.mp4&play_token=YkyM77ja1T&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r4BrEpGD2OlOTHvVwy0lXzxAGqs.jpg" group-title="EN┃ FANTASY",EN┃ Monster House
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585979.mkv&play_token=E1KfbHm33A&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/CIlbMFOfYDj0MP23hsIYhFGrL6.jpg" group-title="EN┃ FANTASY",EN┃ Miss Peregrine's Home for Peculiar Children
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585949.mp4&play_token=KT6rmUjNbI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/itIJU3NKbdgScA1WPIxXzOlm0Uj.jpg" group-title="EN┃ FANTASY",EN┃ MirrorMask
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585940.mp4&play_token=Vi7JSCdbWj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iUTPKkljdEjPlcPPYgbUz7APnHu.jpg" group-title="EN┃ FANTASY",EN┃ Miracle on 34th Street (1994)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585938.mp4&play_token=4UwQ89KdHS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hdePHjLFwHL44oUNMWEt9dlpaj3.jpg" group-title="EN┃ FANTASY",EN┃ Mimic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585931.mp4&play_token=4Z7bFr4v1Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pcLbHqs80dchv0byHivhdwHKEup.jpg" group-title="EN┃ FANTASY",EN┃ Mighty Morphin Power Rangers: The Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585917.mp4&play_token=qIEOpQERcs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uK4qhBtKOuDvxX2HGDltke0v9iN.jpg" group-title="EN┃ FANTASY",EN┃ Mighty Joe Young (1998)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585916.mkv&play_token=V02W1nVUsd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fDPAjvfPMomkKF7cMRmL5Anak61.jpg" group-title="EN┃ FANTASY",EN┃ Meet Joe Black
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585865.mp4&play_token=X1SA1u16GQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bL2dvEDgFb8gUpllbBN9jexXANp.jpg" group-title="EN┃ FANTASY",EN┃ Mary Poppins Returns
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585832.mp4&play_token=K8kFtEdOTz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oHMA8euTiZdDFXDi5zaIQQXwl0K.jpg" group-title="EN┃ FANTASY",EN┃ Mannequin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585804.mp4&play_token=EwhpkelTxl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vloNTScJ3w7jwNwtNGoG8DbTThv.jpg" group-title="EN┃ FANTASY",EN┃ Maleficent: Mistress of Evil
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585780.mkv&play_token=wWgmkvsACN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bDG3yei6AJlEAK3A5wN7RwFXQ7V.jpg" group-title="EN┃ FANTASY",EN┃ Maleficent
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=585779.mp4&play_token=kFYGDFXgE7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vJavmj75olyxDJ1W64AnacYTiRC.jpg" group-title="EN┃ FANTASY",EN┃ The Place of No Words
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=584638.mp4&play_token=CN3GolQfz5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d7fHUMv7L5m44JuwvBAaCXICJwb.jpg" group-title="EN┃ FANTASY",EN┃ Goblin Slayer: Goblin's Crown
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=583264.mkv&play_token=5mEwdhTNHu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/10VoZUiIki9EtwpSIeAAZagZQyn.jpg" group-title="EN┃ FANTASY",EN┃ Ghosting: The Spirit of Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=583258.mp4&play_token=rT2utWounu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xuu9MojhFg6apUHL1oNxHmZHChp.jpg" group-title="EN┃ FANTASY",EN┃ Don't Kill It
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=583060.mkv&play_token=ZpgtuvUeMS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fcU9bY7iGPTchwpb9KZVTYJKpPy.jpg" group-title="EN┃ FANTASY",EN┃ Crow
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=583003.mp4&play_token=56uFjAjJ8e&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/toaCpRKDAhtUiKSnnlBLDTpcYyx.jpg" group-title="EN┃ FANTASY",EN┃ Beyond the Edge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582821.mkv&play_token=FC48gwXzjW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4JuKQfbbzge3Iyk5c6hcIOmeQFD.jpg" group-title="EN┃ FANTASY",EN┃ Abnormal Attraction
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582664.mkv&play_token=tJzdCUuHN9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oOKvwqZEAu8YuWYOfGLou91qPVt.jpg" group-title="EN┃ FANTASY",EN┃ A Fiend's Love
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582640.mkv&play_token=Kkd6GOTqww&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1KKSj5lKFeOaUUiC6y1XqLFZ84T.jpg" group-title="EN┃ FANTASY",EN┃ Faust
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582238.mkv&play_token=W7VOyXo5EO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p4BabO5lvfXnIsVIBLDpN2wLORz.jpg" group-title="EN┃ FANTASY",EN┃ Fantastic Beasts: The Crimes of Grindelwald
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582207.mp4&play_token=X0HJy4zw48&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1bgOzDutdhC8p0FBQpcTvQ9zS6u.jpg" group-title="EN┃ FANTASY",EN┃ Fallen (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582185.mp4&play_token=we9JwA2zOa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jIyCHFNJVqYzvqBlytJbDqCUnIC.jpg" group-title="EN┃ FANTASY",EN┃ Freaky
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=582067.mp4&play_token=AZOZPUP3Lm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yokkUoswEXgPiNRZvQ2XrYCEbVp.jpg" group-title="EN┃ FANTASY",EN┃ Ghost Rider: Spirit of Vengeance
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581889.mp4&play_token=ZyIN9UsWdM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mZeP0FckND2ILNaMTiDv3dLv8oF.jpg" group-title="EN┃ FANTASY",EN┃ Gremlins
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581709.mkv&play_token=NiYYopmDAZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pPCgjYPQGWdIBRL05N6PVZOeOZL.jpg" group-title="EN┃ FANTASY",EN┃ Goosebumps 2: Haunted Halloween
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581677.mp4&play_token=ZavBLYkXQv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qNsZv9ftfjsrymRalyjk9EWeHCC.jpg" group-title="EN┃ FANTASY",EN┃ Ghosts of Girlfriends Past
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581617.mp4&play_token=7Ow3kZIoMb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1jy2R4irQMZEaHvGkKoyuaKJPJO.jpg" group-title="EN┃ FANTASY",EN┃ Ghostbusters: Afterlife
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581616.mp4&play_token=IuTVO4WqIk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3bczeZRz1XVasHEylGmtfdjDbrB.jpg" group-title="EN┃ FANTASY",EN┃ Hello Again
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581421.mkv&play_token=3BC5rp04Q1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qPAbI8isy1J7Z2I66kmI3mC9DQV.jpg" group-title="EN┃ FANTASY",EN┃ Heaven Can Wait
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581414.mp4&play_token=PvBXSELpE4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aM1TuUiPtV8OAZyu61CTdy9Ymtk.jpg" group-title="EN┃ FANTASY",EN┃ Harry Potter and the Deathly Hallows: Part 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581394.mp4&play_token=aYMAbbs6sa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cSoRQKVITESDpSCOdzgAyCy6xeE.jpg" group-title="EN┃ FANTASY",EN┃ Hansel & Gretel: Witch Hunters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581382.mp4&play_token=f5o6wtlkkL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5QkoSqDPwSVWx51r2lBCUre7GzE.jpg" group-title="EN┃ FANTASY",EN┃ Hancock
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581376.mp4&play_token=tq20rTSuEs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cnp6QIYN9V1oHjiQZyBjC1r1PK7.jpg" group-title="EN┃ FANTASY",EN┃ I Lost My Body
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581310.mkv&play_token=Wa1Jx4is2Y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hrDbPQkEwkv7NQNpJ9UfwSZ1nC8.jpg" group-title="EN┃ FANTASY",EN┃ I Kill Giants
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581306.mkv&play_token=WmJxxjCr2J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ig3WmrIfKuzs9EALH43Bu8J4gBN.jpg" group-title="EN┃ FANTASY",EN┃ Horns
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581247.mkv&play_token=WxZbZouzXq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l5t2Nf1F7iQUKTrODg93xmQzZLj.jpg" group-title="EN┃ FANTASY",EN┃ Iron Sky: The Coming Race
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581144.mp4&play_token=vInE9I7B3H&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nGGk6zJA48nCgOExhTnniQoWDnV.jpg" group-title="EN┃ FANTASY",EN┃ Imperial Blue
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581115.mp4&play_token=EisgDBMlhp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3L1iVZBtzFUavfVG9LGfFjfsYvC.jpg" group-title="EN┃ FANTASY",EN┃ Immortals
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581114.mp4&play_token=xZciltvySj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nIOHDcxxGfI70QCfAIUQeMx39fk.jpg" group-title="EN┃ FANTASY",EN┃ Invisible Sister
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=580248.mkv&play_token=7YjIHKUHn5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4uvWhwQili4U1Zl6iFxWNoWX3U8.jpg" group-title="EN┃ FANTASY",EN┃ Dragonquest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579968.mkv&play_token=weGvAzrLvk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6R4gnQZp8MSaljsR8dl9R4ARByo.jpg" group-title="EN┃ FANTASY",EN┃ Dragon Age: Dawn of the Seeker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579966.mp4&play_token=3kCsUg8fkJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4fpJ8yq9Wxh5r0natXq2ji1rGrS.jpg" group-title="EN┃ FANTASY",EN┃ Dogma
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579947.mp4&play_token=GT7Ys4ETdq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ppXvoLSLsjXAsTH0SFsQy7Eow9B.jpg" group-title="EN┃ FANTASY",EN┃ Chances Are
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579416.mp4&play_token=9zVM67FR2n&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hK9Y4JWtBd2aLnob1CLonZAJ9ys.jpg" group-title="EN┃ FANTASY",EN┃ Cats
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579392.mkv&play_token=0dSUEVyEHB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wyb02CBNxErtGR1s1k0hdqwlnBh.jpg" group-title="EN┃ FANTASY",EN┃ Blackbeard's Ghost
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=579355.mp4&play_token=BkodPg4dT0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6qvQhJhvM7wWPB2LjVpivSNraIv.jpg" group-title="EN┃ FANTASY",EN┃ Zardoz
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578811.mp4&play_token=Sifg9ily3p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e9qdSmhab3Zit9Xy8deMVrKrb3U.jpg" group-title="EN┃ FANTASY",EN┃ Dragonheart 3: The Sorcerer's Curse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578374.mp4&play_token=MPeVUxJypN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oKjPdal1bgFtfQrJwBy0EyTbfos.jpg" group-title="EN┃ FANTASY",EN┃ The Lovely Bones
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=578003.mp4&play_token=ravfr6u10W&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uu6RaEAfkIQaolf20axWaRU4h3w.jpg" group-title="EN┃ FANTASY",EN┃ My Neighbor Totoro
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577748.mkv&play_token=4FBpwpEAh2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kfml8dSD6rsiYddiGl0LVsEZ64Y.jpg" group-title="EN┃ FANTASY",EN┃ Halloween Is Grinch Night
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577448.mkv&play_token=M2XdIO3l4C&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3OngJwVgw04edp3KAYf6T9vJ7Mx.jpg" group-title="EN┃ FANTASY",EN┃ Santa  Jr.
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577380.mkv&play_token=RoSzbZhNcp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7HMH9UNhKENLLehHI7phoikiL5X.jpg" group-title="EN┃ FANTASY",EN┃ Ravagers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577368.mkv&play_token=EIScbx2ey6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qb37xcPvl9OjlpZYmiimc6Nav9s.jpg" group-title="EN┃ FANTASY",EN┃ Prehistoric Women
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=577352.mkv&play_token=S4XUnXapor&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rKjmcL7hJoKm1V9FKlgqGZXoxVz.jpg" group-title="EN┃ FANTASY",EN┃ Dolls
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576498.mp4&play_token=1kh1AxRhjt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dHLsR4ekmo8X5RZi8PX0OJ2WYuV.jpg" group-title="EN┃ FANTASY",EN┃ Warriors of Virtue: The Return to Tao
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576376.avi&play_token=RcnJDiW1IF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJuvivZWDo3FubvDQrl9Hbwsh3S.jpg" group-title="EN┃ FANTASY",EN┃ A Family Thanksgiving
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576136.mp4&play_token=GINjScs0H4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8zIXseiTpNAXAdJCqYowe57xYu4.jpg" group-title="EN┃ FANTASY",EN┃ A Chinese Ghost Story II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576130.mp4&play_token=OP3mt67ISX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zKF9dYOImqMCXZyASVQviAi76JY.jpg" group-title="EN┃ FANTASY",EN┃ A Chinese Ghost Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576129.mp4&play_token=oK7Xf7dYSc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bLwx4NoyPPiOtKjKT2OsFkxFgnm.jpg" group-title="EN┃ FANTASY",EN┃ 200 Motels
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576123.mp4&play_token=V7PQ3MjQXE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yLikivbr0Es5NyfJRhLYN1USZkC.jpg" group-title="EN┃ FANTASY",EN┃ Beyond Hell
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=575757.mp4&play_token=2T0j19Bv3E&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bUwRgxKVmtASaIheIM2QjB6DJnc.jpg" group-title="EN┃ FANTASY",EN┃ Strangler of the Swamp
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=575700.mkv&play_token=uqdD02nW4j&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rmZ4yJnq3XZfIwwppX9Nhsl36iY.jpg" group-title="EN┃ FANTASY",EN┃ Quest for Camelot
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=575692.mp4&play_token=DtLboFs9SH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kr7MbR744tyqIJqbs2FSCfsy9pg.jpg" group-title="EN┃ FANTASY",EN┃ Eragon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=575654.mkv&play_token=4OTYNc5x83&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dM6R6LSe0LHYNnizWjPHI404DBK.jpg" group-title="EN┃ FANTASY",EN┃ The Spine of Night
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=562606.mp4&play_token=CrLWX9zP0j&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1LvKDo5cly2vFz26N36FZyuZ3su.jpg" group-title="EN┃ FANTASY",EN┃ Gulliver Returns
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=562539.mkv&play_token=HpjImvSF83&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqSrrAPr9xP85EefwrsNpIPyB6X.jpg" group-title="EN┃ FANTASY",EN┃ Nothing Happens
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=562317.mkv&play_token=8CHlhcHjqC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ptZkzkyrAD4rvKVB7OrhZtNHYCa.jpg" group-title="EN┃ FANTASY",EN┃ Far from the Apple Tree
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=561902.mp4&play_token=OXiuKxW58X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oQm9N2KzA20Q066OuzoQgh2BWFq.jpg" group-title="EN┃ FANTASY",EN┃ Eleven Eleven
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=561891.mp4&play_token=8jS4AyNK3b&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yHP76nyVEhQ01JTFc6F7TtgCp4a.jpg" group-title="EN┃ FANTASY",EN┃ The Wishing Forest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=561643.mkv&play_token=9A0SOu1kKG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5l3SyHcxizajXKUEswDYcbLckRu.jpg" group-title="EN┃ FANTASY",EN┃ Dragon Wars: D-War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=561557.mkv&play_token=i7wqPtYMB1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oU2oB6NWnMJBkHwzRXQYgLAnJ8v.jpg" group-title="EN┃ FANTASY",EN┃ Super Mario Bros.
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=561451.mp4&play_token=RbeWWodqdK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uQLYolkNhGaz8laG1ADbMLvjUkX.jpg" group-title="EN┃ FANTASY",EN┃ Apocalypse and the Beauty Queen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=561300.avi&play_token=Docwg7wXPP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kihaKiE98dxla4wFfoHmsJjz3C0.jpg" group-title="EN┃ FANTASY",EN┃ Topper
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560674.mp4&play_token=QOx1xNOvL4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zf6h5dJ7wVG7LqMO9dhHGHVejzj.jpg" group-title="EN┃ FANTASY",EN┃ The Secret Garden
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560666.mp4&play_token=dEgOePbH8u&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hM9AmmsWBtI4DYiB1YZCSN8fuFZ.jpg" group-title="EN┃ FANTASY",EN┃ About Endlessness
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560612.mkv&play_token=o1jTh4DvYU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lkuQzlShE2uzJcsZYU4zBI4VQZP.jpg" group-title="EN┃ FANTASY",EN┃ Spider-Man 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560593.mp4&play_token=UxCkI0rZp2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bCDaKZLRkrVVtPNyHxUfKvepW1N.jpg" group-title="EN┃ FANTASY",EN┃ Spider-Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560592.mp4&play_token=TDj2sR4A3y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uxgpV9lVOMhtaVxwlpUiZea31KY.jpg" group-title="EN┃ FANTASY",EN┃ Conan the Barbarian
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560543.mkv&play_token=LhXpu8YmW0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cENAOPi5zxTnRdmed8dF26f5AMS.jpg" group-title="EN┃ FANTASY",EN┃ Return to Halloweentown
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560445.mp4&play_token=kTbP1e8VVF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w1xm3Roj96HjnysPyHt5fhXGlgg.jpg" group-title="EN┃ FANTASY",EN┃ New Order
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560431.mp4&play_token=H1Nza4raRz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8aUYmcAHxbQWWvzsifDLvBQF76e.jpg" group-title="EN┃ FANTASY",EN┃ Death Note
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560375.mkv&play_token=Vd2pHq7oHP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9jjA9yK30Hm0sNcmuXJH5ZjQYkW.jpg" group-title="EN┃ FANTASY",EN┃ Black Moon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560353.mp4&play_token=JfEJMqS3TR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iGoeeFHi0jiGDDSmB4SgodtiUt1.jpg" group-title="EN┃ FANTASY",EN┃ Wonder Woman: Bloodlines
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560309.mkv&play_token=o9Eo1hdgbB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/imeFHISoFz4xFaeCPOYpMMpIKHB.jpg" group-title="EN┃ FANTASY",EN┃ Re-cycle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560267.mkv&play_token=ADGo8AbURK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4G6yxAxvZjSk06aDXfDOfnsqlUB.jpg" group-title="EN┃ FANTASY",EN┃ Kids vs Monsters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560251.mkv&play_token=QwmmuuhirK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A4wc8SrcaKyfNKXA0g5Aydpk4Id.jpg" group-title="EN┃ FANTASY",EN┃ Gumby: The Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560239.mp4&play_token=1tVIWeXGiH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/84HcwSEs2uEEslHZCJLTXqj6l00.jpg" group-title="EN┃ FANTASY",EN┃ Starcrash
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=560078.mp4&play_token=svOrSi70da&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x7sDaEKzZX3XG0dgDQZoycmwkYS.jpg" group-title="EN┃ FANTASY",EN┃ Please Baby Please
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559760.mp4&play_token=KSGtNF3QIK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bWGTnTJ8qXi3ppypuMc4UwYVoVJ.jpg" group-title="EN┃ FANTASY",EN┃ The Rangers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559689.mp4&play_token=4rxNJDG8Bk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6RqnaUcDH2dpR2kmdnmSEHTcS0V.jpg" group-title="EN┃ FANTASY",EN┃ The Addams Family
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559672.mkv&play_token=kdOnRdFo68&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pLgSLx9dn2YYbwVk8p0F28KIU8C.jpg" group-title="EN┃ FANTASY",EN┃ Fantastic Beasts and Where to Find Them
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559636.mkv&play_token=R4VwLsNs8W&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bKYSKpLpn22GhQ11994ndZLiqm1.jpg" group-title="EN┃ FANTASY",EN┃ Face to Face
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559632.mkv&play_token=GXYh9Jevh3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eSLk8wkuBF3epbEC8lwWXtK6saN.jpg" group-title="EN┃ FANTASY",EN┃ A Kid in King Arthur's Court
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559603.mp4&play_token=r3QqkUwLFE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ph2L3Rp3XbMzxuLTTQBxvtNgF13.jpg" group-title="EN┃ FANTASY",EN┃ Nothing Lasts Forever
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559586.mp4&play_token=0N1pNLQoDV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7WLbmyZEqjGKt5VLnrG0TfXUV2E.jpg" group-title="EN┃ FANTASY",EN┃ D-Day: Normandy 1944
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559531.mp4&play_token=i4wX6eCd6q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fXHvEFPKESYHoq5Dba1XCxJW5K7.jpg" group-title="EN┃ FANTASY",EN┃ Gabriel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559342.mp4&play_token=0Ex0cWUxxm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x69qVj5Vi9SZbJBXHav2TBa7mGF.jpg" group-title="EN┃ FANTASY",EN┃ Bedazzled
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559302.mp4&play_token=DFSr3olGgE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cGL75ElUUClVs8kpXbVcaUxmgbd.jpg" group-title="EN┃ FANTASY",EN┃ Atlantis: Milo's Return
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559291.mkv&play_token=sNE65n2ANP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jUHznhUDIPmFlL652zyzvdRksVg.jpg" group-title="EN┃ FANTASY",EN┃ Atanarjuat: The Fast Runner
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559290.mp4&play_token=oShaadFjmx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/meN97hs1BtmChq16NFhWxOI8och.jpg" group-title="EN┃ FANTASY",EN┃ A Christmas Carol
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559266.mkv&play_token=GMtnVuKVKN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oi1NcVDXlFEsdpLp37BJmFbVlg9.jpg" group-title="EN┃ FANTASY",EN┃ A Christmas Carol-1999
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559264.mp4&play_token=cI5N3YvpEa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tTSe7hIFwOdSV9vTf4CEN1IEOce.jpg" group-title="EN┃ FANTASY",EN┃ Hellhounds
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559068.mkv&play_token=wrBuuw9gai&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e7LObtoON3jwa2aOrLgIeTnba2z.jpg" group-title="EN┃ FANTASY",EN┃ Hellboy II: The Golden Army
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559067.mp4&play_token=L01cUYB7OW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hXxoI4wXKaPSUmFL1rVBTdfiC2G.jpg" group-title="EN┃ FANTASY",EN┃ A Christmas Carol
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559035.avi&play_token=ZlnCqa7azr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1MHjCz0cFxlB1No2FR2cx6zwmA4.jpg" group-title="EN┃ FANTASY",EN┃ Valley of the Gods
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=558611.mkv&play_token=HiR6ZIf51J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fWjIxgdoku53awbUG0abpI661Vs.jpg" group-title="EN┃ FANTASY",EN┃ Troll Hunter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=558594.mkv&play_token=2gitiCDelx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JEbMNds0ZRBD5AYcIIhCqRVgQU.jpg" group-title="EN┃ FANTASY",EN┃ The Mummy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524640.mkv&play_token=RKR8LxqHhz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kn0u65EVTpvrFOGp4fdaHKalw0B.jpg" group-title="EN┃ FANTASY",EN┃ The Love Witch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524629.mp4&play_token=yHhn6zZ72Z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2Jtm4aP4kj4vHimFfnLqjnm8LqF.jpg" group-title="EN┃ FANTASY",EN┃ The Land That Time Forgot
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524619.mp4&play_token=IhpyXwoEVF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/UEuzM6jiMLjd9FtS0eEewQw4DX.jpg" group-title="EN┃ FANTASY",EN┃ Deathstalker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=512246.mkv&play_token=IaomuX3ec2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n3TldjZu9I9LSjHHcKzkMMpPpsn.jpg" group-title="EN┃ FANTASY",EN┃ Before I Wake
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511771.mkv&play_token=bnjLKIHZec&type=movie

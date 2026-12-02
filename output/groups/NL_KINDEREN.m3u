@@ -1,29 +1,167 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8unSdNWPrp2oWDTz5fxxipj90LD.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Roodschoentje en de zeven dwergen
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1389019.mkv&play_token=hJ849wdL7q&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/axUOFZui6QjzcG4GU4kPP6OuS5v.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Smurfen [Smurfs]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256600.mkv&play_token=KhVbl34oXK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rYBaXgvTKFS8iZC7Wr8SMomSauQ.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Bee Movie [NL Subs]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1196907.mkv&play_token=vPvn2xw6Ud&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/avTquIUIp4khGnnntoLpuFbgAD5.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Hitpig! [NL SUBS]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1180384.mkv&play_token=8Ma13d21LP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kjFQHmx9EXJPqcyY1NlartUXkTE.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Walking with Dinosaurs [NL Subs]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153021.mkv&play_token=vEQnzkvgnB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x1YX2u3OWjMzAoaPNaNV6cf2Oq.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Balloonerism
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1027102.mkv&play_token=ArccwgHQAZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mFvoEwSfLqbcWwFsDjQebn9bzFe.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Up [NL Subs]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994479.mkv&play_token=LksGMdpUkr&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sDre2NQ5PYNagHww6bQTLO07MaS.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ My Life as a Zucchini
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994471.mkv&play_token=DVziaFb5ZG&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oti9TovTMLJtniCHZuCgbT6BumE.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ An Almost Christmas Story
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=950138.mkv&play_token=AIHpz7yeKx&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n2NRBya6jR1DQ8V4jYRdR6iFDQI.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Justice League x RWBY: Super Heroes & Huntsmen  Part One - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=924718.mkv&play_token=3zPkIrbBA0&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dZ958HnW3JO2pEZeedjmoZCV8Rn.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Balto II: De Zoektocht
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=916332.mkv&play_token=aBONRlkw5v&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dCVcdb5oxDizqFLz0F7TE60NoC9.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Balto
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=916331.mkv&play_token=3xA4UJFTH2&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/64UjCoh67ffvHupQ3Ryxx7zpdDt.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Greatest Cartoons of the Golden Era Vol. 3
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854824.mkv&play_token=BQEecEBvjM&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uV0tZkugXfp3P91XX8yxZyodaHO.jpg" group-title="┃NL┃ KINDEREN",┃NL┃ Greatest Cartoons of the Golden Era Vol. 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854823.mkv&play_token=D8VThTgxzL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cc4c73b65ccd4e9d.jpg" group-title="NL┃ KINDEREN",NL┃ Starship Troopers: Invasion - 2012
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351049.mkv&play_token=IrbzdgkZMo&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0ba62c1bff2b3b48.jpg" group-title="NL┃ KINDEREN",NL┃ Roodschoentje en de zeven dwergen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1389019.mkv&play_token=lH3Yoy29bv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6f88dc37ae99519a.jpg" group-title="NL┃ KINDEREN",NL┃ Smurfen [Smurfs]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256600.mkv&play_token=6QKixIdj4m&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1cfabce35d766e02.jpg" group-title="NL┃ KINDEREN",NL┃ Bee Movie [NL Subs]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1196907.mkv&play_token=dd3eJjA78W&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/36eb2034a8445e04.jpg" group-title="NL┃ KINDEREN",NL┃ Hitpig! [NL SUBS]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1180384.mkv&play_token=foEQtTf8U4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c817a76d554fc4ab.jpg" group-title="NL┃ KINDEREN",NL┃ Walking with Dinosaurs [NL Subs]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153021.mkv&play_token=53CfU2uJEe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/835b0d4e1fa5cdac.jpg" group-title="NL┃ KINDEREN",NL┃ Balloonerism
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1027102.mkv&play_token=mRkhPgCfza&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/35f8903ab93bd8b4.jpg" group-title="NL┃ KINDEREN",NL┃ Up [NL Subs]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994479.mkv&play_token=jDvhly3GnT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4e0a2d7266169a8d.jpg" group-title="NL┃ KINDEREN",NL┃ My Life as a Zucchini
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994471.mkv&play_token=X1y63TT4Rg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9e070d317a098fbd.jpg" group-title="NL┃ KINDEREN",NL┃ An Almost Christmas Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=950138.mkv&play_token=MzCPscJw0L&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d96dff9476359a1f.jpg" group-title="NL┃ KINDEREN",NL┃ Justice League x RWBY: Super Heroes & Huntsmen  Part One - 2023
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=924718.mkv&play_token=zDakWHbmTu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c0e78e93014d2031.jpg" group-title="NL┃ KINDEREN",NL┃ Balto II: De Zoektocht
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=916332.mkv&play_token=4SCSZIMqt1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b321f7b38ea7cba6.jpg" group-title="NL┃ KINDEREN",NL┃ Balto
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=916331.mkv&play_token=ZWnyJHnKgI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3b45c2993c601c3b.jpg" group-title="NL┃ KINDEREN",NL┃ Greatest Cartoons of the Golden Era Vol. 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854824.mkv&play_token=eG4C8FGAvP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/57910e53d22e9099.jpg" group-title="NL┃ KINDEREN",NL┃ Greatest Cartoons of the Golden Era Vol. 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854823.mkv&play_token=zOfhtNowMR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aedcff11f4db175d.jpg" group-title="NL┃ KINDEREN",NL┃ Greatest Cartoons of the Golden Era Vol. 1
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854822.mkv&play_token=0K9MmCBNgL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b7c2761d9c38f7dc.jpg" group-title="NL┃ KINDEREN",NL┃ Minions
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=846341.mkv&play_token=BKcb0yAIzi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3e79d5ba2760a704.jpg" group-title="NL┃ KINDEREN",NL┃ Scooby-Doo! And Krypto  Too!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=609087.mkv&play_token=YKNSBCNOpU&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/847a10d56ef65a03.jpg" group-title="NL┃ KINDEREN",NL┃ Cvrčak i mravica
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=604046.mkv&play_token=ZFHWptvr30&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e685df7fcbfbe450.jpg" group-title="NL┃ KINDEREN",NL┃ Angry Birds: De Film
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=596019.mkv&play_token=Z3sjjj1Vid&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/140c1f6d9b184fc0.jpg" group-title="NL┃ KINDEREN",NL┃ Homeward
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511366.mkv&play_token=QHi0URcYC2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ KINDEREN",NL┃ Arctic Friends: Shorts Collection 1
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509639.mkv&play_token=2Jca4Iz3GE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ KINDEREN",NL┃ Arctic Friends: Shorts Collection 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509638.mkv&play_token=8hlqrql9Rb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2c24be4e83bd5bfa.jpg" group-title="NL┃ KINDEREN",NL┃ Animal Farm
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509633.mkv&play_token=2wy6yRLGJb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ca0f854eb5be7566.jpg" group-title="NL┃ KINDEREN",NL┃ Het leven van een loser: Een hondenleven
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494944.mkv&play_token=kil4Gg9PcP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/49e7581bdb694b97.jpg" group-title="NL┃ KINDEREN",NL┃ Een Luizenleven
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494905.mkv&play_token=DpOEaCi0jc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fd14492b22ccfeb8.jpg" group-title="NL┃ KINDEREN",NL┃ Dombo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494903.mkv&play_token=AIM3OA5H9B&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/04e0a078155c5bab.jpg" group-title="NL┃ KINDEREN",NL┃ DuckTales: Het Geheim van de Wonderlamp
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494900.mkv&play_token=WJgAGZgY7D&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2e5afdb5e1f7950d.jpg" group-title="NL┃ KINDEREN",NL┃ De Kleine Vampier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494888.mkv&play_token=FDT7XaqFMk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d59b331fbffefd24.jpg" group-title="NL┃ KINDEREN",NL┃ Vykradena Pryntsesa: Ruslan i Ludmila
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494628.mkv&play_token=8f4YDxuW4f&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/72f67712bf250ba6.jpg" group-title="NL┃ KINDEREN",NL┃ De Lego Batman Film
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494619.mkv&play_token=SbyBXw9Rz8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/76bd9b4621cecb8e.jpg" group-title="NL┃ KINDEREN",NL┃ Trolls Holiday in Harmony (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494157.mkv&play_token=bU03jxMjth&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/df222bd416d2ef6d.jpg" group-title="NL┃ KINDEREN",NL┃ Sausage Party
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=487954.mkv&play_token=lCHQEdTFqX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e128fc6984db8802.jpg" group-title="NL┃ KINDEREN",NL┃ Paw Patrol: De Film (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=479796.mkv&play_token=bRaDpXs3Mx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c780283378acc81e.jpg" group-title="NL┃ KINDEREN",NL┃ Paw Patrol: Pups en de piratenschat (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=479795.mkv&play_token=eHHsSHDqfZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a85381c63dd89c31.jpg" group-title="NL┃ KINDEREN",NL┃ Teenage Mutant Ninja Turtles II: The Secret of the Ooze
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=453145.mkv&play_token=BsNHDapSpz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bea73629f81b83df.jpg" group-title="NL┃ KINDEREN",NL┃ Teenage Mutant Ninja Turtles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=453144.mkv&play_token=tIhIwnXebm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a302b482fb128845.jpg" group-title="NL┃ KINDEREN",NL┃ Pink 8 Ball
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=389852.mkv&play_token=oZ8FbTM2n1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1e8c17a8434c9467.jpg" group-title="NL┃ KINDEREN",NL┃ De Gruffalo [NL GESPROKEN]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380736.mkv&play_token=NbgaVkYW5v&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/924befcc48603336.jpg" group-title="NL┃ KINDEREN",NL┃ Trolls Wereldtour
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345452.mkv&play_token=ux5TpZvLLg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/46554e18da7b96fd.jpg" group-title="NL┃ KINDEREN",NL┃ The Swan Princess: A Royal Wedding
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344271.mkv&play_token=hydav4l8Om&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aa8cde8d25d29bbe.jpg" group-title="NL┃ KINDEREN",NL┃ Scoob!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344237.mkv&play_token=Fb0G2m5x21&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d4d564c37f507b0d.jpg" group-title="NL┃ KINDEREN",NL┃ Latte and the Magic Waterstone
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335086.mkv&play_token=Mi4xp0yEoh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/01853e0de7e49ab4.jpg" group-title="NL┃ KINDEREN",NL┃ Kung Fu Panda 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335079.mkv&play_token=idmZkbSGI9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/473be81e0b49e448.jpg" group-title="NL┃ KINDEREN",NL┃ Kung Fu Panda 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335078.mkv&play_token=Lmij3Q0u0J&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4dea99e0d99aa0da.jpg" group-title="NL┃ KINDEREN",NL┃ Kung Fu Panda: Legends of Awesomeness 1 : The Scorpion Sting
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335077.mkv&play_token=aXb2bYCwDw&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a7805ac8cf1f1f90.jpg" group-title="NL┃ KINDEREN",NL┃ Happy Halloween  Scooby-Doo!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335007.mkv&play_token=TQHgHtbxS8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/52c6aef9d1cd6c21.jpg" group-title="NL┃ KINDEREN",NL┃ F.C. De Kampioenen 4: Viva Boma!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334974.mkv&play_token=AU5JcWMqyh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6d71ad2aba854c51.jpg" group-title="NL┃ KINDEREN",NL┃ Dragon Quest: Your Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334957.mkv&play_token=Rkxnvu10oK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6d104506e6350ccc.jpg" group-title="NL┃ KINDEREN",NL┃ Deathstroke: Knights & Dragons - The Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334948.mkv&play_token=G6G85u1Uzs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/596c1f64fc76e56f.jpg" group-title="NL┃ KINDEREN",NL┃ AINBO: Spirit of the Amazon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334781.mkv&play_token=dUzTxPQiIA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/04ca491a55a8f281.jpg" group-title="NL┃ KINDEREN",NL┃ The Bob's Burgers Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329413.mkv&play_token=krapNwuItY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/485bc4a44d264d12.jpg" group-title="NL┃ KINDEREN",NL┃ Wendell & Wild
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329030.mkv&play_token=JHLUTaNuXf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/02a68867490f5570.jpg" group-title="NL┃ KINDEREN",NL┃ Big Trip 2: Special Delivery
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329005.mkv&play_token=akK1DWCjnK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/862dbc9b0ffdb655.jpg" group-title="NL┃ KINDEREN",NL┃ Lightyear
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328953.mkv&play_token=qqqUsVrJ8Y&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/abf40edd8ee494f1.jpg" group-title="NL┃ KINDEREN",NL┃ Minions: The Rise of Gru
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328933.mkv&play_token=xYDNHovUWz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8b913dafec612921.jpg" group-title="NL┃ KINDEREN",NL┃ Lady and the Tramp
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328916.mkv&play_token=EwaOjiu5O1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/591c3d1dbef8db23.jpg" group-title="NL┃ KINDEREN",NL┃ Ivy + Bean: The Ghost That Had to Go (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328903.mkv&play_token=u87PBnbdNL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d607af61a5bb4a90.jpg" group-title="NL┃ KINDEREN",NL┃ Barbie: Dolphin Magic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328774.mkv&play_token=Q0T1NjozA3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/97161d6629916931.jpg" group-title="NL┃ KINDEREN",NL┃ Barbie: Big City  Big Dreams
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328773.mkv&play_token=v6m0T023Nx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e1e3ad748436bd1e.jpg" group-title="NL┃ KINDEREN",NL┃ Alice in Wonderland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328757.mkv&play_token=d2SffdVfz4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1838fb40e333999a.jpg" group-title="NL┃ KINDEREN",NL┃ The Amazing Maurice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322856.mkv&play_token=pJ27coTbBC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0ff8c869e3454ec3.jpg" group-title="NL┃ KINDEREN",NL┃ Rango
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322778.mkv&play_token=qaOzhr25tC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/facdfaccabe7327c.jpg" group-title="NL┃ KINDEREN",NL┃ Marcel the Shell with Shoes On
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=322141.mkv&play_token=Jv6TJFr5WG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d1fe990f01edb0c7.jpg" group-title="NL┃ KINDEREN",NL┃ The Croods: A New Age
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=318557.mkv&play_token=WeoUhqY3MV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/050517f0ded145bd.jpg" group-title="NL┃ KINDEREN",NL┃ The Boss Baby: Familiezaken
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=317499.mkv&play_token=G0dvy0oMc8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c0eba0c10091988c.jpg" group-title="NL┃ KINDEREN",NL┃ Teen Titans Go! See Space Jam
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=317481.mkv&play_token=s9fyxQfrgN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/113115a3b771eb53.jpg" group-title="NL┃ KINDEREN",NL┃ Spirit Untamed
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=317436.mkv&play_token=kNp238gnsV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/644c815b0f2e435e.jpg" group-title="NL┃ KINDEREN",NL┃ Welcome to Smelliville
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=317411.mkv&play_token=uFvpXO2Fr0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c9f7434942149b46.jpg" group-title="NL┃ KINDEREN",NL┃ Pokemon the Movie: Mewtwo Strikes Back - Evolution
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=317409.mkv&play_token=9tricDiuld&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d18b6259166cb12f.jpg" group-title="NL┃ KINDEREN",NL┃ Straight Outta Nowhere: Scooby-Doo! Meets Courage the Cowardly Dog
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=317363.mkv&play_token=jAKo9kAJUe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9aefa80612d7b5bc.jpg" group-title="NL┃ KINDEREN",NL┃ Pixie Hollow Games
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=316098.mkv&play_token=JkMgt39nS3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f762377a79fc62ff.jpg" group-title="NL┃ KINDEREN",NL┃ Peanuts in Space: Secrets of Apollo 10
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=316079.mkv&play_token=YxCOLyEmdm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6d20e1dddad8d81f.jpg" group-title="NL┃ KINDEREN",NL┃ Back to the Outback
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=316062.mkv&play_token=l49ACCFKkf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e0767a9a0d3c6cab.jpg" group-title="NL┃ KINDEREN",NL┃ Mortal Kombat Legends: Battle of the Realms
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=313973.mkv&play_token=l1lXViQM52&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9553c516d5d9a7c6.jpg" group-title="NL┃ KINDEREN",NL┃ Justice Society: World War II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=313870.mkv&play_token=fgZaiIEG0l&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/555c4845f4c94c1e.jpg" group-title="NL┃ KINDEREN",NL┃ Josep
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=313864.mkv&play_token=Y5Tc6KXsbs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ KINDEREN",NL┃ Honeyland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312632.mkv&play_token=l0N93AoQ6V&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9640dd867d38a28f.jpg" group-title="NL┃ KINDEREN",NL┃ Extinct
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312531.mkv&play_token=riT5mA8iCh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/202d30e6bff5a1b1.jpg" group-title="NL┃ KINDEREN",NL┃ Earwig and the Witch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312508.mkv&play_token=Pf1tIwDSd1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e4a50bdbfe408c12.jpg" group-title="NL┃ KINDEREN",NL┃ Christmas Together
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312386.mkv&play_token=uHay5Vd23U&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cbb502757bed56a0.jpg" group-title="NL┃ KINDEREN",NL┃ Barbie & Chelsea: The Lost Birthday [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312296.mkv&play_token=VBRMBJRcFV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/235a31fa9da9fd03.jpg" group-title="NL┃ KINDEREN",NL┃ Atlantis: The Lost Empire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312267.mkv&play_token=qgzRQgmbx1&type=movie

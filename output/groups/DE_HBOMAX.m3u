@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2yhE5SRwVAJQcGD2xN2JLqzLrbI.jpg" group-title="DE┃ HBOMAX",DE┃ The Slightest Touch - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470130.mkv&play_token=IaSfKSraPk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5YGp8j1h8K4IvxWdQXueQLs7rV7.jpg" group-title="DE┃ HBOMAX",DE┃ A Story of Derry - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2259618.mkv&play_token=cFVd37sqim&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="DE┃ HBOMAX",DE┃ Hollywood in Angst: Die Bling-Ring-Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754420.mkv&play_token=zdRkpyhmAU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3xliKLdSYAFHptvmWC2VZAGa0Ih.jpg" group-title="DE┃ HBOMAX",DE┃ You Were My First Boyfriend
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754163.mkv&play_token=EIlgC0Yye2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pL8BuguWW1ZRksHIMwuK9UD4ROd.jpg" group-title="DE┃ HBOMAX",DE┃ David Holmes: The Boy Who Lived
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=749655.mkv&play_token=gdh9aVw0Se&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i3Ngi39RT9kxTPyGN5CwK2XEZrk.jpg" group-title="DE┃ HBOMAX",DE┃ Mostly Harmless
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=726740.mkv&play_token=swNMPn0ulQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4X01J7lpVdWWPTKvJKc2Zbqf9V.jpg" group-title="DE┃ HBOMAX",DE┃ All That Breathes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=619992.mkv&play_token=5HnwCMHY70&type=movie

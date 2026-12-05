@@ -1,157 +1,163 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 22-11-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2418809.mkv&play_token=KzQyug4Gla&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 08-11-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2292427.mkv&play_token=Q9Hef9t5zs&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 06-11-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284675.mkv&play_token=IrmZ6S84cj&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 30-10-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2191164.mkv&play_token=38DMaOs6jA&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 23-10-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2145991.mkv&play_token=wHBvLtRYCQ&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 11-10-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2125409.mkv&play_token=5nJ7nNUEo0&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 09-10-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2116751.mkv&play_token=KYHD6GfWHr&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 04-10-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2059194.mkv&play_token=uCwXv8zqlT&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 03-10-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2051708.mkv&play_token=GIsFm66oNj&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃Nl┃ VROOOOOM 26-09-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1989812.mkv&play_token=2slwERp10A&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 25-09-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1989585.mkv&play_token=48KLIZ3fyg&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 13-09-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1983852.mkv&play_token=zd6s2VDca7&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 06-09-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1974437.mkv&play_token=lsiQRSx4Yc&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 04-09-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1972644.mkv&play_token=MZwfKuXjFC&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 23-08-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1902123.mkv&play_token=UcWIqCKHti&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 21-08-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1893694.mkv&play_token=pMPIUFXWHY&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 26-07-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1815439.mkv&play_token=VzgcmA0RTn&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 24-07-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1815438.mkv&play_token=6mjLxgBrV7&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 19-07-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1805791.mkv&play_token=TPgnWEfxrF&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 17-07-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802966.mkv&play_token=jGdzMEeb42&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 05-07-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1787149.mkv&play_token=ZmyZOLpEro&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 03-07-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1783564.mkv&play_token=NEXqnZToPG&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 28-06-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779260.mkv&play_token=oGR6ssFKNz&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 26-06-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766313.mkv&play_token=9dbJIj4r3L&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 14-06-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1754339.mkv&play_token=i0oJoUInEy&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 12-06-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1752403.mkv&play_token=HrPKAI4EcU&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 07-06-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1747990.mkv&play_token=HWvilp7fzx&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 05-06-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1746660.mkv&play_token=UogPn5GeOd&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 22-05-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1736260.mkv&play_token=RYp4TkVLzg&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 01-05-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1720092.mkv&play_token=znqFvWtHMT&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM F1 Samenvatting 30-03-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1689705.mkv&play_token=3rrbRm6VQR&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 27-03-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1687294.mkv&play_token=vlC0eDAqpN&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM Samenvatting 15-03-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1679385.mkv&play_token=5l4zYd6Fds&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 13-03-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1677770.mkv&play_token=EcIhk34DQq&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM Samevating 08-03-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1673659.mkv&play_token=4h02op8dwa&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 06-03-2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1672226.mkv&play_token=pZvFApsUkN&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 07-12-25 Abu Dhabi Nabeschouwing
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1471071.mkv&play_token=jf3HMIxEkG&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 05-12-2025 Abu Dhabi
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1469394.mkv&play_token=egAp4kEyVE&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 30-11-2025 Qatar
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1464457.mkv&play_token=Ulq0EewbjW&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 29-11-2025 Qatar
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1462386.mkv&play_token=TxFhbmQp6N&type=movie
-#EXTINF:-1 tvg-logo="https://www.racexpress.nl/imgitems/article/2024/04/RX_Viaplay_E90B4065_A.jpg" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 23-11-2025 Las Vegas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1454599.mkv&play_token=tCz1i3lFwK&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 21-11-2025 Las Vegas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1450661.mkv&play_token=L122U2nEWg&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 09-11-2025 Brazilie
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1432622.mkv&play_token=kctqzNTBnd&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 07-11-2025 Brazilie
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1428281.mkv&play_token=MM6dr5gHF0&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 24-10-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400370.mkv&play_token=vwJWXPK2Hs&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 17-10-2025 Austin
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1384292.mkv&play_token=U63g08ehu9&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 05-10-25 Nabeschouwing
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1348554.mkv&play_token=V4iT2QaaIL&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 03-10-2025 Singapore
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1339708.mkv&play_token=VU5KDu1kjM&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 21-09-25 Nabeschouwing
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317460.mkv&play_token=fEb1HwD1eY&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃Vrooooom 19-09-2025 Azerbeidzjan
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1314801.mkv&play_token=VfPcYiLOAO&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 07-09-25 Nabeschouwing
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1288440.mkv&play_token=sX0OKtYLwB&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 05-09-2025 Monza
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1286930.mkv&play_token=dCYSTsnfnd&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 31-08-2025 Zandvoort
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1280127.mkv&play_token=XDa1RGmucN&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 30-08-2025 Zandvoort
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1280126.mkv&play_token=by7H52FAIs&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 29-08-2025 Zandvoort
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1277352.mkv&play_token=h7APQD0fGS&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ VROOOOOM 03-08-25
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1249317.mkv&play_token=1sah0eA6G3&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 01-08-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1247827.mkv&play_token=sWz1B0HYTP&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 25-07-2025 [UNCUT]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1242252.mkv&play_token=3wpZbzAfgD&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom [Silverstone] 06-07-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1225422.mkv&play_token=2LH95MB5Ln&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom [Silverstone] 04-07-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1223877.mkv&play_token=ca6egY9jVe&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom Oostenrijk Nabeshouwing
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1219914.mkv&play_token=yJPtgNhPKI&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom Oostenrijk 27-06-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1216129.mkv&play_token=u3sDaMCXo2&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom Canada 13-06-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1202776.mkv&play_token=Z0XU7vuhVk&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom Spanje  01-06-25 Nabeschouwing
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1193159.mkv&play_token=b4gyi7dYx9&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom Spanje 30-05-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191303.mkv&play_token=ILMty4NHOn&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom Monaco 25-05-25 Nabeschouwing
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1185940.mkv&play_token=s8Kg6O0NUJ&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom Monaco 23-05-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1184265.mkv&play_token=7AsItiLEq3&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom Emilia Romangna 18-05-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1178343.mkv&play_token=YvI5o8uStN&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom Emilia Romangna 16-05-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1175938.mkv&play_token=qvl1XMwODq&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 18-04-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1146673.mkv&play_token=6i2hzCfQGs&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom [13-04-25]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1140970.mkv&play_token=z4cZnzooiM&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom  [11-04-2025]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1139719.mkv&play_token=T2nPXMLTQ5&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 06-04-25
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1122359.mkv&play_token=tyusOSQgAx&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom [04-04-25]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1120946.mkv&play_token=PSgNGcgYQS&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 23-03-25
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1112816.mkv&play_token=bg1f8OXcB0&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vroooom 21-03-2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1111255.mkv&play_token=8iQDv4KqdW&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 16-03-25
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107104.mkv&play_token=ZgN3sNPKmK&type=movie
-#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/168/816/Key_art_Vrooooom_met_Rob_16x9.jpg?width=1600&height=900" group-title="┃NL┃ VIAPLAY VROOOOOM",┃NL┃ Vrooooom 14-03-25
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1105246.mkv&play_token=SuygD817Uo&type=movie
+#EXTINF:-1 tvg-logo="https://i-viaplay-com.akamaized.net/viaplay-prod/331/320/Vrooooom_L.jpg?width=1600&height=900" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 04-12-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2483038.mkv&play_token=bIAAoNAyXq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/794f9621a5c10267.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 29-11-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2464550.mkv&play_token=c6RivmExPM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ad10388ffa6a5a60.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 27-11-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2455601.mkv&play_token=dJWOVy9BSu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/17487b693a9ea8f6.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 22-11-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2418809.mkv&play_token=MLh73EwwBj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6e6a5a689b2d2328.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 08-11-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2292427.mkv&play_token=1bEBp8HNiK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a6c44424c54991ca.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 06-11-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2284675.mkv&play_token=RdENgWPBkK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aa9adee7b257b013.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 30-10-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2191164.mkv&play_token=l3gvIrQzyb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/014ddf03005388f7.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 23-10-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2145991.mkv&play_token=iE2UUon65V&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c75cc19fe7b1a197.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 11-10-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2125409.mkv&play_token=CiY0WwvEbY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/335fa32635c305a4.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 09-10-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2116751.mkv&play_token=XgqIX4Dc5P&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c74e3aa010fedaa2.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 04-10-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2059194.mkv&play_token=O1CHacoeLE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/90ae20d5d6c35fc6.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 03-10-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2051708.mkv&play_token=kXHMbumQWF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/92a1559995b6aa9a.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 26-09-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1989812.mkv&play_token=6ZduOajiFb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2add7f1200f8684d.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 25-09-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1989585.mkv&play_token=D61sK7Xll9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/94558efc4756caad.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 13-09-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1983852.mkv&play_token=HkbQnSzXdi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8b428eb490a013c7.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 06-09-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1974437.mkv&play_token=bykj0WsjLz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/efc1867b7ecc18e4.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 04-09-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1972644.mkv&play_token=9c0c4QjlJt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3dc5b2f9132f3eb2.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 23-08-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1902123.mkv&play_token=fmJTduqYVx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/594a35d759d7dd71.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 21-08-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1893694.mkv&play_token=qInkiN1fKc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/af7e44f391bdfabd.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 26-07-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1815439.mkv&play_token=Y3jpHb2cg5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8f4a714fc22940fc.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 24-07-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1815438.mkv&play_token=eRex3zZmKo&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/55e27c4bee6a66b3.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 19-07-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1805791.mkv&play_token=1pIgwYKMsP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/712b1c1d9feff212.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 17-07-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802966.mkv&play_token=gs3847v72z&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8f2e18676bf1f2b6.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 05-07-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1787149.mkv&play_token=lOqxYcVjGJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1ebb255b6a5e0a9d.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 03-07-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1783564.mkv&play_token=exMkL5yFoB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/72c5aa686e36f3a2.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 28-06-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779260.mkv&play_token=y7AcwUhap3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f0d8afd0e92276be.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 26-06-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766313.mkv&play_token=Eque1TkctE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3d7a1bb57b3ed834.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 14-06-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1754339.mkv&play_token=DG2kzDxTe0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ab97d5c492bc95d0.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 12-06-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1752403.mkv&play_token=t2nzeT0QIl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a8ab2f1f6b46abd4.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 07-06-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1747990.mkv&play_token=Q93v1TpHD0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/17db3af6438fa70c.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 05-06-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1746660.mkv&play_token=njL30H8gui&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/df0a3782b54f0e9c.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 22-05-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1736260.mkv&play_token=sfaBtHH8v7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e51fbc656fc8339a.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 01-05-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1720092.mkv&play_token=8mlxviCr5f&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2a6687c715d436bf.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM F1 Samenvatting 30-03-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1689705.mkv&play_token=LXAeqZRVEN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4ce890c2864f6d36.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 27-03-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1687294.mkv&play_token=uxCCLSPEVr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d88d9a1f6f964d5e.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM Samenvatting 15-03-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1679385.mkv&play_token=xplWKduRFT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e9fea2bda92ed39d.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 13-03-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1677770.mkv&play_token=hT4rithf1Y&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dd666db75221696e.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM Samevating 08-03-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1673659.mkv&play_token=r4Y7IHjGAi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d2e93a9b7761c7d9.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 06-03-2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1672226.mkv&play_token=lm9Otg0QR8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1f5bc228a442695e.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 07-12-25 Abu Dhabi Nabeschouwing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1471071.mkv&play_token=bzAUfbJ01L&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5ee4dac4f57f674e.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 05-12-2025 Abu Dhabi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1469394.mkv&play_token=NcZWzv6sIU&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bf2604c281ea76e6.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 30-11-2025 Qatar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1464457.mkv&play_token=d2KlnIJZPv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fb89208acb0af857.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 29-11-2025 Qatar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1462386.mkv&play_token=OSxpYhHVhp&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6444e157ff7b1668.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 23-11-2025 Las Vegas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1454599.mkv&play_token=AraMBpzrz0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/76ef6b6b4c08b285.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 21-11-2025 Las Vegas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1450661.mkv&play_token=NyXOuT0eZ8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c5913cd27bb088bb.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 09-11-2025 Brazilie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1432622.mkv&play_token=hW57cg1fdx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b73605ff4c4f8445.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 07-11-2025 Brazilie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1428281.mkv&play_token=5KGxP0sHhc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b0cb2ece3fb7909e.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 24-10-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400370.mkv&play_token=Iq2xZL9tyG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/65568078af778d8e.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 17-10-2025 Austin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1384292.mkv&play_token=vJwHjRQKA0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/54a6449213d90d55.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 05-10-25 Nabeschouwing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1348554.mkv&play_token=poKwT5s43b&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ef02baf0cdd1e907.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 03-10-2025 Singapore
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1339708.mkv&play_token=dLuGYnPNgp&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3e90dcd07f59da04.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 21-09-25 Nabeschouwing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317460.mkv&play_token=YKMM4TB7uq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a2179bd902dc5511.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 19-09-2025 Azerbeidzjan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1314801.mkv&play_token=6yaHvFaUmk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ce6bde9e0cd26b2b.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 07-09-25 Nabeschouwing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1288440.mkv&play_token=KFN4jGEpiu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/911bd1173c6c5ddc.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 05-09-2025 Monza
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1286930.mkv&play_token=ohvAXeQpT7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3a9d35f1fca3d001.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 31-08-2025 Zandvoort
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1280127.mkv&play_token=wIktLVxC9W&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ca93e7828586bc65.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 30-08-2025 Zandvoort
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1280126.mkv&play_token=8RXGmWC57h&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/be852ea0eb3fbf0c.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 29-08-2025 Zandvoort
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1277352.mkv&play_token=rQuAKNEoiu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2e66f2a2920dd8ed.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ VROOOOOM 03-08-25
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1249317.mkv&play_token=9II4BRnjFx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b489fdb7f30b0838.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 01-08-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1247827.mkv&play_token=z6R0pgXAG5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/104bc6ddfd449db9.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 25-07-2025 [UNCUT]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1242252.mkv&play_token=d5qWjc0dYB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a7515c6562a6e039.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom [Silverstone] 06-07-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1225422.mkv&play_token=zeVzTjx7N0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d5d691a79720351f.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom [Silverstone] 04-07-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1223877.mkv&play_token=VHFoSXBnuT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/991fc8852a40cde2.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom Oostenrijk Nabeshouwing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1219914.mkv&play_token=QtouGuLGJN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/95d165a03c6c7974.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom Oostenrijk 27-06-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1216129.mkv&play_token=v6HxHMybNk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/41ccd52f0a482a52.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom Canada 13-06-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1202776.mkv&play_token=u8T1tJVGIf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/52c8db3b513b26c2.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom Spanje 01-06-25 Nabeschouwing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1193159.mkv&play_token=gAdp2FjsRo&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5a784039f2d0ca3c.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom Spanje 30-05-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191303.mkv&play_token=vLJfNh5fBv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c159bc44dcb846ea.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom Monaco 25-05-25 Nabeschouwing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1185940.mkv&play_token=1nwJbu6rE6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/abb612600f6759ca.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom Monaco 23-05-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1184265.mkv&play_token=7W5nIu0t1U&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/18823e9bcdecdb87.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom Emilia Romangna 18-05-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1178343.mkv&play_token=75UepzgKRQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/551e788fc71d220f.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom Emilia Romangna 16-05-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1175938.mkv&play_token=0AzA6jM9A5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ec44a3e3a74be72e.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 18-04-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1146673.mkv&play_token=DPgu1x8kat&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1b9fb2005bb31cf9.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom [13-04-25]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1140970.mkv&play_token=XfYHvNP9Ll&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/143038d1485dd7d9.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom [11-04-2025]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1139719.mkv&play_token=pGY720U3YW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/89acb5f2ef5ed1f1.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 06-04-25
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1122359.mkv&play_token=TcbPOwgMco&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a97839baa0298cb4.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom [04-04-25]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1120946.mkv&play_token=urqc2imbfI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a6c9f0d28ee4d8e3.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 23-03-25
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1112816.mkv&play_token=kg1tLwwkcA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0318d11f6ed65348.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vroooom 21-03-2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1111255.mkv&play_token=yF5iGonA4B&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d7cc50445607659.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 16-03-25
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1107104.mkv&play_token=ZBPQLrR9gd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/391110f2f54a0090.jpg" group-title="NL┃ VIAPLAY VROOOOOM",NL┃ Vrooooom 14-03-25
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1105246.mkv&play_token=pETA9IEAvK&type=movie

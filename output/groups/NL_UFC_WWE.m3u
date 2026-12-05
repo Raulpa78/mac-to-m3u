@@ -1,29 +1,57 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWkteY_iyWAEqXFEqnz1NE_MNQ07bGZ_a5QPgr4e_Jygz0nOESb6TmxTeJ&s=10" group-title="NL┃ UFC ┃ WWE",NL┃ WWE Monday Night Raw 2026-11-30
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479731.mp4&play_token=kG62hYRtRA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/MSw2noLplrjnQtmmAeqmOVHSIE.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ AEW Dynamite 2026-12-02
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479709.mp4&play_token=loyBSyB2PD&type=movie
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTtNopk-KhMIErL5eRNrt3-z4MSGzmEGlIA2NNrShr9b-agcJ4oXb10Lxf&s=10" group-title="NL┃ UFC ┃ WWE",NL┃ WWE Friday Night Smackdown 2026-11-27
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470200.mkv&play_token=uvJCdYMRc6&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470200.mkv&play_token=fzkIMHhEn6&type=movie
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5OckWl5oVx4Yc-UJk_rzQC2NZMqSodepuO72zhQAizg&s=10" group-title="NL┃ UFC ┃ WWE",NL┃ AEW Dynamite 2026-1-25
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2447431.mkv&play_token=8USyq7u8dM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2447431.mkv&play_token=x1bg4jZoXc&type=movie
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxmvfxON-svYyLWqd6N31TMvx-BbzH6H7r7IGhkH6iSw8tj876OkgjcMI4&s=10" group-title="NL┃ UFC ┃ WWE",NL┃ WWE Monday Night RAW 2026-11-23
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426383.mp4&play_token=ymtGGorFvq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426383.mp4&play_token=UXJu1TriWG&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tLJaSghCpJm0zg5BbxFAJHQSFMT.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ UFC Fight Night 294: Procházka vs. Stirling - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426381.mkv&play_token=ELkcxrYb43&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426381.mkv&play_token=MiANv7AbY3&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tLJaSghCpJm0zg5BbxFAJHQSFMT.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ UFC Fight Night 294: Procházka vs. Stirling - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414776.mp4&play_token=qtOhlFAXCX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414776.mp4&play_token=vAkcec5Daj&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/MSw2noLplrjnQtmmAeqmOVHSIE.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ AEW Dynamite 2026-11-18
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361462.mkv&play_token=K87HFf7TKj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361462.mkv&play_token=wHV4ivMHsv&type=movie
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYOT7F4FJvUp0UF4WME07kKbeRRpuEtYTQxlEMSY5EGokl_LgKMoTgcRb_&s=10" group-title="NL┃ UFC ┃ WWE",NL┃ WWE Monday Night Raw 2026-11-16
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351050.mkv&play_token=9UJTWd2iTM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351050.mkv&play_token=FxOfzpqQPU&type=movie
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd2bnv9XbKlkdABGvtPTDs6E_2xsAt2SqleTlkifecatI0-xjtkLTx7wVv&s=10" group-title="NL┃ UFC ┃ WWE",NL┃ WWE Friday Night SmackDown 2026-11-13
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336042.mp4&play_token=C5NUYz3haq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336042.mp4&play_token=W01K8D8hwD&type=movie
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4xUpjW_Lz3I6RAykhXI5HnODkUcpGQ7m1As-pLn56sVa-yEFIMhcQ92Q&s=10" group-title="NL┃ UFC ┃ WWE",NL┃ RAF Abu Dhabi Chimaev Vs Weidman 2026-11-14
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336041.mp4&play_token=ijGgCfQqoT&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2336041.mp4&play_token=OfRN353HSc&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q0UOtv57Y1pXNZuqAGGORge3eCg.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ UFC 334: Gane vs. Hokit - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2335896.mp4&play_token=yk1DKfsbaa&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2335896.mp4&play_token=VdNDXBAi9P&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wEdIgHXO4IuOzEyXz09J0aY0cS8.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ UFC Fight Night 293: Cortes-Acosta vs. Walker - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2292696.mp4&play_token=qbRjp85PM8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2292696.mp4&play_token=V016BCvNPz&type=movie
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXs5VdD50Jor3Jtm5VIiUbMW8_6tH2Gk4eWqhfEnEUlQnHMidgf3opeGVz&s=10" group-title="NL┃ UFC ┃ WWE",NL┃ WWE Friday Night SmackDown 2026-11-06
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285026.mp4&play_token=8BgPXccABD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285026.mp4&play_token=TiZMMs84bV&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bsFA0j6Vv6NOsPW2iYm5Nou1c3v.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ WWE NXT 2026-11-04
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282786.mkv&play_token=lttGLbDasG&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282786.mkv&play_token=pLhN1fusTL&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/MSw2noLplrjnQtmmAeqmOVHSIE.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ AEW Dynamite 2026-11-04
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282781.mp4&play_token=RVhAxotFIY&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282781.mp4&play_token=rYphZwYJrI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9wb6gQhkjqZC81khvsgxsT2rX0y.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ WWE RAW 2026-11-02
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2270438.mkv&play_token=yBjeVVYF8Z&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt9wlfLI8KwSvv0MzZkBhF3M2TDlqRDCL1vZY7Rzetl8kPvRjM0aOxySLJ&s=10" group-title="NL┃ UFC ┃ WWE",NL┃ WWE Friday Night SmackDown 2026-10-30
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2270437.mp4&play_token=cz37naE7HO&type=movie
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c6/NXT_Halloween_Havoc_2026_poster.jpg/250px-NXT_Halloween_Havoc_2026_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="NL┃ UFC ┃ WWE",NL┃ WWE NXT Halloween Havoc 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219816.mkv&play_token=NCFxk7JtWk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fJXnpTwBE6dQxf9vUmwhoMEn2XG.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ UFC Fight Night 292: Moicano vs. Nolan - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219815.mkv&play_token=shDer9QfMs&type=movie
+#EXTINF:-1 tvg-logo="https://bjj-rules.com/wp-content/uploads/2026/10/affiche.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ UFC BJJ 13 Tackett vs Rodriguez 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219814.mp4&play_token=uos9RBpDbE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vOvn5QTgumNITDQvIIn2IFcMHQR.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ AEW Collision 2026-10-31
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219807.mp4&play_token=6E4BhCtyLp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/MSw2noLplrjnQtmmAeqmOVHSIE.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ AEW Dynamite 2026-10-28
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2179428.mp4&play_token=vQPLPdlfBt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9wb6gQhkjqZC81khvsgxsT2rX0y.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ WWE RAW 2026-10-26
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2165946.mkv&play_token=MGXuAx41L2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bsFA0j6Vv6NOsPW2iYm5Nou1c3v.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ WWE NXT 2026-10-27
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2165945.mp4&play_token=QqkKkIVwrX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tKBfyIExYYu151sfYzIO1qFROZ5.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ AEW Fright Night Collision 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2148236.mkv&play_token=U1TMO6Wp5t&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxHL7ZElrMOtIFlHIqt9-GtSzpMjF8bSXJCSxV0y4Ped3qdnJd7AFFNNQ&s=10" group-title="NL┃ UFC ┃ WWE",NL┃ WWE SmackDown 2026-10-23
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147365.mkv&play_token=qud0rsXny2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jTNIIebF1iFiwBgvs08L0WWCV58.jpg" group-title="NL┃ UFC ┃ WWE",NL┃ UFC 333: Volkanovski vs. Evloev (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147363.mkv&play_token=O93N9DCzai&type=movie

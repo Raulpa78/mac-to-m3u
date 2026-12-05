@@ -1,85 +1,879 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jjnk4BLLtvMI1eDzqTTqd6BGeFK.jpg" group-title="NL┃ DISNEY+",NL┃ When in Rome - 2002
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470199.mkv&play_token=gQzU8nj0Xf&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qrOwyD2mHc3bbHt0nZ220NgrWJ6.jpg" group-title="NL┃ DISNEY+",NL┃ The Challenge 2 - 2003
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470196.mkv&play_token=zaI8YTL3sj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qrOwyD2mHc3bbHt0nZ220NgrWJ6.jpg" group-title="NL┃ DISNEY+",NL┃ The Challenge 1 - 2003
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470195.mkv&play_token=o5GtuuQHZs&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ostcLXSpg25JHbaUkoXIHblCmsV.jpg" group-title="NL┃ DISNEY+",NL┃ Switching Goals - 1999
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470194.mkv&play_token=i4ahALsZXc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/px9hV6w6XzAjGdxCRUAUasAHQsP.jpg" group-title="NL┃ DISNEY+",NL┃ New York Minute - 2004
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470193.mkv&play_token=bNXk1m5Dim&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4CptjFLiIJXtjc3dykS7vkEHMbw.jpg" group-title="NL┃ DISNEY+",NL┃ It Takes Two - 1995
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470192.mkv&play_token=qZDSSuDWAP&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pJZF7RqItBs05TcnRh7ux3sTeAb.jpg" group-title="NL┃ DISNEY+",NL┃ Double  Double  Toil and Trouble - 1993
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470190.mkv&play_token=0iMgYRVPh7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d4640e9b232b3d61.jpg" group-title="NL┃ DISNEY+",NL┃ The Symphony of Dance (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479726.mkv&play_token=9TLitNeAtl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6c2344ad6f05817a.jpg" group-title="NL┃ DISNEY+",NL┃ Stick to Football Special Ronaldo (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479723.mkv&play_token=BDaTLO5Co6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5cbc6310e815df49.jpg" group-title="NL┃ DISNEY+",NL┃ When in Rome - 2002
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470199.mkv&play_token=BLHM2eqPR7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/901ef8f0c1f5ef8e.jpg" group-title="NL┃ DISNEY+",NL┃ The Challenge 2 - 2003
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470196.mkv&play_token=xIWGqwieGA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d6348657222838da.jpg" group-title="NL┃ DISNEY+",NL┃ The Challenge 1 - 2003
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470195.mkv&play_token=SgLzXhPTOS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3b917624e4968e74.jpg" group-title="NL┃ DISNEY+",NL┃ Switching Goals - 1999
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470194.mkv&play_token=MZXGwXAxxT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e81a3af35b2e20fc.jpg" group-title="NL┃ DISNEY+",NL┃ New York Minute - 2004
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470193.mkv&play_token=9De6geDzGP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aff94428134acf9a.jpg" group-title="NL┃ DISNEY+",NL┃ It Takes Two - 1995
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470192.mkv&play_token=GNvm7m45y0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1a98b2b6a5e9b202.jpg" group-title="NL┃ DISNEY+",NL┃ Double  Double  Toil and Trouble - 1993
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2470190.mkv&play_token=j1mxY1tdaH&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/375c2c0665d874ea.jpg" group-title="NL┃ DISNEY+",NL┃ Sleeping with the Enemy (1991)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2435523.mkv&play_token=6HOuQPSEGd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2435523.mkv&play_token=cEPGEuJde5&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2fbb67b473eef689.jpg" group-title="NL┃ DISNEY+",NL┃ The Symphony of Dance - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426457.mkv&play_token=IIQj1blFh0&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426457.mkv&play_token=DHyLdsRqcE&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/37538dcd63fdda89.jpg" group-title="NL┃ DISNEY+",NL┃ Darius Rucker: They Called Me Hootie - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420979.mkv&play_token=o4NkPX07LI&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420979.mkv&play_token=wmDUeyRdcD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4e887fd70633fa32.jpg" group-title="NL┃ DISNEY+",NL┃ The Pursuit: F1 ACADEMY (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361470.mkv&play_token=vHw0PkgOkH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361470.mkv&play_token=cwYCSXB5Bm&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/13d0c2d81e4ce9db.jpg" group-title="NL┃ DISNEY+",NL┃ Disney in Concert at Neuschwanstein 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361465.mkv&play_token=pOzjnsVT2e&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361465.mkv&play_token=barOusyWKa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/892b97379d693e98.jpg" group-title="NL┃ DISNEY+",MULTI┃ Disney in Concert at Neuschwanstein 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361457.mkv&play_token=MNvonJ9UrX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361457.mkv&play_token=UpYWNEr806&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ffc4abe49171a3a5.jpg" group-title="NL┃ DISNEY+",NL┃ Avengers Endgame Encore 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2322597.mkv&play_token=NetET4FGwf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2322597.mkv&play_token=ScJ0AagWV5&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a88dbe214c11afa8.jpg" group-title="NL┃ DISNEY+",NL┃ KATSEYE: Wild Hearts - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147353.mkv&play_token=0fQGQk3bEK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147353.mkv&play_token=Xr6xYGKHW9&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/75802eeab7cdb98e.jpg" group-title="NL┃ DISNEY+",NL┃ Jump In! - 2007
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2137401.mkv&play_token=JC8CebwjYG&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2137401.mkv&play_token=qpDvkEypgT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1f4a7ded313881c2.jpg" group-title="NL┃ DISNEY+",NL┃ Oasis: Don't Look Back in Anger - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113564.mkv&play_token=Up0CCtIrbS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113564.mkv&play_token=AOeJxF1Fda&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c1087f08f84b9a56.jpg" group-title="NL┃ DISNEY+",NL┃ #SKYKING - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1980602.mkv&play_token=GcV1rMKrKP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1980602.mkv&play_token=x5igAjekHu&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1c055785856a5056.jpg" group-title="NL┃ DISNEY+",NL┃ Hannah Berner: None of My Business - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1943472.mkv&play_token=chRc2F8Bzi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1943472.mkv&play_token=wflRt7Ud9n&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8fd35eb866c7cb85.jpg" group-title="NL┃ DISNEY+",NL┃ Öngörü [The Last Scene] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936948.mkv&play_token=Bdros30jhP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936948.mkv&play_token=bH38InBiwv&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4b8e11c112c0c587.jpg" group-title="NL┃ DISNEY+",NL┃ Yellow Mirror - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1917107.mkv&play_token=iFq8Ybizfl&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1917107.mkv&play_token=E7YCSE896f&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5d757ce57cd8583d.jpg" group-title="NL┃ DISNEY+",NL┃ Go Figure - 2005
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1917103.mkv&play_token=CW63eP9Vv1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1917103.mkv&play_token=ikBKzGjyCJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/37c15af37474adcd.jpg" group-title="NL┃ DISNEY+",NL┃ My Grandfather Charles Manson - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810032.mkv&play_token=QYPNQLxRjW&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810032.mkv&play_token=P5q6flxwxh&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d156d7e22dc71e9f.jpg" group-title="NL┃ DISNEY+",NL┃ The Day Diego Returned to the Azteca - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802257.mkv&play_token=a6G7qWQWny&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802257.mkv&play_token=fUH4WIoOw6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b0400558078e47a2.jpg" group-title="NL┃ DISNEY+",NL┃ Descendants: Wicked Wonderland - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802251.mkv&play_token=OOdGw8XhoC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802251.mkv&play_token=xOKFmWHNxC&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1501f45bae0f5956.jpg" group-title="NL┃ DISNEY+",NL┃ WHO - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763481.mkv&play_token=ZJECB6W6Qi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763481.mkv&play_token=y2WhKoed4r&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/46dfb8cd35c734a8.jpg" group-title="NL┃ DISNEY+",NL┃ A Spark Into A Flame: Hamilton & Hip Hop - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1758705.mkv&play_token=m9Uav2d7wd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1758705.mkv&play_token=ZJAjrUCKUK&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/227f9cd46be4347b.jpg" group-title="NL┃ DISNEY+",NL┃ Cleopatra's Final Secret - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1736619.mkv&play_token=gRwMpnhKkS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1736619.mkv&play_token=iT8JetLCMA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e6d33eb60c560cd3.jpg" group-title="NL┃ DISNEY+",NL┃ Spill the Tea Runway Meets Rutshire 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1733707.mkv&play_token=8WbqwJnpqY&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1733707.mkv&play_token=iB2fP5mPlA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/98cd6377dd9efa9f.jpg" group-title="NL┃ DISNEY+",NL┃ The Testament of Ann Lee - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1730508.mkv&play_token=vx9uAM9Trs&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1730508.mkv&play_token=8vcDfvnkOA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7b34ede972381e3e.jpg" group-title="NL┃ DISNEY+",NL┃ A Marvel Television Special Presentation - The Punisher: One Last Kill (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1729650.mkv&play_token=xCHqC0Tll0&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1729650.mkv&play_token=QhZYZuqIMt&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/35a15e73cf2c0820.jpg" group-title="NL┃ DISNEY+",NL┃ Nikki Glaser: Good Girl - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1714182.mkv&play_token=42AvneqPlB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1714182.mkv&play_token=eg4xebGfmk&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5a42d0d920aae28b.jpg" group-title="NL┃ DISNEY+",NL┃ Night at the Museum: Secret of the Tomb - 2014
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699998.mkv&play_token=NeOMrpye3s&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699998.mkv&play_token=5skZAiQcKs&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5e31959a33ba943e.jpg" group-title="NL┃ DISNEY+",NL┃ Night at the Museum: Kahmunrah Rises Again (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699997.mkv&play_token=3RaoQCsw4d&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699997.mkv&play_token=xsoXGtAscs&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/977d73b574360931.jpg" group-title="NL┃ DISNEY+",NL┃ Night at the Museum: Battle of the Smithsonian - 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699996.mkv&play_token=bqH2lHJtwI&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699996.mkv&play_token=wjw5UWNryr&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a048d0d9333f2a21.jpg" group-title="NL┃ DISNEY+",NL┃ Night at the Museum - 2006
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699995.mkv&play_token=LT1L3wlQ5w&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699995.mkv&play_token=cXEn9kT4o0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7286106fc2288826.jpg" group-title="NL┃ DISNEY+",NL┃ Pizza Movie - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1693178.mkv&play_token=1AKf6WMrY3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1693178.mkv&play_token=mfSSUYQf2d&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fa89b0ff8e8019ae.jpg" group-title="NL┃ DISNEY+",NL┃ Hannah Montana 20th Anniversary Special - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1687659.mkv&play_token=l7XcxgyqVo&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1687659.mkv&play_token=IuUnbLwc0n&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1bbef9051a406e8c.jpg" group-title="NL┃ DISNEY+",NL┃ Mike & Nick & Nick & Alice (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1687548.mkv&play_token=PLKawGNMR8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1687548.mkv&play_token=s5zghH0glo&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/02fc6ef88f9387a0.jpg" group-title="NL┃ DISNEY+",NL┃ Good Luck Charlie  It's Christmas! - 2011 [NL Gesproken]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646454.mkv&play_token=SurePwtVCL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646454.mkv&play_token=hbmbsDJ5Ny&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d567c0e67704fa5.jpg" group-title="NL┃ DISNEY+",NL┃ Cow Belles - 2006 [NL Gesproken]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646452.mkv&play_token=YatLLgTWhi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646452.mkv&play_token=NrbUODgNIJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9a1382d0b0fd6f29.jpg" group-title="NL┃ DISNEY+",NL┃ The Sound of Music (1965)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595380.mkv&play_token=NU1L1ktnAW&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595380.mkv&play_token=YArDa4MDOr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5a2b2389297bb656.jpg" group-title="NL┃ DISNEY+",NL┃ Life-Size - 2000
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595368.mkv&play_token=soVZ7GW2Ui&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b218d35847bd9fac.jpg" group-title="NL┃ DISNEY+",NL┃ The Tale of Silyan [Приказната за Силјан] - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1552013.mkv&play_token=8lbT68fSN4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8b90c5d8e96d2c30.jpg" group-title="NL┃ DISNEY+",NL┃ Aliens in the Attic - 2009
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1463097.mkv&play_token=TlwB5hESJH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ececdeb209bb59a8.jpg" group-title="NL┃ DISNEY+",NL┃ The Search for Santa Paws - 2010
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452969.mkv&play_token=2QWrt73qYI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fe300929a032e727.jpg" group-title="NL┃ DISNEY+",NL┃ The Search for Santa Paws [NL Gesproken] 2010
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452968.mkv&play_token=VtYAO2WvHv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ae887ba65a07d768.jpg" group-title="NL┃ DISNEY+",NL┃ The Santa Pups - 2012
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452967.mkv&play_token=q2Qwot3eOA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8fb2134d4358b022.jpg" group-title="NL┃ DISNEY+",NL┃ The Santa Pups [NL Gesproken] 2012
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452966.mkv&play_token=h0Leajihq1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6deb99e6d9ed0c4f.jpg" group-title="NL┃ DISNEY+",NL┃ Santa Buddies - 2009
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452965.mkv&play_token=u6g8zDasEy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d5ff2e64cc727803.jpg" group-title="NL┃ DISNEY+",NL┃ Santa Buddies [NL Gesproken] 2009
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452964.mkv&play_token=HF1ZasDWG5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/33fea0a0664064fb.jpg" group-title="NL┃ DISNEY+",NL┃ Straight Outta L.A
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1364896.mkv&play_token=4aNyCa4eWQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b3ccd66e2449002f.jpg" group-title="NL┃ DISNEY+",NL┃ Frankie Quiñones: Damn That's Crazy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1364893.mkv&play_token=E0GNy4R2cn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/edae496cca10563d.jpg" group-title="NL┃ DISNEY+",NL┃ Fly
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334646.mkv&play_token=gXNXkeJfuV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0ed831782c5d8026.jpg" group-title="NL┃ DISNEY+",NL┃ Swiped
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1314287.mkv&play_token=xOUaMDjyTk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3e21ba0ee9adff6d.jpg" group-title="NL┃ DISNEY+",NL┃ Ruby Red Handed: Stealing America's Most Famous Pair of Shoes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1277354.mkv&play_token=mzSZr5ky9X&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5a6200aff785e452.jpg" group-title="NL┃ DISNEY+",NL┃ Flight of the Navigator
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1276731.mkv&play_token=SSem2RmKea&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7c1c8e65835dfc59.jpg" group-title="NL┃ DISNEY+",NL┃ LEGO Disney Princess: Stop de Schurken [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1272458.mkv&play_token=LbrbxaclTZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/696fc1ecea3ccf6a.jpg" group-title="NL┃ DISNEY+",NL┃ The Making of Tim Burton's 'The Nightmare Before Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1261230.mkv&play_token=OTOAdgYHgR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c9ae8ccf3083b3c7.jpg" group-title="NL┃ DISNEY+",NL┃ Miley Cyrus: Something Beautiful
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1260667.mkv&play_token=dBw4iMi2sk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c4990d5e681c6819.jpg" group-title="NL┃ DISNEY+",NL┃ Lilo & Stitch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1222303.mkv&play_token=kQSSncmUHx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3a233c09806e94c0.jpg" group-title="NL┃ DISNEY+",NL┃ Thunderbolts*
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1219991.mkv&play_token=ouyCIo2ZKT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2baff5fbc5c9e579.jpg" group-title="NL┃ DISNEY+",NL┃ Sally
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1209564.mkv&play_token=uZgx3AugEV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e0e3361eb662408a.jpg" group-title="NL┃ DISNEY+",NL┃ Ocean with David Attenborough
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199975.mkv&play_token=szqzbRrffa&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d25f444f39de7bc0.jpg" group-title="NL┃ DISNEY+",NL┃ Hansie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1187040.mkv&play_token=axLr5yQfWJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9b438a9405f12da8.jpg" group-title="NL┃ DISNEY+",NL┃ Kaizen : 1 an pour gravir l'Everest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1182296.mkv&play_token=99HAaFQO2z&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fe27230a267163d2.jpg" group-title="NL┃ DISNEY+",NL┃ Snow White [NL Geproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1173273.mkv&play_token=lTzd9R96ov&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4be356132e88380c.jpg" group-title="NL┃ DISNEY+",NL┃ Summer of 69
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170302.mkv&play_token=Y4FZqII6hR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a7656107e9e275b6.jpg" group-title="NL┃ DISNEY+",NL┃ Kalender Pide
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160562.mkv&play_token=MsAQph1fcp&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/46f80eeb81a9eb37.jpg" group-title="NL┃ DISNEY+",NL┃ Clueless
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1158530.mkv&play_token=AKkElQKoGN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7a3c2c7c15e96266.jpg" group-title="NL┃ DISNEY+",NL┃ Alexander and the Terrible  Horrible  No Good  Very Bad Road Trip
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1115260.mkv&play_token=anwXsXUipF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/43098d828edc386c.jpg" group-title="NL┃ DISNEY+",NL┃ Captain America: Brave New World
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1106215.mkv&play_token=zuPlkcv0me&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a40fd59c7ce10187.jpg" group-title="NL┃ DISNEY+",NL┃ Başka Bir Sen [Another You]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1097978.mkv&play_token=q7XC0Qxnfu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/80f213b6dab94aa3.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon Takel de Tijdreiziger
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092987.mkv&play_token=gCjo68X4R7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/02b0bbeee1a32119.jpg" group-title="NL┃ DISNEY+",NL┃ Cars toon Takel de Grote
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092986.mkv&play_token=ba3N4apfm1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b637557cfec24b27.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon Reddingsteam Takel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092985.mkv&play_token=hsDfXKx5Nq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c7ef08483533b8f3.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon Ongeidentificeerde vliegende Takel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092984.mkv&play_token=Sp1rf8db5s&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d7a48e62228417ca.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon Monstertruck Takel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092983.mkv&play_token=ItNCOB3FfQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e5d79765c5c8953c.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon Hikkem McQueen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092982.mkv&play_token=jN8XB6RZwh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4e23ff46057dde24.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon Heavy Metal Takel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092981.mkv&play_token=YwznAaqAzD&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f9a26cc4a82c9eb1.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon El Takeldor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092980.mkv&play_token=5hGq2HRI01&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/df50dc82c5b438df.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon Draaien Maar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092979.mkv&play_token=zGhZMBgkcj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/202905682ce88616.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon Detective Takel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092978.mkv&play_token=FktVBuiNuE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1d6e979913d48eb9.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon The Radiator Springs 500½
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092977.mkv&play_token=QqhlZLjj1q&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/faf24e5b1a5faecc.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon Bij de Beesten af
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092976.mkv&play_token=DkKoze3jeW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0e755991d001af22.jpg" group-title="NL┃ DISNEY+",NL┃ Cars Toon Air Takel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092975.mkv&play_token=gIvAoentDf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/95237a047d790704.jpg" group-title="NL┃ DISNEY+",NL┃ The Suite Life Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092974.mkv&play_token=Y4D7BMWf21&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6e849e458f68d75c.jpg" group-title="NL┃ DISNEY+",NL┃ Kim Possible Movie: So the Drama
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092973.mkv&play_token=xiUB4oTVQa&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c1f40f91f7360b88.jpg" group-title="NL┃ DISNEY+",NL┃ High School Musical 3: Senior Year
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092971.mkv&play_token=4dMmG1URG4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/19b9b560bb48cd78.jpg" group-title="NL┃ DISNEY+",NL┃ High School Musical 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092970.mkv&play_token=45lHljlwmx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/23692815980dec1e.jpg" group-title="NL┃ DISNEY+",NL┃ High School Musical 1
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092969.mkv&play_token=iEFOkBcLE8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6bf8505a6f2d488f.jpg" group-title="NL┃ DISNEY+",NL┃ High School Musical: The Musical: The Holiday Special
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092968.mkv&play_token=ymvwnTuywe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6691944b134f2eee.jpg" group-title="NL┃ DISNEY+",NL┃ High School Musical: The Musical: The Series: The Special
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092967.mkv&play_token=RoDPGHbXEI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/52ce9a5824ed7325.jpg" group-title="NL┃ DISNEY+",NL┃ Hannah Montana & Miley Cyrus: Best of Both Worlds Concert
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092966.mkv&play_token=1srip0VGWQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/04f836e46dd7af1d.jpg" group-title="NL┃ DISNEY+",NL┃ Hannah Montana: The Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092965.mkv&play_token=D9b3beysUY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9b04ce8ba7ed5833.jpg" group-title="NL┃ DISNEY+",NL┃ Gotta Kick It Up!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092964.mkv&play_token=0ObHjTDaUH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/722cd6c94527ccc2.jpg" group-title="NL┃ DISNEY+",NL┃ Good Luck Charlie  Roadmovie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092963.mkv&play_token=gF0ySz5uaS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2c9a940a344626f6.jpg" group-title="NL┃ DISNEY+",NL┃ One Day at Disney
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092962.mkv&play_token=buocxfiEto&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/93e853d587b52c4a.jpg" group-title="NL┃ DISNEY+",NL┃ Mufasa: De Leeuwenkoning [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1081556.mkv&play_token=6vIlUYQtnh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d7eaa503adb32cea.jpg" group-title="NL┃ DISNEY+",NL┃ Cooked [Umami]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1052965.mkv&play_token=ZRB6tERU9R&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/39d12493f2c1593a.jpg" group-title="NL┃ DISNEY+",NL┃ The Lion King at the Hollywood Bowl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1042628.mkv&play_token=1aIDPebjQg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fac29145fa599f74.jpg" group-title="NL┃ DISNEY+",NL┃ The 67th Annual Grammy Awards
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1041438.mkv&play_token=20Gd68G9hv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8582969ca7e0ba2a.jpg" group-title="NL┃ DISNEY+",NL┃ Mary Poppins Returns [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1005425.mkv&play_token=bcLpmvl01f&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/34c6b6c616821504.jpg" group-title="NL┃ DISNEY+",NL┃ Mary Poppins [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1005424.mkv&play_token=rZmL1aGBLA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0548c5d11eaf5e83.jpg" group-title="NL┃ DISNEY+",NL┃ Mary Poppins Returns
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1005413.mkv&play_token=S7gB9uP58N&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1bd04889299e580c.jpg" group-title="NL┃ DISNEY+",NL┃ Mary Poppins
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1005412.mkv&play_token=0Bsm2PPP1p&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6be48db27a0a7bc8.jpg" group-title="NL┃ DISNEY+",NL┃ John Williams in Tokyo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=997491.mkv&play_token=BSTtM019h3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d6bb08a7bb9ad24d.jpg" group-title="NL┃ DISNEY+",NL┃ Doctor Who: Joy to the World
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994491.mkv&play_token=beunsNGYbL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dce0b672dbce7fcc.jpg" group-title="NL┃ DISNEY+",NL┃ The Simpsons: O C'mon All Ye Faithful
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=991731.mkv&play_token=ax8CheevbN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/50b3dd55e61e6884.jpg" group-title="NL┃ DISNEY+",NL┃ Thor Ragnarok
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=987178.mkv&play_token=bo2mpwAZOZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/105884a8cd279ff3.jpg" group-title="NL┃ DISNEY+",NL┃ Elton John: Never Too Late
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=986015.mkv&play_token=tbgdkiRmCI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/10d4dd61efab7e79.jpg" group-title="NL┃ DISNEY+",NL┃ Nutcrackers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=965916.mkv&play_token=fpPI9XF1BQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/107f98ffd880dcba.jpg" group-title="NL┃ DISNEY+",NL┃ Beatles '64
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=963774.mkv&play_token=4rMqZ0fU1t&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/af09e31a2392d432.jpg" group-title="NL┃ DISNEY+",NL┃ Out of My Mind
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=957819.mkv&play_token=x9NwKswZA8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4ea5b8d720b2222a.jpg" group-title="NL┃ DISNEY+",NL┃ Homeward Bound: The Incredible Journey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=934270.mkv&play_token=qLWvvjphCW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bd9bc99b49be29d7.jpg" group-title="NL┃ DISNEY+",NL┃ Homeward Bound II: Lost in San Francisco
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=934269.mkv&play_token=aVQIvrYV7H&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/743ed50bff7ce9c7.jpg" group-title="NL┃ DISNEY+",NL┃ Music by John Williams
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=933683.mkv&play_token=8qv64etU0d&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b3781d9e6cc1e3cb.jpg" group-title="NL┃ DISNEY+",NL┃ Road Diary: Bruce Springsteen and The E Street Band
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=928891.mkv&play_token=Vh54KHVw5q&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ce354f2efdf8a7af.jpg" group-title="NL┃ DISNEY+",NL┃ Carved
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=923722.mkv&play_token=vR7tTuq8dj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0f26582b72267206.jpg" group-title="NL┃ DISNEY+",NL┃ MR Crocket
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=915090.mkv&play_token=YhXUMFExwV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/351c8bd322997e8e.jpg" group-title="NL┃ DISNEY+",NL┃ Descendants The Rise of Red [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=904459.mkv&play_token=PtRy5xHahQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7ab45e901f671f3d.jpg" group-title="NL┃ DISNEY+",NL┃ Descendants [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=904458.mkv&play_token=9IKQHPbNz3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4402854d294ccc7e.jpg" group-title="NL┃ DISNEY+",NL┃ Descendants 3 [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=904457.mkv&play_token=CfNGMU1a4Y&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/53ec4be77a4297c2.jpg" group-title="NL┃ DISNEY+",NL┃ Descendants 2 [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=904456.mkv&play_token=hlSOk9E6Hv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4c69a38203706b67.jpg" group-title="NL┃ DISNEY+",NL┃ Imagine Dragons: Live in Vegas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=888994.mkv&play_token=B9ncvSz2R3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/933189396e9adea5.jpg" group-title="NL┃ DISNEY+",NL┃ Tim Burton’s The NightmareBeforeChristmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=887949.mkv&play_token=vQG24SPWIX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fd961ecc9f4ce0c5.jpg" group-title="NL┃ DISNEY+",NL┃ Inspector Gadget [NL Subs]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=886366.mkv&play_token=8e9BBM6P71&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/71ad5141ae21576d.jpg" group-title="NL┃ DISNEY+",NL┃ Inspector Gadget [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=886365.mkv&play_token=OVoqR7xI00&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cee60197298c6725.jpg" group-title="NL┃ DISNEY+",NL┃ The Supremes at Earl's All-You-Can-Eat
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=879085.mkv&play_token=0CjKRdfwmj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ffcdf10cfbda0bdb.jpg" group-title="NL┃ DISNEY+",NL┃ Deadpool & Wolverine
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=863155.mkv&play_token=nB4oG2T1QJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f5f97e52e4b7a201.jpg" group-title="NL┃ DISNEY+",NL┃ Mère et Fille: California Dream [Mother and Daughter California Dream]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=862507.mkv&play_token=KiGSzU12hC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/363e07adfb4b39d0.jpg" group-title="NL┃ DISNEY+",NL┃ Young Woman and the Sea
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=849857.mkv&play_token=2s6mb0vcuS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d7b928c5a9ad6a80.jpg" group-title="NL┃ DISNEY+",NL┃ Descendants: The Rise of Red
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=845002.mkv&play_token=MKdkSSMWFB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e59b010883bcfedd.jpg" group-title="NL┃ DISNEY+",NL┃ Diane von Furstenberg: Woman in Charge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=838736.mkv&play_token=8vZ8Z3UhaM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/01b6a7427aa06682.jpg" group-title="NL┃ DISNEY+",NL┃ Percy Jackson & the Olympians: The Lightning Thief
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=827876.mkv&play_token=bFbm52ccWH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/772b38d94d6fe35c.jpg" group-title="NL┃ DISNEY+",NL┃ Percy Jackson: Sea of Monsters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=827875.mkv&play_token=AENUfKQ8Yh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2c790b7899cc90d1.jpg" group-title="NL┃ DISNEY+",NL┃ Beauty and the Beast
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=813899.mkv&play_token=5ZRvILZ5ou&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0a5c02a82f89304b.jpg" group-title="NL┃ DISNEY+",NL┃ Jim Henson Idea Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=804485.mkv&play_token=oGIqxGHuP7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0a2809aa256d8c4d.jpg" group-title="NL┃ DISNEY+",NL┃ Honey  We Shrunk Ourselves
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=797145.mkv&play_token=ID3pzSMb0L&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/30a0eb5020ce9705.jpg" group-title="NL┃ DISNEY+",NL┃ Explorer: Lost in the Arctic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=795376.mkv&play_token=qu8HPHWoMh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/66edde58f62e4b2b.jpg" group-title="NL┃ DISNEY+",NL┃ Queen Rock Montreal
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=795180.mkv&play_token=S9v2r1mHYD&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e3c7904c4e9ec4ed.jpg" group-title="NL┃ DISNEY+",NL┃ Inspector Gadget 2 [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=795057.mkv&play_token=wNwJsM5L1j&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7ab0bafca0c7f8ef.jpg" group-title="NL┃ DISNEY+",NL┃ All of Us Strangers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=794045.mkv&play_token=9pRKYSwmZ9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3d46d743deaa7475.jpg" group-title="NL┃ DISNEY+",NL┃ The A-Team
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=793212.mkv&play_token=FzJIDP391H&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/65c96ca15c80fbc6.jpg" group-title="NL┃ DISNEY+",NL┃ Butch Cassidy and the Sundance Kid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=793207.mkv&play_token=UEgGE1q7Hw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ DISNEY+",NL┃ The Beatles: Let It Be
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=791937.mkv&play_token=RkIesZl4O0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8669cf331f1446ec.jpg" group-title="NL┃ DISNEY+",NL┃ Avengers: Age of Ultron
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=788740.mkv&play_token=OAmMGkHqrA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4b366667cc0d074c.jpg" group-title="NL┃ DISNEY+",NL┃ Prom Dates
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=787497.mkv&play_token=F8flWWMEQa&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d79a26bd74bdb312.jpg" group-title="NL┃ DISNEY+",NL┃ Peter Pan & Wendy [NL GESPROKEN]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=784068.mkv&play_token=52Km4GQnZo&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2ebb692b5e311391.jpg" group-title="NL┃ DISNEY+",NL┃ Hot Shots! Part Deux
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=774835.mkv&play_token=RZRWGMezOp&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/723b65561fa545a2.jpg" group-title="NL┃ DISNEY+",NL┃ Hot Shots!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=774834.mkv&play_token=41abUZFhkv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bccc4c4574828c1a.jpg" group-title="NL┃ DISNEY+",NL┃ Exodus: Gods and Kings
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=774831.mkv&play_token=Fzfwn0QAwS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e6a81e2f3b063fdd.jpg" group-title="NL┃ DISNEY+",NL┃ Eragon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=774830.mkv&play_token=8zV2ANnexs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/46e68fbc00a18cc6.jpg" group-title="NL┃ DISNEY+",NL┃ Entrapment
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=774829.mkv&play_token=ZqW5UkjRma&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2869b4725ce2333b.jpg" group-title="NL┃ DISNEY+",NL┃ The Greatest Hits
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=771287.mkv&play_token=fHp7vsPW9M&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/672288a4d7698ae6.jpg" group-title="NL┃ DISNEY+",NL┃ Madu
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=763217.mkv&play_token=bCvFZZoB3m&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4698978156b3e09b.jpg" group-title="NL┃ DISNEY+",NL┃ The Princess Diaries
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=760050.mkv&play_token=qPJoM6U6eh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/98f70867e6551433.jpg" group-title="NL┃ DISNEY+",NL┃ The Princess Diaries 2: Royal Engagement
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=760049.mkv&play_token=0K0srIYlUb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4727452ccb5edb55.jpg" group-title="NL┃ DISNEY+",NL┃ Freaknik: The Wildest Party Never Told
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=759607.mkv&play_token=BXenzejYqT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c36479c97df6b8d0.jpg" group-title="NL┃ DISNEY+",NL┃ Night at the Museum: Kahmunrah Rises Again
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=751223.mkv&play_token=y8vvBzy1Sb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9ecf8062bf3708e6.jpg" group-title="NL┃ DISNEY+",NL┃ Life of Pi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=727561.mkv&play_token=c9rMxYLR84&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ba12860e953653d0.jpg" group-title="NL┃ DISNEY+",NL┃ Suncoast
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=722981.mkv&play_token=XJHzhUsaav&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/29e72842b43c0459.jpg" group-title="NL┃ DISNEY+",NL┃ A Hero's Journey: The Making of Percy Jackson and the Olympians
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=718367.mkv&play_token=3PdEid8WZw&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c553a0f863632364.jpg" group-title="NL┃ DISNEY+",NL┃ The Last Repair Shop
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=710462.mkv&play_token=RSqsJA3Mob&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ DISNEY+",NL┃ Doctor Who: The Church on Ruby Road
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=668676.mkv&play_token=lHjpaH91ij&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0e99d405cb0ead60.jpg" group-title="NL┃ DISNEY+",NL┃ Free Guy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=662669.mkv&play_token=WdXJlE2lZ5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/010642344b0415f3.jpg" group-title="NL┃ DISNEY+",NL┃ TAYLOR SWIFT | THE ERAS TOUR
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=662036.mkv&play_token=uHKPT0w7mY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/678f6584ea9ba61e.jpg" group-title="NL┃ DISNEY+",NL┃ Old Dogs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=661317.mkv&play_token=Vkc16QeNQw&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/00d4ed14eaebe6a5.jpg" group-title="NL┃ DISNEY+",NL┃ Hitman: Agent 47
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=661315.mkv&play_token=JE6epBEgar&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/015d1e7e8f767f18.jpg" group-title="NL┃ DISNEY+",NL┃ Doctor Who- The Giggle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=660117.mkv&play_token=dEuqthYGDA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9e1951fd7dfa58b5.jpg" group-title="NL┃ DISNEY+",NL┃ 102 Echte Dalmatiërs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=659383.mkv&play_token=txaPCskZxf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f2031378a85fc72f.jpg" group-title="NL┃ DISNEY+",NL┃ 101 Echte Dalmatiërs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=659382.mkv&play_token=oguXSDQkit&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3a9defe429bfd1e0.jpg" group-title="NL┃ DISNEY+",NL┃ Oz the Great and Powerful
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=658246.mkv&play_token=J6tWYpBlv7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2d284205f40354bf.jpg" group-title="NL┃ DISNEY+",NL┃ 101 Echte Dalmatiërs [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=658033.mkv&play_token=Ww0GVkwwOK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/24fd85833651e550.jpg" group-title="NL┃ DISNEY+",NL┃ Theater Camp
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=657780.mkv&play_token=V8QpRg8QGV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6c881f885c2924cc.jpg" group-title="NL┃ DISNEY+",NL┃ Doctor Who: Wild Blue Yonder
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=656954.mkv&play_token=61S2sMsuEM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ff3592c434f0dfa9.jpg" group-title="NL┃ DISNEY+",NL┃ The Shepherd
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=654981.mkv&play_token=MiMjI7MEOq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/806ee4f724d64fe4.jpg" group-title="NL┃ DISNEY+",NL┃ World's Best
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=653498.mkv&play_token=mWbrlgqIo3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8d5246488d34a866.jpg" group-title="NL┃ DISNEY+",NL┃ Rye Lane
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=653476.mkv&play_token=fgAaVFSFXE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/18a397da5533ed47.jpg" group-title="NL┃ DISNEY+",NL┃ Queenmaker: The Making of an It Girl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=653474.mkv&play_token=BscnPpABir&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/07997cec1587f8fe.jpg" group-title="NL┃ DISNEY+",NL┃ Bear Witness
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=653443.mkv&play_token=Tb8h01pUEe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6aea68a08ec267fe.jpg" group-title="NL┃ DISNEY+",NL┃ Une zone à défendre
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=653440.mkv&play_token=zxuV2r7ucZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e239d2dba24ba288.jpg" group-title="NL┃ DISNEY+",NL┃ Stan Lee
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=653480.mkv&play_token=mB9EB9N7eX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/17b0e932119a43cc.jpg" group-title="NL┃ DISNEY+",NL┃ Op Zoek naar de Kerstman [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652995.mkv&play_token=oGRcSQ3XGP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4556e56d8911844c.jpg" group-title="NL┃ DISNEY+",NL┃ There's Something About Mary
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652996.mkv&play_token=RhjcdkHzc0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5bba68229c6b4f3e.jpg" group-title="NL┃ DISNEY+",NL┃ The Nutcracker and the Four Realms
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652994.mkv&play_token=l8uP5TdlwM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e241de4918d31e85.jpg" group-title="NL┃ DISNEY+",NL┃ Noelle [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652993.mkv&play_token=h5VFxjQcd6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/57113906986d123a.jpg" group-title="NL┃ DISNEY+",NL┃ Miracle on 34th Street
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652992.mkv&play_token=Hotqg5gVJ9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c6c0f21c3b7e359d.jpg" group-title="NL┃ DISNEY+",NL┃ Godmothered [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652986.mkv&play_token=nkSRPmeyim&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2685a1c7ab4a6bf1.jpg" group-title="NL┃ DISNEY+",NL┃ Fire Island
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652985.mkv&play_token=f3en7sC4gK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3362152bfc31e22b.jpg" group-title="NL┃ DISNEY+",NL┃ A Christmas Carol
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652984.mkv&play_token=NR6jacLpLv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5e23ebe38a2f5c6d.jpg" group-title="NL┃ DISNEY+",NL┃ Christmas ...Again?! [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652981.mkv&play_token=4sEYijnhPF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/903668db2af118c5.jpg" group-title="NL┃ DISNEY+",NL┃ Miracle on 34th Street 1947
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652991.mkv&play_token=GIa7tgdShz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e14924684398bfed.jpg" group-title="NL┃ DISNEY+",NL┃ Good Luck Charlie  It's Christmas! [NLGesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=652987.mkv&play_token=s0jGZtmt74&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/53c48544efd4b63d.jpg" group-title="NL┃ DISNEY+",NL┃ The Sinfluencer of Soho
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=648108.mkv&play_token=tS4GILboew&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bb0538b6cb70230b.jpg" group-title="NL┃ DISNEY+",NL┃ Doctor Who: The Star Beast
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=647911.mkv&play_token=8DDzDqewAg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/28baae490eed22dc.jpg" group-title="NL┃ DISNEY+",NL┃ Black Panther
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=646635.mkv&play_token=MNxISLytz2&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/48926f3fefdbd654.jpg" group-title="NL┃ DISNEY+",NL┃ Ant-Man and the Wasp
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=646629.mkv&play_token=UwEAqdQ3BL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7821a4d2f19525c8.jpg" group-title="NL┃ DISNEY+",NL┃ A Cure for Wellness
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=646621.mkv&play_token=7pVrJhIRBU&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/916ddfa399e307a3.jpg" group-title="NL┃ DISNEY+",NL┃ The Grand Budapest Hotel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=644284.mkv&play_token=rphZRPDSVV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ca2048f111951dcf.jpg" group-title="NL┃ DISNEY+",NL┃ Shohei Ohtani - Beyond the Dream
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=643314.mkv&play_token=GUm4zJ0N7Z&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b2f111b2c3c523e6.jpg" group-title="NL┃ DISNEY+",NL┃ The Man Who Invented Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=642337.mkv&play_token=3aZurGNGP4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b9ebc98987ebd4f3.jpg" group-title="NL┃ DISNEY+",NL┃ The Hate U Give
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=642336.mkv&play_token=IQKpwIgnnJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d6f966132f08f510.jpg" group-title="NL┃ DISNEY+",NL┃ Shang-Chi and the Legend of the Ten Rings
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=642328.mkv&play_token=PMWBDdglWQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3c83f14e11316f0a.jpg" group-title="NL┃ DISNEY+",NL┃ The Happy Prince
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=642335.mkv&play_token=EqzPE8KyUy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d48f813ff7692ff8.jpg" group-title="NL┃ DISNEY+",NL┃ Red Sparrow
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=641861.mkv&play_token=KuF11pNeWN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a9e360773d67b141.jpg" group-title="NL┃ DISNEY+",NL┃ Invisible Sister
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=641605.mkv&play_token=jLieN5HVUz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/288ced772a9bc706.jpg" group-title="NL┃ DISNEY+",NL┃ Dashing Through the Snow
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=641110.mkv&play_token=rzuIZvk4vq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2e622e565cafee17.jpg" group-title="NL┃ DISNEY+",NL┃ The Lady Bird Diaries
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=637498.mkv&play_token=2s80wUKuss&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c394e87b24f314de.jpg" group-title="NL┃ DISNEY+",NL┃ Teen Beach Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=635797.mkv&play_token=paMgLQL2xR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d1ae69785ed32e1.jpg" group-title="NL┃ DISNEY+",NL┃ Teen Beach 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=635796.mkv&play_token=M93msHWuI8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7f864e748870c249.jpg" group-title="NL┃ DISNEY+",NL┃ Deadpool
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=635792.mkv&play_token=3D7ZFtYJqS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/72274ebddc7658db.jpg" group-title="NL┃ DISNEY+",NL┃ Deadpool 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=635791.mkv&play_token=cFkoDLi65h&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e3f124424a2d0f1e.jpg" group-title="NL┃ DISNEY+",NL┃ God Forbid: The Sex Scandal That Brought Down a Dynasty
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=634836.mkv&play_token=ze9dl6euJX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/48b8db98f45291c9.jpg" group-title="NL┃ DISNEY+",NL┃ The Sorcerer's Apprentice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=633225.mkv&play_token=A7ZmvoIEv9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ff85abadcbd6f90f.jpg" group-title="NL┃ DISNEY+",NL┃ John Carter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=633213.mkv&play_token=56hMRWPLFn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/04c3b71e47693aa4.jpg" group-title="NL┃ DISNEY+",NL┃ Bride of Boogedy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=633212.mkv&play_token=L741Zfr9Vk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8820f36023aec807.jpg" group-title="NL┃ DISNEY+",NL┃ Muppets Most Wanted
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=633218.mkv&play_token=SryR1iFSg3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/689db1c01f14e243.jpg" group-title="NL┃ DISNEY+",NL┃ Togo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=633108.mkv&play_token=YgxZ3d6XAI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/212d0a7bd12caebd.jpg" group-title="NL┃ DISNEY+",NL┃ De Notenkraker en de Vier Koninkrijken
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=633103.mkv&play_token=LMmWZvNIuc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/94b0fc496433f25f.jpg" group-title="NL┃ DISNEY+",NL┃ Prom
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=633092.mkv&play_token=ZEKOPlt2AA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/94802fdc4bb1be52.jpg" group-title="NL┃ DISNEY+",NL┃ The Mountain Between Us
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=631995.mkv&play_token=oZAHy92URH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cfd173c21b2c385f.jpg" group-title="NL┃ DISNEY+",NL┃ Quiz Lady
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=630231.mkv&play_token=47GuRd8gD5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9d995be1438a174d.jpg" group-title="NL┃ DISNEY+",NL┃ Once Upon a Studio
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=619059.mkv&play_token=GS9hWHLaFP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/acdb91ffb54047be.jpg" group-title="NL┃ DISNEY+",NL┃ Star Wars: Episode IX - The Rise of Skywalker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617253.mkv&play_token=ZdPpesaTEX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2775f16d43e64612.jpg" group-title="NL┃ DISNEY+",NL┃ Star Wars: Episode I - The Phantom Menace
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617252.mkv&play_token=mm1Dylzj2c&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1e3357879f3942e3.jpg" group-title="NL┃ DISNEY+",NL┃ Star Wars: Episode VII - The Force Awakens
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617250.mkv&play_token=ujsnHMTfX5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c6c60ece9c2766c7.jpg" group-title="NL┃ DISNEY+",NL┃ Star Wars: Episode III - Revenge of the Sith
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617248.mkv&play_token=xdcZxlwEBE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e962fd84a3643015.jpg" group-title="NL┃ DISNEY+",NL┃ Star Wars: Episode II - Attack of the Clones
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617246.mkv&play_token=tW0TdKZGO6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f37bd9d300312024.jpg" group-title="NL┃ DISNEY+",NL┃ Star Wars: Episode IV - A New Hope
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617245.mkv&play_token=Z96TKIn5Tt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d9c77d55e65b5e2.jpg" group-title="NL┃ DISNEY+",NL┃ Solo: A Star Wars Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617244.mkv&play_token=5ytYCZMD63&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8dfe2e0c68c099d6.jpg" group-title="NL┃ DISNEY+",NL┃ Rogue One: A Star Wars Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617243.mkv&play_token=1v1BUEOS1C&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5ca3f368e5fd215e.jpg" group-title="NL┃ DISNEY+",NL┃ Star Wars: Episode VIII - The Last Jedi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=617251.mkv&play_token=dpIGwFeWlp&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a203c8efef3fbea5.jpg" group-title="NL┃ DISNEY+",NL┃ Lang Lang Plays Disney
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=610351.mkv&play_token=jJ3MOeIXp7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0c917497155fa48f.jpg" group-title="NL┃ DISNEY+",NL┃ Plan B
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=606679.mkv&play_token=oVKanD5KcY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5bdc5c515d529887.jpg" group-title="NL┃ DISNEY+",NL┃ No One Will Save You
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=605826.mkv&play_token=nOPwNhxQ3C&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c2c7dd52f5c149a4.jpg" group-title="NL┃ DISNEY+",NL┃ The Haunted Mansion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=596110.mkv&play_token=69MOypcGcC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/80ff8a77629832be.jpg" group-title="NL┃ DISNEY+",NL┃ Muppets Haunted Mansion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=596109.mkv&play_token=5YtbyVx45n&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d86cc9526d88c6eb.jpg" group-title="NL┃ DISNEY+",NL┃ Chevalier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=588259.mkv&play_token=Xm4hHoYh8F&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/051a96c8cbbac7c0.jpg" group-title="NL┃ DISNEY+",NL┃ Ant-Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587175.mkv&play_token=wTas82WuMb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d30efbc1766f22b0.jpg" group-title="NL┃ DISNEY+",NL┃ Fantastic Four: Rise of the Silver Surfer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587172.mkv&play_token=qMcLHqNL77&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e6b1ad0a5baf9717.jpg" group-title="NL┃ DISNEY+",NL┃ Fantastic Four
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=587171.mkv&play_token=ED3JfZ3gSc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1f50fa99bfda7aab.jpg" group-title="NL┃ DISNEY+",NL┃ Sons of Summer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586623.mkv&play_token=mnV7CoozGC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/da39e69382d8da6c.jpg" group-title="NL┃ DISNEY+",NL┃ Captain Marvel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586526.mkv&play_token=rO37xIJseD&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d5b4d73d9619120f.jpg" group-title="NL┃ DISNEY+",NL┃ Thor: The Dark World
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586525.mkv&play_token=JuUv3YX088&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/48f4ae568f6b1ed7.jpg" group-title="NL┃ DISNEY+",NL┃ Thor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586524.mkv&play_token=oc47uAAzMG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/438158131dce59b8.jpg" group-title="NL┃ DISNEY+",NL┃ The Avengers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586523.mkv&play_token=sLzZnndZdU&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5c24721ed264b214.jpg" group-title="NL┃ DISNEY+",NL┃ Captain America: The Winter Soldier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586522.mkv&play_token=dFGmQLsz4y&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5b8c2b01beb03df4.jpg" group-title="NL┃ DISNEY+",NL┃ Captain America: The First Avenger
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586521.mkv&play_token=yL6QOydEFN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3216d094aa79cc1d.jpg" group-title="NL┃ DISNEY+",NL┃ Iron Man & Captain America: Heroes United
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586518.mkv&play_token=VOvCPahiv8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a7d932cfe3a2c29b.jpg" group-title="NL┃ DISNEY+",NL┃ Doctor Strange in the Multiverse of Madness
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586517.mkv&play_token=NxvJGVIpdW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/81655a624b717e80.jpg" group-title="NL┃ DISNEY+",NL┃ Doctor Strange
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586516.mkv&play_token=1iMkWOenMe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/00f4db67aa786f45.jpg" group-title="NL┃ DISNEY+",NL┃ Captain America: Civil War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=586514.mkv&play_token=4Gc43yN2av&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4114cf6dd9c83243.jpg" group-title="NL┃ DISNEY+",NL┃ Elemental
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=584764.mkv&play_token=bqZ0iP7rFZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0e7f9bf7c6e5c46c.jpg" group-title="NL┃ DISNEY+",NL┃ LEGO Disney Princess: The Castle Quest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=584763.mkv&play_token=o2kCr40LD8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c8cdb140aff3d4f0.jpg" group-title="NL┃ DISNEY+",NL┃ Death on the Nile
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=581451.mkv&play_token=Hbmv13sZrR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b7382425c2680dd0.jpg" group-title="NL┃ DISNEY+",NL┃ Antigang : La relève
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=576118.mkv&play_token=8ZjPbNMJcy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c94c82b3f28aa5da.jpg" group-title="NL┃ DISNEY+",NL┃ Vacation Friends 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=575850.mkv&play_token=DVm86x3oGe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ebcfafb60f816a03.jpg" group-title="NL┃ DISNEY+",NL┃ Can You Ever Forgive Me?
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=574858.mkv&play_token=pCHHhE9UJL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/18da4f581478641a.jpg" group-title="NL┃ DISNEY+",NL┃ LEGO Disney Princess: The Castle Quest
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=565450.mkv&play_token=Bw3AN7H7pq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b06e6b8fd8b3ecf3.jpg" group-title="NL┃ DISNEY+",NL┃ Miguel Wants to Fight
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=564748.mkv&play_token=bHn96Bb0BK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/32b5ea1e61bde37f.jpg" group-title="NL┃ DISNEY+",NL┃ Elemental
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=562383.mkv&play_token=tkVwfTY0PC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5dd037387d63ab2d.jpg" group-title="NL┃ DISNEY+",NL┃ Jagged Mind
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=559943.mkv&play_token=mSd5rKw6Ty&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6e03eb5d669052ac.jpg" group-title="NL┃ DISNEY+",NL┃ Tigerland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524180.mkv&play_token=6i2IAYLqoR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2c0b059e3d3de55c.jpg" group-title="NL┃ DISNEY+",NL┃ The Empty Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=524041.mkv&play_token=X06SIOmE1x&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6b8e338335b89783.jpg" group-title="NL┃ DISNEY+",NL┃ The Audition
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518105.mkv&play_token=XRYOvXts9r&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1cd02889b5dfc375.jpg" group-title="NL┃ DISNEY+",NL┃ Folklore: The Long Pond Studio Sessions
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518099.mkv&play_token=v6659MLMfi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4d4838d2b17cb7cc.jpg" group-title="NL┃ DISNEY+",NL┃ The Little Mermaid (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518093.mkv&play_token=Vhjn46IcQn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2da31ea74d0e636c.jpg" group-title="NL┃ DISNEY+",NL┃ The Greatest Showman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518092.mkv&play_token=U9b1Yua8IP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ DISNEY+",NL┃ Etheria
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=518084.mkv&play_token=Be8GenmVm3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/46015d3086c3aa22.jpg" group-title="NL┃ DISNEY+",NL┃ Star Wars: Episode IX - The Rise of Skywalker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511902.mkv&play_token=t1jMMfVimf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7aa68fb92b14cca9.jpg" group-title="NL┃ DISNEY+",NL┃ Meet the Spartans
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511474.mkv&play_token=iVjJcR9vUf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/50a04dacebe2644f.jpg" group-title="NL┃ DISNEY+",NL┃ High School Musical
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511362.mkv&play_token=PSlwch0dFh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7671e9a23e07ab74.jpg" group-title="NL┃ DISNEY+",NL┃ Fahim
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511079.mkv&play_token=J9tKa5IqWZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/248b85a3ebeb8492.jpg" group-title="NL┃ DISNEY+",NL┃ Star Wars: Ewok Adventures - The Battle for Endor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=511075.mkv&play_token=4uE25JLEFC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0e312dd21a9799b8.jpg" group-title="NL┃ DISNEY+",NL┃ Z-O-M-B-I-E-S (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509895.mkv&play_token=EAinHpnEqx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8e8c2700ca1b75c7.jpg" group-title="NL┃ DISNEY+",NL┃ Upside-Down Magic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509857.mkv&play_token=SM7QXq21LX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d33e02a97b5d0760.jpg" group-title="NL┃ DISNEY+",NL┃ The Little Mermaid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509647.mkv&play_token=EAn6fQD49o&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/66c9b0f1cf0112fc.jpg" group-title="NL┃ DISNEY+",NL┃ Star Wars: Episode IV - A New Hope
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=509589.mkv&play_token=I1eh1pv32V&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c23793d42247fe9d.jpg" group-title="NL┃ DISNEY+",NL┃ Skytten
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494604.mkv&play_token=rYW7DYjBZh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6b70295492cdf20a.jpg" group-title="NL┃ DISNEY+",NL┃ Spaceballs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=494595.mkv&play_token=6cckEI9jrY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/496acb3eb2429abf.jpg" group-title="NL┃ DISNEY+",NL┃ Keizer Kuzco (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491041.mkv&play_token=xqJOYhx6pP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b867755e0ea18673.jpg" group-title="NL┃ DISNEY+",NL┃ Keizer Kuzco (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491040.mkv&play_token=aVckaQxuOK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/be97e36b41c1ccc5.jpg" group-title="NL┃ DISNEY+",NL┃ Keizer Kuzco 2: King Kronk (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491039.mkv&play_token=nVZ6MgReZj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc33136fd7d4b2d3.jpg" group-title="NL┃ DISNEY+",NL┃ Keizer Kuzco 2: King Kronk ( NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491038.mkv&play_token=AhOYHfHp9L&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2e57385b62756fb8.jpg" group-title="NL┃ DISNEY+",NL┃ The Croods 2: Een Nieuw Begin (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491037.mkv&play_token=U0Z37N6O2t&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/00358ead84bc825e.jpg" group-title="NL┃ DISNEY+",NL┃ The Croods 2: Een Nieuw Begin (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491036.mkv&play_token=4NCiURgVW8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/102ed568477ef0c6.jpg" group-title="NL┃ DISNEY+",NL┃ The Boss Baby: Familiezaken (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491035.mkv&play_token=DjIZvoYBe8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/137aeaee4d8cb063.jpg" group-title="NL┃ DISNEY+",NL┃ The Boss Baby: Familiezaken (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491034.mkv&play_token=5urz8mlklg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0eaac235930fec1b.jpg" group-title="NL┃ DISNEY+",NL┃ The Boss Baby (NL GESROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491033.mkv&play_token=9Ee6nfxasL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4ece8a20431113fe.jpg" group-title="NL┃ DISNEY+",NL┃ The Boss Baby (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491032.mkv&play_token=yXuMKhHtV8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/66596fcd0a4a8cf0.jpg" group-title="NL┃ DISNEY+",NL┃ Prey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491031.mkv&play_token=AOzMb6AVb8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/493389e05f470f5d.jpg" group-title="NL┃ DISNEY+",NL┃ Peter Pan & Wendy (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491030.mkv&play_token=cR8TX1b3O6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6748ed428e78cd0a.jpg" group-title="NL┃ DISNEY+",NL┃ Garfield: A Tail of Two Kitties (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491029.mkv&play_token=dkgEeHbgOT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/18171d6be777957c.jpg" group-title="NL┃ DISNEY+",NL┃ Garfield: A Tail of Two Kitties (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491028.mkv&play_token=MF0UO2QtWY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fb92f1724e278e0e.jpg" group-title="NL┃ DISNEY+",NL┃ Garfield (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491027.mkv&play_token=onn8rtHXx0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3d27a7643a2baec5.jpg" group-title="NL┃ DISNEY+",NL┃ Garfield (NL GESROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491026.mkv&play_token=RmBdvnUpQ2&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/07a652e116684065.jpg" group-title="NL┃ DISNEY+",NL┃ Epic (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491025.mkv&play_token=PDBlpR1N7k&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/22e5af552d3e53af.jpg" group-title="NL┃ DISNEY+",NL┃ Epic (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491024.mkv&play_token=Xm7PYbGhv0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8dc8d10386e614ed.jpg" group-title="NL┃ DISNEY+",NL┃ Encanto (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491023.mkv&play_token=OUyZEpPSK2&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5e104315b2063bd6.jpg" group-title="NL┃ DISNEY+",NL┃ Encanto (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491022.mkv&play_token=UN9wrdc4qS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2508ce8b876334b7.jpg" group-title="NL┃ DISNEY+",NL┃ Verschrikkelijke Ikke 2 (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491019.mkv&play_token=00fEVaIaW5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/874272810ab9020e.jpg" group-title="NL┃ DISNEY+",NL┃ Verschrikkelijke Ikke (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491017.mkv&play_token=OqTcehgkBu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8cd341f1cc54ec60.jpg" group-title="NL┃ DISNEY+",NL┃ De Kronieken van Narnia: Prins Caspian (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491015.mkv&play_token=LUpKPDz0vZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ffc668e213b19f58.jpg" group-title="NL┃ DISNEY+",NL┃ De Kronieken van Narnia: De Leeuw  de Heks en de Kleerkast (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491014.mkv&play_token=Erh3XYqV6v&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1fee983b4e4b2fc1.jpg" group-title="NL┃ DISNEY+",NL┃ De Kronieken van Narnia: De Reis van het Drakenschip (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491013.mkv&play_token=D3PGJANbwY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e15012f7c84fe62f.jpg" group-title="NL┃ DISNEY+",NL┃ Cars 3 (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491012.mkv&play_token=l07rS0GEhi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2842eecf892d4542.jpg" group-title="NL┃ DISNEY+",NL┃ Cars 3 (NL GESROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491011.mkv&play_token=odtKtQD8gM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2edbba283b113446.jpg" group-title="NL┃ DISNEY+",NL┃ Cars 2 (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491010.mkv&play_token=bUGciqBQKi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d9d6d70be3e12c3c.jpg" group-title="NL┃ DISNEY+",NL┃ Cars 2 (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491009.mkv&play_token=7i9kRmRAVC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/769419478ffaac3a.jpg" group-title="NL┃ DISNEY+",NL┃ Cars (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491008.mkv&play_token=98QV58TRBq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4eb2156a2d5c185e.jpg" group-title="NL┃ DISNEY+",NL┃ Cars (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491007.mkv&play_token=Z5AXYhKLKF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ DISNEY+",NL┃ Capture the Flag (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491006.mkv&play_token=RJ7gFZboT7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ DISNEY+",NL┃ Capture the Flag (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491005.mkv&play_token=D9ZxlFzNG6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f1532585dac8d477.jpg" group-title="NL┃ DISNEY+",NL┃ Brave (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491004.mkv&play_token=9D3ETpe6En&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d7090bb7c9adff7.jpg" group-title="NL┃ DISNEY+",NL┃ Brave (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491003.mkv&play_token=zzex9iKAma&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/55bf150bb60d36ab.jpg" group-title="NL┃ DISNEY+",NL┃ Bolt (NL SUBS)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491002.mkv&play_token=xv7BB7AfEm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/02e4aad8f58b8ceb.jpg" group-title="NL┃ DISNEY+",NL┃ Bolt (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=491001.mkv&play_token=ENWKdu7eyy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/361fb4c32aad3bf1.jpg" group-title="NL┃ DISNEY+",NL┃ Toy Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=490176.mkv&play_token=7wBDkxjPlB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/982ffd3ab2efb786.jpg" group-title="NL┃ DISNEY+",NL┃ Toy Story of Terror!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=490175.mkv&play_token=sGoGOFFpxf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ed3cc7f81ddab6d8.jpg" group-title="NL┃ DISNEY+",NL┃ Toy Story 4
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=490174.mkv&play_token=DZuEREg5o5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/de02501e34e78a5b.jpg" group-title="NL┃ DISNEY+",NL┃ Toy Story 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=490173.mkv&play_token=i20P61l7r7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d896c339d25d79ea.jpg" group-title="NL┃ DISNEY+",NL┃ Toy Story 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=490172.mkv&play_token=Urce4AqrEy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8aac6f4f8ca79bde.jpg" group-title="NL┃ DISNEY+",NL┃ D3: The Mighty Ducks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=477082.mkv&play_token=OebF7v3R0l&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e5d83ba19539c8ec.jpg" group-title="NL┃ DISNEY+",NL┃ The Mighty Ducks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=476891.mkv&play_token=NTrNs7WqkF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3c400c46bb73d60f.jpg" group-title="NL┃ DISNEY+",NL┃ D2: The Mighty Ducks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=476271.mkv&play_token=Vbp9hygRdT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/647f36c8c3413499.jpg" group-title="NL┃ DISNEY+",NL┃ The Other Woman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=431748.mkv&play_token=rgYATSI5Cy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/32d5927b4c6f88a5.jpg" group-title="NL┃ DISNEY+",NL┃ Eternals
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=423015.mkv&play_token=Ww8h0iiuf8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0eb655dfd99e649d.jpg" group-title="NL┃ DISNEY+",NL┃ Harry Potter en de Relieken van de Dood - Deel 2 (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393606.mkv&play_token=NGQeZWj4gk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a0487d73f33b19e9.jpg" group-title="NL┃ DISNEY+",NL┃ Harry Potter en de Relieken van de Dood - Deel 1 (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393605.mkv&play_token=hJErYAbn1i&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8a1e35a41a88e1f3.jpg" group-title="NL┃ DISNEY+",NL┃ Harry Potter en de Halfbloed Prins (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393604.mkv&play_token=6f4WqR4OEj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fdfbd70e484d6c1b.jpg" group-title="NL┃ DISNEY+",NL┃ Harry Potter en de Orde van de Feniks (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393603.mkv&play_token=G089yD3K0x&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d31377b59850e37a.jpg" group-title="NL┃ DISNEY+",NL┃ Harry Potter en de Vuurbeker (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393602.mkv&play_token=0lyWsZHVpg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bf3a02e02b404a33.jpg" group-title="NL┃ DISNEY+",NL┃ Harry Potter en de Gevangene van Azkaban (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393601.mkv&play_token=IpTPQsNv88&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dbd84f64f7cdab3b.jpg" group-title="NL┃ DISNEY+",NL┃ Harry Potter en de Geheime Kamer (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393600.mkv&play_token=TE5S0GVUcT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/26a2fd7bbcb81076.jpg" group-title="NL┃ DISNEY+",NL┃ Harry Potter en de Steen der Wijzen (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393599.mkv&play_token=i0767PqDTo&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/12060bca9a5bbcb9.jpg" group-title="NL┃ DISNEY+",NL┃ Aladdin [NL GESPROKEN]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=393536.mkv&play_token=o8IxkAkZRr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/27ad3ca1d6ea5d33.jpg" group-title="NL┃ DISNEY+",NL┃ Crush
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=389858.mkv&play_token=mQO2S9bJOL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fd7ec365b6c4580e.jpg" group-title="NL┃ DISNEY+",NL┃ Girl vs. Monster
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=381238.mkv&play_token=DdeYPS4PFZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ef69e49512ce63a9.jpg" group-title="NL┃ DISNEY+",NL┃ Girl vs. Monster [NL GESPROKEN]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=381237.mkv&play_token=B217UQgboL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eecde553d313f686.jpg" group-title="NL┃ DISNEY+",NL┃ Disenchanted
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=381236.mkv&play_token=ETWXEavear&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b7a221989cfb351a.jpg" group-title="NL┃ DISNEY+",NL┃ Disenchanted [NL GESPROKEN]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=381235.mkv&play_token=TeV4zB7Qkn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/59871cd6ef5141bb.jpg" group-title="NL┃ DISNEY+",NL┃ Darby and the Dead
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=381234.mkv&play_token=XJxLLhJ6Pb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3248b5228019a08d.jpg" group-title="NL┃ DISNEY+",NL┃ Black Panther: Wakanda Forever
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380734.mkv&play_token=pt13calr4I&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e9a419944c19427f.jpg" group-title="NL┃ DISNEY+",NL┃ The Pope: Answers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380732.mkv&play_token=cIxMVo7orS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6518ec6520dfd0ce.jpg" group-title="NL┃ DISNEY+",NL┃ The Hip Hop Nutcracker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380731.mkv&play_token=2BtNJ75inZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/00d994f83f4bfdd5.jpg" group-title="NL┃ DISNEY+",NL┃ The Guardians of the Galaxy Holiday Special
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380730.mkv&play_token=Ozz90rzapM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f99f39257def96be.jpg" group-title="NL┃ DISNEY+",NL┃ Retrograde
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380728.mkv&play_token=P0cZ5a8iFE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/80437409fde8f60f.jpg" group-title="NL┃ DISNEY+",NL┃ Peter Pan & Wendy 2022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380727.mkv&play_token=5DQBkUtUgn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2cc2a22778784c0f.jpg" group-title="NL┃ DISNEY+",NL┃ Peter Pan & Wendy [NL GESPROKEN]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380726.mkv&play_token=aAivYBU291&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3bd2b003dc1b8825.jpg" group-title="NL┃ DISNEY+",NL┃ Night at the Museum: Kahmunrah Rises Again [NL GESPROKEN]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380723.mkv&play_token=VEsGmz34qu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/03c0f4c9e17d1c02.jpg" group-title="NL┃ DISNEY+",NL┃ Het Leven van een Loser: Rodrick Overheerst [NL GESPROKEN]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380721.mkv&play_token=WDTxp7VpUw&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/68f534856557d93f.jpg" group-title="NL┃ DISNEY+",NL┃ Clock
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380719.mkv&play_token=4b4Ij6QeZp&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7409baac6721a7cf.jpg" group-title="NL┃ DISNEY+",NL┃ Bruiser
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380718.mkv&play_token=ZArlHBMq8S&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/420385c0f94d368a.jpg" group-title="NL┃ DISNEY+",NL┃ Boston Strangler
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380717.mkv&play_token=PQ3Qo7gBc6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ DISNEY+",Pentatonix Around the World for the Holidays 2022 DSNP
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=380725.mkv&play_token=YUUUq6cb4M&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/24957c97da3cc54f.jpg" group-title="NL┃ DISNEY+",NL┃ Flamin' Hot
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=356631.mkv&play_token=OwbXvgJacr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b289b374950415d0.jpg" group-title="NL┃ DISNEY+",NL┃ Secret Society of Second Born Royals
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344240.mkv&play_token=nuopgpNBni&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7c7abc30c957fb2f.jpg" group-title="NL┃ DISNEY+",NL┃ Cinderella (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344157.mkv&play_token=4rVPR5B7rU&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/323b4fe1e6cf46b6.jpg" group-title="NL┃ DISNEY+",NL┃ Mulan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=344165.mkv&play_token=pLzSkaJL58&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ DISNEY+",NL┃ Disneys Fairy Tale Weddings
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=338098.mkv&play_token=HKjKm4LNiP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2" group-title="NL┃ DISNEY+",NL┃ Disneys Fairy Tale Weddings Holiday Magic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=338097.mkv&play_token=dfUomnq7S4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/81096e03efe65d58.jpg" group-title="NL┃ DISNEY+",NL┃ Empire of Dreams: The Story of the Star Wars Trilogy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=337686.mkv&play_token=rQH5bpTsBx&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2cd660c51b4dce96.jpg" group-title="NL┃ DISNEY+",NL┃ Decorating Disney: Holiday Magic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=337682.mkv&play_token=qG8fp4o7VD&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b600c1cde0cc713a.jpg" group-title="NL┃ DISNEY+",NL┃ Magic Camp
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335107.mkv&play_token=sUDCmQnYZE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d0c7c8e26584ff2a.jpg" group-title="NL┃ DISNEY+",NL┃ Keeping Up with the Joneses
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335067.mkv&play_token=DuUBAPyyK8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ae8db93df495454c.jpg" group-title="NL┃ DISNEY+",NL┃ Drain the Titanic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335031.mkv&play_token=RvaP1aKAYg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/180093fd65addf47.jpg" group-title="NL┃ DISNEY+",NL┃ Clouds
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334862.mkv&play_token=nWKUHjQTDu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4e83bd5b6474bf32.jpg" group-title="NL┃ DISNEY+",NL┃ Black Clover: Sword of the Wizard King
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=334835.mkv&play_token=DBTgrdP6tK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5f2e2c517d5a14fb.jpg" group-title="NL┃ DISNEY+",NL┃ Z-O-M-B-I-E-S 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330632.mp4&play_token=eRcMJ3w56M&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/221f85e714f1490e.jpg" group-title="NL┃ DISNEY+",NL┃ Z-O-M-B-I-E-S 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330631.mp4&play_token=CFaKw4FWS6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/37565dcca0fd4d8a.jpg" group-title="NL┃ DISNEY+",NL┃ The Story of Robin Hood and His Merrie Men
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330628.mkv&play_token=UsrBZ2DMsD&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0d5c120f71555310.jpg" group-title="NL┃ DISNEY+",NL┃ The Parent Trap
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330627.mkv&play_token=jkrkT8LUXR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6b3fbc8e24f2c0de.jpg" group-title="NL┃ DISNEY+",NL┃ Neapolitan Boy in New York
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330626.mkv&play_token=HBPm5cmPY9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3f25bac42df4d45d.jpg" group-title="NL┃ DISNEY+",NL┃ The Journey of Natty Gann
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330625.mkv&play_token=yRE3B7HkFE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c68cb4eb13fe8dde.jpg" group-title="NL┃ DISNEY+",NL┃ The Fab Five
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330624.mkv&play_token=TrvBtiLtf2&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/58ad08633ae2206b.jpg" group-title="NL┃ DISNEY+",NL┃ The Deep End of the Ocean
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330623.mkv&play_token=e7bdWCnSU5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8770238e1d581d98.jpg" group-title="NL┃ DISNEY+",NL┃ The State Counsellor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330622.mkv&play_token=eoDxHCEwhQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b0fe83611737de83.jpg" group-title="NL┃ DISNEY+",NL┃ The Air Up There
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330621.mkv&play_token=QQvNrxTkBL&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d7e2cb8f4ddbdfed.jpg" group-title="NL┃ DISNEY+",NL┃ Summer of Soul (...Or  When the Revolution Could Not Be Televised)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330620.mkv&play_token=J4vyPfMMFU&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7ea69119dd395dac.jpg" group-title="NL┃ DISNEY+",NL┃ Stuntman
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330619.mkv&play_token=Mlx3oWMZEq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a397a0637ce6947c.jpg" group-title="NL┃ DISNEY+",NL┃ Step-Brother 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330618.mkv&play_token=DMF9T7z2em&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ee194de7a4059377.jpg" group-title="NL┃ DISNEY+",NL┃ Splash
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330617.mkv&play_token=Z1p7dFprDv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7ee0977c5ae84c74.jpg" group-title="NL┃ DISNEY+",NL┃ Skyrunners
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330616.mkv&play_token=SPZmjgHrHk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/23c2ef71890ac0fb.jpg" group-title="NL┃ DISNEY+",NL┃ Playing with Sharks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330614.mkv&play_token=tzUAwKLmzy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/38f3084f61e35aba.jpg" group-title="NL┃ DISNEY+",NL┃ ...Watch Out  We're Mad
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330613.mkv&play_token=oCdG4nSyly&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6ebbb77757e6dae3.jpg" group-title="NL┃ DISNEY+",NL┃ One Hour Photo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330612.mkv&play_token=gViAvXnzKj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f8a0dc132c86befc.jpg" group-title="NL┃ DISNEY+",NL┃ Never Been Kissed
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330611.mkv&play_token=EvgBquGay4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/49471c2d1378822d.jpg" group-title="NL┃ DISNEY+",NL┃ Mighty Joe Young
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330610.mkv&play_token=K3T82n6Z3B&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5ffe159224ac731a.jpg" group-title="NL┃ DISNEY+",NL┃ Marvel's Behind the Mask (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330609.mkv&play_token=1EjEMh4JoN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/42d83760bb7dd185.jpg" group-title="NL┃ DISNEY+",NL┃ Margaret
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330608.mkv&play_token=3oidatLBAS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2e3f1ff4b142808b.jpg" group-title="NL┃ DISNEY+",NL┃ Luca
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330607.mkv&play_token=iTkBri2YtG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a6b682dfce157032.jpg" group-title="NL┃ DISNEY+",NL┃ Kissing Jessica Stein
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330605.mkv&play_token=mjM2N9qCKm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/138e77569385bb7a.jpg" group-title="NL┃ DISNEY+",NL┃ Into the Woods
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330603.mkv&play_token=PbjKBgJ1Lw&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ebff4356e5661223.jpg" group-title="NL┃ DISNEY+",NL┃ How to Build a Better Boy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330602.mp4&play_token=VUuJJ0K9H7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/85f01effd57baf89.jpg" group-title="NL┃ DISNEY+",NL┃ Four Falls of Buffalo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330601.mkv&play_token=u0XX8r7Nin&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d494e9d579d6818e.jpg" group-title="NL┃ DISNEY+",NL┃ Dolphin Reef
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330600.mp4&play_token=8h4GdwGSXe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/930b7d829e80e9e2.jpg" group-title="NL┃ DISNEY+",NL┃ Cruella
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330598.mkv&play_token=RwC9KrgWMh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/af5a6182d693f561.jpg" group-title="NL┃ DISNEY+",NL┃ Crazy on the Outside
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330597.mkv&play_token=GJ00iMxxuh&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/03458e3b9b627c95.jpg" group-title="NL┃ DISNEY+",NL┃ Confessions of a Teenage Drama Queen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330596.mkv&play_token=MeKykD1HeU&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e59f624b851e45c3.jpg" group-title="NL┃ DISNEY+",NL┃ Brothers in Exile
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330595.mkv&play_token=lS5lzeVFK8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f3cea4de5cdd4196.jpg" group-title="NL┃ DISNEY+",NL┃ Boys Don't Cry
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330594.mkv&play_token=74mWsfoI5p&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc6faf413c78cd94.jpg" group-title="NL┃ DISNEY+",NL┃ Alley Cats Strike
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330592.mkv&play_token=0F2oaOD79O&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dbf9923972bc5198.jpg" group-title="NL┃ DISNEY+",NL┃ A Goofy Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330591.mp4&play_token=ZrDU9uynqV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/55438b570bbb27c1.jpg" group-title="NL┃ DISNEY+",NL┃ 42 to 1
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330590.mkv&play_token=MJ0zDIqcbI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/15ff2c9df93b3acb.jpg" group-title="NL┃ DISNEY+",NL┃ 10 Things I Hate About You
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330589.mkv&play_token=MN6JEbzwKW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f72b6bdd93dad9cf.jpg" group-title="NL┃ DISNEY+",NL┃ Jane
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=330604.mkv&play_token=b7KWm9VY6o&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9eb8b798b1261479.jpg" group-title="NL┃ DISNEY+",NL┃ Twitches Too
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329479.mkv&play_token=BaFseiH7e8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b4cf707f112c61c4.jpg" group-title="NL┃ DISNEY+",NL┃ Twitches
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329478.mkv&play_token=NSKU5rxknr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d9956c3f423d6a97.jpg" group-title="NL┃ DISNEY+",NL┃ Trevor: The Musical
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329475.mkv&play_token=3jIC3P9yQv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4ee25961ef959629.jpg" group-title="NL┃ DISNEY+",NL┃ The Little Mermaid Live!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329457.mkv&play_token=MS7mH5yDcN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/45e715a17ab325fe.jpg" group-title="NL┃ DISNEY+",NL┃ Rape Zombie: Lust of the Dead 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329046.mkv&play_token=jL7TjqYyvq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/45f411fc88136006.jpg" group-title="NL┃ DISNEY+",NL┃ Rape Zombie: Lust of the Dead 3 (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329045.mkv&play_token=LqjNL0QnH4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/63d43f28934539bc.jpg" group-title="NL┃ DISNEY+",NL┃ Wendy Wu: Homecoming Warrior
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329031.mkv&play_token=rXd33JNzMG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0741d9697e473d64.jpg" group-title="NL┃ DISNEY+",NL┃ Step Into… The Movies with Derek and Julianne Hough
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=329010.mkv&play_token=izHWJ5ZnhS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8330c81b7b0f8508.jpg" group-title="NL┃ DISNEY+",NL┃ Sharpay's Fabulous Adventure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328996.mkv&play_token=7Ln1vDgVO8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2ab49f4cac599cf8.jpg" group-title="NL┃ DISNEY+",NL┃ Rosaline
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328988.mkv&play_token=jC7VjGYQWS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a1a4a5e69cadd0b2.jpg" group-title="NL┃ DISNEY+",NL┃ Read It and Weep
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328982.mkv&play_token=HqsB94gMK2&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/75ff48896247b0ad.jpg" group-title="NL┃ DISNEY+",NL┃ Guillermo del Toro's Pinocchio (NL GESPROKEN)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328971.mkv&play_token=AFfxY1D7co&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a77a947fba45b802.jpg" group-title="NL┃ DISNEY+",NL┃ Alone With Her Dreams
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328970.mkv&play_token=j9AF4Wp2I1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/da0afcbd7bb464a1.jpg" group-title="NL┃ DISNEY+",NL┃ Matriarch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328939.mkv&play_token=QS8nuSTW13&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f34e90bfc61eda41.jpg" group-title="NL┃ DISNEY+",NL┃ Thor: Love and Thunder
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328930.mkv&play_token=n54jXXYtUi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cfa3664a6b83d1e9.jpg" group-title="NL┃ DISNEY+",NL┃ Harmonious Live!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328881.mkv&play_token=9DCc4ubErr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4b13fe522ba8fb86.jpg" group-title="NL┃ DISNEY+",NL┃ Days of Fire  Love and Anarchy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328865.mkv&play_token=d1YgU3vBgR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/966ba8c94a849872.jpg" group-title="NL┃ DISNEY+",NL┃ Inuyasha the Movie 4: Fire on the Mystic Island
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328864.mkv&play_token=dnnasVGWzt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6fd7d2b9995c9a4b.jpg" group-title="NL┃ DISNEY+",NL┃ Director by Night
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328835.mkv&play_token=tXYlAeLe68&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/61185fb172e29a57.jpg" group-title="NL┃ DISNEY+",NL┃ Cow Belles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328814.mkv&play_token=EFrSUhPFh8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/13e2917ccbdcd9df.jpg" group-title="NL┃ DISNEY+",NL┃ Brahmāstra Part One: Shiva
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=328784.mkv&play_token=7Gt7hxpA8O&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5d79ee31796ea21a.jpg" group-title="NL┃ DISNEY+",NL┃ Belle en het Beest - De Musical
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=318986.mkv&play_token=Kh7iOEAXQ5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a59d5369906ebeff.jpg" group-title="NL┃ DISNEY+",NL┃ Just Love and a Thousand Songs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=318667.mkv&play_token=dRfpPFCJW9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2396e29b68b3fe9d.jpg" group-title="NL┃ DISNEY+",NL┃ Godmothered
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312584.mkv&play_token=TFTDD6g3Uu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/19fb229b466ff7e0.jpg" group-title="NL┃ DISNEY+",NL┃ Flora & Ulysses [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312556.mkv&play_token=IoUmjFXzWf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dfd712fd88361144.jpg" group-title="NL┃ DISNEY+",NL┃ Descendants 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312481.mkv&play_token=vdAKhSfU2k&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/20d8eeb320365b42.jpg" group-title="NL┃ DISNEY+",NL┃ Descendants
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312480.mkv&play_token=TwUhS35IUs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cc0196325ab474be.jpg" group-title="NL┃ DISNEY+",NL┃ Descendants 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=312479.mkv&play_token=xxDGczlyZH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/54a6ae3b4606206b.jpg" group-title="NL┃ DISNEY+",NL┃ Idina Menzel: Which Way to the Stage?
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=306485.mkv&play_token=EYwS49R9fz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eaba6745e9d6cf25.jpg" group-title="NL┃ DISNEY+",NL┃ Belle en het Beest 30-jarig jubileum
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=306481.mkv&play_token=ZF240ePX2G&type=movie

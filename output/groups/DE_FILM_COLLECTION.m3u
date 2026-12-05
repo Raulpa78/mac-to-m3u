@@ -1,0 +1,57 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hek3koDUyRQk7FIhPXsa6mT2Zc3.jpg" group-title="DE┃ FILM COLLECTION",DE┃ The Godfather Part II (1974)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1581248.mkv&play_token=bxZpEiXZ9a&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7K84p0Tgo9wnR7ReBwnOoVfmXTk.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Terminator 5: The Death of Hollywood
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398086.mkv&play_token=XEak3SMARq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Terminator Salvation
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398085.mkv&play_token=uFkSz0Pb9C&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vvevzdYIrk2636maNW4qeWmlPFG.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Terminator 3: Rise of the Machines
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398084.mkv&play_token=vU9UbzDJnv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qMbxRIUEDtiI2HDmD76zE2lTuQp.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Terminator 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398083.mkv&play_token=u1T4gvsOTc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eJLfa1DrEn7PakL2Ppp06zgBSv0.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Star Trek: First Contact
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398064.mkv&play_token=01JmiFgAT9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gh0ZZRwSmlzEZTIZee3ZCN9Jssx.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Star Trek: Generations
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398063.mkv&play_token=xQWd8gloTo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tvTOJD7Gz668GLy2nNdLRQvpPsv.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Star Trek VI: The Undiscovered Country
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398062.mkv&play_token=8RNPemKHWe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uiXr41VLYsuug3CZbFrKLSNahuZ.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Star Trek V: The Final Frontier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398061.mkv&play_token=Tdn25zZom7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xY5TzGXJOB3L9rhZ1MbbPyVlW5J.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Star Trek IV: The Voyage Home
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398060.mkv&play_token=lH83NUJ8Ky&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yqEj0oPfKBMCz7YcCARHDgH7VFm.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Star Trek III: The Search for Spock
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398059.mkv&play_token=U8QiYKT1X4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uPyLsKl8Z0LOoxeaFXsY5MxhR5s.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Star Trek II: The Wrath of Khan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398058.mkv&play_token=Iem8RxhePq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wfiAfNwH6CMKxz4vRaW8CPTabtk.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Star Trek: The Motion Picture
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398057.mkv&play_token=gSXWC0rgo4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fVQFPRuw3yWXojYDJvA5EoFjUOY.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Scary Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398029.mkv&play_token=FYYLFxWLQF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9WNozxN2UVf7rA73FJBWdWJZhfP.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Scary Movie 5
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398028.mkv&play_token=csUceWjpt3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sEqFdw1wLtY94RKCSPolsHWzn6r.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Scary Movie 4
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398027.mkv&play_token=p4xkCa7wtz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lpNG1nx67rvYze1b1R9q0YoSzrC.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Scary Movie 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398026.mkv&play_token=Lx3wILmzDV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rZ7IxJlPhNNJ6Rn8z1rzsXuA70P.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Rush Hour 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398022.mkv&play_token=dCZ7kRG0t6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nmllsevWzx7XtrlARs3hHJn5Pf.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Rush Hour 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398021.mkv&play_token=7qhMU4beO4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/we7wOLVFgxhzLzUt0qNe50xdIQZ.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Rush Hour
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398020.mkv&play_token=Z0RNF5Lc7F&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zfE0R94v1E8cuKAerbskfD3VfUt.jpg" group-title="DE┃ FILM COLLECTION",DE┃ It: Chapter Two
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1393744.mkv&play_token=MDlSujPwiK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xrqfuDX1Ei4gdjcpYPufTWjBcVN.jpg" group-title="DE┃ FILM COLLECTION",DE┃ IT
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1393743.mkv&play_token=zLPYBbQyDm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hA2lzDyMkWFHaH8N2Q2Nor31mk4.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Iron Man 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1391425.mkv&play_token=zHkRy4dX6u&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6WBeq4fCfn7AN0o21W9qNcRF2l9.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Iron Man 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1391424.mkv&play_token=CqTxTnU4nf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/78lPtwv72eTNqFW9COBYI0dWDJa.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Iron Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1391423.mkv&play_token=TFqDdgLGZ0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hpaiu0UJ0e884hIK22LWTIHTsPe.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Der weiße Hai IV - Die Abrechnung
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1267469.mkv&play_token=hr3dBUEVOM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jMWfK6gtkdOjzIijNkykUBXVv2t.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Der weiße Hai 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1267468.mkv&play_token=5xbG0PMC1A&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7QGdIJWWTkPhVjpQ0zA6z69khod.jpg" group-title="DE┃ FILM COLLECTION",DE┃ Boyka: Undisputed IV
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1240543.mkv&play_token=97nP4k9dFW&type=movie

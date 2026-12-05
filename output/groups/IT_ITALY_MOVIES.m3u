@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="" group-title="IT┃ ITALY MOVIES",Az.Apa.Ismeretlen.2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1043019.mp4&play_token=7M3OBvAZW1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/guDl3I9LQ0pzjZGssF0fyuFMI0c.jpg" group-title="IT┃ ITALY MOVIES",Away - 2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1043017.mp4&play_token=yYG3SsDzqM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/goKXQ9aNdjE9pxkHjMbrnn9rZBc.jpg" group-title="IT┃ ITALY MOVIES",IT┃ Una femmina
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754861.mkv&play_token=UvoyFnHWEc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4K2X7yc1bQVmgAxL7cj0xYd2bvV.jpg" group-title="IT┃ ITALY MOVIES",IT┃ Un matrimonio da ricordare
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754858.mkv&play_token=2to7FuXc1u&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zvUNFeTz0Sssb210wSiIiHRjA4W.jpg" group-title="IT┃ ITALY MOVIES",IT┃ Trollhunters - L'ascesa dei titani
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754857.mkv&play_token=gDwJc2BVbg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hANLz5iBehNjwhBcl2PGIF0Csij.jpg" group-title="IT┃ ITALY MOVIES",IT┃ Trafficante di virus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754854.mkv&play_token=2y9v47PA8D&type=movie

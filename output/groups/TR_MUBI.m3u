@@ -1,9 +1,17 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzMbrB4UCZw7AFvD4qOmgwcT1Uv.jpg" group-title="┃TR┃ MUBI",┃TR┃ Bildiğin Gibi Değil - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2261659.mkv&play_token=FgOcTgoJAJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gmBo2VGGEHInN8rfsbSzvxEr99c.jpg" group-title="┃TR┃ MUBI",┃TR┃ Faruk
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=886463.mkv&play_token=m7YXTm6Bh3&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8RkmQnWuoVEYFefezv2Go6Ydf7s.jpg" group-title="┃TR┃ MUBI",┃TR┃ Sirayet
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=879315.mkv&play_token=aBr7WPqXIm&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3r6QGO2pIIm8YPjdo7fVmAoOUxE.jpg" group-title="┃TR┃ MUBI",┃TR┃ Im toten Winkel - Kor Noktada
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820204.mkv&play_token=wajmp7wg9z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k9BWhtZK2PqyNFsV2RwkZm2PGZx.jpg" group-title="TR┃ MUBI",TR┃ The Night of the Hunter - 1955
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2474297.mkv&play_token=GmSX7MwqpN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ijlJ3ylIKmNzWM1GICO57vj019x.jpg" group-title="TR┃ MUBI",TR┃ James Baldwin: From Another Place - 1973
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2474295.mkv&play_token=Om5YDi3I5Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3eOvoCVTawMjBYJsieG5EfBTl7C.jpg" group-title="TR┃ MUBI",TR┃ İstanbul Kanatlarımın Altında - 1996
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2474294.mkv&play_token=hnzApNIHlC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jIfW4p27B30zSfGCohB2S4cTRz4.jpg" group-title="TR┃ MUBI",TR┃ Certain Women - 2016
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2474293.mkv&play_token=tAye3peGX2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzMbrB4UCZw7AFvD4qOmgwcT1Uv.jpg" group-title="TR┃ MUBI",TR┃ Bildiğin Gibi Değil - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2261659.mkv&play_token=zq8XUgmGJ6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gmBo2VGGEHInN8rfsbSzvxEr99c.jpg" group-title="TR┃ MUBI",TR┃ Faruk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=886463.mkv&play_token=wwXdchbtM9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8RkmQnWuoVEYFefezv2Go6Ydf7s.jpg" group-title="TR┃ MUBI",TR┃ Sirayet
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=879315.mkv&play_token=qY24TQ95fU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3r6QGO2pIIm8YPjdo7fVmAoOUxE.jpg" group-title="TR┃ MUBI",TR┃ Im toten Winkel - Kor Noktada
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820204.mkv&play_token=Xb2XGE6Y3G&type=movie

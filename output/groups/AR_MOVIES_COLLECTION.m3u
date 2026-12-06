@@ -1,281 +1,1081 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iLFYR0HRLmPfXzQdvGvlJhfwtH1.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Hawaiian Vacation (2011) (DUBB)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982570.mkv&play_token=AvvqcTuqcl&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oPBEnNP4Fg4gv9c0KBhchmtoG4H.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Toy Story of Terror! (2013)(DUBB)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982569.mkv&play_token=CCB1UprN7m&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Toy Story - 1995 (DUBB)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982568.mkv&play_token=UZxelv3Yfq&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Toy Story 4 - 2019 (DUBB)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982567.mkv&play_token=2A7AIUFvE4&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Toy Story 3 (2010) (DUBB)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982566.mkv&play_token=saa4YMZt91&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Toy Story 2 (1999)(DUBB)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982565.mkv&play_token=7m6q4Us7dE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/huSTHhweTkObQvHi85ebSsaAwwR.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Sijjin 8 (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982563.mkv&play_token=Ng2XARKeiC&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/be0WZZquz3cxlzebOV5ryd7J82T.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Sijjin 7 (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982562.mkv&play_token=cJzsZ7JUpX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2sQWnbH1sFvA1Ug9Jtm8HBDnL16.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Sijjin 6 (2019)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982561.mkv&play_token=MXmeSWlz4C&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n35ni2r90lNB0KUGVAuPeksmlHS.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Sijjin 5 (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982560.mkv&play_token=wyL5JKPg1T&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fgceFw2fvM0bjFSiCVjER3rPCIG.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Sijjin 4 (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982559.mkv&play_token=WUc2U9X2ta&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kUZJoSDQ42ccWUjNU9k69c56aMg.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Sijjin 3: The Forbidden Love (2016)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982558.mkv&play_token=d9xQeYTfBg&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/92HBT46woySCuwROxD0P1C1m0Af.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Sijjin 2 (2015)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982557.mp4&play_token=AOBsuo7iTc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fYbhwSIVl42JA4f6rs3MeE2wR4s.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Sijjin (2014)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982556.mkv&play_token=hBtQbTDGIr&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Mission: Impossible - Dead Reckoning Part One (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982555.mp4&play_token=MY8n727dch&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃Mission: Impossible - The Final Reckoning (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982554.mp4&play_token=IAmBjPsXPa&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Mission: Impossible - Rogue Nation (2015)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982553.mp4&play_token=Bdnr3Np8ks&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Mission: Impossible - Ghost Protocol - 2011
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982552.mp4&play_token=uVETohYM4L&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Mission: Impossible - Fallout - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982551.mp4&play_token=Xl3FgHyskc&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Guardians of the Galaxy Vol. 3 (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982547.mp4&play_token=uLsgVFosgc&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Guardians of the Galaxy Vol. 2 (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982546.mp4&play_token=JB57QEL4az&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Extraction (2020)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982544.mp4&play_token=bNo5A24NyY&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Extraction 2 - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982543.mp4&play_token=PL3NaVm9pF&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃  Enola Holmes 2 (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781755.mp4&play_token=aNG6OEnSeD&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ X-Men: The Last Stand - 2006
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781656.mkv&play_token=4BdSyEarFU&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ X-Men Origins: Wolverine - 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781655.mkv&play_token=4VvCvgJhpP&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ X-Men: First Class - 2011
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781654.mkv&play_token=khzfJlmg0i&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ X-Men: Days of Future Past - 2014
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781653.mkv&play_token=f58PJSCoXE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cCTJPelKGLhALq3r51A9uMonxKj.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ X-Men: Dark Phoenix - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781652.mkv&play_token=izI4gPvQs6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ikA8UhYdTGpqbatFa93nIf6noSr.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ X-Men: Apocalypse - 2016
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781651.mkv&play_token=Wg6Fq6n2BT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bRDAc4GogyS9ci3ow7UnInOcriN.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ X-Men - 2000
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781650.mkv&play_token=i0iww9EjNZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/32FArNI7JfAI2QjzjePPxPpLT8Y.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Taken 3 - 2014
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781645.mkv&play_token=bq9IdNpCO9&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yzAlcuJhpnxRPjaj7AHBRbNPQCJ.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Taken 2 - 2012
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781644.mkv&play_token=XrAQeMRjBh&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ognkaUSNgJe1a2pjB4UNdzEo5jT.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Taken - 2008
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781643.mkv&play_token=lD187C97HC&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1EYNRhKXcMPF2zOPS1nWXoC844w.jpg" group-title="┃AR┃ MOVIES COLLECTION",Lethal Weapon 4 - 1998
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760163.mkv&play_token=m6hIBpgNN8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/efOCSdTquRGQFTpTsLYApfBWmJK.jpg" group-title="┃AR┃ MOVIES COLLECTION",Lethal Weapon 3 - 1992
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760162.mkv&play_token=vOVxDUskxL&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v04YGBUiGMoqxWqjPJrQUfRImFp.jpg" group-title="┃AR┃ MOVIES COLLECTION",Lethal Weapon 2 - 1989
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760161.mkv&play_token=VNTmkD2cgK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fTq4ThIP3pQTYR9eDepsbDHqdcs.jpg" group-title="┃AR┃ MOVIES COLLECTION",Lethal Weapon - 1987
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760160.mkv&play_token=CrWchxMfwi&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tzGY49kseSE9QAKk47uuDGwnSCu.jpg" group-title="┃AR┃ MOVIES COLLECTION",The Thing - 1982
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562865.mp4&play_token=TPHUvg7ndy&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kTQ3J8oTTKofAVLYnds2cHUz9KO.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Rambo: Last Blood - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562855.mp4&play_token=AcheLuMIh8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uycbt9iVlAnKkQIisqUWuO8hVcm.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Rambo III - 1988
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562854.mp4&play_token=Tp6GaUTHvy&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lIyUiHted0eWUceCx2ZHLnQGmgy.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Rambo: First Blood Part II - 1985
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562852.mp4&play_token=cd62BLdula&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ First Blood - 1982
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562851.mp4&play_token=tIcthfsMmN&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Rambo - 2008
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562849.mp4&play_token=nxlRdbwEOz&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Nishaanchi - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562844.mp4&play_token=KkPB7LPmdO&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Nishaanchi 2 - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562843.mp4&play_token=YkJqsIQH5K&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Kahaani 2 - 2016
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562833.mp4&play_token=69gzcJe1Mh&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Greenland - 2020
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562828.mp4&play_token=MRxXAu7zmA&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ De De Pyaar De 2 (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562821.mp4&play_token=7QXWfDZCbC&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Fearless Hyena (1979)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486255.mkv&play_token=YTzPpKpz89&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Project A Part II (1987)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486235.mkv&play_token=6Ubfolih4n&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ 'A' Gai Wak (1983)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486234.mkv&play_token=8riwzmUHx6&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ New Police Story (2004)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486233.mkv&play_token=i36raEMo2o&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Police Story 4: First Strike (1996)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486232.mkv&play_token=2p6ragJoyj&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Police Story 3: Super Cop (1992)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486231.mkv&play_token=1zRVfB0AQm&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Police Story (1985)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486228.mkv&play_token=5Zea5Tn6Wm&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gGJECMJTUBU9OWBFBdy9oUbL60Y.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Drunken Master III (1994)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486213.mkv&play_token=cTZDeTkEcE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cf43J2SH8tECZVl9N5n0Q6Ckche.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Drunken Master (1978)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486212.mkv&play_token=JzeSgLN0xL&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rT3NsV3bgOZ1DtyVAM1GgmKtIf8.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Armour of God 3: Chinese Zodiac (2012)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486207.mkv&play_token=3Sc7e8nPtd&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Avatar
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1387898.mp4&play_token=CV0DxM5cG6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jXiBgoYip1FVKdcCyBDUtbCdMQS.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Tale of the Mummy
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1366424.mp4&play_token=GcVDFUf0Ub&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c7xcqnMDVQ5v1hJBm3AZ5YikNe6.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Kissing Booth 3
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360748.mp4&play_token=TlQhbQk9jN&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mb7wQv0adK3kjOUr9n93mANHhPJ.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃  The Kissing Booth 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360747.mp4&play_token=jxFD7fo1IM&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vcQNnnXgKLacoYF4LNWgkNiDXPd.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Kissing Booth
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360746.mp4&play_token=KT7YrFQkac&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4UkIqNYSTr4DPoHCVfLrL8mbre.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃  Puss in Boots
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360742.mp4&play_token=cYc1QCaa9F&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qkPmQx9GMuwTDEuIUMoeN6DEqVA.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Once Upon a Time in Mumbaai
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343704.mp4&play_token=TgIB9k7yAS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/guXvxt6hvZyQqHXGYuvujtuxcCQ.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Once Upon a Time in Mumbai Dobaara!
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343703.mp4&play_token=bkLqILrhQv&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sxYjsslcs5FSsAkEfjr50gAQWNo.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Cold Prey
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343678.mp4&play_token=GuBeJa2sDB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bDLIGTF9gGbnyJOezqJJ7VO9dv9.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Cold Prey 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343677.mp4&play_token=l5wtoQIHXg&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9BAjt8nSSms62uOVYn1t3C3dVto.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Bāhubali: The Beginning
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343519.mp4&play_token=bJmjKnOaRT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xQ22LOWSkClP3maYhR9nZH0dnWM.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Baahubali 2 : La conclusion
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343518.mp4&play_token=n90fTMt6Im&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3E53WEZJqP6aM84D8CckXx4pIHw.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Deadpool
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1340063.mp4&play_token=CCgU0fDcb6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4CclCDyQXBBgz62Qtp3CoflQE5g.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Halloween Kills
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334594.mp4&play_token=RSGMxsVnnU&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uezoDxRTXskctvNfhmhwRS30Ji3.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Halloween Friends
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334593.mp4&play_token=tjWvJBraqY&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3uDwqxbr0j34rJVJMOW6o8Upw5W.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Halloween Ends
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334592.mp4&play_token=HuqieJd1bE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hpbpga8Rkwgku5HlxgsGnOoWlvY.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Guardians of Time
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334591.mp4&play_token=TJoFVIRiUV&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9juGLYYestTDvzP6TUXGCLEpuJG.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Gabriel's Redemption: Part I
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334588.mp4&play_token=XKJvCp3ShI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8i70DDfrNeVuXCIf8vcWD1HM34j.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Gabriel's Rapture: Part I
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334587.mp4&play_token=AUQqiM8kZs&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wEr0FAAKPjlZ63i2WuuB2ge8OWv.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ G.I. Joe: The Rise of Cobra
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334585.ts&play_token=zez0AwTY1S&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c5OwwBNyJkwyroIOIJL9IiRjydR.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Fullmetal Alchemist: The Revenge of Scar
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334583.mp4&play_token=3lqj4YpfG5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AeyiuQUUs78bPkz18FY3AzNFF8b.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Fullmetal Alchemist: The Final Alchemy
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334582.mp4&play_token=ax47BtAobv&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5dNTxhoGDTHHGqUTdxcr4H1dqlU.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Fear Street: 1978
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334581.mp4&play_token=cq3w7nQ511&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9J9Wy39ZjrVmfk7yMkulpcI5sy0.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Fear Street: 1994
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334580.mp4&play_token=sKNuZlfatK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uxh1SDLVHvIfKIruApyC3rtCfNT.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃  Fear PHarm 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334579.mp4&play_token=9QHus9doQB&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃  Fear PHarm
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334578.mp4&play_token=pP1eh3vL5i&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Eraser: Reborn
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334573.mp4&play_token=KNPdH8MOKv&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Enola Holmes (2020)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334570.mp4&play_token=iTel5o1eGC&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Dragonheart: Battle for the Heartfire
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334569.mp4&play_token=bvZK28Dtzq&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Dragonheart 3: The Sorcerer's Curse
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334568.mp4&play_token=xxPJn3vvhj&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Detective Knight: Rogue
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334565.mp4&play_token=SJKuLJ2nfW&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Detective Knight: Redemption
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334564.mp4&play_token=pFmCPdYkwD&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Detective Knight: Independence
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334563.mp4&play_token=wZmrV1tqt4&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Deep Blue Sea 3
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334559.mp4&play_token=HXl2pue5zd&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Deep Blue Sea 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334558.mp4&play_token=sXgFnzrr2D&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Dead Rising: Watchtower
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334557.mp4&play_token=ZWWq0Q70rW&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Dead Rising: Endgame
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334556.mp4&play_token=ZJgo2Q6zCq&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Dave Chappelle: The Age of Spin
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334550.mp4&play_token=nJVNojBs1D&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Daddy's Home 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334549.mp4&play_token=0Yk8T6oUv4&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Daddy's Home
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334548.mp4&play_token=jwkZvimdDb&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Creed III
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334547.mp4&play_token=pG6aDSo8Be&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Creed
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334546.mp4&play_token=pv4QUyvMOZ&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Hunger Games: Mockingjay - Part 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332064.mp4&play_token=Z9ni8TlGJQ&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Hunger Games: Mockingjay - Part 1
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332063.mp4&play_token=MZAJKQqIGR&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Hunger Games: Catching Fire
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332062.mp4&play_token=mQ2ROAb5v8&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Hunger Games
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332061.mp4&play_token=AgBx3iBfmM&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Haunting of the Tower of London
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332057.mp4&play_token=Ryo81O21Df&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Exorcist III
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332050.mp4&play_token=HHxf5Jq2tL&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Exorcist
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332049.mp4&play_token=sT2vPFBh7H&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Ex Obsession
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332045.mp4&play_token=60kiE1ldjS&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ The Ex
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332044.mp4&play_token=SEZi5L2yM6&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Terrifier 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332033.mp4&play_token=enih4ksbkk&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Terrifier
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332032.mp4&play_token=NNXwBg7wVq&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/db32LaOibwEliAmSL2jjDF6oDdj.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Star Wars: The Rise of Skywalker
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332027.mp4&play_token=J3qUz77ctg&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOVEVeg59E0wsnXmF9nrh6OmWII.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Star Wars: The Last Jedi
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332026.mp4&play_token=JXrGdRehGn&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Star Wars: The Force Awakens
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332024.mp4&play_token=yfKZEETjAx&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xfSAoBEm9MNBjmlNcDYLvLSMlnq.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Star Wars: Episode III - Revenge of the Sith
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332022.mp4&play_token=UQ1iQjw9dZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oZNPzxqM2s5DyVWab09NTQScDQt.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Star Wars: Episode II - Attack of the Clones
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332021.mp4&play_token=wBoPMbQSDf&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6wkfovpn7Eq8dYNKaG5PY3q2oq6.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Star Wars: Episode I - The Phantom Menace
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332020.mp4&play_token=Z1sHt9SE6J&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6FfCtAuVAW8XJjZ7eWeLibRLWTw.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Star Wars
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332019.mp4&play_token=0ZWVXA0fmS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yOnd3XQIg7JBmu0UuBjZyLdsxQD.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Star Trek Beyond
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332018.mp4&play_token=Dj8qmXuU52&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6DrHO1jr3qVrViUO6s6kFiAGM7.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Sonic the Hedgehog 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332013.mp4&play_token=vIk0yaQmI5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/295gZzTXMvuiIG0U19h4M44PXxI.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Sniper: The White Raven
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332011.mp4&play_token=kw5pYb8otR&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgE31g7hqV9UVJKqz3LCwm5oDb8.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Sniper: Special Ops
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332010.mp4&play_token=vZCIf3oUcv&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/92YFviTZnjA6rj2jADoA2gmsjsz.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃  Sniper: Ghost Shooter
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332009.mp4&play_token=b5lPBgl34Z&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AiymaaYeAl9ZBoyUz2tz4k2XaKv.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃  Sniper: Assassin's End
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332008.mp4&play_token=FQtrbCOpcW&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Scooby-Doo! and Kiss: Rock and Roll Mystery
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332007.mp4&play_token=Z9FyGATMe7&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uImdPC9V5L4uSWA6HV6Q6nxc8Ib.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Scooby-Doo! & Batman: The Brave and the Bold
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332006.mp4&play_token=7y9xSyzgJl&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bArhvjRHl535XMaSh9VjInF2mSZ.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Resident Evil: Welcome to Raccoon City
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332003.mp4&play_token=UAwLqjZiFS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7glPlA0xPpxPxBu0TnY4ulQVCV1.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Resident Evil: The Final Chapter
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332002.mp4&play_token=2frUGlfYOj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ohdUDWVlcbuWphaLu6wS91xdJ73.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Resident Evil: Retribution
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332001.mp4&play_token=UmVZ08mIfs&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6yaLr7Ymg5cvbtSVi5hHwBKx35I.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Resident Evil: Extinction
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332000.mp4&play_token=6SVQMtYPfB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qayga07ICNDswm0cMJ8P3VwklFZ.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Resident Evil: Death Island
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1331999.mp4&play_token=CMTKgnJj0J&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yzNQSLlZb7NAkA4C5uADfNDJ7hm.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Resident Evil: Apocalypse
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1331998.mp4&play_token=eRAAB8mflr&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xaEHOuIkoTzHQIiex0Ys306Ky05.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Resident Evil: Afterlife
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1331997.mp4&play_token=esXod8S73D&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jO8C2AIIdFyi5ceI6whev0RYt0k.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Hard Target 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1330441.mp4&play_token=qkBGZdZozw&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ugZW8ocsrfgI95pnQ7wrmKDxIe.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Hard Kill
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1330438.mp4&play_token=qUmChbLl0J&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aJCpHDC6RoGz7d1Fzayl019xnxX.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Die Hard
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1330424.mp4&play_token=rIzLfGlob3&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qwoGfcg6YUS55nUweKGujHE54Wy.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ Pirates of the Caribbean: Dead Men Tell No Tales
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328655.mp4&play_token=qqUvaHGvUa&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oV7M00fPXy5P0nbdeMbSUjYv0vx.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ A Haunted House 2
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328614.mp4&play_token=SqR5GxeD8i&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tpw6kvuAJBo1CGRw1Bwdz1KU0hc.jpg" group-title="┃AR┃ MOVIES COLLECTION",┃AR┃ A Haunted House
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328613.mp4&play_token=4Uic8kPRVF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4FAA18ZIja70d1Tu5hr5cj2q1sB.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Hunger Games: Mockingjay - Part
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436140.mp4&play_token=z5AzVi1FbD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xQYiXsheRCDBA39DOrmaw1aSpbk.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Hobbit: The Desolation of Smaug
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436139.mp4&play_token=qDPLpRHJ0q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vmS4PQ74UUO4HGGNE8bjjsQaQPI.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Hobbit: The Battle of the Five Armies
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436138.mp4&play_token=yU9G2TAp5n&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yHA9Fc37VmpUA5UncTxxo3rTGVA.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Hobbit: An Unexpected Journey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436137.mp4&play_token=2ZFHrLCUCi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lm3pQ2QoQ16pextRsmnUbG2onES.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Godfather Part III
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436136.mp4&play_token=MCJPFewBvL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/etJhEVvaIUhjIT0Y6SUQWSA57RG.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Godfather Part II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436135.mp4&play_token=Amd8ocGp2c&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/etJhEVvaIUhjIT0Y6SUQWSA57RG.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Godfather
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436134.mp4&play_token=I5sFrT0FMa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bp69tJ0KeQWhrqGzeUpi8ARCZN5.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Ex
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436133.mp4&play_token=8y5fR5Sh5T&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cQvc9N6JiMVKqol3wcYrGshsIdZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ المعادل 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436132.ts&play_token=vP4hS5miJl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mSHUWWeu7aiA7nzbMsjRB9HYseN.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Equalizer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436131.ts&play_token=nb30rvN1Py&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fjXqhGmaeQpB73WerhrYU6HlyV5.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Terrifier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436130.mp4&play_token=DtQeBZMoqo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gw6JhlekZgtKUFlDTezq3j5JEPK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Terminator Salvation
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436129.avi&play_token=tOnjWZc8h4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3HRQp3HyLs7xiETvpMDB8Ckullt.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Spider-Man: No Way Home
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436128.mp4&play_token=pb1LihDbIj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nDbDi1KdxkVAJEx4GHKLebPRbGl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sonic the Hedgehog
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436127.mp4&play_token=pSfj7OvhFP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Guardians of the Galaxy Vol
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436126.mp4&play_token=UEHcRA9rBG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8i70DDfrNeVuXCIf8vcWD1HM34j.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Gabriel's Rapture: Part I
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436125.mp4&play_token=Si0MFJ6D9e&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8i70DDfrNeVuXCIf8vcWD1HM34j.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Gabriel's Rapture: Part III
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436124.mp4&play_token=qU5PVlfKTq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3rWIZMzTKcCtV0eHJ70Z4Ru659f.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ G.I. Joe: Retaliation
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436123.ts&play_token=SXCkDKMYR2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9J9Wy39ZjrVmfk7yMkulpcI5sy0.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fear Street Part Two:
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436122.mp4&play_token=3jfafjb2Zr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9J9Wy39ZjrVmfk7yMkulpcI5sy0.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fear Street Part One:
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436121.mp4&play_token=3ynSVFDxYa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nygOUcBKPHFTbxsYRFZVePqgPK6.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Extraction
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436120.mp4&play_token=FmRgZF7uDv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nmIHFblhZ2uBGepSYzvKYFDfvhp.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Extortion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436119.mp4&play_token=4bvUcamB2P&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qPiyMWZHlRGgQ54roaraS3iJR12.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Dragonheart 3: The Sorcerer s Curse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436118.mp4&play_token=3iuheVL8NW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ylvBK32qTiP9H07yssYR1zXSojq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Diabolik - Ginko all'attacco!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436117.mp4&play_token=cIc5H9N2xD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qoNlGfQmFZ37Gf5fRBaCTLlOZtx.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Descendants
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436116.mp4&play_token=V8eWDZja2F&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sHd1OBpWLxSN5UPSJrjwYeT4PPZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Descendant
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436115.mp4&play_token=X0kfFfX79S&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6yRMyWwjuhKg6IU66uiZIGhaSc8.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Deep Water
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436114.mp4&play_token=66idYuJzDT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqjAHXMJLORx9vVsCTJ6ZPJcr3D.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Deep Blue Sea
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436113.mp4&play_token=MLh5xdAe4R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bDm8VQdWAvgL54lpmWGcVQsFrdN.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Deadly Therapy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436112.mp4&play_token=0aXNHswzDK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3dLJ4kSwnMGlHlR6AxwWqTsKJFs.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Dave Chappelle: The Bird Revelation
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436111.mp4&play_token=XDIysa2qHW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rF2IoKL0IFmumEXQFUuB8LajTYP.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Daddy s Home
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436110.mp4&play_token=G6VYcdQivt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fB9lALk9zKsMYWvf0bJSkJN219Z.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Daddy s Home
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436109.mp4&play_token=tJltpXZekn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1BfTsk5VWuw8FCocAhCyqnRbEzq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Creed
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436108.mp4&play_token=KbLqDo5Z5M&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6oGBEUoVbNzx7IFIEi7Yty4Gygs.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Zambezia: De verborgen vogelstad
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428474.mkv&play_token=ZY3Zhs4S3c&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lG56H40Y1BuHSPoWtEgDJsSgDBZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ White Elephant
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428473.mkv&play_token=rV3LuECqsd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hNnMGIhOguJHZDfryXbsdggWPM7.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Undisputed
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428472.mkv&play_token=monosi56Sh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fspW2P3ggzBjdIw5HpJOw8HKtQK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Mortal Instruments: City of Bones
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428471.mkv&play_token=MqeeeBysex&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/igbxiapHhAbJwTCBqWbhmZ8YrI7.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Last Lost Kingdom
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428470.mkv&play_token=6s0Cmc5p80&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zSqJ1qFq8NXFfi7JeIYMlzyR0dx.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Imitation Game
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428469.mkv&play_token=JPb6NJtMh5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c24sv2weTHPsmDa7jEMN0m2P3RT.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Spider-Man: Homecoming
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428468.mkv&play_token=doieAGFI69&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Spider-Man: Far From Home
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428467.mkv&play_token=0r8TUxGDiq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Space Chicken
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428466.mkv&play_token=yjjedPgSu0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5YtWsBAv3HvdeTXidyvAsiP4sVu.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Seized
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428465.mkv&play_token=8bGKcrvdnI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/abFDVe71e7UE5MpAqjZvUYT2U7M.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rogue
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428464.mkv&play_token=DrKntOcv62&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/isbiljuGztxLlcOvrSw5FkQDGEd.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Paranoia
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428463.mkv&play_token=wMLKa5zbFp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/356oqQpug682OERsWV0bGZ0YxwQ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Papillon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428462.mkv&play_token=N7MmVQmZtn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u3GTFGwesNBNd0t1hiLaEk1iqZU.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Olympus Has Fallen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428461.mkv&play_token=hZP7toxZCM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rfMwV6rCQ2RMKnk6xsSyDgFnqYl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Morbius
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428460.mkv&play_token=bWehrhY4Jx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fUi9vNYQaB8QtrbEyS9J6vbKJJt.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mindcage
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428459.mkv&play_token=h4Oj2MLuZK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pThyQovXQrw2m0s9x82twj48Jq4.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Knives Out
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428458.mkv&play_token=6w2PnxDzuM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zy2iIrDSSTxQhRiNOcpbJ6pe7AO.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Jungle Master
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428457.mkv&play_token=dXCO0UDTUX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bdHG5Mo83VPobeZZdlSz0Y7HQHB.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Jumanji
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428456.mkv&play_token=pUQE0rXzNL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9WP1ADKCeDG0avA0WSo4mUemTqW.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Jessabelle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428455.mkv&play_token=LPQdOiuJS3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pK7ge28ubs45av9aGEbVWW7ZbA8.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Jeepers Creepers 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428454.mkv&play_token=47AoMB59ug&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g410Y1U1ELbmJG14Zru3UAimm1G.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Jeepers Creepers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428453.mkv&play_token=yX60kePecZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dP5Fb6YRfzmCQtRbHOr2kO7tJW9.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Insurgent
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428452.mkv&play_token=oaXhKQ6S03&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5T6iVetK5AB1kgwAEKbDM2hTZJU.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Inferno
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428451.mkv&play_token=si4YkYq8NQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/NZO8lPMby8yCREOWAHI2mpG0jl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Howard Lovecraft & The Kingdom Of Madness
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428450.mkv&play_token=5nMNZ4WyHS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5eKjZo8bGjzbEEw99Iy0hhLUQHF.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Howard Lovecraft en het Bevroren Koninkrijk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428449.mkv&play_token=YIfYEG4L9d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6zwGWDpY8Zu0L6W4SYWERBR8Msw.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Hitman's Wife's Bodyguard
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428448.mkv&play_token=7NTUzaLUsZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Fall-Dl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428447.mkv&play_token=kKrkyjGddb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Escape Room-Dl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428446.mkv&play_token=OCeoZjDc0a&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Escape Plan The Extractorsb-Dl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428445.mkv&play_token=QdyPAZBUcM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Escape Plan 2 Hades-Dl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428444.mkv&play_token=4xqEDQybqQ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Escape Plan-Dl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428443.mkv&play_token=kiHd3ANvQd&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Detective Knight Rogue-Dl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428442.mkv&play_token=CACybFqSEl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Detective Knight Redemption-Dl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428441.mkv&play_token=xlEDQsEQcA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/YLv9S84WyPZ5uxty989Duhzi5u.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Code Name Banshee
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428440.mkv&play_token=GbtqR1amZz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bPooYF1pDkP2UlEs5PY4WmkuyBw.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Der kleine Drache Kokosnuss 2 - Auf in den Dschungel!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428439.mkv&play_token=pVxlzVDKG7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Ai73frMEz68bibFGRlPKdWBaIaq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Blair Witch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428438.mkv&play_token=bTPoGjWdS4&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Big Eyes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428437.mkv&play_token=y8lKUTxNIJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gM14jePY6dxg3ORWJCJN3YpQOWh.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Backtrace
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428436.mkv&play_token=10d5WMr84W&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qc2mu3aYUDhdDCcrgvQWiQ4rMp1.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ An Ordinary Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428435.mkv&play_token=GSxXhKy6eD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vXrGFSIKNfKtTV3vqEtKg4kceE5.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ All the Devil's Men
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428434.mkv&play_token=Roalst5oaP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/raWaUngHhTqE3UMqxfRmj9bnw1u.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Allegiant
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428433.mkv&play_token=QwsXfKYa96&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g4z7mDmJmx23vsVg6XNWcnXb6gc.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ 47 Meters Down Uncaged
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428432.mkv&play_token=Zyy3EWgSQR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ 03 Joy Ride
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428431.mkv&play_token=HFfIoHTal1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ 02 Joy Ride 2 Dead Ahead Unrated - Action
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428430.mkv&play_token=PwrKSLzoHl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ 02 Brahms The Boy II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428429.mkv&play_token=XeTXQxYu8R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/meX63r4BVtMqyeUITLNoeI99ITj.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ 01 The Boy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428428.mkv&play_token=z6Y9BFwp5M&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ 01 Joy Ride - Action
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428427.mkv&play_token=HNiuQa6Qzs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/SImOPMuE5fIbEziSd35VyUfHus.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Coco
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428336.mp4&play_token=WEIAt3w521&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7II0385Fb46BfazbFvFpjDKMb0.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cars Toon Mater's Tall Tales
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428335.mp4&play_token=DTXk3tY9Vz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8zi99zSiqGIKYUHwOwxuNFmnlru.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mulan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428333.mkv&play_token=YHTr4fCkDv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v3VRTYl2vHJqMvCu29p6QHPuYsJ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Wreck-It Ralph
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428332.mkv&play_token=ndgRbPTp7R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7NIvqdL3q8dPjJTjSl9cylRdTYL.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ WALL·E
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428331.mkv&play_token=xqs7rf2xoT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rqSNdPCgJf1kw9o32RfejOmoIoK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428330.mkv&play_token=FnUaL80Xhp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ds8GyaDSW6RTlZIXlrh20Ja9VFY.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story 4
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428329.mkv&play_token=KTuYwmyR3k&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jV4eWv8jPH5uLa5yNUfRqWdWZTG.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428328.mkv&play_token=DjKEEAiy58&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eGWUhABoftpRmcSo2PJUSRWo50c.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428327.mkv&play_token=LJEuLIICm6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rqSNdPCgJf1kw9o32RfejOmoIoK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428326.mkv&play_token=0pzWtgaDft&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Tinker Bell VI The Pixie Hollow Bake off
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428325.mkv&play_token=MCk1MDk0Bs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jaakFJsFu89CT9AyLaSmJrYgYv9.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Secret of the Wings
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428324.mkv&play_token=r861UMGlLp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1igt7Mw0bJpYed1z2gOhkAJ3K7Q.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tinker Bell and the Great Fairy Rescue
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428323.mkv&play_token=3irIZJiFh8&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ تايجر 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428321.mp4&play_token=teT0XNbw7E&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pGAcrjDNBR8tth9CaQR86WBhyGI.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Rescuers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428320.mkv&play_token=5z12sCaofv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3q3obd9s5ekrGSdipNlPc1mPgDY.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Princess and the Frog
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428319.mkv&play_token=ULpD8iqJyM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6teEmdMGVvXLoqEcVeUOFD62oJu.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Little Mermaid: Ariel's Beginning
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428318.mkv&play_token=o7xb3STGEG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mhmfCJEi3sBKnynPmHd3UeFVGLf.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Little Mermaid II: Return to the Sea
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428317.mkv&play_token=9isgnZrBmJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iWvjFCOiBlo1kEVhERm29BzkaFi.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Lion King II: Simba's Pride
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428316.mkv&play_token=J10tfVqOZp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l0DfggxJn89s0hOv8vVK6fa1QCX.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Lion King
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428315.mkv&play_token=Xf48rO41oW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xzwXmTmgK39tLzSdUjNIRU6ixHh.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Lion King 1½
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428314.mkv&play_token=E2VqhDDr9H&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kPGk8NGY9cAp8pMTybwon5aKerj.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Incredibles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428313.mkv&play_token=Wz0cIDKoi6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p5LeTThqoCZnVTQ3rhCSFvDjDJI.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Hunchback of Notre Dame
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428312.mkv&play_token=9oJUYiWG4X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ncwDwNY1eaoKkhiTNcmh4ui9BpU.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Great Mouse Detective
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428311.mkv&play_token=izMqho1Ske&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/soTwRZR0dOVa05yZLkfXq6Z9BIK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Good Dinosaur
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428309.mkv&play_token=2MkdKWo4VK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5HzdPc8CwPqAZrvLx76p2hWy6k1.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Emperor's New Groove
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428308.mkv&play_token=faKyeVCkgt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6MwfEq6UWzru5IhHWoNwP7t0ePX.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tarzan II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428307.mkv&play_token=kBeJTfv26h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/srTPko1rmzGw5GxVY0A7jFNvfBW.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tarzan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428306.mkv&play_token=i0oh26JkVg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8qZIrVzFJkhX9hErfoWrMvdor1F.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tangled
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428305.mkv&play_token=yVOmIo2Rlg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tYdEoMovmyUnQ6DyUvtCHomVGly.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Soul
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428304.mkv&play_token=I1WLLz25VX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bmgP93yvgllBgovgrdBJ1Qs87Lc.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Snow White and the Seven Dwarfs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428303.mkv&play_token=NQSC88yfew&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2auRpoYGRbEAwnrraieGMg78wkS.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sleeping Beauty
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428302.mkv&play_token=iyKnHLtKdm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lBfftNxNUTvuWyVnhvQuvj2IOnI.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Ratatouille
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428300.mkv&play_token=Cu4yPpHEw4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6FJ7mEx3v8quLnZe8SYFpVb2zpZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Pocahontas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428299.mkv&play_token=ah1rupzazN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zT9LAlhtCxs9IiFywH6POCJS69o.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Planes: Fire & Rescue
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428297.mkv&play_token=AGH87baM2x&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/PPrlnb4lf483HB2mCuh7cv7vgR.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Planes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428296.mkv&play_token=FbwPKmBsLe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vbCDl36LvFDYL7Fn8BwEWUxYB4F.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Pinocchio
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428295.mkv&play_token=EJ7uEdG4pt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AuHsLDhN1RvqZZMNPhRvMbNC3JV.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Return to Never Land
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428294.mkv&play_token=PKVxhaxEIM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fHjQ99tOkR7pQ1jOqecnB9v6rY9.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Pathaan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428293.mp4&play_token=CEFGfnPaB6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6lEII9r4WX0Xy9Yq6ZnPPiEEFOi.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Onward
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428292.mkv&play_token=BdF6sT3UoN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h5Mqdn1CVQcahmf8szeVfLckNQE.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ My Name Is Khan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428291.mp4&play_token=VaXl3vLVWA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5J8k8r0R5nhlZcqSyJUqDxg2nPZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Monsters University
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428290.mkv&play_token=c0xy8XMiUm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8AlzqvBM7bOO98LM61BBWMGkplH.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Monsters  Inc.
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428289.mkv&play_token=rmowS0EQe9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pWwliINyzfa690ICQJ50Hzyf6XC.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Meet the Robinsons
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428288.mkv&play_token=2EIWXIka4o&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s95YaTHbYs2FmtOIOna8bu2Wwz4.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lady and the Tramp II: Scamp's Adventure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428287.mkv&play_token=ZMAxFQuTvA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uRd0SU6vt84DXobyQ5AI5OG7Mh4.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Jawan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428285.mp4&play_token=9hcyPPTZi9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sCoh9F6BRsvvkYwFNNlKvIla6sQ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Inside Out
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428284.mkv&play_token=ZZc6X1YdX0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s3IfCcxPPNaog6s62RhoadmzZRa.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Incredibles 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428283.mkv&play_token=Y6CL04FhTp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qkXpq1mjx5Bh9TpW3zMBRirDwEU.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Howl's Moving Castle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428282.mkv&play_token=9nNUw2gCMP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tjWnQVCooSHwY2tT1uQVWBZdwKj.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Home on the Range
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428281.mkv&play_token=nNyACsh6Xy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8DkPV0RbAFxyrCGkddz4QevOjN2.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Happy New Year
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428280.mp4&play_token=KPRCn2hPyn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6MM4QuqJI61vrTS6ZMBx6OckO3T.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Gumraah
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428279.mp4&play_token=noIELP6QGp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Mj9orZts8X8mZLvOwXjGCP9DTA.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Frozen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428277.mkv&play_token=2TDqMLuQMX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/thqTmnNXS5sRAgqYsL6XoBb8AzI.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Finding Nemo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428276.mkv&play_token=D67HAOThRN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pFHAkjvImCq5pGggbTteUhAsInl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Finding Dory
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428275.mkv&play_token=iwjKt0wsQR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nq8HN4VUNYMvOhsNC6rpBOBoj4D.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Elemental
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428274.mkv&play_token=GAWnyDF2oB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4BqMeSSPaC7spmj4Zl7htiigCkV.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Ek Villain Returns
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428273.mp4&play_token=JMOS79PctR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Dumbo 70th Anniversary Edition
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428271.mkv&play_token=u0sMnvOY2j&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1znErtKRjYnvZg5zopgdEZ35obK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Dinosaur
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428269.mkv&play_token=AYr4GWE96G&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a8L7qwzkzgLk7z3TueC2Pj4uB1B.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cinderella II: Dreams Come True
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428266.mkv&play_token=CVo15v6XSG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s5wMnx1PQ28vWlbt5oqsvHVg9DI.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cinderella
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428265.mkv&play_token=9UUyZKB71Z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vlTA9nDnYbI0LEe2Ja9m3NLc379.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Chicken Little
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428264.mkv&play_token=2wymm0n2Rh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wQyTF7K5SknpqWBTM8nPMJw1ztr.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cars
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428262.mkv&play_token=8ubSm03mHT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/roYFi26yjVDmKsjnNi4s12mWq8o.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Brother Bear
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428261.mkv&play_token=5uUWM85b7j&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4YmdndBO3cJ76kehGyIuT2C172X.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Brave
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428260.mkv&play_token=RkSqrSx6XL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gX8k6oKpIsWHpfWNz3Bu4wUuliA.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Bloody Daddy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428259.mp4&play_token=bFoA9hb0Q0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/haxlmWhMmufVXYbQKJCvt64PoEr.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Bambi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428258.mkv&play_token=YO3Gb70HQ3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5UrE8qM1TDTZTv8JMAGkLmwnRdV.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Atlantis: Milo's Return
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428256.mkv&play_token=qcPhLoAICp&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Alsajin El Ankaboot
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428255.mp4&play_token=c6bQOA8w2l&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qDnBlBjGBs0vhMuLO46sksonuOv.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Aladdin and the King of Thieves
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428254.mkv&play_token=4N659dJhgH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wegx7wEkOZszm4HNlBVn7wKKtui.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Aladdin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428253.mkv&play_token=izxojT9vY2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hyLKSwnRxFQoEwAhf0wfDyw11Q4.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ A Bug's Life
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428252.mkv&play_token=ImsoXYN8VV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gRu53bPYXXgFrnCqHXw1bTGEYEG.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ 101 Dalmatians II: Patch's London Adventure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428251.mkv&play_token=RbNk1ceQQn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/757p5x6wTnUoyRJVauqbjugp6zo.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tangled Ever After
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428248.mp4&play_token=5ux1ehb5Vo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Sana Ola Nasb
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428246.mp4&play_token=p7Up7bAr0O&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Nos Ywm
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428245.mp4&play_token=tiEczsDZ4P&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Mozakerat Morahka
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428244.mp4&play_token=jNwN1cgB8w&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/roxD9VCTTXYfPjVj9HiSC5IMtc7.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mea Culpa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428243.mp4&play_token=wrsSzjrIsB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Malaki El-Eskendria
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428242.mp4&play_token=p6k3GE7M6J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6qBsL9AWlDEwnpXqLNKdDjmvnc.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lilo & Stitch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428241.mp4&play_token=LUz0vkIg0n&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qTHylGL0x0AajHbccVlsWOtOIej.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lilo & Stitch 2: Stitch Has a Glitch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428240.mp4&play_token=cJtfMIaRvA&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Waraqat Shaifra
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428238.mp4&play_token=KVlYUiMyDI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Walad Marzouq
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428237.mp4&play_token=FxVgmMk4rF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Waf At Regala
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428236.mp4&play_token=b2BL0fPYeU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eRLlrhbdYE7XN6VtcZKy6o2BsOw.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Vivo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428234.mp4&play_token=mfD9y28R8m&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ The Secret Mens Club
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428233.mp4&play_token=agkLI5Tmev&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zjpsW3sflsoxahFyFujvTnWUuqV.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Puppy Love
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428230.mp4&play_token=igOI6ZQAaO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nnGozTzydVka7w076EZewaR6nSl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Peter Pan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428229.mp4&play_token=XqUKpzmzNz&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Nida Aleishaq
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428228.mp4&play_token=MYxxwPkrCM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Lis Baghdad
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428226.mp4&play_token=n10O5OIVIk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/24riJnzSXmP8OpqZ8S5bZRzrdYy.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ How to Train Your Dragon 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428223.mp4&play_token=lgP6WjLQ1R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i5296IlufHxDQpUK727jyMl53kk.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Hotel Transylvania
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428222.mp4&play_token=ZwV5yK5YyU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vbcR9Cq5Etzui16BT5bufxTLYGS.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Hotel Transylvania 3: Summer Vacation
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428221.mp4&play_token=PSEHlGjlCx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tZWgclntziFRPQg0u0nI2FU4nYg.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Here We Are: Notes for Living on Planet Earth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428220.mp4&play_token=CQJ9sc9M81&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Harameya Fi Thailand
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428219.mp4&play_token=ASzXv64J1g&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fzjBYbKPSlQQtzMheGl5I0FC8XR.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fun and Fancy Free
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428217.mp4&play_token=YtiQFL5x6G&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1xBpaaNqFXEji00LrHRfPvw38ck.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ For Rent
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428216.mp4&play_token=HAUsQOhOZV&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ Fi Mahattet Masr
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428215.mp4&play_token=vuMTo8stvn&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",AR┃ El-Basha Telmeeth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428214.mp4&play_token=De1jmzCOfT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qtfHLt9oVHCLMkWmIEb94AN198Z.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Despicable Me 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428213.mp4&play_token=sanzt3CVA9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iLFYR0HRLmPfXzQdvGvlJhfwtH1.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Hawaiian Vacation (2011) (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982570.mkv&play_token=ygbaaqudtb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oPBEnNP4Fg4gv9c0KBhchmtoG4H.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story of Terror! (2013)(DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982569.mkv&play_token=hLOdJBINk0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story - 1995 (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982568.mkv&play_token=hv4OuGcT5d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story 4 - 2019 (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982567.mkv&play_token=Y18IPgShgc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story 3 (2010) (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982566.mkv&play_token=xi7ryx5vpd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4rbcp3ng8n1MKHjpeqW0L7Fnpzz.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story 2 (1999)(DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982565.mkv&play_token=CQ4Zdy0UPd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/huSTHhweTkObQvHi85ebSsaAwwR.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sijjin 8 (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982563.mkv&play_token=lmBqAMnz7i&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/be0WZZquz3cxlzebOV5ryd7J82T.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sijjin 7 (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982562.mkv&play_token=aifEaUURB8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2sQWnbH1sFvA1Ug9Jtm8HBDnL16.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sijjin 6 (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982561.mkv&play_token=53SaYsdnQX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n35ni2r90lNB0KUGVAuPeksmlHS.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sijjin 5 (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982560.mkv&play_token=n5Qvy2m7pl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fgceFw2fvM0bjFSiCVjER3rPCIG.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sijjin 4 (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982559.mkv&play_token=fMzNkxLmi9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kUZJoSDQ42ccWUjNU9k69c56aMg.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sijjin 3: The Forbidden Love (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982558.mkv&play_token=pJ0obg0LGK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/92HBT46woySCuwROxD0P1C1m0Af.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sijjin 2 (2015)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982557.mp4&play_token=TxO6WD9ian&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fYbhwSIVl42JA4f6rs3MeE2wR4s.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sijjin (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982556.mkv&play_token=pGgt557Vzy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/NNxYkU70HPurnNCSiCjYAmacwm.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mission: Impossible - Dead Reckoning Part One (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982555.mp4&play_token=PjPyPyhSzJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iKPsC9EFUafRP9SrUznI61getVP.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mission: Impossible - The Final Reckoning (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982554.mp4&play_token=7ZT3DcmyWK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fRJLXQBHK2wyznK5yZbO7vmsuVK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mission: Impossible - Rogue Nation (2015)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982553.mp4&play_token=p5xXJr3PAg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eRZTGx7GsiKqPch96k27LK005ZL.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mission: Impossible - Ghost Protocol - 2011
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982552.mp4&play_token=vfR7yGaktF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AkJQpZp9WoNdj7pLYSj1L0RcMMN.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mission: Impossible - Fallout - 2018
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982551.mp4&play_token=TKSM23GhoS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Guardians of the Galaxy Vol. 3 (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982547.mp4&play_token=vYM095qL4Z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y4MBh0EjBlMuOzv9axM4qJlmhzz.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Guardians of the Galaxy Vol. 2 (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982546.mp4&play_token=GPfCx2Vhw2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nygOUcBKPHFTbxsYRFZVePqgPK6.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Extraction (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982544.mp4&play_token=HvJYDEn6oA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Extraction 2 - 2023
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982543.mp4&play_token=3sah4kxEB9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Enola Holmes 2 (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781755.mp4&play_token=OyoyDzpos3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9JGPYfd8BAXi7eMaDBbqgkyliQq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ X-Men: The Last Stand - 2006
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781656.mkv&play_token=NRgbIa4WIp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yj8LbTju1p7CUJg7US2unSBk33s.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ X-Men Origins: Wolverine - 2009
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781655.mkv&play_token=qa7JZwGld9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hNEokmUke0dazoBhttFN0o3L7Xv.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ X-Men: First Class - 2011
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781654.mkv&play_token=xLT79vVMlr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tYfijzolzgoMOtegh1Y7j2Enorg.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ X-Men: Days of Future Past - 2014
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781653.mkv&play_token=WeGJb4V8xp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cCTJPelKGLhALq3r51A9uMonxKj.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ X-Men: Dark Phoenix - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781652.mkv&play_token=WnGG3Rbmll&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ikA8UhYdTGpqbatFa93nIf6noSr.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ X-Men: Apocalypse - 2016
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781651.mkv&play_token=CiOf8WgzJd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bRDAc4GogyS9ci3ow7UnInOcriN.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ X-Men - 2000
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781650.mkv&play_token=PCgZSHZElb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/32FArNI7JfAI2QjzjePPxPpLT8Y.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Taken 3 - 2014
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781645.mkv&play_token=drIX3eRrBt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yzAlcuJhpnxRPjaj7AHBRbNPQCJ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Taken 2 - 2012
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781644.mkv&play_token=c7JsaPp3XI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ognkaUSNgJe1a2pjB4UNdzEo5jT.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Taken - 2008
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781643.mkv&play_token=IoSDQppM2K&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1EYNRhKXcMPF2zOPS1nWXoC844w.jpg" group-title="AR┃ MOVIES COLLECTION",Lethal Weapon 4 - 1998
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760163.mkv&play_token=ASp03KtwUC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/efOCSdTquRGQFTpTsLYApfBWmJK.jpg" group-title="AR┃ MOVIES COLLECTION",Lethal Weapon 3 - 1992
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760162.mkv&play_token=Q5jdbuO2b2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v04YGBUiGMoqxWqjPJrQUfRImFp.jpg" group-title="AR┃ MOVIES COLLECTION",Lethal Weapon 2 - 1989
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760161.mkv&play_token=xc13Fu4sS7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fTq4ThIP3pQTYR9eDepsbDHqdcs.jpg" group-title="AR┃ MOVIES COLLECTION",Lethal Weapon - 1987
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760160.mkv&play_token=fFDvFUioQk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tzGY49kseSE9QAKk47uuDGwnSCu.jpg" group-title="AR┃ MOVIES COLLECTION",The Thing - 1982
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562865.mp4&play_token=HYHNw6z530&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kTQ3J8oTTKofAVLYnds2cHUz9KO.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rambo: Last Blood - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562855.mp4&play_token=gDdn2Zz4DJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uycbt9iVlAnKkQIisqUWuO8hVcm.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rambo III - 1988
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562854.mp4&play_token=F1VrfdFXqp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lIyUiHted0eWUceCx2ZHLnQGmgy.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rambo: First Blood Part II - 1985
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562852.mp4&play_token=eIMNgoCicK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a9sa6ERZCpplbPEO7OMWE763CLD.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ First Blood - 1982
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562851.mp4&play_token=Q8FUlvjVQD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3mInub5c8o00H7EJ1TrjAqOzIuc.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rambo - 2008
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562849.mp4&play_token=miUyVAOFL3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aDI8pTr7QDs1QnDKCKsAoEampZj.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Nishaanchi - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562844.mp4&play_token=Bcqbd8SY6G&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xUayFrF27SdDZYlKQBUlqxUOxcB.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Nishaanchi 2 - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562843.mp4&play_token=soLrGeaNhM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uT1wPvg5UBPCHkWAlgYQutgbsW.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Kahaani 2 - 2016
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562833.mp4&play_token=j49usOIrph&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bNo2mcvSwIvnx8K6y1euAc1TLVq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Greenland - 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562828.mp4&play_token=tkaOl66tBt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g3J7r2t3L9HEgyWMX0Fki04Swtu.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ De De Pyaar De 2 (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1562821.mp4&play_token=Ia9IGlM1bn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bmQR6gtoBJHUkgALLb1eGruKPll.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fearless Hyena (1979)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486255.mkv&play_token=IQkhwnUuj6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oY6wOuPmeeDoKjPdPlMwwmDCYmA.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Project A Part II (1987)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486235.mkv&play_token=MJEclcC596&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wOvYZ74VpU0Gx4owJ2oS9ky95ac.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ 'A' Gai Wak (1983)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486234.mkv&play_token=kx8X3GqYxY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kWUTyIao0b8DxVrO6L0LnpJVYWV.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ New Police Story (2004)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486233.mkv&play_token=BjfLLDGWp9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bRHbteT4IORJOXY0Qrnb4FPXRS0.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Police Story 4: First Strike (1996)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486232.mkv&play_token=CgddRqwYhH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wHeJWZDXegVEiBGBfnc7LGffuF6.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Police Story 3: Super Cop (1992)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486231.mkv&play_token=YIZFln0e5C&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1eFB0Iy1TMU4VO5hMcoCE064JAT.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Police Story (1985)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486228.mkv&play_token=fl5JYFQctI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gGJECMJTUBU9OWBFBdy9oUbL60Y.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Drunken Master III (1994)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486213.mkv&play_token=O6RP5sKH05&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cf43J2SH8tECZVl9N5n0Q6Ckche.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Drunken Master (1978)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486212.mkv&play_token=ylMMzQGkJK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rT3NsV3bgOZ1DtyVAM1GgmKtIf8.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Armour of God 3: Chinese Zodiac (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486207.mkv&play_token=HtEDawevwT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Avatar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1387898.mp4&play_token=HWODwlcnhn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jXiBgoYip1FVKdcCyBDUtbCdMQS.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tale of the Mummy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1366424.mp4&play_token=GliPeWMCkw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c7xcqnMDVQ5v1hJBm3AZ5YikNe6.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Kissing Booth 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360748.mp4&play_token=dYctCUcqRY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mb7wQv0adK3kjOUr9n93mANHhPJ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Kissing Booth 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360747.mp4&play_token=675QozyFiE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vcQNnnXgKLacoYF4LNWgkNiDXPd.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Kissing Booth
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360746.mp4&play_token=ZUUtqOg46w&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4UkIqNYSTr4DPoHCVfLrL8mbre.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Puss in Boots
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360742.mp4&play_token=RgRiSiKPuT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qkPmQx9GMuwTDEuIUMoeN6DEqVA.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Once Upon a Time in Mumbaai
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343704.mp4&play_token=PVu8DD7lzm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/guXvxt6hvZyQqHXGYuvujtuxcCQ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Once Upon a Time in Mumbai Dobaara!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343703.mp4&play_token=BoXk9860Ie&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sxYjsslcs5FSsAkEfjr50gAQWNo.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cold Prey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343678.mp4&play_token=taGvQN6uDD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bDLIGTF9gGbnyJOezqJJ7VO9dv9.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cold Prey 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343677.mp4&play_token=2hsXO5kAxs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9BAjt8nSSms62uOVYn1t3C3dVto.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Bāhubali: The Beginning
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343519.mp4&play_token=rmrQJxHDuq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xQ22LOWSkClP3maYhR9nZH0dnWM.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Baahubali 2 : La conclusion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343518.mp4&play_token=CcC9fp9wP9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3E53WEZJqP6aM84D8CckXx4pIHw.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Deadpool
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1340063.mp4&play_token=QHqmMQhpWp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4CclCDyQXBBgz62Qtp3CoflQE5g.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Halloween Kills
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334594.mp4&play_token=4R50W2SypC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uezoDxRTXskctvNfhmhwRS30Ji3.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Halloween Friends
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334593.mp4&play_token=D9RKdZse3N&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3uDwqxbr0j34rJVJMOW6o8Upw5W.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Halloween Ends
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334592.mp4&play_token=XNH0UFFNTK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hpbpga8Rkwgku5HlxgsGnOoWlvY.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Guardians of Time
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334591.mp4&play_token=bftlkQLhGd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9juGLYYestTDvzP6TUXGCLEpuJG.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Gabriel's Redemption: Part I
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334588.mp4&play_token=PL6bVEAY3X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8i70DDfrNeVuXCIf8vcWD1HM34j.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Gabriel's Rapture: Part I
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334587.mp4&play_token=F26AXqfm7k&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wEr0FAAKPjlZ63i2WuuB2ge8OWv.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ G.I. Joe: The Rise of Cobra
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334585.ts&play_token=YEegaxnPi6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c5OwwBNyJkwyroIOIJL9IiRjydR.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fullmetal Alchemist: The Revenge of Scar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334583.mp4&play_token=MsQMFTyZP2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AeyiuQUUs78bPkz18FY3AzNFF8b.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fullmetal Alchemist: The Final Alchemy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334582.mp4&play_token=BpIoOi8PLA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5dNTxhoGDTHHGqUTdxcr4H1dqlU.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fear Street: 1978
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334581.mp4&play_token=iU7Qif9Ijm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9J9Wy39ZjrVmfk7yMkulpcI5sy0.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fear Street: 1994
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334580.mp4&play_token=KG2zy0sOfb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uxh1SDLVHvIfKIruApyC3rtCfNT.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fear PHarm 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334579.mp4&play_token=jD7PKxVKyS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mSlmVGukZquWwiw3Bv2sArX5UmE.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fear PHarm
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334578.mp4&play_token=V13lDWzm0V&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lWE48knKsaPGqVoANXoWraiub2d.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Eraser: Reborn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334573.mp4&play_token=heVLdTe2ef&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/riYInlsq2kf1AWoGm80JQW5dLKp.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Enola Holmes (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334570.mp4&play_token=9K4gl0sHdl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nPjqwumVHyx2nOCyZH5dpXAmhpf.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Dragonheart: Battle for the Heartfire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334569.mp4&play_token=z8pvrI23b8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mN6B5ITOFelW7OhR7tGd51VhXmH.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Dragonheart 3: The Sorcerer's Curse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334568.mp4&play_token=YGmAwOp87G&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2wj5iUJ2B5AQ1lFctJgUrHHsp9B.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Detective Knight: Rogue
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334565.mp4&play_token=kC6hcb1UkQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/acCIjyszhmit8k5eWVGNTustYRK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Detective Knight: Redemption
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334564.mp4&play_token=1Guc7KFvug&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jrPKVQGjc3YZXm07OYMriIB47HM.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Detective Knight: Independence
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334563.mp4&play_token=XzZky2tG9M&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bKthjUmxjHjvJK8FktFfQdmwP12.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Deep Blue Sea 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334559.mp4&play_token=6Zt1cDoJmq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqjAHXMJLORx9vVsCTJ6ZPJcr3D.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Deep Blue Sea 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334558.mp4&play_token=TjP1dzUh85&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/95gMn5GwR6rPHmmHfDyEs0pO2U7.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Dead Rising: Watchtower
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334557.mp4&play_token=PYEys3QMlC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yQZCTiMWnXNTeKtnBAOmGdUT0rf.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Dead Rising: Endgame
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334556.mp4&play_token=BMJr5vcoXH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lFGP9COk4X3sBqrkUpbQ78GdnZm.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Dave Chappelle: The Age of Spin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334550.mp4&play_token=Bl4LtMJhNT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rF2IoKL0IFmumEXQFUuB8LajTYP.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Daddy's Home 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334549.mp4&play_token=dVbSEy83YX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fB9lALk9zKsMYWvf0bJSkJN219Z.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Daddy's Home
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334548.mp4&play_token=XcUBSGAXjn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cvsXj3I9Q2iyyIo95AecSd1tad7.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Creed III
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334547.mp4&play_token=qssdkmjWDa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1BfTsk5VWuw8FCocAhCyqnRbEzq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Creed
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1334546.mp4&play_token=wjDWdf159V&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4FAA18ZIja70d1Tu5hr5cj2q1sB.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Hunger Games: Mockingjay - Part 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332064.mp4&play_token=ZgYL0Yp5pP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4FAA18ZIja70d1Tu5hr5cj2q1sB.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Hunger Games: Mockingjay - Part 1
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332063.mp4&play_token=F9uMG7uGlD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vrQHDXjVmbYzadOXQ0UaObunoy2.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Hunger Games: Catching Fire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332062.mp4&play_token=DtWAxOLhus&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yXCbOiVDCxO71zI7cuwBRXdftq8.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Hunger Games
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332061.mp4&play_token=LypCtAgvoP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3syWckCgiAcsJUjDoC4Skj3Qg2F.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Haunting of the Tower of London
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332057.mp4&play_token=tzZiFkiiMg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bl6nSPcyqz6xD2Igd2VQvz8qWo0.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Exorcist III
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332050.mp4&play_token=GXZOD82miV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5x0CeVHJI8tcDx8tUUwYHQSNILq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Exorcist
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332049.mp4&play_token=4mEHMvEhI9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bp69tJ0KeQWhrqGzeUpi8ARCZN5.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Ex Obsession
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332045.mp4&play_token=WdOIrbEQhm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cCFcOMVfigYmYHnvm0Ni7h3gKyr.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Ex
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332044.mp4&play_token=go43sKafkO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qEAlwXbYk6IHA4ztoS2XFFaa7Xo.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Terrifier 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332033.mp4&play_token=IKmnx2d41o&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fjXqhGmaeQpB73WerhrYU6HlyV5.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Terrifier
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332032.mp4&play_token=aqt9HoS1Qg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/db32LaOibwEliAmSL2jjDF6oDdj.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Star Wars: The Rise of Skywalker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332027.mp4&play_token=T5uzJn6dO8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kOVEVeg59E0wsnXmF9nrh6OmWII.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Star Wars: The Last Jedi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332026.mp4&play_token=KMRdNtsjcv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wqnLdwVXoBjKibFRR5U3y0aDUhs.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Star Wars: The Force Awakens
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332024.mp4&play_token=WEYDzFm5wO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xfSAoBEm9MNBjmlNcDYLvLSMlnq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Star Wars: Episode III - Revenge of the Sith
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332022.mp4&play_token=Xpi9tD2QXv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oZNPzxqM2s5DyVWab09NTQScDQt.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Star Wars: Episode II - Attack of the Clones
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332021.mp4&play_token=87CRsOvExI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6wkfovpn7Eq8dYNKaG5PY3q2oq6.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Star Wars: Episode I - The Phantom Menace
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332020.mp4&play_token=2o9jcZeznF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6FfCtAuVAW8XJjZ7eWeLibRLWTw.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Star Wars
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332019.mp4&play_token=lf9f5EqEj9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yOnd3XQIg7JBmu0UuBjZyLdsxQD.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Star Trek Beyond
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332018.mp4&play_token=ma5xad03nl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6DrHO1jr3qVrViUO6s6kFiAGM7.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sonic the Hedgehog 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332013.mp4&play_token=EItGrzNBX0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/295gZzTXMvuiIG0U19h4M44PXxI.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sniper: The White Raven
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332011.mp4&play_token=bcIPvz6M2V&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jgE31g7hqV9UVJKqz3LCwm5oDb8.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sniper: Special Ops
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332010.mp4&play_token=Biyng7Fl8E&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/92YFviTZnjA6rj2jADoA2gmsjsz.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sniper: Ghost Shooter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332009.mp4&play_token=gyjHKbQ0A8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AiymaaYeAl9ZBoyUz2tz4k2XaKv.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Sniper: Assassin's End
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332008.mp4&play_token=PqlSyF06ZT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Scooby-Doo! and Kiss: Rock and Roll Mystery
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332007.mp4&play_token=cMR5T7DfFm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uImdPC9V5L4uSWA6HV6Q6nxc8Ib.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Scooby-Doo! & Batman: The Brave and the Bold
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332006.mp4&play_token=hzzZkwQKbr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bArhvjRHl535XMaSh9VjInF2mSZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Resident Evil: Welcome to Raccoon City
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332003.mp4&play_token=XK6wbNFFAg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7glPlA0xPpxPxBu0TnY4ulQVCV1.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Resident Evil: The Final Chapter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332002.mp4&play_token=3Z9iCnSdPE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ohdUDWVlcbuWphaLu6wS91xdJ73.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Resident Evil: Retribution
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332001.mp4&play_token=wwvkyB03J7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6yaLr7Ymg5cvbtSVi5hHwBKx35I.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Resident Evil: Extinction
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332000.mp4&play_token=2NgQ9zKRmx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qayga07ICNDswm0cMJ8P3VwklFZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Resident Evil: Death Island
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1331999.mp4&play_token=zEwLsYeHRE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yzNQSLlZb7NAkA4C5uADfNDJ7hm.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Resident Evil: Apocalypse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1331998.mp4&play_token=3eBznBD323&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xaEHOuIkoTzHQIiex0Ys306Ky05.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Resident Evil: Afterlife
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1331997.mp4&play_token=MuLrdRCoH9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jO8C2AIIdFyi5ceI6whev0RYt0k.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Hard Target 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1330441.mp4&play_token=jEdJn677dL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ugZW8ocsrfgI95pnQ7wrmKDxIe.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Hard Kill
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1330438.mp4&play_token=0rdaWe3doh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aJCpHDC6RoGz7d1Fzayl019xnxX.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Die Hard
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1330424.mp4&play_token=OPMfutvUWs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qwoGfcg6YUS55nUweKGujHE54Wy.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Pirates of the Caribbean: Dead Men Tell No Tales
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328655.mp4&play_token=27d6lCUxEj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oV7M00fPXy5P0nbdeMbSUjYv0vx.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ A Haunted House 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328614.mp4&play_token=jdEbrpI9Mr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tpw6kvuAJBo1CGRw1Bwdz1KU0hc.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ A Haunted House
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328613.mp4&play_token=HqWEG5tGqW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kTQ3J8oTTKofAVLYnds2cHUz9KO.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rambo: Last Blood
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326198.mp4&play_token=6FaRC4J8Qa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pTVm2HrqV5kOt8tG4ZURNuhrmAq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rambo III
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326197.mp4&play_token=616GwnD4FQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pzPdwOitmTleVE3YPMfIQgLh84p.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rambo: First Blood Part II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326196.mp4&play_token=8qA91rPqVQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a9sa6ERZCpplbPEO7OMWE763CLD.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ First Blood
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326195.mp4&play_token=s4J3xHpy4R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fZPSd91yGE9fCcCe6OoQr6E3Bev.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ John Wick
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326188.mp4&play_token=4gtIWWYPaT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r7vmZjiyZw9rpJMQJdXpjgiCOk9.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Guardians of the Galaxy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326176.mp4&play_token=TbLUYOJvsN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d0pt6KlVvmtG0uhccWjgWfIqJee.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Mummy Resurrection
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326144.mp4&play_token=T3yOcAjV0U&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cJpHTbHobMYzEyHTgSaCcjy4ELB.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Mount 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326138.mp4&play_token=OlSdpj4JVJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dbZqft6gS34f4qVncU6APBAKWU.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Marine 5: Battleground
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326110.mp4&play_token=hCxkHfp37H&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yR4R4SP6nLwwJ30DZOCVXefqPhi.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Marine 4: Moving Target
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326109.mp4&play_token=dQ1ktGzx4R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e9QkkyM8nqmwYGU9FCEuzcV9y4D.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Man with the Iron Fists 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326107.mp4&play_token=ekecqnYtIq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q8EH0y601mhYJmchoTRoo92Q0FS.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The War of the Gargantuas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323879.avi&play_token=n4aEgWLHhm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kHBJNwdxTJ4ub01bWg6WFpS3WF2.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Terror of Mechagodzilla
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323878.avi&play_token=M6zqQkg69X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tcSSYYFsRrQCvy2HskkwpY29NnB.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rodan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323877.avi&play_token=JH9hN8hTIp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x7UkjDyUd3ZBo0Cv1sjktzinFCA.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Invasion of Astro-Monster
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323875.avi&play_token=fw5LKr02Ga&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pS2NY8VZlkKGyCE5hwZpTbu8exu.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Gappa  the Triphibian Monster
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323874.avi&play_token=j6dnc62trM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dmCfyzUl0Ylk8Rpi6dYyWuBrnNr.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ King Kong vs. Godzilla
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323873.avi&play_token=siVameyl6P&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sy9k4VKud71zhY4a7kaq9flptw.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla vs. Hedorah
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323871.avi&play_token=QZZzpJixPJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rYGsvMKjIBU5CAQrfHOv9xIfYhn.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Ebirah  Horror of the Deep
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323870.avi&play_token=ZGNtReJNop&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zsPR2wpPpOOCG5Xvc0WHJz34kyX.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla vs. SpaceGodzilla
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323869.avi&play_token=i7QOvDvDyd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/el84Kt8AqMuZryaW9r7t4YrfGZm.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla vs. Mothra
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323868.avi&play_token=HsLCWMkCIX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y49vvM03gpuyhpyMc1f55VrNkP3.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mothra vs. Godzilla
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323867.avi&play_token=jZBg6K1b50&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/au8CGZeCjgoxHe33gZWO0DDvndL.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla vs. Megalon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323866.avi&play_token=tWBnE8rBwt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ffgupHs4tQFo1cDCyT1zH9AfNrB.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla vs. Megaguirus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323865.avi&play_token=1RS7z3WqpZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Kg6J3qyf80cwnKkv1YorSjkNaK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla Against MechaGodzilla
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323863.avi&play_token=558ANbIaN1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ai92jga3nzkeWdPIeZBo6vyhUj5.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla vs. Mechagodzilla
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323862.avi&play_token=GDuRyBdcUH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/laCPiLcM3yq2I32mE9XNCftRhA.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla vs. King Ghidorah
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323860.avi&play_token=IHpYXPokC4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pNQro37cFrg4Lfz5DUbRFZlMG3y.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla vs. Gigan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323859.avi&play_token=U5ZxrwCdXV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t28laxbteoyubkGPQZJFmrEEdGl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla vs. Destoroyah
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323858.avi&play_token=3yuIrmHVjb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/me4CanEAtNm03LXlFJOyhX3FsMF.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla vs. Biollante
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323857.avi&play_token=gRkoEAWiCl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ipU1exHwS04FhdonFXsliOKrr2a.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla Raids Again
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323856.avi&play_token=lrfbKP769z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8zTfwYxFhSlqjtltkkhpsK6Eg2m.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla 2000: Millennium
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323855.avi&play_token=miIv9FipWA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iwRJNFY9yvtPdu0DsTXOJ8sAap3.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla: Tokyo S.O.S.
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323854.avi&play_token=P5RLKUEydZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/21lWA4YyYppVnwAPOiBkGrt2FGr.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Godzilla: Final Wars
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323851.avi&play_token=aEBsRIKYPM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d3lMCQJfjCBlGFy5sWpsEaBnEPl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Gojira  Mosura  Kingu Gidorâ: Daikaijû Sôkôgeki
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323850.avi&play_token=TkmDjY5VfK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wXzG32nsY6i8mMslXGrsHMOZla9.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Frankenstein Conquers the World
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323847.avi&play_token=cjrF2cn7g1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c54HpQmuwXjHq2C9wmoACjxoom3.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Harry Potter and the Deathly Hallows: Part 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323845.mkv&play_token=iLzKHq9SvD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iGoXIpQb7Pot00EEdwpwPajheZ5.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Harry Potter and the Deathly Hallows: Part 1
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323844.mkv&play_token=BPmYCFyghy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z7uo9zmQdQwU5ZJHFpv2Upl30i1.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Harry Potter and the Half-Blood Prince
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323843.mkv&play_token=HBtgiwSoZC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5aOyriWkPec0zUDxmHFP9qMmBaj.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Harry Potter and the Order of the Phoenix
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323842.mkv&play_token=vBphG1022r&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Harry Potter and the Goblet of Fire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323841.mkv&play_token=jRBRB4RPzo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Harry Potter and the Prisoner of Azkaban
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323840.mkv&play_token=So71eGhR2E&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Harry Potter and the Chamber of Secrets
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323839.mkv&play_token=9IBcZs3bGT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Harry Potter and the Philosopher's Stone
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1323838.mkv&play_token=V58zSP56QI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g8KB77SPA7SyU8eid6TAEpt9skU.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Undisputed III: Redemption
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318298.mkv&play_token=XCcYTnSLGB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2gMCokqpIJoh6u5o06LlOZWsI3k.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Undisputed II: Last Man Standing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318297.mkv&play_token=UphYIvickp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xgnCABtbMDaDqn9bt3ZFJTnpA3e.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Undisputed
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318296.mkv&play_token=a3kykw406z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jexoNYnPd6vVrmygwF6QZmWPFdu.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Amazing Spider-Man (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318291.mkv&play_token=fcoEDhhHDt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qFmwhVUoUSXjkKRmca5yGDEXBIj.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Spider-Man 3 (2007)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318288.mkv&play_token=fdhGkbKTpe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Spider-Man 2 (2004)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318287.mkv&play_token=EZaaSRzUJi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/or6XJBVpcEbIkma0V9zshnbEtx4.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Spider-Man (2002)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318286.mkv&play_token=i4rw0XNtKd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1UKNef590A0ZaMnxsscIcWuK1Em.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Resident Evil
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318279.mkv&play_token=0Ff6qEOj97&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A81kDB6a1K86YLlcOtZB27jriJh.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Now You See Me 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318278.mkv&play_token=dVW9GJDCCX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tWsNYbrqy1p1w6K9zRk0mSchztT.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Now You See Me
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318277.mkv&play_token=GiGJDE7IsD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nb9fc9INMg8kQ8L7sE7XTNsZnUX.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Insidious: The Last Key
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318276.mkv&play_token=6iEtqcuiHT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tmlDFIUpGRKiuWm9Ixc6CYDk4y0.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Insidious
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318275.mkv&play_token=JsNJGLNAzj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aNh4Q3iuPKDMPi2SL7GgOpiLukX.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Divergent
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318271.mkv&play_token=RNEX4O1fV8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x09iUViG5OqNve87hQshHIwM8bY.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Joy Ride 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318268.mkv&play_token=DWfP1G0InA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/66HBVfCkhevEpPV2fMzt8FAF9BP.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Joy Ride 2: Dead Ahead
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318267.mkv&play_token=XlI8AgiKtF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1LVGjf1QWgkNNPQssZtuT1GYKoP.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Joy Ride
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318265.mkv&play_token=7Z03QUT87d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wVYREutTvI2tmxr6ujrHT704wGF.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Conjuring
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1282074.mp4&play_token=V1SaMwCWJz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zEqyD0SBt6HL7W9JQoWwtd5Do1T.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Conjuring 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1282073.mp4&play_token=xjNro0qrtl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tbVZ3Sq88dZaCANlUcewQuHQOaE.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Croods 2: Een Nieuw Begin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1253800.mp4&play_token=Cd3vDuFQQy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6spC62fGxS0R6M1vhKj2BMP7uPb.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Scorpion King: Book of Souls
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1226970.mp4&play_token=q0efl3YhiH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5GISNwtHWbmYJdbFHMpLoaotYhL.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Scorpion King 4: Quest for Power
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1226969.mp4&play_token=pfEYQZpYzq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/chDnDwzv9njnYHDr2lhsvujSaPb.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Scorpion King 3: Battle for Redemption
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1226968.mp4&play_token=g3YqjvYyB6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/osZ6HJJBPwptZLTXFYbGQ0Jc7WB.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Scorpion King 2: Rise of a Warrior
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1226967.mp4&play_token=0x68YpZ8iu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aITIsX20tACn6jgtyDcCYpRT216.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Scorpion King
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1226966.mp4&play_token=RyhoyxxKm5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vLKsSOCASmJU6oUbiE2msiDsSmF.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lady Scorpions
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1226964.mp4&play_token=8tcccgcyP7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uxzzxijgPIY7slzFvMotPv8wjKA.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Black Panther
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1215165.mkv&play_token=3o5N3MN0lc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AlkakRWilv7DFwC5jVOYVaw7BF.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Bill Russell: My Life  My Way (PART 1)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199601.mp4&play_token=jPpIFz95KI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5UsK3grJvtQrtzEgqNlDljJW96w.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman v Superman: Dawn of Justice
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199530.mp4&play_token=BtiggnD1OE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yTbj8Kcp4WFwMRdEejnn55KIsfH.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman vs. Two-Face
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199528.mp4&play_token=yKVDJB7BTy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aGp9XDXmVM5lCKHWtgBC15S7XLr.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman vs. Robin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199527.mp4&play_token=5MfjB4XxA0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jceXBNFMPLAKlo2MPJGJlXJBQJL.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman Unlimited: Monster Mayhem
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199526.mp4&play_token=f8wnMLKYxG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3re2aBFRYk4KDcoAxoyr8ZTOXX8.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman Unlimited: Mechs vs. Mutants
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199525.mp4&play_token=ubp22NW6uI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9e6iPMBr9rQKPoK8g3YDTVvI5ud.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman Unlimited: Animal Instincts
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199524.mp4&play_token=rgOfZqAA9V&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xAP0aqAMlsNN3NEvikRkjaTlmjw.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman and Harley Quinn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199523.mp4&play_token=Rn1pm8cNu9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sR7gppb0YGjwLvE6Vnj6wYv5MnW.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman: The Long Halloween  Part One
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199522.mp4&play_token=NjPFC5vWCk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lrQ3LeNIN0nmviZ692seNBUl1Pq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman: The Killing Joke
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199521.mp4&play_token=QWE8e744zX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7souLi5zqQCnpZVghaXv0Wowi0y.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman: Gotham by Gaslight
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199520.mp4&play_token=md1tBZciRV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1UmPJWfaivtNjsScJqcsbsQRGNY.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Batman: Bad Blood
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199519.mp4&play_token=90nmjE0pW6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xmsEwpA2fSq6IO3sfKrLuIPLHSc.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Bad Santa 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199492.mp4&play_token=Zf2z1LKiDu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yFWQkz2ynjwsazT6xQiIXEUsyuh.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story 2 (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199486.avi&play_token=L3fjR6qhXO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199485.avi&play_token=3hYdlhaHS1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story 3 (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199484.avi&play_token=HqOb12tH1j&type=movie
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/dtzCDMMF/p26090-p-v10-ah.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Little Mermaid II (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199477.avi&play_token=2BgYicc6Zc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mVZklqsmbbkOgTG4o0nVtM8rJ82.jpg" group-title="AR┃ MOVIES COLLECTION",The Little Mermaid Live! - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199476.avi&play_token=ZhiX0Cnpsz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xU635vn1lMD9DWDloeuKmuhxxnQ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Emperor's New Groove (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199475.avi&play_token=OecRpU0aiu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kyMrt0RPVC8LDpdMrk1DjN6Gqdu.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Kronk's New Groove (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199472.mkv&play_token=oFZ7f1RzhX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/VFm7cqSUrv6mCW6uFIJFhSZLjq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tarzan II (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199471.avi&play_token=Pj5xIWV0qs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bTvHlcqiOjGa3lFtbrTLTM3zasY.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tarzan (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199470.avi&play_token=sX4Zifs3ma&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s4cey34rhgja1PSywWZL8pHs50g.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Pocahontas 2: The Return of John Smith (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199469.avi&play_token=OWpdp4fsnz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kZ1ft0QZ4e3zDUPMBftEkwI9ftd.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Pocahontas (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199468.avi&play_token=GRoHgm8BYg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fJJOs1iyrhKfZceANxoPxPwNGF1.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Peter Pan (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199465.avi&play_token=7XMM6uyadI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ovAxLGM0I9Dn2DIUuYhgvNVbwht.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mulan II (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199464.avi&play_token=R8G9EIrMEG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5TYgKxYhnhRNNwqnRAKHkgfqi2G.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mulan (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199463.avi&play_token=aGdVs1aWkn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sVJME5R1NmTXtbdnAxYPx7Xa7kr.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Lion King 1½ (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199462.avi&play_token=wKurLyz8tn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Lion King (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199460.avi&play_token=OZVqIl44qL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p2R4mhZcikWEBlqv80VfJ7M9xql.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lilo & Stitch 2 - Stitch heeft een Tic (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199459.avi&play_token=TewJCesXEf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d73UqZWyw3MUMpeaFcENgLZ2kWS.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lilo & Stitch (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199458.avi&play_token=pD4SHjHS5n&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nS3nhUZUSY8dWEsRmKILfiOC3F0.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lady and the Tramp II: Scamp's Adventure (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199457.avi&play_token=DzgLwePMeZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/340NcWz9SQXWQyf4oicMxjbrLOb.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lady and the Tramp (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199456.mkv&play_token=C8a3Wo8YxT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kEDbtKhZsqPo7ypCzoz3fkq73Pc.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cinderella II: Dreams Come True (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199453.avi&play_token=vw8ZO8TT62&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4nssBcQUBadCTBjrAkX46mVEKts.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cinderella (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199452.avi&play_token=8xZv2d8Rw0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cars 2 (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199451.mkv&play_token=t4ANFWVPAG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cars (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199450.avi&play_token=ptghoJCmRI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yaA8q2zHHUgFWdJNxXyAdU71SzM.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Brother Bear 2 (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199449.mkv&play_token=my1ivoRFu5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/otptPbEY0vBostmo95xwiiumMJm.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Brother Bear (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199448.avi&play_token=FEbcRaApXo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wV9e2y4myJ4KMFsyFfWYcUOawyK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Bambi (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199447.avi&play_token=wFVbW4Gj22&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wIVLCnwYynKIiAheJoEQtC8gTjq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Bambi II (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199446.avi&play_token=rEOA8EGDI0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c9siOypFgzsKL4LQI1d3EkDN6U3.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Atlantis: Milo's Return (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199445.avi&play_token=hHYyFyXh6g&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qkgm4f6zup9p1D08cMWIvyaQicE.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Atlantis (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199444.avi&play_token=XgsQ9GAPjg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kTH7qEyvdDYMoQraQZm3LFKCge3.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Aladdin and the King of Thieves (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199443.avi&play_token=A9SswcJMZ6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7SC793qtORB6YL4mu0F5o3hfjDQ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Return of Jafar (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199442.avi&play_token=fOSbwVYzFJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Aladdin (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199441.avi&play_token=J1AEmzJ3zC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8o2ADoAyG796UwTjwBFjPyBz0yG.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ 101 Dalmatians (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199440.avi&play_token=13546BKZ7t&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rFTt7pNSCJKLZ2RZldJuq6ON6Ti.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ 101 Dalmatians II: Patch's London Adventure (DUBB)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199439.avi&play_token=nNpotyMHAk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tpw6kvuAJBo1CGRw1Bwdz1KU0hc.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ A Haunted House
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1198837.mp4&play_token=w672ADAE7Y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ak5SCuJbdf8G4NbQ1KIUHjplrF1.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tangled Ever After
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191911.mp4&play_token=FyNulHJutc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ym7Kst6a4uodryxqbGOxmewF235.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tangled
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191910.mp4&play_token=U7l8nwVDP2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i2hmV6YuAgcwIaH8fRhe1of4YL8.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Planes Fire and Rescue: Dipper
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191909.mp4&play_token=xNxMdebOCc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i2xgU0y0p77WTrB0oIkbpdaWq8R.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Planes
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191908.mp4&play_token=412sbkcI6i&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p2R4mhZcikWEBlqv80VfJ7M9xql.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lilo & Stitch 2: Stitch Has a Glitch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191906.mp4&play_token=gSHLiICBvX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qxtpbcbf6KEIHzLetWZOVGJT2lv.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Beauty and the Beast: The Enchanted Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191904.mp4&play_token=En59aNzunh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6iXYe7AkQ1QIfMFuvXsSCT2zF7s.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Pixie Hollow Bake Off
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191260.mp4&play_token=BNphqlkJoG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3S0mmmpYStB3GqodRghcfOt81wQ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tinker Bell and the Legend of the NeverBeast
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191257.mp4&play_token=Tz8GNw7VRl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3Ma0r1n8kfH7UaQMS7bJ9KsYUjT.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tinker Bell
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191256.mp4&play_token=x1g6yPpVRg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sVJME5R1NmTXtbdnAxYPx7Xa7kr.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Lion King 1½
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191250.mp4&play_token=p5fUgcHbz3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sWR1x6UCMCGN9xEf8RGhPS934X0.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Lion King II: Simba's Pride
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191249.mp4&play_token=6oOPnG2hBB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/21GanxizOIL1CN0HLx7j3je8k87.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Jungle Book 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191248.mp4&play_token=2FWZ9OCV3Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aC3k6XBaYnulGSkK8263ABjU3Md.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Fox and the Hound
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191245.mp4&play_token=ArM3fiqs0T&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uTrVvEtN4Gq7l0Zxd8KRYyiTvm3.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Fox and the Hound 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191244.mp4&play_token=JWgzvkRdh1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xU635vn1lMD9DWDloeuKmuhxxnQ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Emperor's New Groove
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191243.mp4&play_token=lUNsKyL9Cn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cqcBmUvip0CWiYIKaPyBbvBEnac.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Angry Birds Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191241.mp4&play_token=RYjTZkGc5H&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dz3AjGWAPV4cK8lRDY0DdaVfGUK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Angry Birds Movie 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191240.mp4&play_token=648iOaCOZI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ MOVIES COLLECTION",Lis.Baghdad.2020.1080p.WEB-DL.AKWAM_2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191221.mp4&play_token=3sa6DjnUA1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/esRxshmD2BY1UPkiUHt7Gn2mksl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tarzan & Jane
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191236.mp4&play_token=Q93XkrTv7v&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/flwMGZcOO80lqsnZ6lIwsKja5N.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Stitch! The Movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191235.mp4&play_token=y6NO0SSV4Z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wB3r2b8sxUZspqNyr8copMlt7se.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Return to Never Land
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191226.mp4&play_token=Bt4UsUoceK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fJJOs1iyrhKfZceANxoPxPwNGF1.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Peter Pan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191225.mp4&play_token=DUU1mOUMbi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ How to Train Your Dragon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191215.mp4&play_token=B2aGBQqtzX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3nFnrivNgipSKZ8LZJJbRSlAcTR.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Hotel Transylvania 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191211.mp4&play_token=UKFl5BbdEq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6t3YWl7hrr88lCEFlGVqW5yV99R.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Despicable Me 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191201.mp4&play_token=y3nM3tbRsR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9lOloREsAhBu0pEtU0BgeR1rHyo.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Despicable Me
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191199.mp4&play_token=QlTgSnUrmB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/95gnJZIk2rEkMO0Ch46x5CVjnms.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rebel Moon Deel 2 The Scargiver
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160797.mp4&play_token=2rCujtDgob&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ui4DrH1cKk2vkHshcUcGt2lKxCm.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rebel Moon — Deel 1: A Child of Fire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160796.mp4&play_token=GiBoFgYfQW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z54zrEXAKd5u1SCPNOIAKgvGXte.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Along With the Gods: The Two Worlds
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1122762.mkv&play_token=logrrc37Ce&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9BnqBHFGDv3WlCPB2qQwzAWdy7y.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Along with the Gods: The Last 49 Days
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1122761.mkv&play_token=67FHdu7tax&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6CEJxBEvGwAKdfsi3dpcGvWt0do.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fearless Hyena 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046711.mkv&play_token=gJbxYOahWI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bmQR6gtoBJHUkgALLb1eGruKPll.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Fearless Hyena
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046710.mkv&play_token=0fotnxPs1r&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uFbYnHPb5YGgce3Un0bgBgbt8DI.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Shaolin Wooden Men
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046709.mkv&play_token=L0dWZmQaYi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/stvd0u2Pmy2VjdZHbFIEvCwDzRV.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Shaolin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046708.mkv&play_token=y0F9kd53zf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b0WwWRcDiDahkah5vZ0KjB4N9ZZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Shanghai Noon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046707.mkv&play_token=qaEHCENTgt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vVNQStMlZS9mn2AKBEpadRunHgt.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Shanghai Knights
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046706.mkv&play_token=x7vUlWaE2h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rZ7IxJlPhNNJ6Rn8z1rzsXuA70P.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rush Hour 3
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046705.mkv&play_token=St28qNLb7p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/we7wOLVFgxhzLzUt0qNe50xdIQZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Rush Hour
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046703.mkv&play_token=zplU80pVal&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oY6wOuPmeeDoKjPdPlMwwmDCYmA.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Project A: Part II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046702.mkv&play_token=gcbqKDYXqw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wPNopiTNZKULz3dO5nwFTkHgu14.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Project A
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046701.mkv&play_token=BMsHdBTgGl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iYukEgKMbbWr05s4nIvGqYGt84z.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Police Story: Lockdown
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046700.mkv&play_token=k9BUYSDIg2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k9ZUQPkz31kzs3y90mBQiKgK2n4.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ New Police Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046699.mkv&play_token=tLMHZjEL50&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rVUvhpM5mXUYy9KaItE76Ougj8v.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Police Story 4: First Strike
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046698.mkv&play_token=tF8OBbqHgH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mUJOyCd4g0pNsU8thYI7UGrIpkl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Police Story 3: Super Cop
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046697.mkv&play_token=18HorChvjX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pZGHHYYoaVxtvR8c9uUUShSQAz6.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Police Story 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046696.mkv&play_token=EPyjiOky18&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h2wxvGUK0ops0R3A7AA1QSXGOqV.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Police Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046695.mkv&play_token=JmciACONze&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqUBrSBtPYLvCtfqHF5sapU6Div.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ IThe Legend of Drunken Master
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046694.mkv&play_token=4GiVrpHnDd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cf43J2SH8tECZVl9N5n0Q6Ckche.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ IDrunken Master
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046693.mkv&play_token=B4fNaKCADC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vkj5JxVgY1ZYhX4pBHHgwdRNEkl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Operation Condor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046692.mkv&play_token=SdWlOG3ez1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7H0Qp0EqFdBIChuXrR4kEyKZyzk.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ IArmour of God
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046691.mkv&play_token=pqk23g4RBR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Ice Age: The Meltdown
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046690.mp4&play_token=f8Wxy3cjPi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Ice Age: Dawn of the Dinosaurs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046689.mp4&play_token=q5bUHaMJAX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dfp1BZF7FxbBUyzHvMOI9t8NWDD.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Ice Age: Continental Drift
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046688.mp4&play_token=ZyZ6ILXlER&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Ice Age
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1046687.mp4&play_token=XgkDK9uDW9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9mXoEX9RNsRD1bG8nmJSfhwaM3O.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Aşk Taktikleri
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1039499.mkv&play_token=exFbSvMny5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bswrvLhN2TbpKx4B8JRDcUpRALk.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Aşk Taktikleri 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1039498.mkv&play_token=yw8w55mz6B&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9T8emBz4BqhahoAuhcOU9X2y0IQ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Winnie the Pooh
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036199.mkv&play_token=6l9RRIbF5a&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4cWLRhub0yY9VJpdw0nqoTPYyiN.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036198.mkv&play_token=fG1TvDookV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/smFyhZHuOCZEmH0kfXOrJLC3Acx.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Toy Story 4
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036197.mkv&play_token=5Ew6m3uWWL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/81oxrsugqqs8sAVNX9fdlz57cVU.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tinker Bell and the Pirate Fairy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036192.mkv&play_token=n17kdMI79B&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9jpDjrRyvv9Nw0piXOpHHQTfxw9.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Rescuers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036183.mkv&play_token=t7EHnVfVft&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tzrrZlY7pVTRV9GXd7Q1BkynnUx.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Little Mermaid II: Return to the Sea
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036181.mkv&play_token=JaMTchTWn2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sKCr78MXSLixwmZ8DyJLrpMsd15.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Lion King
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036178.mkv&play_token=87QKpIbbCo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Incredibles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036174.mkv&play_token=l0sYaP3Fmg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kyMrt0RPVC8LDpdMrk1DjN6Gqdu.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Kronk's New Groove
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036169.mkv&play_token=K2kDyFIWAB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/VFm7cqSUrv6mCW6uFIJFhSZLjq.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tarzan II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036168.mkv&play_token=wFibLzx9Dk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4tKkvsrGGXDEeOp3JhIjGrRvwUw.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Tarzan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036167.mkv&play_token=6qulN2Xbiz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kZ1ft0QZ4e3zDUPMBftEkwI9ftd.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Pocahontas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036164.mkv&play_token=P4kWjGRKqy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gAnmNjw1TCTzS702mj1OwwmXBpM.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Pocahontas II: Journey to a New World
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036163.mkv&play_token=xWsFqqZJNY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ovAxLGM0I9Dn2DIUuYhgvNVbwht.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mulan II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036158.mkv&play_token=X7OLUCcwSe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nWYuhyM8oQ4Gkktq0c2GCcKdJLv.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Mulan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036157.mkv&play_token=iY0GLbPKF8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dyFoZ2c8J3VLoHxzDTwaTnG1YYE.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Monstres Academy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036156.mkv&play_token=0F88wVhA3x&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qjlbN6aK1qgeg3SspFVovT2D1Me.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Monsters  Inc.
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036155.mkv&play_token=3RXNUwUTM2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mKyf9MXuRBe5n8aDYh3eFBatv6r.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lilo et Stitch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036154.mkv&play_token=iioQtmqaqC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nS3nhUZUSY8dWEsRmKILfiOC3F0.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lady and the Tramp II: Scamp's Adventure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036152.mkv&play_token=YxuKYBJbMV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/340NcWz9SQXWQyf4oicMxjbrLOb.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Lady and the Tramp
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036151.mkv&play_token=DpX7AX5IJa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mINJaa34MtknCYl5AjtNJzWj8cD.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Frozen II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036150.mkv&play_token=cmc70uS5lh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mPrDJ7puYzPLG5kPM96iNszF2sM.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Frozen Fever
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036149.mkv&play_token=NQ3y93iA5U&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mmWheq3cFI4tYrZDiATOkCNTqgK.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Frozen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036148.mkv&play_token=KFd3T5rhL3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3zJLnrP9g9LSMpX5C1wau49gGUv.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Dhoom : 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036145.mp4&play_token=kvsJyx7CSf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kEDbtKhZsqPo7ypCzoz3fkq73Pc.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cinderella II: Dreams Come True
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036143.mkv&play_token=QCWvue0dOW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4nssBcQUBadCTBjrAkX46mVEKts.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cinderella
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036142.mkv&play_token=qX3eHlQe6k&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eu57jZr6kK8ZsoONzBi3EcwESVZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cars Toon Mater's Tall Tales
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036141.mkv&play_token=KUMjoxQiI8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Cars
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036139.mkv&play_token=RdKREsoYf4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/otptPbEY0vBostmo95xwiiumMJm.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Brother Bear
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036134.mkv&play_token=HvR1cQZlqE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yaA8q2zHHUgFWdJNxXyAdU71SzM.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Brother Bear 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036133.mkv&play_token=SfgXbuAG8r&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xMs4X3fcJ43ih1NUUBVHRrKVgpe.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Bambi 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036130.mkv&play_token=dOgofBlxmh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mQaTaFMu8fr4Y6w8fCfoRU49BVn.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Bamb
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036129.mkv&play_token=XQ1l7f2E7C&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xQ22LOWSkClP3maYhR9nZH0dnWM.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Bāhubali 2: The Conclusion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036127.mp4&play_token=bvP5K2BPHa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8fUEFPUTF7kBMuKPiSQHxPvd8EZ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Atlantis: The Lost Empire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036126.mkv&play_token=YdQP0q4lQW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c9siOypFgzsKL4LQI1d3EkDN6U3.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Atlantis: Milo's Return
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036125.mkv&play_token=iXT46wqAN5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7SC793qtORB6YL4mu0F5o3hfjDQ.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Return of Jafar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036124.mkv&play_token=PQM8LpKhiQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kTH7qEyvdDYMoQraQZm3LFKCge3.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Aladdin and the King of Thieves
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036123.mkv&play_token=zes9J8JgLN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dMERVOyJpshWg9Jx8iKTLM29xqR.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Aladdin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036122.mkv&play_token=QyrfntGbdV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8o2ADoAyG796UwTjwBFjPyBz0yG.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ 101 Dalmatians
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036121.mkv&play_token=wmXGtTThV6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rFTt7pNSCJKLZ2RZldJuq6ON6Ti.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ 101 Dalmatians II: Patch's London Adventure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036120.mkv&play_token=82ztl3smjw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r15SUgzjL8bablcdEkHk9T7TSRl.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Escape Plan: The Extractors
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036119.mkv&play_token=wkjyZfvOiz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A6tb8JNrie2qT8JC2tGqshayuck.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Escape Plan 2: Hades
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036118.mkv&play_token=J0X3S5TYsc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k09ydRsOtdjCUxierkknRdujIF2.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ Escape Plan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036117.mkv&play_token=IkKqkk1Piv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kW2vgzhyWXQu5UxNzebPokipBqH.jpg" group-title="AR┃ MOVIES COLLECTION",AR┃ The Boy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1036112.mkv&play_token=uEEIHHDpdH&type=movie

@@ -1,29 +1,57 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ ドールハウス (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829021.mkv&play_token=ArwrWk7hc0&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ Voyage de fin d'année : Majorque (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829017.mkv&play_token=mNs3kUw8gP&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ Tornado (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829015.mkv&play_token=SnTU7GzZpK&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ Together (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829014.mkv&play_token=i6YDSjIVTT&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ TITAN (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829013.mkv&play_token=wT4YUKHPG7&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ The Stranger in My Home (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829012.mkv&play_token=DtFz3FBTMl&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ The Legend of Hei 2 (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829011.mkv&play_token=g2UOaVJpIP&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ The Last Rodeo (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829010.mkv&play_token=O7k4POu41y&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ The Last Refuge (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829009.mkv&play_token=hCBkXOuupi&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ Super Grand Prix (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829008.mkv&play_token=NxUv6q3TJ1&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ Sorry  Baby (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829005.mkv&play_token=DVyL2XgRfl&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ Sirāt (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829004.mkv&play_token=Br8vUMGbqz&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ Shark Terror (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829003.mkv&play_token=Thyi679cEs&type=movie
-#EXTINF:-1 tvg-logo="" group-title="FR┃ AMAZON PRIME",FR┃ Predator: Badlands (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829001.mkv&play_token=8lGZiWR2DW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gBCT1BbU5i0p9yj4M12Vvd2rVM2.jpg" group-title="FR┃ AMAZON PRIME",FR┃ ドールハウス (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829021.mkv&play_token=KngfgGPyUR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wVThEaU8n0yZCI1aK8uC60Yo82X.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Voyage de fin d'année : Majorque (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829017.mkv&play_token=o9LJyox1HY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6y2QXF1tNVEpELPXS6XQEySlnI7.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Tornado (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829015.mkv&play_token=acoB0w7l2S&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5xJ0fOQOzJKzWsVL1R88maJpMqN.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Together (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829014.mkv&play_token=vqz9VwW6DG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y58HahMG7QcuBX92q89Vq0Sonwo.jpg" group-title="FR┃ AMAZON PRIME",FR┃ TITAN (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829013.mkv&play_token=96jaCvCBoB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xSBTFoQFoLtLJcWW7w4u4YArFic.jpg" group-title="FR┃ AMAZON PRIME",FR┃ The Stranger in My Home (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829012.mkv&play_token=OpRGepBBCt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bTcCnJaD2dEQWutrkM1VgYTFOSR.jpg" group-title="FR┃ AMAZON PRIME",FR┃ The Legend of Hei 2 (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829011.mkv&play_token=1hew0eCeiz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/62nu9AEIeyDNCQ2xJabq7gwb2zR.jpg" group-title="FR┃ AMAZON PRIME",FR┃ The Last Rodeo (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829010.mkv&play_token=5DXG8yVjIb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s4DIXsNTcwryuZdR3e55mgIdAkH.jpg" group-title="FR┃ AMAZON PRIME",FR┃ The Last Refuge (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829009.mkv&play_token=sFsFlYgtRW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8hiiGCVdJmfOspFodHOSOy9xCVl.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Super Grand Prix (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829008.mkv&play_token=Bp4KQI11jQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nU3m7YKc5sVOVQmAf8W2KwU9pU6.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Sorry  Baby (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829005.mkv&play_token=iAheYJ5pxc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iFQMigHWNFJR3390y1E5dn0ineC.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Sirāt (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829004.mkv&play_token=TCW7xpaa0f&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hPRoBl2iaE2RIIFkUfwgXWSuBy9.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Shark Terror (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829003.mkv&play_token=TC0BIvVYOX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/empQGO0pCVTndCpihyVpNfaLebl.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Predator: Badlands (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829001.mkv&play_token=1IDKvAjdvZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xIwzeCCShj5N8dSHPDMkKvzi1Al.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Osiris (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829000.mkv&play_token=r7tubIsZtS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ejWwSr1h5YoLafutZxGeBCnShlK.jpg" group-title="FR┃ AMAZON PRIME",FR┃ On s'attache ? (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828999.mkv&play_token=Ro5PaACfK4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h7VUWW67SMygAUQYhGKAU24caZw.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Ollie (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828998.mkv&play_token=o3HwGJVBPi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eSkrwrryWJT2W9qkKo4Fyr0dms3.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Off the Grid (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828997.mkv&play_token=JG95CIok1T&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v46oLi10hKYibEyu50TvlHt6vSD.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Nos jours sauvages (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828996.mkv&play_token=Pg3rJ0tAhp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h3s9WqYq3RbuqxZR4VTqIKu30lk.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Mountainhead (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828995.mkv&play_token=6wNhWeAkJY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fXzxZeXFZglAjNR8lkx6k6ZFCDJ.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Lulu est une rhinocéros (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828993.mkv&play_token=IuWRl1XQaZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gSJzgltK1mx2m6SNQhStbXiqu7l.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Life of Chuck (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828991.mkv&play_token=AYozOkl0SL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/druPnu8nmUm3psoZMUr8jw9oEim.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Les Temps changent (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828989.mkv&play_token=c3eBVueAHZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tWDn6Nc2SYUMXXb8KDBSi1qLdGj.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Les Filles désir (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828987.mkv&play_token=IPQw5DyGEr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3GOUYs33hNsIA0IIfPIVnfyrYX9.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Les Chiens (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828986.mkv&play_token=myV2dxhlvx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gGkiD7xP1htvyXOP35mTVge6FoV.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Lekker met de meiden (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828985.mkv&play_token=FKgEgGCT6L&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rdm3hPCnAWgHmGws9QG8L1AsXL1.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Le Studio photo de Nankin (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828984.mkv&play_token=Fnc9AC0lNJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bQDjUA3Yol0Rwux2BCAyt4YYfyg.jpg" group-title="FR┃ AMAZON PRIME",FR┃ Le Répondeur (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1828983.mkv&play_token=8hU4Lamd76&type=movie

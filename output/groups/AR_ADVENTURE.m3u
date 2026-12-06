@@ -1,47 +1,125 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ The Physician - 2013
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732289.mkv&play_token=lu0uaKldDS&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ Iron Mask - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486261.mkv&play_token=nY5iUlLOsi&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ The Climbers - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486254.mkv&play_token=yx8EXDMAZK&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ Railroad Tigers - 2016
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486236.mkv&play_token=yc437IulrE&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ Gorgeous - 1999
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486214.mkv&play_token=p4JdRgmpKh&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ The Fall
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343556.mp4&play_token=Kofp3FaW3q&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ Life of Pi
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343544.mp4&play_token=bDJ7dB3kOK&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ A Dog's Journey
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343515.mp4&play_token=CruFSGCoUP&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ Trash
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328685.mp4&play_token=ORqRniBtw6&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ Noah
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328652.mp4&play_token=B0xGTCmfXr&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ Exodus: Gods and Kings
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328628.mp4&play_token=GkeoCaNAsL&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ The Legend of Zorro
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327417.mp4&play_token=1yZVvuNxbf&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ The Last Witch Hunter
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327404.mp4&play_token=Lnyy2335rG&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ The Mask of Zorro
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326114.mp4&play_token=nd841CJkRU&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ Plague
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1246786.mp4&play_token=h2qUY7bh0c&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃  Bumblebee
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1206923.mkv&play_token=PP0ias3w6x&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃  Breaking In
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1206892.mp4&play_token=DYNOO9WLRg&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃  Between Waves
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199582.mp4&play_token=wXZHwcUZIa&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ The Dead Lands
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=953357.mkv&play_token=tflxdiVoUE&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ The Mission
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=951231.mp4&play_token=Rqw0UlZlCd&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ 10 000 BC
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=925146.mp4&play_token=w6exCsJCCt&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ DOA: Dead or Alive
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=917504.mp4&play_token=f1weXSOWZA&type=movie
-#EXTINF:-1 tvg-logo="" group-title="┃AR┃ ADVENTURE",┃AR┃ The Twisters
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889622.mp4&play_token=IsgxGbBaO4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jvv66k53knzs49wnzaOZjOPYj4r.jpg" group-title="AR┃ ADVENTURE",AR┃ The Neighbor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436107.mp4&play_token=swNlDFVbio&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kdJsW7hcy1lrj7tdMPycTAQPAiR.jpg" group-title="AR┃ ADVENTURE",AR┃ The Mummy Returns
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436106.mp4&play_token=kS09Yagk9D&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A3acM1lX5PNWQa6r5qeMAJOxbnT.jpg" group-title="AR┃ ADVENTURE",AR┃ The Mummy: Tomb of the Dragon Emperor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436105.mp4&play_token=ielhEoRXCH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zxkY8byBnCsXodEYpK8tmwEGXBI.jpg" group-title="AR┃ ADVENTURE",AR┃ The Mummy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436104.mp4&play_token=HOL0sL49nk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yhIsVvcUm7QxzLfT6HW2wLf5ajY.jpg" group-title="AR┃ ADVENTURE",AR┃ The Mummy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436103.mp4&play_token=vWAed0jFtm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3XNfYTW4XGscI81nXMSWGsQ8cpu.jpg" group-title="AR┃ ADVENTURE",AR┃ The Mountain Between Us
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436102.mp4&play_token=NHkojfZHPi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b0obEc7rvaOKu6yk21BrPXjxYUU.jpg" group-title="AR┃ ADVENTURE",AR┃ The Monster
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436101.mp4&play_token=x6NS7rz1V1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ksi1HcjmOh4fptxtv4sekvScQam.jpg" group-title="AR┃ ADVENTURE",AR┃ The Mind s Eye
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436100.mp4&play_token=wC1BlkuPhM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gtrxCwIvpb70NR9RECkt8dPrTJd.jpg" group-title="AR┃ ADVENTURE",AR┃ The Midnight Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436099.mp4&play_token=S0Prw9jhsK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c9teDTgwxgnb7wnZjZo4oNcF80R.jpg" group-title="AR┃ ADVENTURE",AR┃ The Meyerowitz Stories
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436098.mp4&play_token=kzeMazSYVS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bFR9AYxEs21WKHSlkMDFLgfScF.jpg" group-title="AR┃ ADVENTURE",AR┃ The Messenger
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436097.mp4&play_token=YFLu9QtgiZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rzj9ZSleGgsKkY3q6sDDoAxjSu0.jpg" group-title="AR┃ ADVENTURE",AR┃ The Meddler
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436096.mp4&play_token=t8Gg6HywuI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yuDR1m3dqc7WH2QyjNXdbRol8Sm.jpg" group-title="AR┃ ADVENTURE",AR┃ The Matrix Resurrections
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436095.mp4&play_token=xiFUUcuxbP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qN3zZr4115pYKTWME8BC9VBS7O5.jpg" group-title="AR┃ ADVENTURE",AR┃ The Marvels
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436094.mp4&play_token=IvwhByjztw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nHgkRj6Igx3QsHmTyF4oAfBjAE7.jpg" group-title="AR┃ ADVENTURE",AR┃ The Man with the Iron Fists
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436093.mp4&play_token=cMulRB26hZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eNf7Dp1m6eTKDY7p56iZdterZkL.jpg" group-title="AR┃ ADVENTURE",AR┃ The Manor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436092.mp4&play_token=5LoBueBXFV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cUwFwAGsKVgfLXhI2TpOC9gUrXc.jpg" group-title="AR┃ ADVENTURE",AR┃ The Lord of the Rings: The Two Towers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436091.ts&play_token=6ltwqLtcSy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4C4AoMSAI96wrnaLY5dzaL5uw09.jpg" group-title="AR┃ ADVENTURE",AR┃ The Lord of the Rings: The Return of the King
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436090.ts&play_token=kt9GVFTLTp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg" group-title="AR┃ ADVENTURE",AR┃ The Lord of the Rings: The Fellowship of the Ring
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436089.ts&play_token=7NQQ5ywEQo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qdUVfvPBvT6cetDDM7rn8y2CNZE.jpg" group-title="AR┃ ADVENTURE",AR┃ The Longest Ride
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436088.mp4&play_token=02MenDjXSM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A6McNUszcZnRkSa8ZhwlKoLchrT.jpg" group-title="AR┃ ADVENTURE",AR┃ The Loneliest Boy in the World
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2436087.mp4&play_token=vAI9O1pKRI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rCiKOPzteLjofjncfh102DOyfpQ.jpg" group-title="AR┃ ADVENTURE",AR┃ A World Of Worlds: Rise of the King
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428492.mp4&play_token=oRgE5O0X6D&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/leSsvPx1nkufqsr4Eonf6GEid7e.jpg" group-title="AR┃ ADVENTURE",AR┃ A Rose for Her Grave: The Randy Roth Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428491.mp4&play_token=BpG4snr6Vz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h65lLhYEfRGOWVZzwX9n7vYOixf.jpg" group-title="AR┃ ADVENTURE",AR┃ A Perfect Pairing
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428490.mp4&play_token=Fjmg0pUNOX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tpFJmT6Q0coMpbhc2ZktKrMpTTb.jpg" group-title="AR┃ ADVENTURE",AR┃ A Naija Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428489.mp4&play_token=ad7uoOPh8Y&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/flExlpvIoFU4K256CpqTcVZ0dfw.jpg" group-title="AR┃ ADVENTURE",AR┃ 1982
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428488.mp4&play_token=chUTs688Mc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vlL3vY9Z1mBF2Uzi4Grfl9uCKOX.jpg" group-title="AR┃ ADVENTURE",AR┃ 1976
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428487.mp4&play_token=bquGs9CPfV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg" group-title="AR┃ ADVENTURE",AR┃ 365 Days
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428486.mp4&play_token=1P7I86VQtU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="AR┃ ADVENTURE",AR┃ 74th Primetime Emmy Awards
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428485.mp4&play_token=Shy8W994DE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g4z7mDmJmx23vsVg6XNWcnXb6gc.jpg" group-title="AR┃ ADVENTURE",AR┃ 47 Meters Down: Uncaged
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428484.mkv&play_token=ViPEndtd7k&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/itLorKvIQHsmY0D22hiqQLHGIGT.jpg" group-title="AR┃ ADVENTURE",AR┃ 40 Years of Rocky: The Birth of a Classic
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428483.mp4&play_token=I9dQN3XyJz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sQGBK2mvw3x07MmwRR2J6fDADZ5.jpg" group-title="AR┃ ADVENTURE",AR┃ 23:59
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428482.mp4&play_token=tczD7BkPwS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rqShG2kTbsVbgrgjfoEwawjR88N.jpg" group-title="AR┃ ADVENTURE",AR┃ 13: The Musical
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428481.mp4&play_token=CmvaXGmxl4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q8A39vcBDruhvoDTJd6L8a4lnTi.jpg" group-title="AR┃ ADVENTURE",AR┃ 10 Cloverfield Lane
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428480.mp4&play_token=LhWQZZrcgM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lnWkyG3LLgbbrIEeyl5mK5VRFe4.jpg" group-title="AR┃ ADVENTURE",AR┃ 6 Underground
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428479.mp4&play_token=Jg4rJGF173&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wgHFllRwPp5CUVbWNmQGX6lRBWt.jpg" group-title="AR┃ ADVENTURE",AR┃ 6 Below: Miracle on the Mountain
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428478.mp4&play_token=nc5o1qNt0p&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/As8WTtxXs9e3cBit3ztTf7zoRmm.jpg" group-title="AR┃ ADVENTURE",AR┃ Olaf's Frozen Adventure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428477.mp4&play_token=So6DiHD4az&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hxtvnvWdeibiDc6mU5ftAUPGofe.jpg" group-title="AR┃ ADVENTURE",AR┃ 4 latas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428476.mkv&play_token=eeWbY2LiRW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dt3mo4tArf2llDiht91cnvUtSgT.jpg" group-title="AR┃ ADVENTURE",AR┃ 4 Horsemen: Apocalypse
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2428475.mp4&play_token=bppT9tAOTH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/18eJr4Fc4HKymLgKLgGQbD37SPK.jpg" group-title="AR┃ ADVENTURE",AR┃ The Physician - 2013
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732289.mkv&play_token=qpem74HU2s&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nM6Mf4UIp8Uw6Jgw40WlY9OnQOS.jpg" group-title="AR┃ ADVENTURE",AR┃ Iron Mask - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486261.mkv&play_token=WdrqcZ6l3W&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l3rBX4qPCqkoMq3bjamyKmAkcoG.jpg" group-title="AR┃ ADVENTURE",AR┃ The Climbers - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486254.mkv&play_token=XtY6wjd7WP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1aSkP9geZCbqIoxjF7Jy9dT8UfY.jpg" group-title="AR┃ ADVENTURE",AR┃ Railroad Tigers - 2016
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486236.mkv&play_token=Vu1YVXJUHB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lGPVTg7Gwsd5FMrjenW8RRcEdsl.jpg" group-title="AR┃ ADVENTURE",AR┃ Gorgeous - 1999
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1486214.mkv&play_token=ZPQ24rn6VT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jUx4P4Q1VsQ07rLz7sOlSyNm4F3.jpg" group-title="AR┃ ADVENTURE",AR┃ The Fall
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343556.mp4&play_token=VVJtn52z7F&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iLgRu4hhSr6V1uManX6ukDriiSc.jpg" group-title="AR┃ ADVENTURE",AR┃ Life of Pi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343544.mp4&play_token=EZ6OhwjBS1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wquJChp0NpoqthYdE3YjXNNxvVC.jpg" group-title="AR┃ ADVENTURE",AR┃ A Dog's Journey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1343515.mp4&play_token=ZfKO6S9nue&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kd4v23x0lalIRdwgLRkHgBhYBUQ.jpg" group-title="AR┃ ADVENTURE",AR┃ Trash
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328685.mp4&play_token=ejrs9Sagc9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9ftKmR9dXmI4aSJJikXNWHNSDq3.jpg" group-title="AR┃ ADVENTURE",AR┃ Noah
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328652.mp4&play_token=DjsUKf8KcV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uaDj37JtvLan9tihxZ18e6qL33b.jpg" group-title="AR┃ ADVENTURE",AR┃ Exodus: Gods and Kings
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328628.mp4&play_token=7a3gqCyhQ5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/duZDsuIA2uX93Vujtm89oHeTFqE.jpg" group-title="AR┃ ADVENTURE",AR┃ The Legend of Zorro
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327417.mp4&play_token=3fkKVgUZL9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gPA6PFBQPlAY7sCOCKKSSB7HyNl.jpg" group-title="AR┃ ADVENTURE",AR┃ The Last Witch Hunter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327404.mp4&play_token=uanqSp2wSA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bdMufwGDDzqu4kTSQwrKc5WR4bu.jpg" group-title="AR┃ ADVENTURE",AR┃ The Mask of Zorro
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1326114.mp4&play_token=VZ0Ci3adgR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cj3krdq64RBBz9qW8rDB0qp79Ip.jpg" group-title="AR┃ ADVENTURE",AR┃ Plague
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1246786.mp4&play_token=gnguvs8R4Z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fw02ONlDhrYjTSZV8XO6hhU3ds3.jpg" group-title="AR┃ ADVENTURE",AR┃ Bumblebee
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1206923.mkv&play_token=bxoqBPw7zN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/73Ge3aqdj577nLkFmGetFtOlB8n.jpg" group-title="AR┃ ADVENTURE",AR┃ Breaking In
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1206892.mp4&play_token=w3tfz6fgX1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/py97oz3fwzaVET1kscRdQpwRk25.jpg" group-title="AR┃ ADVENTURE",AR┃ Between Waves
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199582.mp4&play_token=hqzaZcpyLw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wdlRuuA2CtS0KtaVzAikZxVHRIk.jpg" group-title="AR┃ ADVENTURE",AR┃ The Dead Lands
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=953357.mkv&play_token=z0JJuRhOiH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6K9cG6LOOtySZF4D4xBu1MApC1N.jpg" group-title="AR┃ ADVENTURE",AR┃ The Mission
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=951231.mp4&play_token=4hqTOhfeFk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9I7gV6wRbGnbfI3XOKjHeLMjYEo.jpg" group-title="AR┃ ADVENTURE",AR┃ 10 000 BC
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=925146.mp4&play_token=VfNIIwK83j&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lZ6vZka2M0jtH1khYWa8j73E275.jpg" group-title="AR┃ ADVENTURE",AR┃ DOA: Dead or Alive
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=917504.mp4&play_token=IwyC6IpnXB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8OP3h80BzIDgmMNANVaYlQ6H4Oc.jpg" group-title="AR┃ ADVENTURE",AR┃ The Twisters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889622.mp4&play_token=8riYr4Ltd8&type=movie

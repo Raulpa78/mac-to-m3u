@@ -1,7 +1,9 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/su9WzL7lwUZPhjH6eZByAYFx2US.jpg" group-title="┃AR┃ WESTERN",┃AR┃ The Harder They Fall
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328678.mp4&play_token=OminzXtTBS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4MmTHpn2Y8emqvBgvOjufImUmKZ.jpg" group-title="┃AR┃ WESTERN",┃AR┃ Bone Tomahawk
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318683.mp4&play_token=W0tDS4ylZn&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ljRRxqy2aXIkIBXLmOVifcOR021.jpg" group-title="┃AR┃ WESTERN",┃AR┃ Hell or High Water
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318274.mkv&play_token=AzymnV8rsT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Tv6fscEsGNVk9op70Mm5ctIqfl.jpg" group-title="AR┃ WESTERN",AR┃ Heads or Tails? (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2443989.mkv&play_token=uAsh7Gx2Zf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/su9WzL7lwUZPhjH6eZByAYFx2US.jpg" group-title="AR┃ WESTERN",AR┃ The Harder They Fall
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1328678.mp4&play_token=0S6ClUaAgF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4MmTHpn2Y8emqvBgvOjufImUmKZ.jpg" group-title="AR┃ WESTERN",AR┃ Bone Tomahawk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318683.mp4&play_token=lW45Wg1daJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ljRRxqy2aXIkIBXLmOVifcOR021.jpg" group-title="AR┃ WESTERN",AR┃ Hell or High Water
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1318274.mkv&play_token=gmwaLavkmt&type=movie

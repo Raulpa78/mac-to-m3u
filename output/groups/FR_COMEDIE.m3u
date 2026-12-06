@@ -1,29 +1,57 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pIgrIGFMZ7CslGPCWI7JHV3R96H.jpg" group-title="FR┃ COMEDIE",FR┃ Joyful Noise (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2473918.mkv&play_token=JKs1ngPkJk&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5iAAuMj7p4LpQGn115z7e7SqqoX.jpg" group-title="FR┃ COMEDIE",FR┃ Enfants non accompagnés (2006)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2446860.mkv&play_token=mcbCvxjpNw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2446860.mkv&play_token=L1SFcDlQWm&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cTxheJP4o1hMw6cQ2TXVnrcPhmT.jpg" group-title="FR┃ COMEDIE",FR┃ Wonder (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414110.mkv&play_token=jRz9f5iWB9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414110.mkv&play_token=CmvdoOxwql&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vJwXvuN9G9QP86yDJENG3bW6NW.jpg" group-title="FR┃ COMEDIE",FR┃ The Invention of Lying (2009)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414109.mkv&play_token=Y3HVJ2dTBd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414109.mkv&play_token=QjuYXpa8iN&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n1SlTeEv3dNJB3gF9AHAVElQ6LO.jpg" group-title="FR┃ COMEDIE",FR┃ Vengeance (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364419.mkv&play_token=LMo3BENQZH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364419.mkv&play_token=EhdBbqmiql&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nvPey652U3UvmS4V5dJlJxwxYiW.jpg" group-title="FR┃ COMEDIE",FR┃ Treize à la douzaine (2003)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364336.mkv&play_token=tFDSPCd8Lp&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364336.mkv&play_token=Y2rU6w8Tuq&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vh0IJXLKKHz3KHVd8cCdsS6gWRW.jpg" group-title="FR┃ COMEDIE",FR┃ Tout doit disparaître (1997)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364335.mkv&play_token=ls0m1Jcgld&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364335.mkv&play_token=02GJVyPzQf&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tRWza39fHyef12FvScIBduaHMi6.jpg" group-title="FR┃ COMEDIE",FR┃ The Lovers (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364334.mkv&play_token=FVvKe6pxfz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364334.mkv&play_token=1bxixLHfaa&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/87lamhJQY5uJt4ZRYJCwrDS4pME.jpg" group-title="FR┃ COMEDIE",FR┃ The Lovebirds (2020)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364333.mkv&play_token=Clpsf5jaAS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364333.mkv&play_token=T7S0LPPDPr&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uWpzd5YbQW5LgH9NSlXJE2V9IUo.jpg" group-title="FR┃ COMEDIE",FR┃ Bloody Christmas (2012)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364262.mkv&play_token=sHhq4Wcmc9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364262.mkv&play_token=YsEcnMpb15&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xpwEsQpEiFNtF9ENAmrsduNNgLl.jpg" group-title="FR┃ COMEDIE",FR┃ Sept ans de réflexion (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364261.mkv&play_token=UkjnZcKF0r&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364261.mkv&play_token=BIBUkQIy7u&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1oX193DhmZplAZ2xSBcT3cEYuzl.jpg" group-title="FR┃ COMEDIE",FR┃ Scoop (2006)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364123.mkv&play_token=bj3JJTAj7b&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364123.mkv&play_token=DMPziIicBM&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6ejazTl7f8lWY3quZhenIOyOfED.jpg" group-title="FR┃ COMEDIE",FR┃ RocketMan (1997)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364122.mkv&play_token=xNSkJtCdkf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364122.mkv&play_token=wsI42DhgdP&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cP21YDDk2c3WH7WVVMYq0uDaT2z.jpg" group-title="FR┃ COMEDIE",FR┃ Rien à Perdre (1997)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364121.mkv&play_token=s7MKnHfeFR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364121.mkv&play_token=7yqI3BhdCS&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h0nz5lIBXeUZChBNfwL08bLWQaU.jpg" group-title="FR┃ COMEDIE",FR┃ Quelqu'un de bien (2019)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364120.mkv&play_token=y7MuhKq7FO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2364120.mkv&play_token=8ZEbVna1Gh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6ZVFepWKzYho4DLhyFVuRk7klZ1.jpg" group-title="FR┃ COMEDIE",FR┃ Novocaine (2001)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363992.mkv&play_token=e6JlInVcNU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nhBv37kJBloQeZZpjOdBMwcXvBV.jpg" group-title="FR┃ COMEDIE",FR┃ Nouveau départ (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363991.mkv&play_token=ePSkuzVegD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/91YaM91p2RGWfbRUfUk35rJwQTT.jpg" group-title="FR┃ COMEDIE",FR┃ Monsieur Papa (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363990.mkv&play_token=QRWE2o5Ypy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6xXgw6vTjQ72eV0fFGiwhDhSYem.jpg" group-title="FR┃ COMEDIE",FR┃ Mon père et moi (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363989.mkv&play_token=jZSacC411R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hDZBhyl83F07syVhQ0q21NBZSCC.jpg" group-title="FR┃ COMEDIE",FR┃ Mode Avion (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363988.mkv&play_token=tOfdpRr118&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dKsZDXPjRzaOSKXYdjsJlRvzfDE.jpg" group-title="FR┃ COMEDIE",FR┃ Mirror Mirror (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363987.mkv&play_token=DpFoq7sKn0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k3B1zZsVYVLT2wfFfDd9T4jQGNx.jpg" group-title="FR┃ COMEDIE",FR┃ Marmaduke (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363864.mkv&play_token=uVlIgn2PVC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/alNoekbBiVOSozHZd66zNoPvhL0.jpg" group-title="FR┃ COMEDIE",FR┃ Lune de Miel (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363863.mkv&play_token=Fdc7pryVVI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ryoR3h9nJ2ymZa0j8aUravCkHDM.jpg" group-title="FR┃ COMEDIE",FR┃ Lucky (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363862.mkv&play_token=vBbmUXIsKi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yRDHQTrEJGoFrGNR8GpSAxIdQSJ.jpg" group-title="FR┃ COMEDIE",FR┃ Loups-garous (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363861.mkv&play_token=zUwxrgDfyw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aCi54Frx31a5kDo9bES7GgZdFQe.jpg" group-title="FR┃ COMEDIE",FR┃ Les Voyages de Gulliver (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363785.mkv&play_token=gqeWyGvVti&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bZU7aahMMYrEPgrUqQgN4FVuSQs.jpg" group-title="FR┃ COMEDIE",FR┃ Les Tricheurs (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363784.mkv&play_token=KK37tMUXEt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9fqmi4s3PNdenZ1s2cYvVNCJl0w.jpg" group-title="FR┃ COMEDIE",FR┃ Les Experts (1989)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2363783.mkv&play_token=VoG5Kc6612&type=movie

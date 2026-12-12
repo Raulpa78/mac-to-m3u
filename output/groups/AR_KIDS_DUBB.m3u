@@ -1,7 +1,31 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg" group-title="AR┃ KIDS DUBB",AR┃ Zootropolis 2 - (DUBB) 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486721.mkv&play_token=sfHrsbipMO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4kvhX5E9qiBCreNVIGSp7gikD5j.jpg" group-title="AR┃ KIDS DUBB",AR┃ Time Hoppers: The Silk Road  (DUBB)(2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486720.mkv&play_token=TtSq3pzsOj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ntfIVBxdQ3nCHddMd5egzft5CX6.jpg" group-title="AR┃ KIDS DUBB",AR┃ Şampiyonlar -(DUBB) 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486715.mkv&play_token=11SY8v7Awq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eJGvzGrsfe2sqTUPv5IwLWXjVuR.jpg" group-title="AR┃ KIDS DUBB",AR┃ Hotel Transsylvanië - Hotel Vol Monsters -(DUBB) 2012
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486710.mkv&play_token=MrkNHoCJpZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/teCy1egGQa0y8ULJvlrDHQKnxBL.jpg" group-title="AR┃ KIDS DUBB",AR┃ Hotel Transylvania: Transformania (DUBB) (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486709.mkv&play_token=qu21BZfd5v&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lzE5BwGQea1nek7TPXUuC5AZ6rq.jpg" group-title="AR┃ KIDS DUBB",AR┃ Hotel Transylvania 3: Summer Vacation (DUBB)(2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486708.mkv&play_token=YRV1tjevaT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3nFnrivNgipSKZ8LZJJbRSlAcTR.jpg" group-title="AR┃ KIDS DUBB",AR┃ Hotel Transsylvanië 2 -(DUBB) 2015
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486707.mkv&play_token=vNDi14EyVD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg" group-title="AR┃ KIDS DUBB",AR┃ Hoppers (DUBB) (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486706.mkv&play_token=WedKqTBWua&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg" group-title="AR┃ KIDS DUBB",AR┃ Fraggle Rock: A Holiday Gift (DUBB) (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486705.mkv&play_token=8emzSdfdnP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7z8jDiTZZco9moIKpTUImFtTy7o.jpg" group-title="AR┃ KIDS DUBB",AR┃ Elio -(DUBB) 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486701.mkv&play_token=6bZ42CUkPl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Y1WNkd88JXmGfhtWR7dmDAo1T2.jpg" group-title="AR┃ KIDS DUBB",AR┃ Elemental -(DUBB) 2023
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486700.mkv&play_token=qxJzy8KwHd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x8etkE8pdopoHx8B8PJrinU01Wz.jpg" group-title="AR┃ KIDS DUBB",AR┃ A Loud House Christmas Movie: Naughty or Nice -(DUBB) 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2486696.mkv&play_token=GwBBQcRjx0&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg" group-title="AR┃ KIDS DUBB",AR┃ Swapped (DUBB)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1720377.mkv&play_token=65zcPofH0P&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1720377.mkv&play_token=wJAjUz8TET&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg" group-title="AR┃ KIDS DUBB",AR┃ Zootropolis 2 - (DUBB)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1603614.mkv&play_token=HjFWCOgmxz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1603614.mkv&play_token=7mkSAxTnrF&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4Y1WNkd88JXmGfhtWR7dmDAo1T2.jpg" group-title="AR┃ KIDS DUBB",AR┃ Elemental (DUBB)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1319024.mp4&play_token=oGQt6pVFUz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1319024.mp4&play_token=sGYl7xnIlp&type=movie

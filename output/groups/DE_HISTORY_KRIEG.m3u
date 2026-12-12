@@ -1,29 +1,447 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xthXNYltOOm80vW5Kxjzxx5gvQ6.jpg" group-title="DE┃ HISTORY ┃ KRIEG",Nuremberg - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1756815.mkv&play_token=sXZfwP3zoK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ijn4lOOP84YksaBQUpmAYmtkTW2.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Blue Moon - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1707148.mkv&play_token=loKvIPLKib&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tKwQWqfq8P32DRyrPcbgluIZlmg.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The World Will Tremble - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1685808.mkv&play_token=UEOjOJqgps&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ftZmG1d15nSuvVzNrrJDp3vE8kl.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Operation: Kabul (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1676244.mkv&play_token=iJltQcpNoH&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ifjcuqmDCCe1ISeXjQ5WGvr2bqh.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ La tregua - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1672216.mkv&play_token=uW0R1yz97u&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zks36yiaYlHBSShvNE11sdoXrsY.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Das Verschwinden des Josef Mengele - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1672215.mkv&play_token=doGfGcRpNX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/up29m1bOwO5luMOC8pAI7erXCoq.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Legends Of The Condor Heroes - Die Legende der Adlerkrieger (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1663281.mkv&play_token=1Zucy7O4YU&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j3vj00w22Yp4yTk4AoVMyKsfMo9.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Franz K. (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1663279.mkv&play_token=RX7ZXY24yf&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1bbMQ6Xech1AnpgM0lX6ksR3RM6.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Lady Nazca - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1649977.mkv&play_token=b9k6HbzuWU&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/twEL5qBduvoXBU2oZQKukGU9sPe.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Das Verschwinden des Josef Mengele - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1649973.mkv&play_token=TmjijIghWz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oycdXGPYnWUzImgFVyc8Jltr5Gw.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Front Runner - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646420.mkv&play_token=WJvL3nAJFa&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eLWN41bCnCshV3fPqe5cuwqYCeK.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Pianist - 2002
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1639995.mkv&play_token=BUM4KfLj7E&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pMT4cSa0q9suGDnAhzpZMvJvu5F.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der Medicus (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1639923.mkv&play_token=P5yxd3wLb4&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bWcJjmXgJCmUNK3Zk3pcJH9fVTI.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Downton Abbey - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1626278.mkv&play_token=8TdhvMbghr&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",Nuremberg - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1756815.mkv&play_token=FJLrZslAHK&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Blue Moon - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1707148.mkv&play_token=h54tvu1SOY&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The World Will Tremble - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1685808.mkv&play_token=Mp6aP06orM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Operation: Kabul (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1676244.mkv&play_token=C5KdFqBMKz&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ La tregua - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1672216.mkv&play_token=yMWiuJoKFA&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Das Verschwinden des Josef Mengele - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1672215.mkv&play_token=CFikDh74KU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Legends Of The Condor Heroes - Die Legende der Adlerkrieger (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1663281.mkv&play_token=uqpNKGhv63&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Franz K. (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1663279.mkv&play_token=ceUrWW2P9I&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Lady Nazca - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1649977.mkv&play_token=emioAg58tj&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Das Verschwinden des Josef Mengele - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1649973.mkv&play_token=O1PP4sairq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Front Runner - 2018
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1646420.mkv&play_token=juAyKrzTTy&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Pianist - 2002
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1639995.mkv&play_token=yjLzN2YZci&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der Medicus (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1639923.mkv&play_token=BATgr6osCz&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Downton Abbey - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1626278.mkv&play_token=2VItXmIipH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4YhoQIFrzBhnv3IOZXCll0EZLhB.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Damien - 1978
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1626259.mkv&play_token=c8ownavxZu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eFQIDuXKTdowE2XDsTBycPXSO1.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Zuflucht (1975)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1624578.mkv&play_token=3djzH3TZnL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nRGvdSUgxQsMxoSNMQjPUIzr78e.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Tänzerin (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613622.mkv&play_token=J9WMG0n395&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Mjz3vwOZN1RMs4eg8aH7pGc85O.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Lincoln Verschwörung (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612029.mkv&play_token=WJE481jgzy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dcu9cCtuAhfTmmP7aoiSLuP6795.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die letzte Schlacht (1978)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612026.mkv&play_token=EUvX7gA9kb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/klGlV6LTQxiFdUvSnmy7z80qr1v.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ La Rafle - 2010
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612018.mkv&play_token=SRIeW7C9qO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pgESBefQAVOBqUYWioREn7mxjaA.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Ketzerbraut - 2017
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1612017.mkv&play_token=ueL5M3A0Jk&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aIQqRi2T5bt1PLWoeMgGauNNRl2.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die grünen Teufel vom Mekong (1982)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1610581.mkv&play_token=NVYbwBkRM0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2LAfGEf6OGgW8zj18tkDk1o3lqn.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Demetrius and the Gladiators - 1954
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1610579.mkv&play_token=Rzuksk04Ln&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2PV53cfxezlXRFQjApuUsQCz0SH.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Brücke von Remagen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1610557.mkv&play_token=EhoxgAlxmD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qPjKAZWUpQeSnfDnTBs4uR7rAFF.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ First They Killed My Father - 2017
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1608993.mkv&play_token=SbOnA1MKcA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z0mTQIvyCQLQJxUml9ROO0CgEVo.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Victor Young Perez - 2013
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1606755.mkv&play_token=uho6XP5YqP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f7MVymdHD4NTNABpH65gpllogKF.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der Admiral - Krieg im Pazifik (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1606744.mkv&play_token=HGhBBmyvTb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b0gFv2xIwjwuY1y2lLpQ4N5yVan.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der Adler des Königs (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1606743.mkv&play_token=fOfkbVO0uy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yDWYq3mi2u3tDWksGNr4XNsd9K8.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Deliler - 2018
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1606735.mkv&play_token=xEp4KCUVkI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dJdkyS6S9bx7uzugR0Niv8oiXFZ.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der Untergang - 2004
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1605972.mkv&play_token=1O5BomWonm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qLViZuBmMvHDIBbP7PDQB6oVs1u.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Das Wespennest (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1604898.mkv&play_token=54TOnnQyQx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6z7Ltrgta5LeCJVcjtFR4zgkOTO.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Secret of Santa Vittoria - 1970
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1603066.mkv&play_token=qY0nbrku1Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o9bPeR4ap9QUl8SmSnbOTaIIcFW.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Unsichtbaren - 2017
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1599504.mkv&play_token=3Nkb09h5Qx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v08RH5Cx9EFAQMBWQuE5jHAgHYs.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Queen (2006)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1599496.mkv&play_token=ukWSRNEFrn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/miGwamVR6zd9ADwCsrdZ6aPniE3.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der letzte Mohikaner (1992)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1594439.mkv&play_token=gx1zTwaJYd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gODodaqYpFahr911XxE0AOfFQm8.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die letzte Schlacht (1965)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1593080.mkv&play_token=1ZW9sKhIgX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rtb54uxs8qUeUB773GEdvsyrCeE.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Legende von Tomiris - Schlacht gegen Persien (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1593077.mkv&play_token=5Gh6LQxz2i&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jCjh3uWOXbo25BZEjhiC2wFXEaA.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Boy in the Striped Pyjamas - 2008
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1591080.mkv&play_token=V15BkNoM0J&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kNrVEVrfhvaMEk1MHx1V71m2GqI.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Boy Who Harnessed the Wind - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1591079.mkv&play_token=HV2KLObXIR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tTFdozAFPxmVsQIhDbDwkBq996V.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der Admiral - Roaring Currents (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1588757.mkv&play_token=VJooseN5tw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mPNF8rFlqfM1ubRtMHXYGhHJQ10.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The 13th Warrior - 1999
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1587408.mkv&play_token=5w8oIdFy2h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3fTFIyt4645eals1KwjyS80Xecg.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Katharina Luther - 2017
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1584854.mkv&play_token=YdWcVTZ9MV&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Das Dreckige Dutzend III - Die tödliche Mission (1987)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1578470.mkv&play_token=cIaKLOA2Ij&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ THE Queen - 2006
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1551671.mkv&play_token=XHGj0R6QhF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ American Sniper
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1421695.mkv&play_token=QtLPt0gCuf&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Amazing Grace
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1421666.mkv&play_token=hRuu8yerjW&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Sometimes in April
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1421652.mkv&play_token=XtrDxx69af&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Allied
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1421640.mkv&play_token=xWaj5Ok54E&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Alleluia
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1421622.mkv&play_token=2V78ryDYPF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Alexander the Great
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1421600.mkv&play_token=d5jiULAtXs&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Alexander
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1421599.mkv&play_token=SEeGg06O0R&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Kalashnikov AK-47
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1417192.mkv&play_token=nPB8FoBDFZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Air Strike
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1417191.mkv&play_token=NQxjQJarwD&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Age of Uprising: The Legend of Michael Kohlhaas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1417180.mkv&play_token=GQnA9JqDU8&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Where Eagles Dare
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1417176.mkv&play_token=9cN6kzscch&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Against the Sun
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1417174.mkv&play_token=yoIYsUEUM5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uAnEuBWa0kPQ1ki8ln0QDmo0pjZ.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Kandahar Break
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1417164.mkv&play_token=6Q3onVr6Fy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1Xcd5ci69pVXMPP02DU11Ffq0yY.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Act of Valor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1417149.mkv&play_token=9ObptWlHH6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hLoEBn5kbMlnLA30Y5M3H6lwyUp.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Old Gun
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1417130.mkv&play_token=e5VH47uEyf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k0dKShTvJZdqkwzJ4qqloy2nNFP.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 1942: Unknown Battle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1414594.mkv&play_token=iNi4PFlOXz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/52Bn5yC6IHQuVxPUza3Q6RZCZTu.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 1941
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1414593.mkv&play_token=P4tw48mHKl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w3d91TP55rrwva10oKzgRmX2SlL.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Battle of Warsaw 1920
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1414591.mkv&play_token=WAsYO6fKKU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iZf0KyrE25z1sage4SYFLCCrMi9.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 1917
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1414590.mkv&play_token=R8QbYkCRye&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xdANQijuNrJaw1HA61rDccME4Tm.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 12 Years a Slave
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1412965.mkv&play_token=JX5GfRJi0g&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mHXzqCiAmgVhhJscGJIQH94vac0.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 15 Minutes of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1412971.mkv&play_token=aG1K728Dkc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zNFGbVBgBxOkz8pcYw61PVbS1a8.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 71 Into the Fire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1413004.mkv&play_token=LyQc1O9JIQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 300
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1413021.mkv&play_token=cOyx1JIYzR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wYDdWN1McB1Sio4z1dPSkb40Z78.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 300: Rise of an Empire
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1413022.mkv&play_token=1elF6rfOWg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3effmbI6BbGW9i0HzEDfVGuOsvz.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 1492: Conquest of Paradise
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1413031.mkv&play_token=mjnIaphUgQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ArIJqMWe2NkaQq3ZMmmKAQdlUNv.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 1612: Chronicles of the Dark Time
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1413032.mkv&play_token=JGfML7XuOG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q2CbFRigH5qz8v68Q5GbadSMcOz.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 1898: Our Last Men in the Philippines
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1413033.mkv&play_token=dxJeORZmEh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tcmb3NIoghYcCzHZjK4tioQmG6x.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Legendary Amazons
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1412969.mkv&play_token=mWly5WruRC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/L8aLFIITBjsn3HlQp0M0sT0Xe7.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Panfilov's 28 Men
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1412991.mkv&play_token=kPk23DXO60&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hpXkIuAlIlcNYACRE2MssxnHvZQ.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The 33
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1413003.mkv&play_token=YZyYudNAy6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9WtImcI6k9XOcnPmSeN2Kzpf4ay.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Bonhoeffer: Pastor. Spy. Assassin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1408469.mkv&play_token=S1AGrmqKEf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/imGygQbmuc7gC1JZiAVhJLsUWXq.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Black Hawk Down
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1408468.mkv&play_token=T5fAOHQcCg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hH1uhfE5eN4FzQIuj8WkdCAL7n0.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 9. april
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1408457.mkv&play_token=2M6u6K9SwB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hnMThO1o6zyKAY0C3LUmccVg7SU.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 5 Days of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1408426.mkv&play_token=xcwCsJLX5i&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Schindler's List
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1404603.mkv&play_token=AZB2FQMLkP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j1BMHOfmEARIPeJr32GAyROaFlj.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Tasters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1404587.mkv&play_token=TwvzFysdg1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pnFdCvxxL44sPLkKEIJCUaIZa7M.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Tigerland
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400785.mkv&play_token=gw96S6VxhM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ahf5cVdooMAlDRiJOZQNuLqa1Is.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Trial of the Chicago 7
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400779.mkv&play_token=idSran9in4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qmLNbyXKpuEKXjmaEWIEAoiS0OB.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Rising Hawk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400771.mkv&play_token=1K9AxPrsje&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/saN1UywIQMQNXYx2ag9j2tPwaVl.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Outpost
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400767.mkv&play_token=2TlUN3Ej6v&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h0VcqQ3z1RroKk7WtiW0E6DDho2.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Big Red One
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400727.mkv&play_token=qvulw23VmK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/KOiETUJcXcm6HTtEXbzv4ZWj6J.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Battle: Roar to Victory
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1400724.mkv&play_token=81vCO7Wxve&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cOLBAnK2PvHxwjdEHQl4n3pZI14.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ A Midnight Clear
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398051.mkv&play_token=YKZTFkrG6I&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r68N3FWks2Z8UNc5uestE3BeOJ1.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Spartacus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398049.mkv&play_token=htgByWAFWo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7ryH8Noh6VKE4L42yhpR5jqIGsF.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Skin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1398039.mkv&play_token=9DXyAvYgBM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1viFwXluAettogGDsTrSUUg29lZ.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Prayers for Bobby
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1393342.mkv&play_token=JBKYDAKIry&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/62NsZPgueSiE8y7dqtU3FSLFwYw.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Notorious
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1393320.mkv&play_token=EHTcSfzRZo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iUekaw96QLInZpsNwRTlRKrZgwm.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Munich
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1393304.mkv&play_token=QZqpB1KN4h&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s1cVTQEZYn4nSjZLnFbzLP0j8y2.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Master & Commander: the Far side of the sea
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1393285.mkv&play_token=bABv2vHnY9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4yzTcAtvzyZLLto4z04xobUK9el.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Mank
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1391476.mkv&play_token=3HimoEsRNq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Julius Caesar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1391435.mkv&play_token=Sy18EzzEzJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nHoV8LbrDPGBZp0QSl9S0Jiw4tg.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Indivisible
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1391418.mkv&play_token=KQW7ljdiyC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/84HdTM39G2MzyTl8N9R0wVU9I5b.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Hunger
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1390643.mkv&play_token=wMe8vkUFJm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ts6Pykj9IuVm1eWwaWiVl8Gzxqt.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ High Road to China
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1390639.mkv&play_token=BE5q1gU3f6&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Happy New Year
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1390623.mkv&play_token=djxLSx8mMO&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Goya's Ghosts
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1390609.mkv&play_token=EgfIEMehmD&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Flags of Our Fathers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1390589.mkv&play_token=Ud8T6RG1iS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ In Harm's Way
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1390575.mkv&play_token=6MnDA4p0c8&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Downton Abbey
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1389154.mkv&play_token=mnDBb54RKg&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Ten Commandments
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1389147.mkv&play_token=pbsO8PYa3t&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Lost City of Z
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1389144.mkv&play_token=PLia9wwEou&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Brutus vs Cesar
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1389138.mkv&play_token=EOeX2ytbRz&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Ao: The Last Hunter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386534.mkv&play_token=l4PBpPknQK&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Apollo 13
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386537.mkv&play_token=WHOSuXa3ZM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Black Mass
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386582.mkv&play_token=3ekT5LDEjf&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Balkan Line
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386578.mkv&play_token=xigLU1F7qs&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ We Were Soldiers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386246.mkv&play_token=tYfzihRUZP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ On Wings of Eagles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386244.mkv&play_token=wOXIXaVN7Q&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Midwife
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386242.mkv&play_token=Qr38znd3IU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Utøya: July 22
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386208.mkv&play_token=PRhAP3blmZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Cold Mountain
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386205.mkv&play_token=87Q13UKniD&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Trautmann
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1381643.mkv&play_token=fAeeGRo2ZL&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Hurt Locker
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1381635.mkv&play_token=260G1R7U7o&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Gaelic King
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1381589.mkv&play_token=QT4C63BfJa&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Sobibor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1378726.mkv&play_token=yvBNErudre&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Robin Hood: The Rebellion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1378694.mkv&play_token=p7HfVVf1uO&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Nachtigall
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1370072.mkv&play_token=e18ZkogtbC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Michael Collins
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1370062.mkv&play_token=4lMOnnZRjq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Luther
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1370046.mkv&play_token=zNdWmjwMkP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ LBJ
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1370035.mkv&play_token=fg1d7HPSut&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Cyborgs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1366386.mkv&play_token=PsHMfZfcJJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Confucius
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1366381.mkv&play_token=cM79ugmYrn&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Hyde Park on Hudson
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1366343.mkv&play_token=A4i1OxG3DC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Dear Elza!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1366331.mkv&play_token=9QsuqmtEYz&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Gotti
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1366316.mkv&play_token=2ZoeyOxYRE&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Bye Bye Germany
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1364998.mkv&play_token=oJFHlN2ifd&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Unsichtbaren
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1364958.mkv&play_token=44rf3qqpRR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Zookeeper's Wife
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360955.mkv&play_token=rShq858hNk&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Legion
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360935.mkv&play_token=f1sNkj3Yh2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Charlie Wilson's War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360927.mkv&play_token=Bqd9zinaWP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Young Karl Marx
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1360925.mkv&play_token=ZibSccPFDU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Darfur
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1359748.mkv&play_token=Z00YdoCmvQ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Colditz
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1359730.mkv&play_token=NGysg6eZbw&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Che: Part Two
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1359718.mkv&play_token=EissCdVpZr&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Brothers of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1359696.mkv&play_token=OxNFB2iapR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Brotherhood of Blades II: The Infernal Battlefield
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1359695.mkv&play_token=ALbzyijfhZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tiwhsOX3zm9QGfdFK4IfrGvZWJj.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Bat★21
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1356822.mkv&play_token=2fxFa17TRg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1Y09MkMJ8CESSPW4fcbDm9s5cAS.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Kursk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1351015.mkv&play_token=y4MqAC7ojf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b4Oe15CGLL61Ped0RAS9JpqdmCt.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Dunkirk
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1351002.mkv&play_token=6zZR9NQMko&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/18eJr4Fc4HKymLgKLgGQbD37SPK.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Physician
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1350993.mkv&play_token=K3lX8QAoqb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g98mee2JmeN4VPR9LjEjS6VofhE.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Bushido Blade
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1350984.mkv&play_token=1iYbjDFwQF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/23FkaTaAosaTcTgyuJdTf7TvcJu.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Monsieur Aznavour
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1345462.mkv&play_token=1UeSuvVUg3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xkLbQP3NEWzfmnef1TIlp71lMKU.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 13 Hours
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1345427.mkv&play_token=Ke94Ujwl9w&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kQNeWBT1VqtSMtgfEn3zFjRogyH.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Man Who Killed Hitler and Then the Bigfoot
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1340256.mkv&play_token=gz5lg4BgXn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8DPGG400FgaFWaqcv11n8mRd2NG.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Spotlight
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1340241.mkv&play_token=0Ul2gqSYEY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zKOWXpQnnXFM8flCOspqwWEJrWb.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Ich war neunzehn
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1336828.mkv&play_token=xAoQVaB2Gf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k7Ouy2t1lO4D0EhkBZ1p90J14eZ.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Le assaggiatrici
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1336824.mkv&play_token=qJlKAUCZ77&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vVxRLATTEgrLbVcuDki4VohFrzj.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Small Things Like These
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1336830.mkv&play_token=PqEU4G39pb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zpygCOYY1DPBkeUsrrznLRN5js5.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Lost Bus
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1336844.mkv&play_token=DKYu6Rq9g9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gYfeitlUW8kgnnUxb6oaQw5D4Mj.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Revenge of the Siren
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332433.mkv&play_token=ugtE3So6pN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fM0rdJGzTIJShIeefffqiSyDhqm.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Royal Siren
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1332438.mkv&play_token=S8TpoVwM1x&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tt2nV4pzFzFqBBGBpmfQIbdna4j.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Don Camillo's Last Round
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1329722.mkv&play_token=3M4P7dudh2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zL5xJWVucxZ3j8PA3DY0xIeVjge.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ In die Sonne schauen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327082.mkv&play_token=5xs5Y2pCs6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2275Go34dzcuDNLqK1XHKJL9otU.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Oxana
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324134.mkv&play_token=ZivL4Ka3uJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8SdaetXSTPyQVDb5pTEPRLBSx15.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ William Tell
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1321865.mkv&play_token=hmMmvTqt9E&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/r0VWVTYlqdRCK5ZoOdNnHdqM2gt.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ JFK
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1320237.mkv&play_token=ycfmilpmzo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tE7pTdmUADi2lhK6T3n67Qn6CSd.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Suffragette
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1304881.mkv&play_token=77dTx5GS6W&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xEBKiwxXByk5Co9ZwSwoQVLNT8e.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Onder één vlag
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1281209.mkv&play_token=AyTzYqXGdv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nzXl3tfxHoQq7rQwpUKmE5T05xi.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Saint-Ex
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1276443.mkv&play_token=SG5xvejWdH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oizjkRnFYL7XjxfscDLioWfk1Al.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Savior
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1270274.mkv&play_token=BYq1D5P6Yq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zO5W8SeWajLdkTHEOCHkxoGkhwA.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Niki de Saint Phalle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1266573.mkv&play_token=jZpAiiY7qD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v08RH5Cx9EFAQMBWQuE5jHAgHYs.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Queen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1252179.mkv&play_token=JRIdFHYuCO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rWrFBniaBtTv2FUpIRiijwxMFZZ.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ También la lluvia
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1250988.mkv&play_token=WarMoAKnPX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1Tbvhfn53W28OaB4ubCAOF7Nmux.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Anonyma - Eine Frau in Berlin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1247148.mkv&play_token=9aEJxOq101&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d7bJCzGC4LHX0ptxjcP9KkaxcUe.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Thunderbolt
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1227366.mkv&play_token=IwP9jvUYpI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k1xC0mfgdOUMy0FqHZWJpnbG1ht.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Tote in den Dünen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1223076.mkv&play_token=c7d1UGxdmr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tjn9yxa5QNFsV2mFPsaWdqOOk2g.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Minamata
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1207492.mkv&play_token=V0Q9wgn4Vj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a6XxsAYX7J0gU4wSbIVHrnKU5eX.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Jeanne du Barry - Die Favoritin des Königs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1207490.mkv&play_token=UB3OKco0kb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9YzwlIdTLV1WSVrPIo5ZBRU9xHp.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Unbesiegbar - Der Traum seines Lebens
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1204438.mkv&play_token=6oiPC4Gyze&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xufU1ZF52uSRmnauyEnb9Hw860Z.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Helden der Nacht
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1204409.mkv&play_token=qjlgFB8Xr1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qv7crkk9fzMrvj3WqWU6PiFm12f.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Nr. 24
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1199827.mkv&play_token=7XjlVKkBRQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eDP747s097erznmKxFVJAnWrkxc.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Schlacht um Schloss Itter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1190701.mkv&play_token=bsoj5o4pyo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wn6y23glGFpUzdSJE8TWvvrcMFd.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Führer und Verführer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183350.mkv&play_token=0D4KPh6TO1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gieZbx5aiHu4XFBg4YzepzqKVdO.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Full Metal Jacket
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1181153.mkv&play_token=savLzl5zce&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g0QGqHG2fjaIyWLtKWMqleGD27o.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der Soldat James Ryan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1181146.mkv&play_token=EFLQGup1wz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3soc40qn8Ll0G01xUfuEB3zWEjG.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Rosenthal
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1171911.mkv&play_token=1NQAddgo8l&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mBEhUsSO3apWQLcuLigKm0h6OGR.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Alto Knights
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1143814.mkv&play_token=nkx7FeU3N6&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oN3y5K2XkpJIhmZC2Il3ECvTXgC.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 55 Tage in Peking
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1143804.mkv&play_token=43K79XsTJC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qQmn6MyiGdTet8E3WzUwphcBUUu.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der Umwerber
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121065.mkv&play_token=eTAqvVUjkj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y5omolfaW0vJ5uVUwRS7C80iGvw.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Nero und die Huren des römischen Reiches
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1116935.mkv&play_token=ypzigUCUlr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dMorkoCdZJ1xmKv0VAXcpUax6Ar.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Fire Inside
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1116119.mkv&play_token=Eii2oQm73u&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o21NB4f5fNk1dtrRlyAmA0C0cb3.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Reagan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1116116.mkv&play_token=DjK7M7q8eM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g5cTVtJu1Q4OvtAPvAB0xJTPf0L.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Nova Zembla - Unbekanntes Land
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1067812.mkv&play_token=qSf5ZZjjJd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7i69GYHsKwTx1rZQrs3WLde2KSa.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Stella. Ein Leben
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=930254.mkv&play_token=rOxiIb2aaD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uouixy2mo3qAtzySrLxHMLoRiio.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Jamils Schwester
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911129.mkv&play_token=zRea6OSByo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/40q1Ak3r3x7uYvgBxHSOWDlKiJ6.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Golda - Israels Eiserne Lady
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911126.mkv&play_token=3EM906oK4j&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dm2T7PnbzvbwsL9ACBCzYIxFPAW.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Man Behind the Sun 2: Laboratory of the Devil
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=899212.mkv&play_token=KBj3mV8T8m&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jVzAZv7A9CbCtt9jlm5o8l48AGH.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Firebrand
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=880966.mkv&play_token=VwjklggU62&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9OgDN99WaqqSr52DqaKzTEaW8H8.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Duell der Besten [Une affaire d'honneur]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854999.mkv&play_token=3HT5JRymhF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8htJ7keZTwa08aC9OKyiqaq1cNJ.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Battle Over Britain
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=808678.mkv&play_token=OdZiDllMwt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xwS3dr9lul7eGq95Qfgc1xxko40.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Kidnapped (Die Bologna-Entführung)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=758028.mkv&play_token=yvwB47pSeg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6ctS4TqJakuMePvqr7HWyKeclpA.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Wil - Weil der Mensch erbärmlich ist
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=719194.mkv&play_token=67YjH7yRZB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ur5sraEV52kVUKB3qJ4emItE0oJ.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Napoleon
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=689737.mkv&play_token=yKmRrAWOOS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jtTHxuJhuZpFAnCI4vGjg1LGmpY.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Oppenheimer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=634608.mkv&play_token=Uc7rcHYPxv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tfdfh1mK24VujxT5z11732asxdR.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Täuschung
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=607500.mkv&play_token=UUSfNwOkCT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/93IGD8AQqUq4JxVyvHSCfBzQBtP.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Last Frontier: Die Schlacht um Moskau
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=605780.mp4&play_token=sWQWEx9dqI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v0guO0krvyz8IfKGxEje04LVM9d.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Tesla
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=605768.mkv&play_token=5DSvPtKxZp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nbbv1FgZbfDlujJlr2XiNP3HhyW.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Fukushima
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=605692.mp4&play_token=lk523tvgnG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/giTSDmL5pqX6pcNHb55veNeTfy.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Waiting for the Barbarians
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=597248.mp4&play_token=27X5WwFpWY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wZ64CPxqoAeM043s7JaDMC94m6.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Schatten in meinen Augen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345827.mp4&play_token=BmHhaOVBwp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sNOvlEsBPHpI3mekQ90ItaNzelu.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ AK 47 - Kalaschnikow
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345538.mp4&play_token=YAsXMh3wAB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sgUaucXoVmNdI2SyeJyPCxm0Psr.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ 1942: Ostfront
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=345508.mp4&play_token=71CLpFqluc&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k50gYFDfpAyxcIGjWjnXAaOM81e.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Waiting for the Barbarians
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=343452.mp4&play_token=9vjbVlnA4M&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ahf5cVdooMAlDRiJOZQNuLqa1Is.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Trial of the Chicago 7
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=343370.mp4&play_token=GZrnaymQKf&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hPkqY2EMqWUnFEoedukilIUieVG.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Outpost - Überleben ist alles
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=343317.mp4&play_token=bjuDUkmCqE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uQ538BfYLDJh3GXlzRZLo0j7PFj.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The King’s Speech - Die Rede des Königs
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=343277.mp4&play_token=ui1l76qj8I&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cUIirEWA9ug8AWN85xbTLnMS9Ip.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ The Flowers of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=343245.mp4&play_token=mjwJLkxUWr&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/svyMh8Jg9322b0WydMkuNFaH4hy.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Persischstunden
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=340236.mp4&play_token=RO9FlQkFOi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qiMpBl1Ny5lyxlyTvOmYjpo0Lv4.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Louis van Beethoven
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=339576.mp4&play_token=ZAkGNtQOI9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iIgr75GoqFxe1X5Wz9siOODGe9u.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Judas and the Black Messiah
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=338754.mp4&play_token=JYS9EuErKG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5370jxJfZQY8TUZiiGkpNgvRwU9.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der weite Weg der Hoffnung
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=338361.mp4&play_token=d8tWzTibXU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/okccWF2PgHA8SMB4gJrvTUxTKP9.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Kinder von Windermere
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=337081.mp4&play_token=8dZRSHiIpM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fx1Cb4O3TAHaKsX0QExt1R3DncS.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Die Getriebenen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=337077.mp4&play_token=A4eM3pKfws&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kSTx45wWsu2KJGpnNfXWEhP8wzx.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Der Ball der 41
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335687.mp4&play_token=rX3GzLReR8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uWbzLLn8bMObkLlYqmQ0GB5LaXe.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Curveball – Wir machen die Wahrheit
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335629.mp4&play_token=jfTSekzQxH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sERwJxz0sqsbcUoTm66l9pI6HcH.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Come Out Fighting
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335586.mp4&play_token=UHLXhwjWvC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ztpmkdBnXerpVnrUORjdnlglRAd.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Brothers of War
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335423.mp4&play_token=WpppKM1Zq9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a4ek39MeLAwbKqmy7XPsz3zQlZE.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Battleship Island
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335309.mp4&play_token=kvWu81aDGQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z1BTpGd8GuWVdRHd5DDsn1y3l3n.jpg" group-title="DE┃ HISTORY ┃ KRIEG",DE┃ Air - Der grosse Wurf
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=335183.mp4&play_token=mRDnlq1Fsj&type=movie

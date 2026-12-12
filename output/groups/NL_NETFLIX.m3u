@@ -1,589 +1,953 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg" group-title="NL┃ NETFLIX",NL┃ The Gallerist - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2484237.mkv&play_token=GikrEVMcog&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f5yXF2vBOxZcPxvw1P7kXXqOVFV.jpg" group-title="NL┃ NETFLIX",NL┃ Vishwanath & Sons (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2496983.mkv&play_token=bahuxCIscX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xDvmfcTgwu8fnl7BtMDW9RwDLkT.jpg" group-title="NL┃ NETFLIX",NL┃ Proxies - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2496039.mkv&play_token=4fMA586oRQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg" group-title="NL┃ NETFLIX",NL┃ Bad Day - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2496030.mkv&play_token=YTh0rINU8H&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/veWGVw33lnifG10fpkz3QmimVaI.jpg" group-title="NL┃ NETFLIX",NL┃ Roma - 2018
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2490222.mkv&play_token=vvC0ruPrtN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fxlJ2rbqyYSDv2dPcMq6pwutwX3.jpg" group-title="NL┃ NETFLIX",NL┃ Permafrost - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2490221.mkv&play_token=zsI1LQTlvl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4dad51881ee1f227.jpg" group-title="NL┃ NETFLIX",NL┃ The Gallerist - 2026
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2484237.mkv&play_token=lsV5qtDy0D&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7a29fdc6b07d4ba9.jpg" group-title="NL┃ NETFLIX",NL┃ Secrets - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479713.mkv&play_token=7zPrIywkOP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479713.mkv&play_token=vVpF6Hv9GC&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/05a83e4b05cf7ce2.jpg" group-title="NL┃ NETFLIX",NL┃ My Crazy Feminist Girlfriend  - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479712.mkv&play_token=3MuQdvN28Z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479712.mkv&play_token=3zSHuAJ8v8&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b5282fcc6b668ae4.jpg" group-title="NL┃ NETFLIX",NL┃ Jão: Memórias Póstumas - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479711.mkv&play_token=90awWKDdPv&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479711.mkv&play_token=HjhOkd0o4X&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d73627b16be501a2.jpg" group-title="NL┃ NETFLIX",NL┃ In a Holidaze - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479710.mkv&play_token=PfZIVgGYl3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2479710.mkv&play_token=AUNlROxGzs&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fcc488e53e4abf71.jpg" group-title="NL┃ NETFLIX",NL┃ U2 Touch Down - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2455804.mkv&play_token=JsEdHZePAt&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2455804.mkv&play_token=0YxnHtl58C&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fe1169becf9865b3.jpg" group-title="NL┃ NETFLIX",NL┃ Quasimodo  l'âme de Paris [The Hunchback  Soul of Paris] - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2455800.mkv&play_token=vTonddg8v4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2455800.mkv&play_token=KqcGntYmZM&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8f27ebd23f6b22b4.jpg" group-title="NL┃ NETFLIX",NL┃ El niño [The Child] - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2455796.mkv&play_token=a2ZiOQgSxj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2455796.mkv&play_token=x5ZzhjkaG4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0d83c453a3a28118.jpg" group-title="NL┃ NETFLIX",NL┃ The Mosquito Bowl - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2434929.mkv&play_token=qTJtTLDhtd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2434929.mkv&play_token=exBcAAIgOz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4bed22e1c96129ab.jpg" group-title="NL┃ NETFLIX",NL┃ Your Friend  Nate Bargatze (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426377.mkv&play_token=EDiE7K8xWs&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426377.mkv&play_token=MvIneP5Kxu&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/928217f24cd6594c.jpg" group-title="NL┃ NETFLIX",NL┃ Vicentina Pede Desculpas - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361466.mkv&play_token=vWyPiR250s&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361466.mkv&play_token=JyjI2pMjgf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2aea4a8e7ab81d32.jpg" group-title="NL┃ NETFLIX",NL┃ Guarding Stars - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351045.mkv&play_token=NQnaBkgdmV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2351045.mkv&play_token=JWCvFDsTcv&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eca2b3ea6898c041.jpg" group-title="NL┃ NETFLIX",NL┃ YOU ARE MINE (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2322602.mkv&play_token=bbBNcpUBzS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2322602.mkv&play_token=J5rffSsVNK&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4da2f0490d250cc6.jpg" group-title="NL┃ NETFLIX",NL┃ Heartland - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2322598.mkv&play_token=dPtzkrlGjz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2322598.mkv&play_token=loGThh2xOt&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/91bfa390201bed74.jpg" group-title="NL┃ NETFLIX",NL┃ Suzane von Richthofen: O que o Tempo Não Apaga [The Unthinkable Daughter] - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2312661.mkv&play_token=0BwlyENXQ7&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2312661.mkv&play_token=mbgA8DwH81&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/da57d66252af6df2.jpg" group-title="NL┃ NETFLIX",NL┃ The Gospel of Christmas - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2312660.mkv&play_token=i850Hd9MTV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2312660.mkv&play_token=9NpRdvttFE&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bfb72a8416cf247f.jpg" group-title="NL┃ NETFLIX",NL┃ Janelle James: How Romantic - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2312657.mkv&play_token=Nyx9f27d8z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2312657.mkv&play_token=6SpmpnYtzC&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1892f4a046daf759.jpg" group-title="NL┃ NETFLIX",NL┃ The Dirt - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2292771.mkv&play_token=f8zpoqqliq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2292771.mkv&play_token=PKt3qrvYWc&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/579ebe5a62db04e1.jpg" group-title="NL┃ NETFLIX",NL┃ Un bon avocat [The Good Lawyer] - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2292695.mkv&play_token=VAjeONKsIE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2292695.mkv&play_token=L4tDE9EZQj&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4924b49f8c5ba912.jpg" group-title="NL┃ NETFLIX",NL┃ Desprotexida: el crimen de Pazos [Unprotected_ Murder in Galicia] - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282785.mkv&play_token=RHxYYcTqm1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2282785.mkv&play_token=8orDB3J3Fe&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/475c97a24f0fb977.jpg" group-title="NL┃ NETFLIX",NL┃ Overacting (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2276322.mkv&play_token=l3ENx7w3Rq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2276322.mkv&play_token=qZdwMq13zO&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cdab9b0829ee234d.jpg" group-title="NL┃ NETFLIX",NL┃ One Year to Live  Buy a Man - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2276321.mkv&play_token=QTS5EQI8ny&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2276321.mkv&play_token=gZeEnx1kcy&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4ad93e5830db073b.jpg" group-title="NL┃ NETFLIX",NL┃ Ninho : Le prix à payer - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2270427.mkv&play_token=jCd5dnbT6w&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2270427.mkv&play_token=8mKQbt0ucJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fa5856f9a5023dad.jpg" group-title="NL┃ NETFLIX",NL┃ Mike Tyson: Return of the Mike - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2270422.mkv&play_token=0NWkP6v50J&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2270422.mkv&play_token=DiXynqKTNC&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b3414eebf246e69e.jpg" group-title="NL┃ NETFLIX",NL┃ Maria 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2270421.mkv&play_token=q1YrV4tWgH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2270421.mkv&play_token=puBPkcVwzT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b19c1d13007e8d3c.jpg" group-title="NL┃ NETFLIX",NL┃ Minha Melhor Amiga [/My Best Friend] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2244982.mkv&play_token=u8QfOEeAjz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2244982.mkv&play_token=UtFOTv1cFs&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c573c0a4d2d0e26c.jpg" group-title="NL┃ NETFLIX",NL┃ Beat Luke Littler (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219895.mkv&play_token=THfKFJ8XCi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2219895.mkv&play_token=GI0uwYp30N&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b135bf0f7f5e60f9.jpg" group-title="NL┃ NETFLIX",NL┃ The Birthday Gift - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2184076.mkv&play_token=bKkBm0Huya&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2184076.mkv&play_token=YPUjn2za0U&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/87eea81cadc6b797.jpg" group-title="NL┃ NETFLIX",NL┃ Collision Course - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2179546.mkv&play_token=cfQFzonOyY&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2179546.mkv&play_token=ZHfiqp3pMl&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d7fddf1df228fbc2.jpg" group-title="NL┃ NETFLIX",NL┃ The Call - 2020
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149513.mkv&play_token=fDlYpNtCLa&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2149513.mkv&play_token=Oj33jNULBg&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dbbc9e04b8c7d1a0.jpg" group-title="NL┃ NETFLIX",NL┃ Tin & Tina (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147362.mkv&play_token=J5XkvqH8Sn&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2147362.mkv&play_token=eRNIzKAIhk&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/642ea09cfc96c934.jpg" group-title="NL┃ NETFLIX",NL┃ Gail Daughtry and the Celebrity Sex Pass - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144480.mkv&play_token=gjgm9c7hPv&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144480.mkv&play_token=HAYP1XBGnT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3019154e26ef7bee.jpg" group-title="NL┃ NETFLIX",NL┃ Center Stage: Turn It Up - 2008
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144476.mkv&play_token=jFFpEpisLF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2144476.mkv&play_token=TAsQVj1xjd&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/26f62ff3cfebecd2.jpg" group-title="NL┃ NETFLIX",NL┃ Theo Von: I'm Doing Fine - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2142036.mkv&play_token=zwLFcvijVb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2142036.mkv&play_token=bVJ1ETVPyf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5711dcb6a151c88d.jpg" group-title="NL┃ NETFLIX",NL┃ Lo dejamos acá [Therapy Done Righ] - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2136201.mkv&play_token=vF5spjHVju&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2136201.mkv&play_token=7Iq7BIak7X&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/540c6c197ae4790f.jpg" group-title="NL┃ NETFLIX",NL┃ The Disciple - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2136200.mkv&play_token=Peb5A5xZCN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2136200.mkv&play_token=5QjxUY4CRP&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c2bbae5adc92334c.jpg" group-title="NL┃ NETFLIX",NL┃ Seriously Single Too - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2136198.mkv&play_token=KsmL1be1B3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2136198.mkv&play_token=oUkTpS32Z6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3024975401f379ca.jpg" group-title="NL┃ NETFLIX",NL┃ Norm: The Tale of Norm Macdonald - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2136197.mkv&play_token=DT3pR8XAQi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2136197.mkv&play_token=mpisjiZQnH&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f6ce3d26c6cbde74.jpg" group-title="NL┃ NETFLIX",NL┃ Stormen [The Storm] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2134635.mkv&play_token=TL8JwXiTML&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2134635.mkv&play_token=SJpxwT07Et&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c8546a55b7d6a525.jpg" group-title="NL┃ NETFLIX",NL┃ Sumukhi Suresh: Hoemonal - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133562.mkv&play_token=DNqaFuVzC1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133562.mkv&play_token=9ct6OOH5Hb&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c519285c34ab8517.jpg" group-title="NL┃ NETFLIX",NL┃ Project Baby - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133561.mkv&play_token=Rmgml4jnkt&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133561.mkv&play_token=g4QDZ6fGee&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9b160a0768c6d7e1.jpg" group-title="NL┃ NETFLIX",NL┃ Michael Che: Shot in Minnesota - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133558.mkv&play_token=01Ti0JGoFL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2133558.mkv&play_token=UweASfLabn&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4f8bd1e2c649fbb4.jpg" group-title="NL┃ NETFLIX",NL┃ Animals - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2112561.mkv&play_token=LJFl8GYVlx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2112561.mkv&play_token=NHaH63eAgH&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8434221f6b505189.jpg" group-title="NL┃ NETFLIX",NL┃ Mniej obcy [Less of a Stranger] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2082027.mkv&play_token=kh0drXuuJP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2082027.mkv&play_token=QsOzOSJiMm&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8ca463f360735fdb.jpg" group-title="NL┃ NETFLIX",NL┃ Doing Life - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2038619.mkv&play_token=sTVe0VVgy2&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2038619.mkv&play_token=cjzwBv2VWG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/871e9d24cb4964a3.jpg" group-title="NL┃ NETFLIX",NL┃ Crazy Rich  Incredibly Broke - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2022353.mkv&play_token=m3RT228R6G&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2022353.mkv&play_token=wccHgrXTgT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eabb06adea1fd1ac.jpg" group-title="NL┃ NETFLIX",NL┃ UNABOMBER (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1989467.mkv&play_token=HfxO2ipHJK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1989467.mkv&play_token=aws13XjZHa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d7ebe5b0d45fc808.jpg" group-title="NL┃ NETFLIX",NL┃ Serpico - 1973
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1986736.mkv&play_token=pROX9SN0ZI&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1986736.mkv&play_token=0fywYB9lK5&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b5d1d3bdb81c3c0d.jpg" group-title="NL┃ NETFLIX",NL┃ Zakir Khan: Papa Yaar (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1986735.mkv&play_token=6bkIe6Rd4Q&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1986735.mkv&play_token=wtbvKdTVNN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e3f787549990feba.jpg" group-title="NL┃ NETFLIX",NL┃ Best of the Best - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1986732.mkv&play_token=Ys9LlWAMhn&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1986732.mkv&play_token=Pw4XDZYWvJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1c32a17aff461f46.jpg" group-title="NL┃ NETFLIX",NL┃ Jo Koy: Blue in the Face (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1984661.mkv&play_token=VkxkAAq2oV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1984661.mkv&play_token=9511NHbmo3&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/04117133058b746f.jpg" group-title="NL┃ NETFLIX",NL┃ Anaconda 3: Offspring - 2008
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1983984.mkv&play_token=wO3n346cYp&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1983984.mkv&play_token=vl9jv1CsQM&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a4df2db4045f3f86.jpg" group-title="NL┃ NETFLIX",NL┃ Gracias  equipo [Go team!] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982312.mkv&play_token=W0Vibm6OyO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1982312.mkv&play_token=ePSkSDoKen&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/821775a5ff25ab94.jpg" group-title="NL┃ NETFLIX",NL┃ Dix Pour Cent ! Le Film [Call My Agent! The Movie] - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1980312.mkv&play_token=1VpTyawadd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1980312.mkv&play_token=GJURbB5Ew9&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dd72b07c29f2c88a.jpg" group-title="NL┃ NETFLIX",NL┃ Why Did I Get Married Again? - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1978441.mkv&play_token=70TvRZEtxL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1978441.mkv&play_token=Cfnq0p1vaE&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a56edab7214eb5f4.jpg" group-title="NL┃ NETFLIX",NL┃ Untold Mr. T: I Pity the Fool - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1976991.mkv&play_token=vibIR2zFPe&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1976991.mkv&play_token=R2Ot6QzldY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4af7423afc406a74.jpg" group-title="NL┃ NETFLIX",NL┃ Stavros Halkias: Uncle Stav - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1976990.mkv&play_token=fxsJFXPc3v&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1976990.mkv&play_token=tIE2cljMw1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/99546f15183dd8cf.jpg" group-title="NL┃ NETFLIX",NL┃ Famous Last Words - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1972466.mkv&play_token=nA7A2KH0M9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1972466.mkv&play_token=jTmLTKUnxh&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b73436f9f0babe17.jpg" group-title="NL┃ NETFLIX",NL┃ Instadocs: The Decoy Plane - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1968509.mkv&play_token=j6htJtMRL9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1968509.mkv&play_token=JwAJC4R8Nf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/de7527d1aee0adf3.jpg" group-title="NL┃ NETFLIX",NL┃ Gandhari [गांधारी] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1958431.mkv&play_token=Y6exyTB2Rf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1958431.mkv&play_token=DjDWBjxPKi&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/698915e9c3a03e3d.jpg" group-title="NL┃ NETFLIX",NL┃ Stamptown - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1957928.mkv&play_token=5vSWOsntdL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1957928.mkv&play_token=oRZcP1OKab&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5aa237dfccd56076.jpg" group-title="NL┃ NETFLIX",NL┃ Untold Raygun: Breaking Badly - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1950084.mkv&play_token=bpD7qrurez&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1950084.mkv&play_token=ITm0NjjXKx&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/942f4215f3658679.jpg" group-title="NL┃ NETFLIX",NL┃ Jared Freid: The Family Plan (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1950083.mkv&play_token=6UZjfrcaSe&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1950083.mkv&play_token=3Vq5nxue4F&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e716f541c42e31b9.jpg" group-title="NL┃ NETFLIX",NL┃ Untold: The Testimony of Vince Young - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1943475.mkv&play_token=A55uOa6j8z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1943475.mkv&play_token=Ken1Hlf5M1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/809827bab0e20c59.jpg" group-title="NL┃ NETFLIX",NL┃ The Secret Woman [Den hemmelige kvinde] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936814.mkv&play_token=C3TX9edEM6&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936814.mkv&play_token=wTdiIF2gl2&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1c66d516dcb87071.jpg" group-title="NL┃ NETFLIX",NL┃ Perdida - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936813.mkv&play_token=uY89nW0rNJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936813.mkv&play_token=gV66s0Tzpa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dd4cbb481fde6b54.jpg" group-title="NL┃ NETFLIX",NL┃ The Whisper Man - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1932616.mkv&play_token=NB8NKLd7wK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1932616.mkv&play_token=82NU7uL9SV&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fddc05e9fbe9dc4d.jpg" group-title="NL┃ NETFLIX",NL┃ Grand Theft Auto VI: An Extended Look - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1932612.mkv&play_token=9cnzjkcokm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1932612.mkv&play_token=9fLYRmGq0o&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/924c82c296104f62.jpg" group-title="NL┃ NETFLIX",NL┃ The Father Who Moves Mountains (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1926434.mkv&play_token=AXbNAFDW05&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1926434.mkv&play_token=P5JOxp9dMf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/669df603f65abf6f.jpg" group-title="NL┃ NETFLIX",NL┃ Avatar Aang: The Last Airbender - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1894819.mkv&play_token=dxivQr5UOA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1894819.mkv&play_token=O4JfkvD8WK&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/98622ac74d017512.jpg" group-title="NL┃ NETFLIX",NL┃ The Tailor of Panama - 2001
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1847886.mkv&play_token=v5mkf68uXc&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1847886.mkv&play_token=0e35pybokj&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5a10c98817e71593.jpg" group-title="NL┃ NETFLIX",NL┃ Mein bester Freund  seine Freundin und ich [My Best Friend  His Girlfriend and Me] - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1847884.mkv&play_token=vRgpyqtxM7&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1847884.mkv&play_token=4vrg31nGTL&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/52351bb979b12841.jpg" group-title="NL┃ NETFLIX",NL┃ Higher Learning - 1995
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1847880.mkv&play_token=Vpq5Sw19Jj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1847880.mkv&play_token=VD88XOQABH&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aa3a73e662a6a19a.jpg" group-title="NL┃ NETFLIX",NL┃ Um Pai em Apuros - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1847877.mkv&play_token=ahHWN3FZtH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1847877.mkv&play_token=fP6Damn5FI&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/db9eb85f5fd24683.jpg" group-title="NL┃ NETFLIX",NL┃ Don't Say Good Luck - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1841329.mkv&play_token=jCgL43XKiZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1841329.mkv&play_token=tup9ZYt9uq&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e402d3bca6b6116c.jpg" group-title="NL┃ NETFLIX",NL┃ Nando Entre Dois Mundos: Um Filme Sintonia - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1834903.mkv&play_token=omtjfYFISH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1834903.mkv&play_token=SRjFIq0hHM&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c25515050377454e.jpg" group-title="NL┃ NETFLIX",NL┃ Jeff Arcuri: Nice to Meet You - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1832433.mkv&play_token=uqHfjfzKT8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1832433.mkv&play_token=y9NIGEhj0J&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c49e3549e14e9c9c.jpg" group-title="NL┃ NETFLIX",NL┃ THE RIBBON HERO - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1827336.mkv&play_token=op9vXzzTeN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1827336.mkv&play_token=DKK8MYtYuQ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dbbbcb6d0a66304c.jpg" group-title="NL┃ NETFLIX",NL┃ The Last House - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1827335.mkv&play_token=TA3JU6lH4T&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1827335.mkv&play_token=UuyZvnmmWj&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1acc462387ef78b6.jpg" group-title="NL┃ NETFLIX",NL┃ Wild Sing [와일드 씽 (Waildeu Ssing)] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1820387.mkv&play_token=2AHr1Pae9b&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1820387.mkv&play_token=GOhipPyPQF&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/72060a9405e28a2c.jpg" group-title="NL┃ NETFLIX",NL┃ Ladies in Black - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1820383.mkv&play_token=gl0PmMoQRe&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1820383.mkv&play_token=BS8CSAATJP&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d8d8ed07f587b3f1.jpg" group-title="NL┃ NETFLIX",NL┃ Elize: Sombras de uma Mulher - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1813444.mkv&play_token=4AIk3btPgD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1813444.mkv&play_token=Qd3PDW9IfK&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cd3aa3dd1ae04bb3.jpg" group-title="NL┃ NETFLIX",NL┃ The Creator - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1811301.mkv&play_token=Ruom6iWZzb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1811301.mkv&play_token=j4LLGUFF8f&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d906a38133003ed4.jpg" group-title="NL┃ NETFLIX",NL┃ 1941 - 1979
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1811299.mkv&play_token=9yleHvShsz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1811299.mkv&play_token=obKSvV3OcT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/52ac126186c4c8c9.jpg" group-title="NL┃ NETFLIX",NL┃ Los creyentes - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1811280.mkv&play_token=N3XiuSxh0G&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1811280.mkv&play_token=cKeOyHxSW4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5e6b656098c36645.jpg" group-title="NL┃ NETFLIX",NL┃ 72 HOURS - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1811279.mkv&play_token=Q7xKPN8DkY&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1811279.mkv&play_token=9wsH0hbLoZ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d87ac535a8acdaf6.jpg" group-title="NL┃ NETFLIX",NL┃ The Debt Collector [คนเดือดทวงแค้น] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810036.mkv&play_token=Aq7NXVIiLE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810036.mkv&play_token=uZSh2KDfSj&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/882468ec17fe246f.jpg" group-title="NL┃ NETFLIX",NL┃ Love in Slow Motion 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810029.mkv&play_token=NA4WU4IRl9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1810029.mkv&play_token=nv6RYKawrZ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0e9221fc629d546e.jpg" group-title="NL┃ NETFLIX",NL┃ Before Me - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802254.mkv&play_token=JjBK9qZOEV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802254.mkv&play_token=35s9dblxrR&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fcc4a4d851ea8e1c.jpg" group-title="NL┃ NETFLIX",NL┃ Heartstopper Forever - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802253.mkv&play_token=GDuOcDr4Wk&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802253.mkv&play_token=oJvNXNOffc&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/36129f0ad8bc7584.jpg" group-title="NL┃ NETFLIX",NL┃ Forbidden Desire - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802252.mkv&play_token=ZrfncwmGwE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802252.mkv&play_token=2hVq7pclRK&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/35990c923ee3e4a3.jpg" group-title="NL┃ NETFLIX",NL┃ 23 000 Leben - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802248.mkv&play_token=cbVHyuFH3d&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1802248.mkv&play_token=TC4KoZi3Al&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8da062bb07f0697c.jpg" group-title="NL┃ NETFLIX",NL┃ Nothing to Lose - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1797435.mkv&play_token=r08n5PuyqJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1797435.mkv&play_token=6VZgq8IM9Q&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3fa3d57531bc4870.jpg" group-title="NL┃ NETFLIX",NL┃ Golden Kamuy - The Abashiri Prison Raid - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1797433.mkv&play_token=w4r4jGj5xi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1797433.mkv&play_token=5jz5yI9LZv&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/21f8f0820f54163f.jpg" group-title="NL┃ NETFLIX",NL┃ Golden Kamuy - The Abashiri Prison Raid - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1797432.mkv&play_token=ILHT6l60sq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1797432.mkv&play_token=pNt3bHcUGs&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dc960a40c3080b7c.jpg" group-title="NL┃ NETFLIX",NL┃ The Cell - 2000
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1795967.mkv&play_token=Z6uoNRAuk4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1795967.mkv&play_token=xHWdDbEBwu&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7fb2d7e85c8d3876.jpg" group-title="NL┃ NETFLIX",NL┃ Ikka - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1794676.mkv&play_token=IhTDyud2ju&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1794676.mkv&play_token=Gg5y4Svgus&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1e1dfa2dc99ecb64.jpg" group-title="NL┃ NETFLIX",NL┃ Enola Holmes - 2020
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781727.mkv&play_token=yp8YVACg1o&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781727.mkv&play_token=0A22bCNqoY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f3d06eadb3e4ca05.jpg" group-title="NL┃ NETFLIX",NL┃ Enola Holmes 3 - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781726.mkv&play_token=FAy6q40mgH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781726.mkv&play_token=JHzI7U3NwW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6dbcc83d68bce60f.jpg" group-title="NL┃ NETFLIX",NL┃ Enola Holmes 2 - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781725.mkv&play_token=72vESGc2qa&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781725.mkv&play_token=Ex6NJIBYH0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f54ae157a5f83499.jpg" group-title="NL┃ NETFLIX",NL┃ The Pod Generation - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781722.mkv&play_token=F83EEMV4Hd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781722.mkv&play_token=UAK0fmy9Rp&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/641e01e4eceb93f5.jpg" group-title="NL┃ NETFLIX",NL┃ 30 Days of Night: Dark Days - 2010
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781716.mkv&play_token=FZH1MHJmnK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1781716.mkv&play_token=kxED6BoxmZ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/733f3a46e2371a97.jpg" group-title="NL┃ NETFLIX",NL┃ The Choral - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779793.mkv&play_token=KsOUkUCk1g&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779793.mkv&play_token=MpoAsc1Amt&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ce403faa4b8569ac.jpg" group-title="NL┃ NETFLIX",NL┃ Johnny Mnemonic - 1995
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779791.mkv&play_token=AVq7IdY5KZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779791.mkv&play_token=EBtj5R6zLn&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/67a0d4bdc8325ed0.jpg" group-title="NL┃ NETFLIX",NL┃ In the Hand of Dante - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779790.mkv&play_token=f9GcFrPUYN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779790.mkv&play_token=Hzfnb7ZV9s&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8079e732c82958d9.jpg" group-title="NL┃ NETFLIX",NL┃ Chris & Martina: The Final Set - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779789.mkv&play_token=mV3yhtfX7X&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779789.mkv&play_token=GBaYtwVNmM&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/66ad206be22f7b75.jpg" group-title="NL┃ NETFLIX",NL┃ Killhouse - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766285.mkv&play_token=mxp6qbCWEw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766285.mkv&play_token=tIquhusKiO&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d0c98e9d423308f.jpg" group-title="NL┃ NETFLIX",NL┃ Little Brother - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1765357.mkv&play_token=4Ikjq4kedm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1765357.mkv&play_token=bwhQnWaim3&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7aab1d19f5cce878.jpg" group-title="NL┃ NETFLIX",NL┃ In the Hand of Dante - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764505.mkv&play_token=P4k8TOTVnf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764505.mkv&play_token=cGInGK9qfD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a56475a4102f97b6.jpg" group-title="NL┃ NETFLIX",NL┃ Husbands in Action (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1761904.mkv&play_token=7cE6SFSG2X&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1761904.mkv&play_token=cnmP95hXVq&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3f56190f7d3814bf.jpg" group-title="NL┃ NETFLIX",NL┃ Tetra: Acreditar de Novo - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760848.mkv&play_token=4utHsqdqoz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760848.mkv&play_token=JJFjpyqmji&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc2c54bb94d6a7da.jpg" group-title="NL┃ NETFLIX",NL┃ Poldi - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760847.mkv&play_token=t4eZtCdMwx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760847.mkv&play_token=qh58YxUymf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/acbe2c658e36cf9d.jpg" group-title="NL┃ NETFLIX",NL┃ Voicemails for Isabelle - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1758708.mkv&play_token=KmTZhYcP4J&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1758708.mkv&play_token=ypQrPfo1s7&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a548a2186c72dca6.jpg" group-title="NL┃ NETFLIX",NL┃ Color Book - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1758706.mkv&play_token=4YWHeAKdEu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1758706.mkv&play_token=4ImML9Uegg&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d90799a9dc59e71c.jpg" group-title="NL┃ NETFLIX",NL┃ Rachel Getting Married - 2008
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753637.mkv&play_token=y0GbdcFrRO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753637.mkv&play_token=wFpmiKPd8k&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7cf5fe2dd1a3afdb.jpg" group-title="NL┃ NETFLIX",NL┃ Maternal Instinct - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753636.mkv&play_token=6LaaumLp8I&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753636.mkv&play_token=JuFmvnUtZn&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/497fffb7a30e959a.jpg" group-title="NL┃ NETFLIX",NL┃ I.Q. - 1994
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753635.mkv&play_token=Vk9rAxqIxY&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753635.mkv&play_token=fIeZzAfJUA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0d7d075346dad263.jpg" group-title="NL┃ NETFLIX",NL┃ Soy Frankelda - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753634.mkv&play_token=cmHEH3QnIf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1753634.mkv&play_token=aokRQsTXdv&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/621cb82edeeffd5f.jpg" group-title="NL┃ NETFLIX",NL┃ Mexico 86 - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1746679.mkv&play_token=oUkZhw3WbZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1746679.mkv&play_token=VZrSwSe66H&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e58bd57a61a90502.jpg" group-title="NL┃ NETFLIX",NL┃ La desconocida [The Marked Woman] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1745842.mkv&play_token=JJLo9a8Lgs&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1745842.mkv&play_token=EFX9pwvR6p&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c3d3bba094203e49.jpg" group-title="NL┃ NETFLIX",NL┃ Office Romance - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1745841.mkv&play_token=oheyzwArJz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1745841.mkv&play_token=b1NnZjIjxd&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3f2814adb834f5b9.jpg" group-title="NL┃ NETFLIX",NL┃ The Murder of Rachel Nickell - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1744867.mkv&play_token=Kd4KAKG1BD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1744867.mkv&play_token=LIaYu3wyh7&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/72df50dbf69b0df3.jpg" group-title="NL┃ NETFLIX",NL┃ Maa Behen [माँ बहन] - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1744865.mkv&play_token=0nY9dQg3iJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1744865.mkv&play_token=QCO4C6fIZg&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/829195a41bad3a75.jpg" group-title="NL┃ NETFLIX",NL┃ The 51st AFI Life Achievement Award: A Tribute to Eddie Murphy - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1743885.mkv&play_token=UIVUjw83Pl&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1743885.mkv&play_token=KaZZ9Ibl2U&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c4758839b442ffeb.jpg" group-title="NL┃ NETFLIX",NL┃ Untold UK: Vinnie Jones - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739919.mkv&play_token=0oZLYX3c6k&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739919.mkv&play_token=KRm6DSlpQW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ff763e83dfb50e72.jpg" group-title="NL┃ NETFLIX",NL┃ Room to Move - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739917.mkv&play_token=GOJlHLJpwU&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739917.mkv&play_token=55R1yuG6dx&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/995ef64a60ef3334.jpg" group-title="NL┃ NETFLIX",NL┃ On the Waterfront (1954)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739916.mkv&play_token=aqqOEuRJOj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739916.mkv&play_token=zQx298RQEA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc0013d7cc3efdc6.jpg" group-title="NL┃ NETFLIX",NL┃ Dibu Martínez: El pibe que ataja el tiempo - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739915.mkv&play_token=Pr5EoXcxuF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739915.mkv&play_token=pvBGgdKY6U&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d8b6256c17af8c13.jpg" group-title="NL┃ NETFLIX",NL┃ A Foggy Tale [大濛] - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739913.mkv&play_token=zx6exFspFA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1739913.mkv&play_token=xrgFebd0KJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/be5943f907148663.jpg" group-title="NL┃ NETFLIX",NL┃ Ladies First - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1736620.mkv&play_token=lZWhg4Jj6Z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1736620.mkv&play_token=Iv4YQbcFcL&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/da9331abb7d25638.jpg" group-title="NL┃ NETFLIX",NL┃ Untold UK: Liverpool's​ Miracle​ of​ lstanbul - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1733708.mkv&play_token=4mIGvwkR2a&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1733708.mkv&play_token=2MllunQ3kT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b0be198fea5daf53.jpg" group-title="NL┃ NETFLIX",NL┃ Ronda Rousey vs. Gina Carano - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1733256.mkv&play_token=KSAG3475wz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1733256.mkv&play_token=2GeJv6WwlH&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/77a7ff626bcf5389.jpg" group-title="NL┃ NETFLIX",NL┃ Bruid van die Jaar - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732272.mkv&play_token=Rv5EgaJsJr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1732272.mkv&play_token=W5HR97blSU&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b6e5c80eaaf77638.jpg" group-title="NL┃ NETFLIX",NL┃ Untold UK: Jamie Vardy (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1728966.mkv&play_token=AoYsGGR9q3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1728966.mkv&play_token=hRp2b6rTGZ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f859d5e2c29416d3.jpg" group-title="NL┃ NETFLIX",NL┃ The Roast of Kevin Hart - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1727909.mkv&play_token=s15LBSBQdI&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1727909.mkv&play_token=9JKQoZrnS2&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8604e59ec4ff9454.jpg" group-title="NL┃ NETFLIX",NL┃ El yerno [Spn In Law] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1727041.mkv&play_token=U8jJmxEnO5&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1727041.mkv&play_token=E1rOiNrSsk&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b81c4da0f370f44a.jpg" group-title="NL┃ NETFLIX",NL┃ Remarkably Bright Creatures - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1725319.mkv&play_token=Yc1BwmLgtJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1725319.mkv&play_token=6OPO2WTMuS&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7fa0d6a73ce35fe9.jpg" group-title="NL┃ NETFLIX",NL┃ Mi querida señorita - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1720672.mkv&play_token=syycc4OCRm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1720672.mkv&play_token=L1hm26LHNJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2000424f56662fcb.jpg" group-title="NL┃ NETFLIX",NL┃ Buen Camino - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1720144.mkv&play_token=jDjS39vMmD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1720144.mkv&play_token=0ADij9VR9j&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f73b3b9bcca8c79a.jpg" group-title="NL┃ NETFLIX",NL┃ Supernova Strikers: Genesis - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719011.mkv&play_token=I3QVYBTvEy&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719011.mkv&play_token=OnBL2p4Wza&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2905e3ed5410e29f.jpg" group-title="NL┃ NETFLIX",NL┃ Superjuffie in de jungle - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719010.mkv&play_token=AWmGJRUrTi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719010.mkv&play_token=Gn2EAcXacA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fd944f1432986433.jpg" group-title="NL┃ NETFLIX",NL┃ Superjuffie - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719009.mkv&play_token=Qbkh013eya&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1719009.mkv&play_token=pHV7qfzEmL&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/14762391cfa4b55f.jpg" group-title="NL┃ NETFLIX",NL┃ Je m'appelle Agneta - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1718345.mkv&play_token=0De4q3cB91&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1718345.mkv&play_token=dDqR0M1wA5&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6d1ad91dbcee0199.jpg" group-title="NL┃ NETFLIX",NL┃ They Will Kill You - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1715429.mkv&play_token=rs7WTr7FIw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1715429.mkv&play_token=R9MkK02RLt&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/27708cb98e9b17b6.jpg" group-title="NL┃ NETFLIX",NL┃ KillTonyMania - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1715428.mkv&play_token=2dJ8K6TEZE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1715428.mkv&play_token=XsoyVvMWG1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc504c00b3cd2869.jpg" group-title="NL┃ NETFLIX",NL┃ Beasts of No Nation - 2015
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699850.mkv&play_token=v2fk6W0S3u&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1699850.mkv&play_token=tvEEo7yMow&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/29de08be79636c41.jpg" group-title="NL┃ NETFLIX",NL┃ Thrash - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1698957.mkv&play_token=DYdvxCw9Y4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1698957.mkv&play_token=Q4sQqS0TCw&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/600419f09e80d953.jpg" group-title="NL┃ NETFLIX",NL┃ 18th Rose - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1698952.mkv&play_token=vMYX0hHVzf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1698952.mkv&play_token=IAbbEMZNgW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9714d12d394b640f.jpg" group-title="NL┃ NETFLIX",NL┃ Untold: Chess Mates - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1698164.mkv&play_token=8cT94F308L&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1698164.mkv&play_token=hlWLCx70Be&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6e0df1ebc3dd3040.jpg" group-title="NL┃ NETFLIX",NL┃ The Plastic Detox - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1698163.mkv&play_token=IBW0gxw0Q8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1698163.mkv&play_token=Yu9WbhLa4n&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b4d4350c0a3809cd.jpg" group-title="NL┃ NETFLIX",NL┃ The Truth and Tragedy of Moriah Wilson - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1694910.mkv&play_token=CZLK7rmpBo&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1694910.mkv&play_token=j9mAELexCr&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1d12350e58a7ec08.jpg" group-title="NL┃ NETFLIX",NL┃ feel My Voice [Non abbiam bisogno di parole] - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1694902.mkv&play_token=i6LxphHW4n&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1694902.mkv&play_token=8CJEroJ6nY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5b05ff8b5c423605.jpg" group-title="NL┃ NETFLIX",NL┃ Untold: The Death & Life of Lamar Odom (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690862.mkv&play_token=yRQUs5Lp51&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690862.mkv&play_token=XpVxvcDQ1D&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0f18f024c46e76fb.jpg" group-title="NL┃ NETFLIX",NL┃ The Giant Falls (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690858.mkv&play_token=hzqMYBtjow&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690858.mkv&play_token=68SRke4NAJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f38ec4b2a9838222.jpg" group-title="NL┃ NETFLIX",NL┃ It Takes a Village (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690850.mkv&play_token=ZmomjdtgTR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690850.mkv&play_token=fzluz1AFdp&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/56139034cbd739fc.jpg" group-title="NL┃ NETFLIX",NL┃ Humint (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690849.mkv&play_token=SGg0OZ6mp3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690849.mkv&play_token=8rqRisy8y4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/49294a5f7738d430.jpg" group-title="NL┃ NETFLIX",NL┃ Eat Pray Bark - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690848.mkv&play_token=ACQYEXFjq5&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690848.mkv&play_token=CPm10Ju6VC&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/48903e0fb78267a4.jpg" group-title="NL┃ NETFLIX",NL┃ A Big Bold Beautiful Journey - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690843.mkv&play_token=4DXI5z0wRd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690843.mkv&play_token=omLEoKYRi5&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cc6de77b4ee5c3eb.jpg" group-title="NL┃ NETFLIX",NL┃ 53 domingos - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690842.mkv&play_token=ID1odUQC2d&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1690842.mkv&play_token=0peSliBfiO&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f57a96f4700053d9.jpg" group-title="NL┃ NETFLIX",NL┃ BTS The Comeback Live: ARIRANG - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1688269.mkv&play_token=vbwXHZpdFe&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1688269.mkv&play_token=LtqTG5zL7v&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b13f5e3c4fbe92cd.jpg" group-title="NL┃ NETFLIX",NL┃ BTS: The Return (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1688268.mkv&play_token=fngxIqqzAE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1688268.mkv&play_token=uyoc4li8TE&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b69208d659930b3f.jpg" group-title="NL┃ NETFLIX",NL┃ Peaky Blinders: The Immortal Man - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1682885.mkv&play_token=fPWBwSMUTO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1682885.mkv&play_token=VF1Z3lhwUn&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/61ba4d81b37b65e3.jpg" group-title="NL┃ NETFLIX",NL┃ Made in Korea (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1679497.mkv&play_token=q6nfHm2xkR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1679497.mkv&play_token=VUcrs2tN98&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4c544553e6eec83d.jpg" group-title="NL┃ NETFLIX",NL┃ War Machine - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1672284.mkv&play_token=yR4KrmSvCQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1672284.mkv&play_token=J6idfUjtEa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8e48997bde93b5f5.jpg" group-title="NL┃ NETFLIX",NL┃ Banlieusards 3 - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1671059.mkv&play_token=LqIMOZmXR9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1671059.mkv&play_token=ejFyS8xnrW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a699e11d87d0a381.jpg" group-title="NL┃ NETFLIX",NL┃ Yoh! Bestie - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613999.mkv&play_token=aF3pP9pdP2&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613999.mkv&play_token=LyKufJUqK6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/92241813108c2221.jpg" group-title="NL┃ NETFLIX",NL┃ Queen of Chess (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613990.mkv&play_token=3gaUSkxwjV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1613990.mkv&play_token=ciA0XmljK9&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e06c64cea49be325.jpg" group-title="NL┃ NETFLIX",NL┃ Nachtvlinders - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1608736.mkv&play_token=12eeP6ICB2&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1608736.mkv&play_token=UdVydRQ94a&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2330dc727e5bc83a.jpg" group-title="NL┃ NETFLIX",NL┃ Dhurandhar (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1608727.mkv&play_token=PSJpHlwz5z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1608727.mkv&play_token=Rj8ZDzOtG0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cf8805c83abf70fc.jpg" group-title="NL┃ NETFLIX",NL┃ Tere Ishk Mein [तेरे इश्क़ में]- 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600262.mkv&play_token=HMGVVfLsvK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600262.mkv&play_token=2Onm6oxgUa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b4ada431a8e53ce7.jpg" group-title="NL┃ NETFLIX",NL┃ Skyscraper Live - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600261.mkv&play_token=JDv7Op6SVa&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600261.mkv&play_token=xwDwT3fQF9&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c85248fe300d514e.jpg" group-title="NL┃ NETFLIX",NL┃ Kidnapped: Elizabeth Smart - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595367.mkv&play_token=fpeOSCWmXA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1595367.mkv&play_token=KiqEqtjKRd&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b28c591a2fb6e848.jpg" group-title="NL┃ NETFLIX",NL┃ The Rip (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1576406.mkv&play_token=AsZG79Jtd3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1576406.mkv&play_token=Fx8Qp5uuZF&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e3c1f4eedd39c2dc.jpg" group-title="NL┃ NETFLIX",NL┃ People We Meet on Vacation (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1572062.mkv&play_token=d5fDB7r4JN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1572062.mkv&play_token=3UBWNJOM2I&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f720c908d3f59ef5.jpg" group-title="NL┃ NETFLIX",NL┃ Border Hunters (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1548123.mkv&play_token=AvqCsJr8u2&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1548123.mkv&play_token=pOKXmHagai&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eca51df571e8acc8.jpg" group-title="NL┃ NETFLIX",NL┃ Goodbye June - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1512516.mkv&play_token=JJF2pOZo6Q&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1512516.mkv&play_token=rujzT7MtfU&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/27a0ba0cdca51188.jpg" group-title="NL┃ NETFLIX",NL┃ Voor de meisjes - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1511047.mkv&play_token=hlQmUnidkz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1511047.mkv&play_token=vSMnYpQSP1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2dd66373cb2c86ff.jpg" group-title="NL┃ NETFLIX",NL┃ La viuda negra - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1510086.mkv&play_token=HmBFz96qP8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1510086.mkv&play_token=9C69bwHQ0A&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7390b8e53bb3434d.jpg" group-title="NL┃ NETFLIX",NL┃ La hora de los valientes - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1493942.mkv&play_token=3qAffwa4dq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1493942.mkv&play_token=abaLfjMrqe&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9fb0e05e7c2fe283.jpg" group-title="NL┃ NETFLIX",NL┃ Saiyaara [सैयारा] 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1489972.mkv&play_token=LqU2EoOohC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1489972.mkv&play_token=xzE8qEGK6J&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eefdd96107931d86.jpg" group-title="NL┃ NETFLIX",NL┃ Murder in Monaco - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1489970.mkv&play_token=JVV1EU57wP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1489970.mkv&play_token=rWNfNwPg0v&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d7c029f8394a4306.jpg" group-title="NL┃ NETFLIX",NL┃ 10DANCE - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1489965.mkv&play_token=snaTenYFAd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1489965.mkv&play_token=eCrfmuEUrH&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/951b354797438585.jpg" group-title="NL┃ NETFLIX",NL┃ Wake Up Dead Man: A Knives Out Mystery - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1479964.mkv&play_token=ARNfrsuPRC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1479964.mkv&play_token=ZLy4dRlFbz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/533c9dce67fd4d96.jpg" group-title="NL┃ NETFLIX",NL┃ Christmas Under the Lights - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1479953.mkv&play_token=5TH18WKub9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1479953.mkv&play_token=2IvpgJTqg4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/58c3712157e0e320.jpg" group-title="NL┃ NETFLIX",NL┃ Love and Wine - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1469735.mkv&play_token=N73RI3CPAo&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1469735.mkv&play_token=g67WE9YMc9&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/287411a9090f1997.jpg" group-title="NL┃ NETFLIX",NL┃ La Navidad en sus manos 2 [The Night My Dad Saved Christmas 2]- 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1469428.mkv&play_token=BW0XCOmS9t&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1469428.mkv&play_token=CQRhaaWZux&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c5c1d9d7eeced2c1.jpg" group-title="NL┃ NETFLIX",NL┃ Jay Kelly - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1469416.mkv&play_token=YhgRrmmfXw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1469416.mkv&play_token=ULMHnsdrSl&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bbc689b694864f6e.jpg" group-title="NL┃ NETFLIX",NL┃ Troll 2 - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1464499.mkv&play_token=IC7MJ3JuDh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1464499.mkv&play_token=qrfbE9Bcwg&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/79d044cfde1b4c21.jpg" group-title="NL┃ NETFLIX",NL┃ Jingle Bell Heist - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1458737.mkv&play_token=7KWdMrIUSZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1458737.mkv&play_token=LbK56L746J&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f81f48df60c8f413.jpg" group-title="NL┃ NETFLIX",NL┃ Train Dreams (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1451321.mkv&play_token=SumpxpddD4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1451321.mkv&play_token=9YrThzzUYm&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/88b896fb99c439b3.jpg" group-title="NL┃ NETFLIX",NL┃ ONE SHOT with Ed Sheeran - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1451317.mkv&play_token=RfXhemZDF4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1451317.mkv&play_token=QeQrh5qjkX&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0b562f84113686d3.jpg" group-title="NL┃ NETFLIX",NL┃ Las Locuras [The Follies] (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1448404.mkv&play_token=laH3rUYJRO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1448404.mkv&play_token=3CkJN2L3ql&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9fa8efafc701ea5b.jpg" group-title="NL┃ NETFLIX",NL┃ Champagne Problems - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1446499.mkv&play_token=evqbIOCGy9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1446499.mkv&play_token=qo3xpWuNyR&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2e8c7e23abbd85df.jpg" group-title="NL┃ NETFLIX",NL┃ A Christmas Prince: The Royal Baby - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1446497.mkv&play_token=ZVlJ1hzShC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1446497.mkv&play_token=DVfxq9FT3j&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3f0d1f595c58733c.jpg" group-title="NL┃ NETFLIX",NL┃ Being Eddie
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1437851.mkv&play_token=kT7kIit9cR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1437851.mkv&play_token=RO5yWeI48F&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/01e1db92f2e03482.jpg" group-title="NL┃ NETFLIX",NL┃ Tyler Perry's Finding Joy
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1430270.mkv&play_token=h34spXjajF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1430270.mkv&play_token=GXGPia05qV&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b962a49c8ed9d009.jpg" group-title="NL┃ NETFLIX",NL┃ Mango
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1430260.mkv&play_token=xLwRoQhK7V&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1430260.mkv&play_token=Wg0N5YWfGe&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1d25669ef943e9f2.jpg" group-title="NL┃ NETFLIX",NL┃ The Rats: A Witcher Tale
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1416471.mkv&play_token=oq7uroTLfB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1416471.mkv&play_token=ForXNaX60Z&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/53d9012cdeea31d4.jpg" group-title="NL┃ NETFLIX",NL┃ Ballad of a Small Player
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1416455.mkv&play_token=ZzwiVdmala&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1416455.mkv&play_token=aNU8QwoWNS&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1a2bd3b141e51cc2.jpg" group-title="NL┃ NETFLIX",NL┃ Abadi Nan Jaya
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1402080.mkv&play_token=EwKYHL1FMA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1402080.mkv&play_token=Fv0BC2G2qF&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1680305a89c7e855.jpg" group-title="NL┃ NETFLIX",NL┃ A House of Dynamite
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1402051.mkv&play_token=Ob60cXxb1L&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1402051.mkv&play_token=WYF6jPBcR2&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eab795a2fbdbc703.jpg" group-title="NL┃ NETFLIX",NL┃ Attack 13 [วิญญาณเลขที่ 13]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1394066.mkv&play_token=N0FBjoJ2TX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1394066.mkv&play_token=35WCNd9TsA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/368089e59a641b86.jpg" group-title="NL┃ NETFLIX",NL┃ 27 noches [27 Nights]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386649.mkv&play_token=WA6KxCOnoQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1386649.mkv&play_token=rr5970XNT9&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f00f7b09da4d8320.jpg" group-title="NL┃ NETFLIX",NL┃ Druga Furioza
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1377934.mkv&play_token=Kun4xqSxIU&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1377934.mkv&play_token=J7mmXplLWm&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/27c40de0e2cced81.jpg" group-title="NL┃ NETFLIX",NL┃ The Woman in Cabin 10
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1361154.mkv&play_token=D9Uhx7WNLw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1361154.mkv&play_token=ngkLycyIHN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7630ddaaf5b657ec.jpg" group-title="NL┃ NETFLIX",NL┃ Limpia
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1361151.mkv&play_token=58dE1DfTgA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1361151.mkv&play_token=kPj4SJxIHB&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3a6470018633a2b8.jpg" group-title="NL┃ NETFLIX",NL┃ Caramelo
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1361134.mkv&play_token=hezJGmbLFB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1361134.mkv&play_token=uUR3VaFU6I&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f636ec74c831601a.jpg" group-title="NL┃ NETFLIX",NL┃ A Normal Woman
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1340208.mkv&play_token=NTSiBuH9Ds&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1340208.mkv&play_token=vn23L6UL5D&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8b6ed67c6d0d84f6.jpg" group-title="NL┃ NETFLIX",NL┃ Steve
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1339764.mkv&play_token=pf4ck8Gwa2&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1339764.mkv&play_token=tomuk0ym68&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/54a82588a2246ac3.jpg" group-title="NL┃ NETFLIX",NL┃ Rockstar: DUKI desde el fin del mundo
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1335289.mkv&play_token=vG1qWMliJ7&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1335289.mkv&play_token=0TalNaGpQi&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eb7f35b432e571c1.jpg" group-title="NL┃ NETFLIX",NL┃ Ruth & Boaz
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324548.mkv&play_token=UjfgFxWjrG&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324548.mkv&play_token=ZkYSKGtaDd&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3314420cdeca8d34.jpg" group-title="NL┃ NETFLIX",NL┃ Lover  Stalker  Killer
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324162.mkv&play_token=YIhcoQVUh1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324162.mkv&play_token=EXiEAxyBWt&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1ab0dcbe3e7e2392.jpg" group-title="NL┃ NETFLIX",NL┃ Girl in the Picture
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324158.mkv&play_token=OmsvGwPEEq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324158.mkv&play_token=QnXXwLMNsz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1355be6545fb2016.jpg" group-title="NL┃ NETFLIX",NL┃ French Lover
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324157.mkv&play_token=Z1WfmkS8wx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1324157.mkv&play_token=paglouwq77&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8fafe4773dbfeb46.jpg" group-title="NL┃ NETFLIX",NL┃ She Said Maybe
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317907.mkv&play_token=1ccH2s5eXV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317907.mkv&play_token=e3un41oTI5&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a58da0ea341b65b6.jpg" group-title="NL┃ NETFLIX",NL┃ Same Day with Someone
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1314286.mkv&play_token=zKSuteRdGR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1314286.mkv&play_token=pF21UwtlLh&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f3c681684044bc54.jpg" group-title="NL┃ NETFLIX",NL┃ Uma Advogada Brilhante
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1314278.mkv&play_token=cXO2RleJuJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1314278.mkv&play_token=vrszoYK9me&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6865c5f729f1a8df.jpg" group-title="NL┃ NETFLIX",NL┃ Canelo Álvarez vs. Terence Crawford
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1310890.mkv&play_token=2lh6FaGu23&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1310890.mkv&play_token=WFr9KrG9Hk&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4a2e40320b96c80c.jpg" group-title="NL┃ NETFLIX",NL┃ The Shadow Strays
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1308023.mkv&play_token=mtMdQjScXJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1308023.mkv&play_token=EMeRm3PKJY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4e86e7196c07c45f.jpg" group-title="NL┃ NETFLIX",NL┃ The Wrong Paris
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1304942.mkv&play_token=2WS7DtF7kt&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1304942.mkv&play_token=2s5HPYOn1q&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2bd222bab7f00285.jpg" group-title="NL┃ NETFLIX",NL┃ Inspector Zende
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1291470.mkv&play_token=NROIZ73Wbu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1291470.mkv&play_token=Iln287ZZCc&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/390f79e97ea2e66d.jpg" group-title="NL┃ NETFLIX",NL┃ Unknown Number: The High School Catfish
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1280990.mkv&play_token=pKUOBIAXAb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1280990.mkv&play_token=ExmdRkPMvJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/108736063402fc72.jpg" group-title="NL┃ NETFLIX",NL┃ The Thursday Murder Club
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1277829.mkv&play_token=3oVXblgA0o&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1277829.mkv&play_token=Cq7OiE5rBr&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/248987ee0399b0cd.jpg" group-title="NL┃ NETFLIX",NL┃ The Art of Racing in the Rain
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1276806.mkv&play_token=yV8pRRTjMf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1276806.mkv&play_token=6GNzvUw2pf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/819afdf23b6ee0d6.jpg" group-title="NL┃ NETFLIX",NL┃ Ogni maledetto Fantacalcio [Fantasy Football Ruined Our Lives]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1276730.mkv&play_token=tsUk11LQps&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1276730.mkv&play_token=jp36OupfaB&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/278a1e506507f335.jpg" group-title="NL┃ NETFLIX",NL┃ Metruk Adam [Abandoned Man]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1276728.mkv&play_token=7Qo0HLC8Xt&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1276728.mkv&play_token=tKn2JR9dmJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6882b7d76c40be2f.jpg" group-title="NL┃ NETFLIX",NL┃ Planeta Singli: Het eiland [Planet Single- Greek Adventure]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1275908.mkv&play_token=Ld7DhI8F7X&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1275908.mkv&play_token=2mT5QTDYp6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fb80aa45be89d082.jpg" group-title="NL┃ NETFLIX",NL┃ Christopher - A Beautiful Real Life
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1275904.mkv&play_token=IbBYHrpW06&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1275904.mkv&play_token=OMaKJmZcKp&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6de841d4b27c76a5.jpg" group-title="NL┃ NETFLIX",NL┃ The Truth About Jussie Smollett?
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1272526.mkv&play_token=r0WwNHzOBf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1272526.mkv&play_token=CdO8LxIy87&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e1b1278d5cba17c5.jpg" group-title="NL┃ NETFLIX",NL┃ Gold Rush Gang
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1272520.mkv&play_token=VuoAOFzn5d&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1272520.mkv&play_token=vOCC71ftWa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/885fad1fa03e8d69.jpg" group-title="NL┃ NETFLIX",NL┃ One Hit Wonder
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1269781.mkv&play_token=Yg1sCNgQyr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1269781.mkv&play_token=59Wx7KcjzV&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6c42d2fb3f836870.jpg" group-title="NL┃ NETFLIX",NL┃ Fall for Me
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1268286.mkv&play_token=Ls7kRYHJNJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1268286.mkv&play_token=GlW5fXtYce&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e10755b8ae132e96.jpg" group-title="NL┃ NETFLIX",NL┃ Night Always Comes
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1261229.mkv&play_token=VtjNJRthjy&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1261229.mkv&play_token=52XnIARoJc&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5ac01f6bb0cc1438.jpg" group-title="NL┃ NETFLIX",NL┃ Stolen: Heist of the Century
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1260097.mkv&play_token=9mWBXEO59Y&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1260097.mkv&play_token=2k9fObnnop&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6a9439156a6f12f7.jpg" group-title="NL┃ NETFLIX",NL┃ Oho Enthan Baby
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256143.mkv&play_token=znaSv93ghr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1256143.mkv&play_token=0A0qLPy3wm&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b82e64c31aee76a0.jpg" group-title="NL┃ NETFLIX",NL┃ My Oxford Year
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1254094.mkv&play_token=TnSr0fgovQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1254094.mkv&play_token=vrRwxtrsE2&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/70da6b5c0dd8a895.jpg" group-title="NL┃ NETFLIX",NL┃ AEW Dynamite 2025-08-06
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1254088.mkv&play_token=Bu2kF9UaIP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1254088.mkv&play_token=U3XzYAMzP6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e26d349f993be528.jpg" group-title="NL┃ NETFLIX",NL┃ Sen Yaşamaya Bak
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1244022.mkv&play_token=PPwbImuZ5J&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1244022.mkv&play_token=KXQsuBoQGB&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4501af4fefcd4c9f.jpg" group-title="NL┃ NETFLIX",NL┃ May the Devil Take You
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1242116.mkv&play_token=4YvS3MqOiI&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1242116.mkv&play_token=BpH8hiHvvo&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f5593158a34b96c5.jpg" group-title="NL┃ NETFLIX",NL┃ Wall to Wall
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1238326.mkv&play_token=ugLm7rLkuq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1238326.mkv&play_token=mdpgVtwLLK&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d4406b67a0a2f333.jpg" group-title="NL┃ NETFLIX",NL┃ Trainwreck: Balloon Boy
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237748.mkv&play_token=ZGwqYR3y6e&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1237748.mkv&play_token=J7WKH8fIZN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4a347d880cb98062.jpg" group-title="NL┃ NETFLIX",NL┃ Madea's Destination Wedding
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1231763.mkv&play_token=gZS1FQ6csD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1231763.mkv&play_token=2LocTmg37y&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ad3fcbefc39cad0d.jpg" group-title="NL┃ NETFLIX",NL┃ Brick
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1231762.mkv&play_token=Z4wMN2y3by&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1231762.mkv&play_token=28S0kAM5Go&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8b9b9b47959dfe5f.jpg" group-title="NL┃ NETFLIX",NL┃ Bad Boa's
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1231761.mkv&play_token=96dJIexUS4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1231761.mkv&play_token=6HG8FdOY3N&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e4d842cf8fa99413.jpg" group-title="NL┃ NETFLIX",NL┃ Ziam
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1229064.mkv&play_token=v5Lq5Qh3CJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1229064.mkv&play_token=4FuLPaAlhZ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2d04e40a9e002704.jpg" group-title="NL┃ NETFLIX",NL┃ Trainwreck: The Real Project X
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1229062.mkv&play_token=Ik4APXJHAr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1229062.mkv&play_token=8NopNsAL2i&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d6566a7a7cef1fe8.jpg" group-title="NL┃ NETFLIX",NL┃ Crew
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224121.mkv&play_token=7G3lJ2iPov&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224121.mkv&play_token=xliIw0oPNn&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2a352a93db5e4636.jpg" group-title="NL┃ NETFLIX",NL┃ Countdown: Taylor vs. Serrano
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224120.mkv&play_token=addBJ9Wlgo&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224120.mkv&play_token=pprCfD2sRp&type=movie
 #EXTINF:-1 tvg-logo="https://i0.wp.com/www.ewrestlingnews.com/wp-content/uploads/2025/07/card-so-far-for-aew-dynamite-300-tonight-in-ontario-v0-179tg44ohhaf1.webp?resize=696%2C628&quality=50&ssl=1" group-title="NL┃ NETFLIX",NL┃ AEW Dynamite 2025 07 02
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224118.mkv&play_token=TjsgJykKoY&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1224118.mkv&play_token=CZErm3XxrJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/53c8e6010adb811f.jpg" group-title="NL┃ NETFLIX",NL┃ Trainwreck: The Cult of American Apparel
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1222309.mkv&play_token=ooDv80WH5e&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1222309.mkv&play_token=OSDjOOZooz&type=movie
 #EXTINF:-1 tvg-logo="https://aiptcomics.com/wp-content/uploads/2025/06/GuVqUC4bEAAcP8A.jpeg" group-title="NL┃ NETFLIX",NL┃ AEW Collision 2025-06-26
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1222294.mp4&play_token=ukpviHCjLd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1222294.mp4&play_token=maRFtq5Kxs&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2fb2248536458ed6.jpg" group-title="NL┃ NETFLIX",NL┃ Trainwreck: The Astroworld Tragedy
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1216909.mkv&play_token=JZJuVTe6f9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1216909.mkv&play_token=5dEcXh0Uno&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1d37d2aa67e78b0c.jpg" group-title="NL┃ NETFLIX",NL┃ Trainwreck: Poop Cruise
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1216908.mkv&play_token=HV7gpGqFHc&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1216908.mkv&play_token=e57nNSoKjM&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2c83bd18b9c37560.jpg" group-title="NL┃ NETFLIX",NL┃ Trainwreck: Mayor of Mayhem
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1216907.mkv&play_token=aG2vO0RnPf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1216907.mkv&play_token=LTJ8Ivoe8S&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d25556b7c3653be4.jpg" group-title="NL┃ NETFLIX",NL┃ AEW Dynamite 2025-06-25
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1216904.mkv&play_token=9jQwgrAcxz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1216904.mkv&play_token=6yS2TOstA0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/46d5532366845013.jpg" group-title="NL┃ NETFLIX",NL┃ Semi-Soeter
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1209565.mkv&play_token=cqWG2vyQ9Z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1209565.mkv&play_token=R6fYMPXCpw&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/06c27c11fd3b8148.jpg" group-title="NL┃ NETFLIX",NL┃ Green Bones
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1209552.mkv&play_token=oWeSYcq5YJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1209552.mkv&play_token=a8qnavhDzn&type=movie
 #EXTINF:-1 tvg-logo="https://aiptcomics.com/wp-content/uploads/2025/06/20250425_SD_Match_Cena_16x9_Tonight-47b10061adc304266abbee31a83b10b6.jpg" group-title="NL┃ NETFLIX",NL┃ WWE SmackDown 2025-06-13
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1203619.mkv&play_token=YqfZZ5GHbY&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1203619.mkv&play_token=Gd6LZ3mGWe&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2f748520de6d4e1e.jpg" group-title="NL┃ NETFLIX",NL┃ Jandino: Hoe Dan Ook
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1203616.mkv&play_token=5CEwhK6xoM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1203616.mkv&play_token=3BDGLorAJ7&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/593dfe5b0a057184.jpg" group-title="NL┃ NETFLIX",NL┃ Ultras
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1203240.mkv&play_token=i5ca5JuY9e&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1203240.mkv&play_token=a6T6fRyzjD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ce682d72b87a3adf.jpg" group-title="NL┃ NETFLIX",NL┃ K.O
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1198031.mkv&play_token=rhJZnKl6cc&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1198031.mkv&play_token=hy0EYRuS75&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/af9e2d5360538316.jpg" group-title="NL┃ NETFLIX",NL┃ Corazón delator [The Heart Knows]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191519.mkv&play_token=LWppVZS9Ar&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1191519.mkv&play_token=vMzq3iFFHK&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c049a0df7651ba58.jpg" group-title="NL┃ NETFLIX",NL┃ Brabançonne
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1190675.mkv&play_token=QIw3OiVSUz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1190675.mkv&play_token=lBt9s7yjZ7&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/923960789e234aae.jpg" group-title="NL┃ NETFLIX",NL┃ A Widow's Game
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1190673.mkv&play_token=pn2doTJKGn&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1190673.mkv&play_token=FynwPOuYfN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7c489acb2d7e4a0a.jpg" group-title="NL┃ NETFLIX",NL┃ Sikandar
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1185331.mkv&play_token=6gzgJ6Cysq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1185331.mkv&play_token=TVqwlFcBlC&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4a9386c58728ecd0.jpg" group-title="NL┃ NETFLIX",NL┃ Alles op Tafel
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1184438.mkv&play_token=xU9T59j127&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1184438.mkv&play_token=khs88KbqvQ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8df7c5beebcecf85.jpg" group-title="NL┃ NETFLIX",NL┃ Suzan & Freek: Tussen Jou en Mij
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183211.mkv&play_token=gW5kXiJCkr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183211.mkv&play_token=6qCm8rfaxI&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/093c274c78bff531.jpg" group-title="NL┃ NETFLIX",NL┃ Fear Street: Prom Queen
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183201.mkv&play_token=LsWycDEsNW&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1183201.mkv&play_token=kqZcXMnCzD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8fd8f75ebccb6f2d.jpg" group-title="NL┃ NETFLIX",NL┃ The Old Guard
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1182307.mkv&play_token=ie3CSRFRSD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1182307.mkv&play_token=u5vdMvi4Gv&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cd323155cdd312c6.jpg" group-title="NL┃ NETFLIX",Armand - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170286.mkv&play_token=rqW0vUXyiQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170286.mkv&play_token=Kg1BPKK1oB&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ce15a29b8b3b03a0.jpg" group-title="NL┃ NETFLIX",NL┃ Nonnas
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1167133.mkv&play_token=1It4SEiPyB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1167133.mkv&play_token=FZlcJRQTIj&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/777577fb2c2bde7c.jpg" group-title="NL┃ NETFLIX",NL┃ Campamento con mamá [Camp crasher]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1167129.mkv&play_token=FMZNPqyEXl&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1167129.mkv&play_token=qpYiWxTYhX&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/98e8c114f4c61ed8.jpg" group-title="NL┃ NETFLIX",NL┃ Mala influencia
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1167127.mkv&play_token=Row9FppymS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1167127.mkv&play_token=DGzE4u0UMi&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e5369a4e892eb4b9.jpg" group-title="NL┃ NETFLIX",NL┃ Moorddossier Holleeder
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1164162.mkv&play_token=2knN4heQPm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1164162.mkv&play_token=GiXHpSVK0a&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/00aaad770bebeba7.jpg" group-title="NL┃ NETFLIX",NL┃ Balle perdue 3 [Last Bullet]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1164161.mkv&play_token=Vwhs8aDth0&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1164161.mkv&play_token=t5Df6ag1JD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/729d27c179def41d.jpg" group-title="NL┃ NETFLIX",NL┃ Karol G: Mañana fue muy bonito
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1164160.mkv&play_token=YYFlJYWZFY&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1164160.mkv&play_token=l2qWhnnQyF&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eea5171d83ba4e14.jpg" group-title="NL┃ NETFLIX",NL┃ Untold: Shooting Guards
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1163116.mkv&play_token=oLJR4pYsf0&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1163116.mkv&play_token=XesaUgv31Z&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f0fd910aad85e1b8.jpg" group-title="NL┃ NETFLIX",NL┃ Bullet Train Explosion
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161791.mkv&play_token=aeNQzr67Am&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1161791.mkv&play_token=S6mKh0Sp5g&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aBGsAVaeFhcKmLLvf6JGgjXKtz5.jpg" group-title="NL┃ NETFLIX",NL┃ La más fan [The Biggest Fan]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1158563.mkv&play_token=PNZpISIw9k&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1158563.mkv&play_token=DD9ErstFFE&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/89daff0714a5a5ed.jpg" group-title="NL┃ NETFLIX",NL┃ Exterritorial
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1157456.mkv&play_token=g80kePFhAq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1157456.mkv&play_token=DYBAmL2Kh2&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7137c93a7ba761a1.jpg" group-title="NL┃ NETFLIX",NL┃ Windfall
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1154001.mkv&play_token=GMdxCn3EiN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1154001.mkv&play_token=C70ObWpnlO&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/59531ba880dc0116.jpg" group-title="NL┃ NETFLIX",NL┃ (MAD)² [Mad Square]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153448.mkv&play_token=fbdSztEn2N&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153448.mkv&play_token=pLLWw6JXDt&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ffa60b20e483d1b1.jpg" group-title="NL┃ NETFLIX",NL┃ The Jewel Thief
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153228.mkv&play_token=g1sunj0QQb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1153228.mkv&play_token=b2INYVvbvb&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/33445aa136667578.jpg" group-title="NL┃ NETFLIX",NL┃ iHostage
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1147409.mkv&play_token=4ncqKV4nUt&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1147409.mkv&play_token=TJ4E7qxXSb&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8377715b35c88b2f.jpg" group-title="NL┃ NETFLIX",NL┃ Meet the Khumalos
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141367.mkv&play_token=TBO6FLahfo&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141367.mkv&play_token=esRYbNPLBW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/293eba392fdfdd1d.jpg" group-title="NL┃ NETFLIX",NL┃ Cinta Tak Seindah Drama Korea
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141366.mkv&play_token=rwdVtDg5Oj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141366.mkv&play_token=sKY6GYIo69&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/82cf49f549429bb0.jpg" group-title="NL┃ NETFLIX",NL┃ Frozen Hot Boys
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141365.mkv&play_token=Ty64H2bckZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1141365.mkv&play_token=cmZuGAx5n6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3f11cdd320bad1bd.jpg" group-title="NL┃ NETFLIX",NL┃ Test
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121769.mkv&play_token=trRNlWHFW4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121769.mkv&play_token=AU60Aav98k&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8107c40d1b566d29.jpg" group-title="NL┃ NETFLIX",NL┃ Setetes Embun Cinta Niyala
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1117253.mkv&play_token=u87WbO2Xlq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1117253.mkv&play_token=aXTHcvUrnf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c2d5dc955c570b7e.jpg" group-title="NL┃ NETFLIX",NL┃ Con Mum
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1116017.mkv&play_token=xQpbcWuSPU&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1116017.mkv&play_token=SQuMuj9sEm&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/50dca2ac83ab9eae.jpg" group-title="NL┃ NETFLIX",NL┃ The Life List
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1115264.mkv&play_token=utWuNm3AmZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1115264.mkv&play_token=s6K8KCxRHO&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b4d0d9da64fadc42.jpg" group-title="NL┃ NETFLIX",NL┃ Chelsea Handler: The Feeling
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1114077.mkv&play_token=hX1QKiCkMS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1114077.mkv&play_token=8ECIOwLg9U&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f9db180da48f7a75.jpg" group-title="NL┃ NETFLIX",NL┃ Revelations
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1111492.mkv&play_token=r2f1YprOss&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1111492.mkv&play_token=ynv0h6Uurd&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/38e31ea16724323c.jpg" group-title="NL┃ NETFLIX",NL┃ The Twister: Caught in the Storm
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1110136.mkv&play_token=hCBHNSI2bL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1110136.mkv&play_token=Wm7Vl73WWG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/646313697ed679f5.jpg" group-title="NL┃ NETFLIX",NL┃ The Electric State
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1105359.mkv&play_token=ftmgCobqzR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aa25319e272c1fd2.jpg" group-title="NL┃ NETFLIX",NL┃ Sosyal Climbers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1104461.mkv&play_token=SLxSemJXRA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e0cceac16ea33689.jpg" group-title="NL┃ NETFLIX",NL┃ Guilty Pleasure
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1103097.mkv&play_token=Y4FtDctRhW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fdfe0fa793ee4a54.jpg" group-title="NL┃ NETFLIX",NL┃ Nadaaniyan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1098001.mkv&play_token=yOaoZKZiFw&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/12fa85357f721d4b.jpg" group-title="NL┃ NETFLIX",NL┃ Thandel
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1097997.mkv&play_token=Nn8EWeqMe7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f785cc3c2d26290e.jpg" group-title="NL┃ NETFLIX",NL┃ Contraataque
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1097984.mkv&play_token=QZiIvELNIF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/77e5fd9e52d268b3.jpg" group-title="NL┃ NETFLIX",NL┃ Šalša
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1096174.mkv&play_token=XOWt6vMPn5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dd8aaff2d5fa313a.jpg" group-title="NL┃ NETFLIX",NL┃ Brahms: The Boy II
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1096158.mkv&play_token=2LHDmJpnMz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/746a5fe2e41cd086.jpg" group-title="NL┃ NETFLIX",NL┃ Bastion 36
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1092347.mkv&play_token=Jxx5UGs4L9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f774ff42fd3c5792.jpg" group-title="NL┃ NETFLIX",NL┃ På villspor [The Wrong Track]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1091221.mkv&play_token=LahDEYQfX1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/022aaac92e655534.jpg" group-title="NL┃ NETFLIX",NL┃ Demon City
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1091213.mkv&play_token=N1jexLcXP6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0385e50ca343ca29.jpg" group-title="NL┃ NETFLIX",NL┃ Sult
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1091206.mkv&play_token=7epQDDlpEi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2ffce6e1bcf0bf67.jpg" group-title="NL┃ NETFLIX",NL┃ The 31st Annual Screen Actors Guild Awards
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1089477.mkv&play_token=Vg4VbmvEyY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/98e35db4085bbdb9.jpg" group-title="NL┃ NETFLIX",NL┃ Scissors
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1089456.mkv&play_token=VtWSqXwUGe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c9a16e9c9afbce68.jpg" group-title="NL┃ NETFLIX",NL┃ I the Executioner
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1089439.mkv&play_token=5Ufg3RPTQQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f1e7954aaa61d376.jpg" group-title="NL┃ NETFLIX",NL┃ The Witcher: Sirens of the Deep
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055655.mkv&play_token=kYpTSFUzgX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9da0e187d372d3c0.jpg" group-title="NL┃ NETFLIX",NL┃ The Most Beautiful Girl in The World
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055653.mkv&play_token=2KftVjylg7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cfb07574b87945aa.jpg" group-title="NL┃ NETFLIX",NL┃ La Dolce Villa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055642.mkv&play_token=oSROGDniw5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6aa1dc9da428cefd.jpg" group-title="NL┃ NETFLIX",NL┃ Death Before the Wedding
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1055636.mkv&play_token=79q4YVMG3W&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0cd41b95ff0f8a79.jpg" group-title="NL┃ NETFLIX",NL┃ Lune de miel avec ma mère [Honeymoon Crasher]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1051448.mkv&play_token=sW4IfZK75z&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/84d6a07c02702d80.jpg" group-title="NL┃ NETFLIX",NL┃ Kuyang: Sekutu Iblis Yang Selalu Mengintai
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1045715.mkv&play_token=uxPmGptkdJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/329047216e866147.jpg" group-title="NL┃ NETFLIX",NL┃ Death Whisperer 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1045714.mp4&play_token=0CYyPIGJZe&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/39a6b59c3fc30104.jpg" group-title="NL┃ NETFLIX",NL┃ Kinda Pregnant
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1039897.mkv&play_token=DOUgE9CTcV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/102f2563e8b9fc27.jpg" group-title="NL┃ NETFLIX",NL┃ Bogotá: City of the Lost
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1039894.mkv&play_token=GJTrpPy3zS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e8c61df19617c176.jpg" group-title="NL┃ NETFLIX",NL┃ Los dos hemisferios de Lucca
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1033992.mkv&play_token=hoeMOkeTFr&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/27798acd8beed7ee.jpg" group-title="NL┃ NETFLIX",NL┃ Avicii Im Tim
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1027099.mkv&play_token=3bGrn6hXHk&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e9b8abf7cc9f5880.jpg" group-title="NL┃ NETFLIX",NL┃ The Sand Castle
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1025900.mkv&play_token=N2kJqC4M9K&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0d44a6b9b5fb6e8d.jpg" group-title="NL┃ NETFLIX",NL┃ Back in Action
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1018994.mkv&play_token=kN7DK9ABPH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9d753fbe0f822519.jpg" group-title="NL┃ NETFLIX",NL┃ Bank of Dave 2: The Loan Ranger
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1014224.mkv&play_token=7VLLfACW1X&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fdfcf2204a15f402.jpg" group-title="NL┃ NETFLIX",NL┃ Ad Vitam
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1007302.mkv&play_token=RfS96WdzQM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c909a09b98e6db76.jpg" group-title="NL┃ NETFLIX",NL┃ The Other Guys
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1005416.mkv&play_token=yCEgyfJfbd&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a268559d1c988ff6.jpg" group-title="NL┃ NETFLIX",NL┃ Umjolo: My Beginning  My End!
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1004552.mkv&play_token=nzRDeC1iyK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9e685cc3b20ec471.jpg" group-title="NL┃ NETFLIX",NL┃ Don't Die: The Man Who Wants to Live Forever
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1002345.mkv&play_token=gFaPHdks5l&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9456d8cf99db37f9.jpg" group-title="NL┃ NETFLIX",NL┃ Cunk on Life
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1002344.mkv&play_token=Awv87PAJIE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f2ccf638f5298284.jpg" group-title="NL┃ NETFLIX",NL┃ Nr. 24
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1002340.mkv&play_token=bpmaYEomvn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/009eea9abac58909.jpg" group-title="NL┃ NETFLIX",NL┃ Mica è Colpa Mia
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1001186.mkv&play_token=mSPzvu8oPJ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bebdb1ec1cd0c70b.jpg" group-title="NL┃ NETFLIX",NL┃ Michelle Buteau: A Buteau-ful Mind at Radio City Music Hall
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1001172.mkv&play_token=RdA1oo6o32&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e613a1eb26b2860a.jpg" group-title="NL┃ NETFLIX",NL┃ Avicii – My Last Show
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1001156.mkv&play_token=DTw4QkQXRP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9c7196c0a2104015.jpg" group-title="NL┃ NETFLIX",NL┃ Beyoncé Bowl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=997662.mkv&play_token=tTGWx0ph35&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3e20db2aa774dd5e.jpg" group-title="NL┃ NETFLIX",NL┃ Hotel Bitcoin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=995537.mkv&play_token=7sEdGQk9tb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/16d41d08ba17ef5d.jpg" group-title="NL┃ NETFLIX",NL┃ Death Note
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=992221.mkv&play_token=bw4zTfHx2u&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/97cc610e099f74c3.jpg" group-title="NL┃ NETFLIX",NL┃ The Six Triple Eight
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=991726.mkv&play_token=BQgBrCp4Vl&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8184f1230aea1585.jpg" group-title="NL┃ NETFLIX",NL┃ Khel Khel Mein
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=991718.mkv&play_token=RjUzP7HszY&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/41f1a75728a27893.jpg" group-title="NL┃ NETFLIX",NL┃ Ferry
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=990671.mkv&play_token=Hhxw08UpON&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/beed3f9eb2279a19.jpg" group-title="NL┃ NETFLIX",NL┃ Ferry 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=990670.mkv&play_token=5GtE6I93ye&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8e6184cf0943afbe.jpg" group-title="NL┃ NETFLIX",NL┃ Ronny Chieng: Love to Hate It
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=989977.mkv&play_token=x8EK64mz0G&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3cb573832912f54b.jpg" group-title="NL┃ NETFLIX",NL┃ Disaster Holiday
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=985660.mkv&play_token=s7xa8jmlcz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c0579a79b0bcda1e.jpg" group-title="NL┃ NETFLIX",NL┃ Carry-On
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=985654.mkv&play_token=aZ0bT5KS4k&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/869a17b6b0fdc235.jpg" group-title="NL┃ NETFLIX",NL┃ Thangalaan
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983619.mkv&play_token=29jesLh5DO&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0d29c9f3f648211f.jpg" group-title="NL┃ NETFLIX",NL┃ Jamie Foxx: What Had Happened Was...
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=983615.mkv&play_token=vdvD1aOrMy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7177afa65a0c3d9b.jpg" group-title="NL┃ NETFLIX",NL┃ A Nonsense Christmas with Sabrina Carpenter
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=981732.mkv&play_token=RgHJmDEIcq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a7ba9e100a05a68f.jpg" group-title="NL┃ NETFLIX",NL┃ Sint En De Leeuw 2024
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=980934.mkv&play_token=C71rq8iv4a&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b6bfbd4edab6a582.jpg" group-title="NL┃ NETFLIX",NL┃ Il treno dei bambini
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=978305.mkv&play_token=EBu11myMtz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bbe3245b15eb4afe.jpg" group-title="NL┃ NETFLIX",NL┃ The Blue Drum
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=978304.mkv&play_token=NOB9D830qv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e527fd9ecac7cde7.jpg" group-title="NL┃ NETFLIX",NL┃ Princesa Adormecida
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=978301.mkv&play_token=sFkvjwJlNg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4316409ad2ac9d04.jpg" group-title="NL┃ NETFLIX",NL┃ De Club Van Sinterklaas Een Magische Winterwens Theater Show
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=978277.mkv&play_token=oRskQRqau8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4a3d796b08149df6.jpg" group-title="NL┃ NETFLIX",NL┃ Queenie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=978275.mkv&play_token=6F3X8Mrtlp&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/77e881d13684fe43.jpg" group-title="NL┃ NETFLIX",NL┃ En del av dig
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=970072.mkv&play_token=967Ax8AJoy&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bf473222fff10fc1.jpg" group-title="NL┃ NETFLIX",NL┃ 'Twas the Text Before Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=970063.mkv&play_token=UyTfyJb7eg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/79c5f61edb0d1fe0.jpg" group-title="NL┃ NETFLIX",NL┃ The Snow Sisters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=965926.mkv&play_token=04jAU2NJEB&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ecd2f4bc40a6d194.jpg" group-title="NL┃ NETFLIX",NL┃ Paris Christmas Waltz
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=965901.mkv&play_token=9pyiMI87fT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1d19e5622f55d340.jpg" group-title="NL┃ NETFLIX",NL┃ JOY - The Birth of IVF
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=962025.mkv&play_token=8D0JreZ762&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8764c93603a92466.jpg" group-title="NL┃ NETFLIX",NL┃ Takluk: Lahad Datu
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=960817.mkv&play_token=OSu0rdI5aP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4c38889eaf66597a.jpg" group-title="NL┃ NETFLIX",NL┃ The Piano Lesson
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=957017.mkv&play_token=1NQ7f983PX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1842735fda8b5e79.jpg" group-title="NL┃ NETFLIX",NL┃ Bytte bytte baby
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=957013.mkv&play_token=DljWWnlb8o&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c8b8f8ee39216ead.jpg" group-title="NL┃ NETFLIX",NL┃ The Monday Night War - WWE Raw vs. WCW Nitro 18-11-2024
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=956317.mkv&play_token=Ru1I81Ug4j&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4204808de6f28176.jpg" group-title="NL┃ NETFLIX",NL┃ The Merry Gentlemen
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=956316.mkv&play_token=HQvItCvfPA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/96cd051054b917b6.jpg" group-title="NL┃ NETFLIX",NL┃ GTMAX
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=956310.mkv&play_token=eGIY2aae10&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/408a3c9c89cbbe83.jpg" group-title="NL┃ NETFLIX",NL┃ Emilia Pérez
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=950005.mkv&play_token=QQMpHMbkgP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5b9c3b54a2926eb9.jpg" group-title="NL┃ NETFLIX",NL┃ Return of the King: The Fall and Rise of Elvis Presley
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=948759.mkv&play_token=4b8OnKtT1u&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/26b1e8236c169473.jpg" group-title="NL┃ NETFLIX",NL┃ Hot Frosty
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=948606.mkv&play_token=gEKbxr9DC1&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/435134df429a9375.jpg" group-title="NL┃ NETFLIX",NL┃ İyi Adamın 10 Günü
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=943521.mkv&play_token=0IQyhxrdh7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7e3a48351d29d811.jpg" group-title="NL┃ NETFLIX",NL┃ Umjolo: The Gone Girl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=943519.mkv&play_token=MWxFWe1FzX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8083e522498fea4b.jpg" group-title="NL┃ NETFLIX",NL┃ Kötü Adamın 10 Günü
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=943515.mkv&play_token=l7aK9IVcSG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/00841652cd628f6a.jpg" group-title="NL┃ NETFLIX",NL┃ Ehrengard: Forførelsens kunst
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=943514.mkv&play_token=4L6My73UWs&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/da049dea315553c3.jpg" group-title="NL┃ NETFLIX",NL┃ Meraklı Adamın 10 Günü
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=943510.mkv&play_token=KLa1cFDY33&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9cee65a354eb084b.jpg" group-title="NL┃ NETFLIX",NL┃ Meet Me Next Christmas
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=937697.mkv&play_token=3jJ3uBHa5E&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/33952f7bc6d13d24.jpg" group-title="NL┃ NETFLIX",NL┃ Sting
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=935868.mkv&play_token=tXjndd4a6v&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7950b32c628cc0e3.jpg" group-title="NL┃ NETFLIX",NL┃ It's All Over The Kiss That Changed Spanish Football [#SeAcabó: Diario de las campeonas]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=935867.mkv&play_token=6EYM7cbd5e&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/456c5be4efaa2d5f.jpg" group-title="NL┃ NETFLIX",NL┃ Family Pack [Loups-Garous]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=935866.mkv&play_token=csLMuTRR6H&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b487c00923da32fb.jpg" group-title="NL┃ NETFLIX",NL┃ Släpp taget [Let Go]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=933760.mkv&play_token=I3cQB8zDB5&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/44b02c33d736a2e1.jpg" group-title="NL┃ NETFLIX",NL┃ Do Patti
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=931919.mkv&play_token=QgSo1usa2Z&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2a3386d9010d998f.jpg" group-title="NL┃ NETFLIX",NL┃ Kingdom Uncovered Inside Saudi Arabia
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=931194.mkv&play_token=1s0cOLjgmN&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d0ce6b31bcb3170b.jpg" group-title="NL┃ NETFLIX",NL┃ Tom Papa: Home Free
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=930936.mkv&play_token=r6SLgu9YHI&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a8199223e4d4932d.jpg" group-title="NL┃ NETFLIX",NL┃ Time Cut
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=930935.mkv&play_token=w8HdDmkcZ2&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a236ba673514e1c0.jpg" group-title="NL┃ NETFLIX",NL┃ Olivia Rodrigo: GUTS World Tour
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=930926.mkv&play_token=UiarSLghxF&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f6cf36714caabc8d.jpg" group-title="NL┃ NETFLIX",NL┃ Martha
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=930923.mkv&play_token=KrSBAsDgoz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6d7da2bc3c9fcc1c.jpg" group-title="NL┃ NETFLIX",NL┃ The Remarkable Life of Ibelin
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=928892.mkv&play_token=YllYAOImrW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4ab7b92a2bba9e84.jpg" group-title="NL┃ NETFLIX",NL┃ Hijack ’93
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=928888.mkv&play_token=Fx74Hi1MSv&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/799769d0cbe75d02.jpg" group-title="NL┃ NETFLIX",NL┃ Don't Move
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=927820.mkv&play_token=bdisUdaJtK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8459f90f4cd1b6d4.jpg" group-title="NL┃ NETFLIX",NL┃ Loups-Garous
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=926794.mkv&play_token=K38CYPA94F&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/031be9ce9151a9fa.jpg" group-title="NL┃ NETFLIX",NL┃ The Turnaround
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=923675.mkv&play_token=GxJZmLuay7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/08117912f556e530.jpg" group-title="NL┃ NETFLIX",NL┃ Woman of the Hour
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=921248.mkv&play_token=X8uX57yTIf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/998d2b766dd9fdd3.jpg" group-title="NL┃ NETFLIX",NL┃ El hombre que amaba los platos voladores [The Man Who Loved UFOs]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=921247.mkv&play_token=H1v0WXL0nf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/36806039cc32fdca.jpg" group-title="NL┃ NETFLIX",NL┃ Happiness Is
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=921243.mkv&play_token=dhfxNZH64v&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/21afe450c8ec188c.jpg" group-title="NL┃ NETFLIX",NL┃ Gouden Televizier Ring Gala 2024
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=921242.mkv&play_token=5g6G1nt4JM&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/df612e19ee8d8360.jpg" group-title="NL┃ NETFLIX",NL┃ Sing: Thriller
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=919353.mkv&play_token=CZ6m6EBFIt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/99750f8baf7140f7.jpg" group-title="NL┃ NETFLIX",NL┃ Lonely Planet
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=915089.mkv&play_token=jg2T8WSaTa&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2dc5664e7d2ddf57.jpg" group-title="NL┃ NETFLIX",NL┃ The Menendez Brothers
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=911174.mkv&play_token=93nblVboym&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/59f97b5b7ba22b1b.jpg" group-title="NL┃ NETFLIX",NL┃ El hoyo 2
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=909675.mkv&play_token=TZe9DuQZMZ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/412b1aa8168bcd25.jpg" group-title="NL┃ NETFLIX",NL┃ It's What's Inside
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=909674.mkv&play_token=m59SiME5BD&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cf95f5c2ff711f77.jpg" group-title="NL┃ NETFLIX",NL┃ Ctrl
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=909672.mkv&play_token=8OYNiudD6f&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0f465dd6410a6522.jpg" group-title="NL┃ NETFLIX",NL┃ Strul
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=909217.mkv&play_token=lItbBwSdUV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b6a1a4e9fdd4c2a6.jpg" group-title="NL┃ NETFLIX",NL┃ Miss Peregrine's Home for Peculiar Children
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=907157.mkv&play_token=jqZFlnfFF2&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/95856486e490a47a.jpg" group-title="NL┃ NETFLIX",NL┃ Rez Ball
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=904583.mkv&play_token=ByhQ9dOa7S&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a823b5cee6b6f625.jpg" group-title="NL┃ NETFLIX",NL┃ Will & Harper
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=904463.mkv&play_token=2ArUoHlKDS&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cdf2af748c82abef.jpg" group-title="NL┃ NETFLIX",NL┃ Bangkok Breaking: Heaven and Hell
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=904454.mkv&play_token=6R4iS3uRcT&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c86a814c6ceb71f2.jpg" group-title="NL┃ NETFLIX",NL┃ Tam Bir Centilmen [A True Gentleman]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=902027.mkv&play_token=7YpODVZsBW&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/54a1c80da5f17f9c.jpg" group-title="NL┃ NETFLIX",NL┃ Jailbreak: Love on the Run
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=901005.mkv&play_token=7o23LNWCHo&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9b21bdff0064701b.jpg" group-title="NL┃ NETFLIX",NL┃ Rozwodnicy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=901003.mkv&play_token=fy509v3jPR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8fe86815e5f71f01.jpg" group-title="NL┃ NETFLIX",NL┃ Ellen Degeneres: For Your Approval
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=900940.mkv&play_token=0uotbbAZAf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/707590bf60e03813.jpg" group-title="NL┃ NETFLIX",NL┃ Wicked Little Letters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=899240.mkv&play_token=WrHdwVGC6x&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/270b3ff26a72afbd.jpg" group-title="NL┃ NETFLIX",NL┃ Fabbricante di lacrime [The Tearsmith]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=899239.mkv&play_token=jngcwE697W&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3a3b32a4c35631c6.jpg" group-title="NL┃ NETFLIX",NL┃ The Darkest Minds
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=899237.mkv&play_token=5XruzoSmhA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dda118f63df28cea.jpg" group-title="NL┃ NETFLIX",NL┃ His Three Daughters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=899235.mkv&play_token=rlTXfZMRZH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/19eaeebaa84e56c8.jpg" group-title="NL┃ NETFLIX",NL┃ Gifted
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=899234.mkv&play_token=insCJYhAly&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cee84ac78925b10d.jpg" group-title="NL┃ NETFLIX",NL┃ Deon Cole: Ok  Mister
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=898144.mkv&play_token=uCLAyOaBVK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a942b50a7e6ee418.jpg" group-title="NL┃ NETFLIX",NL┃ Deon Cole: Cole Hearted
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=898143.mkv&play_token=inb7ZABxRG&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2b01ffab98380dde.jpg" group-title="NL┃ NETFLIX",NL┃ Deon Cole: Charleen's Boy
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=898142.mkv&play_token=bIlzZwpFC6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c2c6e208b6d614a2.jpg" group-title="NL┃ NETFLIX",NL┃ Bokser
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=890066.mkv&play_token=SObtQiK0BP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3b94897b033e99ab.jpg" group-title="NL┃ NETFLIX",NL┃ Bandida: A Número Um
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=890065.mkv&play_token=Nw06VdWc3e&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/902a479e1702e4c1.jpg" group-title="NL┃ NETFLIX",NL┃ Invasie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=889877.mkv&play_token=OKgmN9gk9b&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aa849bcc2b8a7d84.jpg" group-title="NL┃ NETFLIX",NL┃ Rebel Ridge
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=887945.mkv&play_token=dRiJv6FkVP&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/89c789b46c1b2d6a.jpg" group-title="NL┃ NETFLIX",NL┃ Apollo 13: Survival
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=886362.mkv&play_token=ZmVXOYxR7Z&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f76c52fd3db2ed7e.jpg" group-title="NL┃ NETFLIX",NL┃ Untold: Hope Solo vs. U.S. Soccer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=885125.mkv&play_token=vnqyEsNTBu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/44a244c872793948.jpg" group-title="NL┃ NETFLIX",NL┃ Cuando los ángeles duermen [When the Angels Sleep]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=883427.mkv&play_token=ZfMcxe75X0&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/21a357d852786742.jpg" group-title="NL┃ NETFLIX",NL┃ Las hermanas fantásticas [UnLucky sisters]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=882190.mkv&play_token=7UjIbuIyin&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1bcd7c2841216762.jpg" group-title="NL┃ NETFLIX",NL┃ The Deliverance
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=881945.mkv&play_token=f3uyoSOITC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d705b98f932246a9.jpg" group-title="NL┃ NETFLIX",NL┃ Delincuentes [Untamed Royals]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=881878.mkv&play_token=ZJ9jCqza8r&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3b08e96809fc608a.jpg" group-title="NL┃ NETFLIX",NL┃ Adam Sandler: Love You
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=879766.mkv&play_token=PQ1cWDNn7N&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/240799e8815368b1.jpg" group-title="NL┃ NETFLIX",NL┃ Nice Girls [Jolies filles]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=877553.mkv&play_token=ei8A2X5ocj&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/61faadf38d8b3951.jpg" group-title="NL┃ NETFLIX",NL┃ Untold: The Murder of Air McNair
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=877548.mkv&play_token=OZLGX9lls4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/864362a0a7c80b9a.jpg" group-title="NL┃ NETFLIX",NL┃ Janet Planet
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=877016.mkv&play_token=Z3PrhD1bcR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cb20fcca7dada670.jpg" group-title="NL┃ NETFLIX",NL┃ Matt Rife: Lucid - A Crowd Work Special
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=871116.mkv&play_token=gNZSUd4GMV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d15df3eda561b4dc.jpg" group-title="NL┃ NETFLIX",NL┃ Daughters
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=868728.mkv&play_token=OE9ydgvva9&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3959b3b15bab674d.jpg" group-title="NL┃ NETFLIX",NL┃ The School for Good and Evil
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=868366.mkv&play_token=6WKELGeWTb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bf54a6fd1dedd1e9.jpg" group-title="NL┃ NETFLIX",NL┃ Phir Aayi Hasseen Dillruba
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=866376.mp4&play_token=hI892ZXCaO&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a4cbfbb4dc68f1ac.jpg" group-title="NL┃ NETFLIX",NL┃ JungE
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=866374.mkv&play_token=iuCeupcfGH&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/af6dffb519efda14.jpg" group-title="NL┃ NETFLIX",NL┃ Rest in Peace [Descansar en paz]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865826.mkv&play_token=QLQJJ5Eja8&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2d831d3f79066880.jpg" group-title="NL┃ NETFLIX",NL┃ Mission: Cross
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865821.mkv&play_token=Vi2pnGCPhC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3933f523985ed7bb.jpg" group-title="NL┃ NETFLIX",NL┃ Inside the Mind of a Dog
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=865820.mkv&play_token=XNuxUwtNM3&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/26ac7c23863504b8.jpg" group-title="NL┃ NETFLIX",NL┃ Lolo and the Kid
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=863565.mkv&play_token=mo0TeGp8LD&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0d64f8a7cc4a9efc.jpg" group-title="NL┃ NETFLIX",NL┃ Sandy's grote film: Op zoek naar Bikinibroek
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=860825.mkv&play_token=CbgBVemdlq&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2b4a7bd296b685a3.jpg" group-title="NL┃ NETFLIX",NL┃ Brian Banks
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=860384.mkv&play_token=NuLs1QGFwg&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c69016409cdf9b1d.jpg" group-title="NL┃ NETFLIX",NL┃ Mountain Queen: The Summits of Lhakpa Sherpa
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=859966.mkv&play_token=QWw5IG4M3U&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/599de90942e97822.jpg" group-title="NL┃ NETFLIX",NL┃ Mon Laferte  te amo
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=859965.mkv&play_token=ft8BlFcOKR&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d995fb6aeaa055d.jpg" group-title="NL┃ NETFLIX",NL┃ Borderless Fog [Kabut Berduri]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=859958.mkv&play_token=zjU4P3JNYm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c807c9c40a03ab3a.jpg" group-title="NL┃ NETFLIX",NL┃ Operation Seawolf
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=855646.mkv&play_token=2WFwx8hbXQ&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fdb6f51d69c846dc.jpg" group-title="NL┃ NETFLIX",NL┃ Blackout
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=855645.mkv&play_token=BOxgtfEUcn&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bee7845a8b740ab2.jpg" group-title="NL┃ NETFLIX",NL┃ Skywalkers: A Love Story
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=850305.mkv&play_token=lQVlwqkLV4&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4db8722c6e15f568.jpg" group-title="NL┃ NETFLIX",NL┃ Outstanding: A Comedy Revolution
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=850304.mkv&play_token=JvYJQgrpQb&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2c678ceadede44cb.jpg" group-title="NL┃ NETFLIX",NL┃ Find Me Falling
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=849889.mkv&play_token=CrD6ur9tQA&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bf6a6f8014c5e2d6.jpg" group-title="NL┃ NETFLIX",NL┃ Black Mirror: Bandersnatch
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=849316.mkv&play_token=trqjRVX50Y&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5473a08bd6c65d7a.jpg" group-title="NL┃ NETFLIX",NL┃ Spieleabend [Blame the Game]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=845314.mkv&play_token=NHaozQ96sK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e360598853eb7b8d.jpg" group-title="NL┃ NETFLIX",NL┃ El Campeón [The Champion]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=845313.mkv&play_token=KTaGz0x2pX&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e2a84168a440b3c0.jpg" group-title="NL┃ NETFLIX",NL┃ Neem Me Mee
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=845192.mkv&play_token=3Uy2VTCWP7&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f165151f8b3cf4a4.jpg" group-title="NL┃ NETFLIX",NL┃ Lobola Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=845188.mkv&play_token=ZPs54gn217&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/877351586a38e24c.jpg" group-title="NL┃ NETFLIX",NL┃ Vanished into the Night - Svaniti nella notte
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=844440.mkv&play_token=EVkBihxYjc&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d596efe9a49e4c22.jpg" group-title="NL┃ NETFLIX",NL┃ Maharaj
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=843846.mkv&play_token=W6L15tpIXi&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/902ff4697fae63b5.jpg" group-title="NL┃ NETFLIX",NL┃ The Turning Point - La svolta
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=835936.mkv&play_token=tZPhC4Zrgm&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b65fb00dad695564.jpg" group-title="NL┃ NETFLIX",NL┃ Ben & Jody
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=834686.mkv&play_token=ARF1Kf4eO6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3283ceec7b56472c.jpg" group-title="NL┃ NETFLIX",NL┃ Juanpis González: El presidente de la gente
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=831117.mkv&play_token=UnrJcE64aK&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7a96e9e37965f4d2.jpg" group-title="NL┃ NETFLIX",NL┃ A Family Affair
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=831114.mkv&play_token=ULZazz6M4b&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0a0078c08a7ab4ee.jpg" group-title="NL┃ NETFLIX",NL┃ Drawing Closer
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=829784.mkv&play_token=5Vdl9VyL0N&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/136f893c93a53a0d.jpg" group-title="NL┃ NETFLIX",NL┃ Dracula Untold
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=827874.mkv&play_token=B5wMGEA0Co&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3ffc9934e0a89036.jpg" group-title="NL┃ NETFLIX",NL┃ The Unforgivable
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=824503.mkv&play_token=uxL8oeyZ9y&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6621eb8a4db9161e.jpg" group-title="NL┃ NETFLIX",NL┃ Trigger Warning
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=822101.mkv&play_token=IRXaD7FyFz&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/34389af5e487caca.jpg" group-title="NL┃ NETFLIX",NL┃ De academie van Kleks [NL Gesproken]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820847.mkv&play_token=EFQA3FiFCf&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c8a50e97c69ebf47.jpg" group-title="NL┃ NETFLIX",NL┃ The Parades
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820777.mkv&play_token=6cz8qwmZ9B&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2ee4c0844cc44287.jpg" group-title="NL┃ NETFLIX",NL┃ Red Ollero: Mabuhay is a Lie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820775.mkv&play_token=vIHT4Mpz5D&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b32d7306f01c40ca.jpg" group-title="NL┃ NETFLIX",NL┃ Mysteries of the Terracotta Warriors
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=813711.mkv&play_token=Kr01gE7FQt&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1f4b27b182b5b290.jpg" group-title="NL┃ NETFLIX",NL┃ Hit Man
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=808802.mkv&play_token=cR40jPSnvV&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc8424ccbb5fe1b2.jpg" group-title="NL┃ NETFLIX",NL┃ Sous la seine
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=807287.mkv&play_token=HPys63yAXE&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/06d2709d0bda3bed.jpg" group-title="NL┃ NETFLIX",NL┃ How to Rob a Bank
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=807111.mkv&play_token=EThlz137p6&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7f51e95c6582597e.jpg" group-title="NL┃ NETFLIX",NL┃ Ricos de Amor
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=807067.mkv&play_token=YwB6dbWIdC&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b8a17f2b13675bb9.jpg" group-title="NL┃ NETFLIX",NL┃ Ricchi a tutti i costi
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=806442.mkv&play_token=W9FWB5ySAu&type=movie
+#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2b6ce8bcfef04794.jpg" group-title="NL┃ NETFLIX",NL┃ Too old for fairy tales [Za duży na bajki]
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=805071.mkv&play_token=9C9uyYrJXc&type=movie

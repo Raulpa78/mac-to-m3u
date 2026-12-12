@@ -1,421 +1,925 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nYYZZ4eej8xBEH2UcY7jK7E4dDq.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Legend of the White Dragon (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2494015.mkv&play_token=SUUEJCb1Sv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Comment braquer une banque (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2492520.mkv&play_token=lza7Fa3RD9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Gallerist (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2485731.mkv&play_token=M9uI0HjFqu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/GUku1L12A2adz2f3wzznYAEi3s.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Secrets (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2485730.mkv&play_token=Ixih2R1IBM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nSOJfWJCdVFZQwXQA7RXn7FIIiY.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Kill Bill : The Whole Bloody Affair (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2485729.mkv&play_token=ZbTVSLvYtH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jaxGFuZBFe8VLmsWf0cyDwAy78m.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ghost Elephants (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2485728.mkv&play_token=OADctsupjX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Clayface (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2485727.mkv&play_token=RrETFNdFig&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5lRUZrPVTwKEfoNmRg5eltL6NQ3.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Un Noël sans fin (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2482149.mkv&play_token=VDCPNbCdHF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2482149.mkv&play_token=H5owkiX04w&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'Homme à la hotte (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2482148.mkv&play_token=DLW3je96nf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2482148.mkv&play_token=M2lWILZjTE&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nkE9esa0p8vBmY38jQasmVVRqoc.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Never Surrender (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2473920.mkv&play_token=yEj8CoO9Kh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2473920.mkv&play_token=sOeLpMHg9o&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oHTsnadFChkOPfp86qneV4ZpcEM.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Englouti (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2473919.mkv&play_token=CC8cUhJmMU&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2473919.mkv&play_token=BgsOjdmty8&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tyson Fury (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2458831.mkv&play_token=hFh63FaZBM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2458831.mkv&play_token=plfTsNSGlq&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k53HHxQ4rQG0dME6nsofii3QNS7.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Street Fighter (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2458830.mkv&play_token=WNzvO5eCMD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2458830.mkv&play_token=l7f87ipD0N&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/necpLRF5VF381uNR5PWkz7klQlG.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Quasimodo  l'âme de Paris (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2458829.mkv&play_token=JEdTmYf9Qw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2458829.mkv&play_token=2GYygr5KjI&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8Gcdl3XhM1CvEafZ9NBLdYaUk7t.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Petit (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2458828.mkv&play_token=vkIxQmMT9W&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2458828.mkv&play_token=pl9BOih4kk&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8W69bkus937B2OzJapRmw2uY42s.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Primetime (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2446861.mkv&play_token=3kiXZAllwI&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2446861.mkv&play_token=7cVRUhCxgE&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wc3iEKO4lTRnhmwqyV7cSOddnCY.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Warrior Kid (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2441383.mkv&play_token=mI89V6GhKA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2441383.mkv&play_token=Q7Qaz6KMGP&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3btHoXx6lJtDJEybsCLhkqhNCb9.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Fjord (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2431981.mkv&play_token=aD4p1ECcGA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2431981.mkv&play_token=E4tEDxTfTd&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xisz1kj0k9o4nYYKZAfmii9dvDo.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Avec toi pour toujours (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2430080.mkv&play_token=L0YpsPeOzu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2430080.mkv&play_token=OGFiDTsIka&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tF1P9HZEBJQ8w1KyBlS3zMS2Ogp.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Social Reckoning (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2422599.mkv&play_token=6sYz5kd8GC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2422599.mkv&play_token=cqidYijzNg&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8KKRRkvbIFrvwFzvg8026PquZWv.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Noël à la page (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2422598.mkv&play_token=7sq2yoFqGc&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2422598.mkv&play_token=7oBFQO9bkJ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2XUHC4lp3tDsgfFLFygNZ2x2Um9.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Leo (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2415812.mkv&play_token=2GOUwlMyZG&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2415812.mkv&play_token=2xOlrfUWwC&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rzY5kUJJ1zGfingV2oHyyxtlGNa.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Élémentaire (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2415787.mkv&play_token=aWeW7wOv1D&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2415787.mkv&play_token=bSOrfH3Ejr&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tEzfV847mhTLWd7lJ8gbAjAz9E1.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Croque-Mitaine (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2415786.mkv&play_token=SLpc9gejzh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2415786.mkv&play_token=BPvn9agDMd&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sOlqGOWwHgasYT2tyd9qXKLZCJ0.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Menteurs Parfaits (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2365672.mkv&play_token=TqyxZDrZRf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2365672.mkv&play_token=VBOzCC5cBq&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7vDbYSZmcmFm6MFl4rPVYJ3mSyo.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Évasion (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360368.mkv&play_token=1WHVKCApNX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360368.mkv&play_token=4PDd0SDbDU&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pWiALkHml93SWMdq2NSBFkfWOkJ.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ça : Chapitre 2 (2019)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360367.mkv&play_token=nwytMWCger&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360367.mkv&play_token=rSnjmKYcqH&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3SUz0F0I2Bodcj9Ev2pYSWnE9zp.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ça (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360366.mkv&play_token=3u28fAyB9K&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360366.mkv&play_token=sP39l2boGo&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5KPGZANTmTj1U8esbC71typFVQH.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ À la poursuite d'Octobre Rouge (1990)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360365.mkv&play_token=iouS76e0aB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360365.mkv&play_token=EMb2dP96tx&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cTxheJP4o1hMw6cQ2TXVnrcPhmT.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Wonder (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360364.mkv&play_token=IB9mmngBbn&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360364.mkv&play_token=AZuuSVzqBd&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yJw1f2xD1evLDzvVO2jnYdSRzWt.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Warm Bodies (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360363.mkv&play_token=aoOwAQd9Kb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360363.mkv&play_token=iePFONLFCd&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rUpg6Q62JHpyBGK87GUsNAmXaz.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Warcraft : Le Commencement (2016)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360244.mkv&play_token=cyKpTpXYuE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360244.mkv&play_token=GSsO6WP6B3&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kq6AYN96FjWSZQVRYpAPmBAVq2s.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Transformers : Rise of the Beasts (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360243.mkv&play_token=WImTsVyj2c&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360243.mkv&play_token=9Z20YYDYom&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pDctIlugIuDZivzihCAEs7Ofymx.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Training Day (2001)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360242.mkv&play_token=rgw8iPN4S1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360242.mkv&play_token=LpD69N2bX9&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eAIGX0nlwlb5sMb4uDRGNFqMyG9.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Thor : Le Monde des ténèbres (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360241.mkv&play_token=TpnzfqluAe&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360241.mkv&play_token=o9jte4PC6z&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ylPnfaphW3FrLBUVwAREVtiL9My.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Way Back (2020)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360240.mkv&play_token=7FVJz1ek6u&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360240.mkv&play_token=uCoZXFa1VA&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3c8y65VwyFp3pcNtOsrdOoWm8Um.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Suicide Squad (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360239.mkv&play_token=WeKZM0Fanw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360239.mkv&play_token=ciGMmsJWvU&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cMy98uNJbNmNooDdYJlzqFJ9KkX.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Insider (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360238.mkv&play_token=sOQutssPby&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360238.mkv&play_token=EY3QyZ1m4z&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t9JGg10CW1DzXEdWL54ewkUko6N.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Batman (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360237.mkv&play_token=ckxVJAfsel&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360237.mkv&play_token=MUXEh8qqVr&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/caNahrFGWoIvDLzLsLaHf2TXHpM.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Swipe (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360236.mkv&play_token=00VOK9o4S6&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360236.mkv&play_token=07HDP6DuZW&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7eO8JlexvT8uyqBVdsPcbk3CE7a.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Submersion (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360235.mkv&play_token=HgGRilNcSr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360235.mkv&play_token=X6EFypbQtV&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g9XEl6WP5IFixRhpQBezZ6TDbk4.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Star Trek Into Darkness (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360234.mkv&play_token=AZn0bfMyGZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360234.mkv&play_token=YNHk5XN2VI&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dYKlmJ9WhIPk33Hnxv7FlvgbBo9.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Space Jam (1996)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360233.mkv&play_token=98lOlBxMeX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360233.mkv&play_token=z8nOclbSG2&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3kbtoJw6ZN0UUQhSuiRbAatr2kV.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Smile (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360183.mkv&play_token=ytL1vVUu7j&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360183.mkv&play_token=jl2ENQixtK&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/olOmXkNlSk4ysw7VWdhdyL2EEz6.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Silent Night (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360182.mkv&play_token=stygOdRTdc&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360182.mkv&play_token=HyJMxAoY90&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ckx7WbMUFnREYMTP7Q4HmHQckGZ.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Shotgun Wedding (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360181.mkv&play_token=tpREBb2C0d&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360181.mkv&play_token=3NKCVOLxfE&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c7eus0mneLFzbn85kZC2q9E2GXi.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Serpico (1973)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360180.mp4&play_token=uvIhElnjsi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360180.mp4&play_token=JL4d0G5Kzs&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dNOUtzNilhoOl1P4yLzsYVKzZZL.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Scream VI (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360179.mkv&play_token=bdgru3Tp0Y&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360179.mkv&play_token=XUetD5npYY&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ulAFHyr7gh0aS9rbV9gox7PvhOv.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Rushmore (1998)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360178.mkv&play_token=MRlgsD9BS5&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360178.mkv&play_token=AFTxSpPL9o&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/FILMS/4K%20DOLBY%20VISION/Running%20Man%20%281987%29.png" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Running Man (1987)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360177.mkv&play_token=aiY7MesVBN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360177.mkv&play_token=QjZcWHJvz1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/FILMS/4K%20DOLBY%20VISION/Renfield%20%282023%29.png" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Renfield (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360176.mkv&play_token=2tRvDbgcF6&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360176.mkv&play_token=hVUaQyU8f5&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hRTfxanBh6nquaTCrDtRFeLdctD.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Red (2010)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360175.mkv&play_token=rdXp6VGCMX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360175.mkv&play_token=x87aZX9HzQ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jN2hDZGnC6vCJ9CQ57PohM1oCDA.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Red 2 (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360174.mkv&play_token=m3KmwmhJAm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360174.mkv&play_token=M2jDXajxdE&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/39dDC31W3ylY2kFgNx5RhnkZlYM.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ravage (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360173.mkv&play_token=eSMACFAv07&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360173.mkv&play_token=U1eyKhfxlM&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kZ8K6YcnBfV6L2VHJDmOw2ztAQP.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Que justice soit faite (2009)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360172.mkv&play_token=f4zBIC1XVK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360172.mkv&play_token=T2U4D6vLxJ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/60fwrQGTuQHKTOMkVu4615ETfQM.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pitch Black (2000)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360171.mkv&play_token=j4BQtJW0Xa&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c4qswPl8PwnJnyz12m8zVjymWAF.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pour l'éternité (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359875.mkv&play_token=5rwtdlIo0a&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9RUrMQTRZDHRi4QvgkD5gGvOqhe.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pi (1998)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359874.mkv&play_token=1d4KocIW8s&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eFQDY2GcVRhWl0hYJw55iP1JKYn.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Peninsula (2020)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359873.mkv&play_token=ePzwdh5MUf&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ylr0lRmfpmTzTI7A4J7UDjuO71F.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Novembre (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359872.mkv&play_token=c70vpQ2YI5&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jKRzh9y5YjYNISbeh55FQwetsSu.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Nobody (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359871.mkv&play_token=NhBiobtTFI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wQTls3fikx8ezE2ue93wK1P7YuM.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ New-York 1997 (1981)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359870.mkv&play_token=KRinJuVwCB&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sXRCdFPzlQeRGPO6wWhCOnVI0wR.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Moi  moche et méchant 3 (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359869.mp4&play_token=KgDi2PD0iL&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/FILMS/4K%20DOLBY%20VISION/Mon%20futur%20moi%20%282024%29.png" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mon futur moi (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359693.mkv&play_token=rU9xDezAMM&type=movie
-#EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/FILMS/4K%20DOLBY%20VISION/Migration%20%282023%29.png" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Migration (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359692.mkv&play_token=hxFr9bm33e&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fhrMkNhPZLlggWwWaOtj7awUI9k.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Marie Stuart  reine d'Écosse (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359691.mkv&play_token=6ImFSVdWsV&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5j6ko6vcEMZX4DlPYlQ19cW0s2a.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mamma Mia ! Here We Go Again (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359690.mkv&play_token=Cd0dyjXL74&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7hvfmQ5zgwoxZZOHQ9uGMdIk43t.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Maman  j'ai raté l'avion ! (1990)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359689.mkv&play_token=IPLUNhKEmj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/typHP1DfHbckKCXefrvBLigYC1B.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Love and Monsters (2020)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359688.mkv&play_token=pDxam3qp7J&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z8ZgT1bDb2KG9AmeT9zNKkADrzC.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Limbo (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359687.mkv&play_token=WF8hf78w6u&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mKyf9MXuRBe5n8aDYh3eFBatv6r.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Lilo et Stitch (2002)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359686.mkv&play_token=j1KER54qHH&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4LC3IrBvKHPGiwg4m34SbzeIYl6.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Libre échange (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359685.mkv&play_token=8aWAjE0CO4&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzvSMS4MqBg2ThgGOS2YkNkoebf.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Animaux fantastiques : Les Secrets de Dumbledore (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359684.mkv&play_token=YMIzx5sxHV&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qVHBqQYLDRs7ESjP9q6o9iPHLWj.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Seigneur des anneaux : Les Deux Tours (2002)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359683.mkv&play_token=SN8pdiAAxK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5OPg6M0yHr21Ovs1fni2H1xpKuF.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Seigneur des anneaux : La Communauté de l'anneau (2001)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359682.mkv&play_token=cXl58b33tU&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iX69aMEMO0W22bAX11lGP8DeTkr.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Samaritain (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359681.mkv&play_token=lqUPP9p5dX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8EJOSQ7LHFEFz4pwumYfIYWBRPY.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le salaire de la peur (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359680.mkv&play_token=AENonPIXgD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6UChiAOSTHGih2FBactLjA4Cdt.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Roi lion (1994)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359679.mkv&play_token=N6pCU7uNXL&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d3yXtP24wHSbJbGWmiGX5vjGnUA.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Message (1976)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359678.mkv&play_token=ZRRfCckm0o&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mdy9mG31U7jSB8edfRELv53Yfjp.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Hobbit : Un voyage inattendu (2012)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359677.mkv&play_token=Uc2RTrNfcL&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9JPVtscMdWGmOoWxNmc1hGdkxtM.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Hobbit : La Désolation de Smaug (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359676.mkv&play_token=Kv1ahsU0C9&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h4wjbuC61iMaCqrO3bmGQ3ibuJE.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Hobbit : La Bataille des cinq armées (2014)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359675.mkv&play_token=epdxnkZIVS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iDO37qSlAyGVuxRW2SBQwKJ7eG6.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Désir (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359674.mkv&play_token=10lzLmmgm4&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8nx8sttha1Zidt73SbNncVfSwqk.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Cinquième Élément (1997)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359673.mkv&play_token=wwFgwLG1IZ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kCHcLVt4kR2RrTjMA6rDIZGQEh7.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Tour sombre (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359672.mkv&play_token=HLdob6IojE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nfuT0HOdm4pcbXlcbrPG15HremH.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Stratégie Ender (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359671.mkv&play_token=JZcxpnXamW&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5unJTEPH5ipMY7cV87idGfhgIw7.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Pat' Patrouille : La Super Patrouille  le film (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359670.mkv&play_token=JF0CYZpNDJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6y55fXjg92vDRQD6LCKKj48QFCJ.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Nuit au Musée : Le Retour de Kahmunrah (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359669.mkv&play_token=8TKD4US7hn&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gfdhSzPyAWtAizqs4ytc0MwOlQg.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Haine (1995)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359668.mkv&play_token=VSL111E3bE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zDI7Bdc4ogkyMS1U3YQagrhgm20.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Fureur du dragon (1972)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359667.mkv&play_token=WdubWY3ZHc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/psg46TubysFxNxxy20VBK1hc4nk.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Fièvre du samedi soir (1977)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359666.mkv&play_token=nXahURNtCa&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e4Tbz6Mr10FTYLfhwtC1Ilj3b0F.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Belle et le Clochard (1955)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359665.mkv&play_token=B6hJUgKWoz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cCJTvf7xZpqoEXF9PFf9t5jttxl.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'Accident (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359664.mkv&play_token=kkcSpMzAaD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j1B0UIBXDwfT0kYV0lAaOkN07YQ.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Knock at the Cabin (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359663.mkv&play_token=LviewGHYsQ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t51ReMWxWcAOqKrGKw29OK2WhNz.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Killers of the Flower Moon (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359662.mkv&play_token=8tNR9aPkh0&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oseBCjfTaA5ZaeuR3NR6rgwa3kR.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Jurassic World : Fallen Kingdom (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359661.mkv&play_token=kCHM5Rldnz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gme8X6Y0b1wutuW6kB039i9NwCr.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Jumpers (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359660.mkv&play_token=sPDonenioM&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/viWlIWSKVsn99TeFFegc0KeUob1.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Jean-Christophe & Winnie (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359659.mkv&play_token=hpXvGIFkDD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360171.mkv&play_token=wnVIDlEzbU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pour l'éternité (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359875.mkv&play_token=MEZ1pPi7lj&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pi (1998)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359874.mkv&play_token=ttH00xgbl6&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Peninsula (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359873.mkv&play_token=ddKPOYLUdc&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Novembre (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359872.mkv&play_token=fmeAqYHmzx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Nobody (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359871.mkv&play_token=oDOmfSQyxq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ New-York 1997 (1981)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359870.mkv&play_token=oaPq5GIufJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Moi  moche et méchant 3 (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359869.mp4&play_token=bFWiVRimqj&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mon futur moi (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359693.mkv&play_token=oeOXQMOKJx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Migration (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359692.mkv&play_token=tR0S3ek18e&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Marie Stuart  reine d'Écosse (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359691.mkv&play_token=tDWjM2jirh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mamma Mia ! Here We Go Again (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359690.mkv&play_token=8ZYhF1syQJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Maman  j'ai raté l'avion ! (1990)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359689.mkv&play_token=njCsVakCdN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Love and Monsters (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359688.mkv&play_token=LRDXErV49p&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Limbo (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359687.mkv&play_token=vtI9VaOF7A&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Lilo et Stitch (2002)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359686.mkv&play_token=moQT6w9wo5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Libre échange (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359685.mkv&play_token=0Pm6s2AmSS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Animaux fantastiques : Les Secrets de Dumbledore (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359684.mkv&play_token=PaWkvvVkRB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Seigneur des anneaux : Les Deux Tours (2002)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359683.mkv&play_token=beHn80UqUS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Seigneur des anneaux : La Communauté de l'anneau (2001)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359682.mkv&play_token=d8FN2XZ0O0&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Samaritain (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359681.mkv&play_token=P70EQdYRxF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le salaire de la peur (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359680.mkv&play_token=sWJQFXCNU1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Roi lion (1994)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359679.mkv&play_token=6SyhYBXlcH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Message (1976)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359678.mkv&play_token=Gpa7u2BIHp&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Hobbit : Un voyage inattendu (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359677.mkv&play_token=umhzNCtXbH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Hobbit : La Désolation de Smaug (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359676.mkv&play_token=1M1AiIa7X3&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Hobbit : La Bataille des cinq armées (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359675.mkv&play_token=hykZbg1Q7v&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Désir (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359674.mkv&play_token=8gno6eCWGT&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Cinquième Élément (1997)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359673.mkv&play_token=0rgoCjZQi4&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Tour sombre (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359672.mkv&play_token=kk15pGJxyi&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Stratégie Ender (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359671.mkv&play_token=fZ6W9Urnin&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Pat' Patrouille : La Super Patrouille  le film (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359670.mkv&play_token=rRB9p9nh7d&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Nuit au Musée : Le Retour de Kahmunrah (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359669.mkv&play_token=Do9S44O8l8&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Haine (1995)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359668.mkv&play_token=GhsORymK2S&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Fureur du dragon (1972)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359667.mkv&play_token=L2wc2e5dn5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Fièvre du samedi soir (1977)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359666.mkv&play_token=ZqvGa75DdL&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Belle et le Clochard (1955)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359665.mkv&play_token=gcHY2Mf3BA&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'Accident (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359664.mkv&play_token=4cX6pW0Py1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Knock at the Cabin (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359663.mkv&play_token=1vxh9akAoB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Killers of the Flower Moon (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359662.mkv&play_token=IJFhZ1HsqG&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Jurassic World : Fallen Kingdom (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359661.mkv&play_token=DsXaPQ0wFx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Jumpers (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359660.mkv&play_token=T37rsgipM5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Jean-Christophe & Winnie (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359659.mkv&play_token=gwOyA5xsKD&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uZrsDJkn0PPnGc51fQhtCqwPPVM.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Iron Man (2008)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359658.mkv&play_token=Eo6hst83P4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359658.mkv&play_token=gS8iQJfUKM&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kdEorjrPno4Cn7HYVN2DA0f3ocr.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Wonder Woman 1984 (2020)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359657.mkv&play_token=oNU1NrDUXX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359657.mkv&play_token=b7pCguvtwv&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/boAUuJBeID7VNp4L7LNMQs8mfQS.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Oppenheimer (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359656.mkv&play_token=wWufyKJv0s&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359656.mkv&play_token=T4UMweijt7&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/snCaDz7QWF85f5mfXRYQ35fNYTY.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Hypnose (1999)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359655.mkv&play_token=twpuQrmUNw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359655.mkv&play_token=NNZduvktDH&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fWG9Jqqintc8jQj4XzWNMPjIxzf.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Hunger Games (2012)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359654.mkv&play_token=fiurPT2TEH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359654.mkv&play_token=tGqjePYN5V&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sUnGXbEdXlgHlK3EkmB5w2NiLlc.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Gladiator II (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359653.mkv&play_token=rR4oR9RSV2&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359653.mkv&play_token=ZZMJB323Jx&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/504XxorLUmuQMRfbuNdODZY1Y23.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ G.O.A.T. (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359652.mkv&play_token=yDbdTdzxBb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359652.mkv&play_token=lkiKbuidFx&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/thSvh9EVWhLl39dgjfUYMp22YS9.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Fusion (2003)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359651.mkv&play_token=c8KbWD3IGF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359651.mkv&play_token=b0smVVCBhF&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eEJtzD1F05xDipFEDY98CTH5yZn.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Finch (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359650.mkv&play_token=OTnrSJbkoU&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359650.mkv&play_token=5eiuH6ALFr&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hE9hrgyMpcAO5ZVpaysPnO70Sm6.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ferrari (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359649.mkv&play_token=PAYtPTkgtT&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359649.mkv&play_token=uYVClTQRQa&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7ZI4r5b5Uo9xIOUizLsXBKxKrlX.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Father of the Bride (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359648.mkv&play_token=nmFdhPjFhk&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359648.mkv&play_token=lYvHPnPSqV&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v1467wvoQIXlVY5MtAqt3PUtOdH.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Fast & Furious X (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359647.mkv&play_token=3mjITFarjk&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359647.mkv&play_token=lyuJcGUwIY&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pvpLgOyk9SllaHv5N2Lokhdz2Me.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Fargo (1996)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359646.mkv&play_token=gvJB4nDyEJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359646.mkv&play_token=eoywvJm1KJ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b3t9SIfnsiDZasS2jVklsCMw3ZM.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Evil Dead 2 (1987)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359645.mp4&play_token=5AqXfEpaOH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359645.mp4&play_token=EsRFPocrJL&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/931RWObebU1Y4EUS2fpwmZQRGPs.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ennemis (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359644.mkv&play_token=APLASfi89M&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359644.mkv&play_token=rFlnq2AJx9&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/47Ui47ZX0myRy05F4pm7HCFoDRJ.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Emancipation (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359643.mkv&play_token=ODrDVKqMY4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359643.mkv&play_token=MuTkmQYDZc&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cRFWtZIyPing73YhMrsp3W1uBO4.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Elvis (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359642.mkv&play_token=Til8XyQJZQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359642.mkv&play_token=8Dt1EHuK7F&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/515phfKCjq7zBEY2UoslEAoNgnW.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Dragons (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359641.mkv&play_token=7rtrPICzkF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359641.mkv&play_token=cARkSbNyH0&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sgS0OwocOcx0acVmZlvbhXmmiSS.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Downsizing (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359640.mkv&play_token=XhQrxqlPYh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359640.mkv&play_token=dupMUxUrHA&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lUPrLn7g5x0jrPP5pZWMVGlQy2s.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Don't Make Me Go (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359639.mkv&play_token=Zo1p9aWCju&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359639.mkv&play_token=D1ZZDYDqEt&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ybjooZMNlRBaFNfs52XqONc4Xyw.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Deadpool 2 (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359638.mkv&play_token=AZWVdzrv24&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359638.mkv&play_token=pWRCnsoATT&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z5VjcCEioj2c2dvxmoqBW0Rj8Xj.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Deadpool (2016)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359637.mkv&play_token=S6yKpgizMp&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359637.mkv&play_token=ZTE4rBzX1G&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/le742RxQFkQA9YyPYdYZIt59pWG.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Daybreakers (2010)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359636.mkv&play_token=jHPBKm24Ab&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359636.mkv&play_token=NKULVXenZE&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/knAemspNk98rw5wC7eO1RzTuBHI.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Cliffhanger : Traque au sommet (1993)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359635.mp4&play_token=NPo6mPLJe3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359635.mp4&play_token=6QBrA8uIng&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tIdq9lGrbSsq3RkgB9r0g0vYTbl.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Black Widow (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359634.mkv&play_token=wXyQIMkbqa&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359634.mkv&play_token=MpQdqH6yqD&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g94IcdzPswTYl1ISdgn2EwvaZtt.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Black Panther (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359633.mp4&play_token=JsDQ8KnAl5&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359633.mp4&play_token=ZxlT3LSdLy&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hYALH5NPM7xk2XQd2J8wrfmliIW.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Black Adam (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359632.mkv&play_token=eg0rttEizh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359632.mkv&play_token=wdlE7mxZ9U&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oV5CcJjrcKidLf9e5guuYAlqug3.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Big Boss (1971)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359631.mkv&play_token=GZcZ7BLqKI&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359631.mkv&play_token=5txgBYvcC9&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2a0kM2XgbvJi9gKDMM9aBVsKoPp.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Barb et Star vont à Vista Del Mar (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359630.mkv&play_token=hLIsK8wD9V&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359630.mkv&play_token=mL6fVZj9w8&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hlVmnRymQ4ki7G7EK7slETuezNf.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Arthur  malédiction (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359629.mkv&play_token=70swDKoNjU&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359629.mkv&play_token=51Js2DPYHv&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2hq8EKF6kaUyOxB9KhmIb5JUxEe.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ant-Man et la Guêpe : Quantumania (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359628.mkv&play_token=dznSb4MhWy&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359628.mkv&play_token=j80StySRJW&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2dNtTwMvoMGtISS2cTrMB8woqUy.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Anora (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359627.mkv&play_token=2OQnVwMWPL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359627.mkv&play_token=Sdk6aGQwBA&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JQu7F1YCPm2ylTTmpxrspwoAFA.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Air (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359626.mkv&play_token=xyyGe0v80E&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359626.mkv&play_token=5fuq2ALGSU&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fuImIBldvqlh21mJNJzFKUdUU3u.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ 2012 (2009)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359625.mkv&play_token=IZH9p37EW9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359625.mkv&play_token=YPhledmjDd&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9rlnPg13ZsIG3evZc2YLKGgPsXW.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Reminiscence (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359624.mkv&play_token=KIOwqNHNQt&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359624.mkv&play_token=Ru4K8wWTGJ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sSQDxwm4r28YpJSQVyVOtpYVs0E.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Silence des agneaux (1991)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359623.mkv&play_token=xMthOnlIru&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2359623.mkv&play_token=vnVVAE68lz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/FILMS/4K%20DOLBY%20VISION/Avengers%20Endgame%20-%20Encore%20%282026%29.png" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Avengers Endgame: Encore (1970)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2358624.mkv&play_token=AAjQunBemv&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2358624.mkv&play_token=v9cncm4s1b&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9qc5CzjnxGpjpuwVlIziVr7ODcL.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Bataille de Gaulle : J'écris ton nom (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355991.mkv&play_token=k7Bfjh2wcR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355991.mkv&play_token=XteTR8bsnL&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cxHQB6LJz6EUEnnYfBv9o3XWdPe.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Gray Man (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355990.mkv&play_token=DLt1diuXX9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355990.mkv&play_token=k1Pn12zbEn&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zR15QwfJmC5nVczX95cXmnCl4x.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ébullition (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355989.mkv&play_token=87tQY7GMYB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355989.mkv&play_token=zADoaBG0FJ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c3O1ApzLnQ1jUXA60kXDraiPPIv.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ À vie (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355988.mkv&play_token=caLclFrQ9i&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355988.mkv&play_token=KqBsKNVxg3&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hQsnDNn99NDbCvyj9SLxj3hBAkH.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ À l'ouest  rien de nouveau (1979)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355987.mkv&play_token=lsMnHgCvZ0&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4kxVUW4hMurLs7ascwahF7blEUs.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ À couteaux tirés (2019)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355986.mkv&play_token=kLO97bF1jS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bJLCPROp9bmNndurwZpVnOioVpB.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Zola (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355985.mkv&play_token=ffwIQms6Pj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4KaPZSKnInnArErTTgy9Oy14leR.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Your Mother Your Mother Your Mother (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355984.mkv&play_token=JASoaXkK1u&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h390PgopLSiTtC6kWhz2L7cKqNi.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ X (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355983.mkv&play_token=ndZmdG1A42&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xqk3gTrNODmH90QEgeBgEIHN1Fu.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ World War Z (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355982.mkv&play_token=IXqIMHPeN1&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1WskGCodqajQAlM2Tk3eWkflqrE.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Witness (1985)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355981.mkv&play_token=x9uujVme36&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8M1uKLT2Pd3ysLDpikUb5XwGSNQ.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Winter Break (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355980.mkv&play_token=LnVzCTZobH&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aOlFpQYUWsHdYSvoHZNHmhReHb.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Winnie the Pooh : Blood and Honey (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355979.mkv&play_token=rrf6UHXDh0&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/57T5Fmvcu6z1Xv6dtR4kkwiSe8u.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ White Noise (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355978.mkv&play_token=0KTK52AqO8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bIIZD2Lg29vMRtz8ApsuD8iqqmu.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ West Side Story (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355977.mkv&play_token=RGhOLAO40V&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xo0fgAUoEeVQ7KsKeMWypyglvnf.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ We Have a Ghost (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355976.mkv&play_token=LU8GzKpiTk&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s27zqyyCJvSm72f3uThjxcgmX6M.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Voyage au bout de l’enfer (1978)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355975.mkv&play_token=xXgeEvBpP3&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kEluKUjEKFwCJWrxv2XPC1VTJT4.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Volte/Face (1997)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355974.mkv&play_token=C2npev3fx6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1ob7dZ1rvAgHOpVJGjJ2voibOp.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Verity (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355973.mkv&play_token=6xCNMsLWdd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355987.mkv&play_token=Wq3B4qea0V&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ À couteaux tirés (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355986.mkv&play_token=VSWGSYZCvX&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Zola (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355985.mkv&play_token=cjlpI3RBok&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Your Mother Your Mother Your Mother (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355984.mkv&play_token=zjFYMaOrlS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ X (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355983.mkv&play_token=E614o1O7R5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ World War Z (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355982.mkv&play_token=A1oX2s1Cp3&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Witness (1985)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355981.mkv&play_token=JxPeK6uM8K&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Winter Break (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355980.mkv&play_token=OuhJKRYzrC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Winnie the Pooh : Blood and Honey (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355979.mkv&play_token=mDaTQ7Demy&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ White Noise (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355978.mkv&play_token=mIgzXhBZkM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ West Side Story (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355977.mkv&play_token=SG0k7IA84O&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ We Have a Ghost (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355976.mkv&play_token=ewbHrsesH4&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Voyage au bout de l’enfer (1978)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355975.mkv&play_token=mCviCePhnb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Volte/Face (1997)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355974.mkv&play_token=CCD4Z6J0RU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Verity (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355973.mkv&play_token=I9SROyh36b&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cSNgGUf6k2k7WJJVlda6ZUPYgGo.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Vengeance (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355972.mkv&play_token=2mgacFF4es&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355972.mkv&play_token=I9lnXIHA2v&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rP5pOnQ7kZrPOOCGay2Vc1O84Z0.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Vanilla Sky (2001)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355971.mkv&play_token=DTZRthJpap&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355971.mkv&play_token=CEONcKNApo&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h06jDZB4Y9YQJiSGTcUwbhuiUrB.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Usual Suspects (1995)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355970.mkv&play_token=gxUtRgXPnX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355970.mkv&play_token=eKNfKd00lQ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gL63NnHslMF1OF8m5ogvkzbOAOZ.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Une histoire vraie (1999)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355969.mkv&play_token=BzZRLmA00I&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355969.mkv&play_token=pIpJH1m7Y2&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iNV2wiYpSBXJuFeEZUHC92zgcdl.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Uncharted (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355968.mkv&play_token=jNW84V82QK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355968.mkv&play_token=0tHU23yEHx&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jRCr5j8As8RePwejTZivtxlTBcq.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Un talent en or massif (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355967.mkv&play_token=lWEaoA73zB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355967.mkv&play_token=qEkYtTQY2H&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9kKDdxX0KZ6x2F5FNCUOa4VQEji.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Un stupéfiant Noël ! (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355966.mkv&play_token=bd72e7Hlrc&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355966.mkv&play_token=JlypVZ8UOB&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sv8L3gTVrAVe14R6kqw0BXtL40a.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Un justicier dans la ville (1974)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355965.mkv&play_token=YfaFTdCfhJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355965.mkv&play_token=klOFkLcCfi&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aoXmmkjKxsMZTNgrVq35d32w3Mg.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Un bon avocat (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355964.mkv&play_token=ohyM8ow0VM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355964.mkv&play_token=Z8l4JjOBgu&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mH7z9JY56BLkOPpKlj5b33kjfo2.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Un Noël pas comme les autres (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355963.mkv&play_token=sPv3oGQBaA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355963.mkv&play_token=rA8KGSJTW5&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4nRevDnwDYSsJr0X3VOLHOmRoqq.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tyler Rake 2 (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355962.mkv&play_token=2WTCk2S9IN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355962.mkv&play_token=uXVlKpU1kM&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eP2uU63jgqrpVLOR9xahKVgAkV0.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Trois couleurs : Rouge (1994)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355961.mkv&play_token=DD4R6XKmWm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355961.mkv&play_token=2AYM1bc2iq&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/70O1cudvYiEWpKW2Sb1FPAdaqjf.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Trois couleurs : Bleu (1993)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355960.mkv&play_token=3QAFqx5681&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355960.mkv&play_token=ipY0nmdE02&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ULEPWAcqljAG7YBwbZqTkGXm8e.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Trois couleurs : Blanc (1994)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355959.mkv&play_token=hJbmRVWs6F&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tgbfXKmK4LPPUniWE8novCPE6xR.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Treize vies (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355958.mkv&play_token=Iw5mDcXS4v&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wSjSdfnVjD6r8Fnn0K8FXz3JciM.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Trainspotting (1996)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355957.mkv&play_token=3YGYrz9YZh&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/29653bOTXHSPgGpoZ3nuuwMLCwS.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tous nos jours parfaits (2020)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355956.mkv&play_token=uXLG0jpzCT&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xsjgiztyEu9cEZetxFlvJz6Yibw.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tous en scène 2 (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355955.mkv&play_token=7SZ2HAaQnE&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/52YBwGJ3cJs54fpBzwnT1lnqgTo.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Totally Killer (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355954.mkv&play_token=c3y4NV95RW&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uuwi4wwG6HAHVqaEvJDx6gI773N.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Top Gun : Maverick (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355953.mkv&play_token=SqxKqKfluJ&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/85kNHM0BWHE9All9GYeofwnbnu5.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Top Gun (1986)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355952.mkv&play_token=Y4nEAPNa79&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zsisvReIrSIUPS3JXawt1ib9JDS.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tony (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355951.mkv&play_token=O1LIswBmMu&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ltOkXWOYZoYstuKrMq44yogotHp.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tomb Raider (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355950.mkv&play_token=HWeyoCvL5A&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vpsvHLkoeKUjceIMeNSqCp3xEyY.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Titanic (1997)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355949.mkv&play_token=9FkFAARGgK&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gwVAb3hMYl5F68mvKGl2eqDOj0G.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tin & Tina (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355948.mkv&play_token=cNAaEZQPiX&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5LOKk1Ca1YaCb3EjTEMDJdPbQxN.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Thriller 40 (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355947.mkv&play_token=PhHQ0Av3Wr&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3iBFj4jc0ik32eIG9QG1OKY6T1J.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Thelma & Louise (1991)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355946.mkv&play_token=dslMFqXfPW&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mEXD8pae0drdyKMtZykv3p8brHb.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Woman King (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355945.mkv&play_token=pilvhhOTc8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355959.mkv&play_token=rPqCHSuyTd&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Treize vies (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355958.mkv&play_token=clW3GqfKFR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Trainspotting (1996)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355957.mkv&play_token=pROse90rX7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tous nos jours parfaits (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355956.mkv&play_token=sBc2NHWhbD&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tous en scène 2 (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355955.mkv&play_token=oUGg6VApVS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Totally Killer (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355954.mkv&play_token=6guxoGVbjS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Top Gun : Maverick (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355953.mkv&play_token=LqRPIWimgu&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Top Gun (1986)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355952.mkv&play_token=U4aTgSK2mh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tony (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355951.mkv&play_token=FnWpaq2tIP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tomb Raider (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355950.mkv&play_token=LyOWtLFrhH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Titanic (1997)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355949.mkv&play_token=avLJJdtL28&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tin & Tina (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355948.mkv&play_token=t2FmUzOBmu&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Thriller 40 (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355947.mkv&play_token=T2YvaooYXY&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Thelma & Louise (1991)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355946.mkv&play_token=gi3oS7u9aE&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Woman King (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355945.mkv&play_token=5QC3XuGWHb&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cO6EPLw3YfC700TS4JfUaRTGXaZ.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Witch (2016)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355944.mkv&play_token=gsc9A8Ntbq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355944.mkv&play_token=aIDurYAQXx&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5jilYAMUKk9U5K9phmbFOEDqfR3.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Whale (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355943.mkv&play_token=geCcuMf3g7&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355943.mkv&play_token=00k0Vr7pPt&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cOkoQaOPZBxqxQYlGu2i0o00sLn.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Truman Show (1998)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355942.mkv&play_token=yc208XabdA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355942.mkv&play_token=lU3zYOaHR4&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cvUfwhoAReL4e5eegFCHM73rIda.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Social Network (2010)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355941.mkv&play_token=1BwrLqhpIu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355941.mkv&play_token=eDkXc414A0&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bbSHSJuO5XjrIKMh6QXXLTg3Yzr.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Proposition (2005)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355940.mkv&play_token=8d8fusgiSr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355940.mkv&play_token=lIpA17LKD8&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aHUGeJfC7xJkliJK5ivjKrhKBZf.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Northman (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355939.mkv&play_token=0Z6aimYV42&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355939.mkv&play_token=Nje9T8ZDtp&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/72EcTDAlpjQhZSZIAwsnnwziH3S.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The North Sea (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355938.mkv&play_token=IYwyj82qS4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355938.mkv&play_token=ojHg0zeWGZ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nigke5UChIUa9J4BjWtnOko3TOf.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Mystery of the Dragon Seal : La Légende du dragon (2019)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355937.mkv&play_token=qCN6CDoEE8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355937.mkv&play_token=Cf48d3O0KS&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Mongoose (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355936.mkv&play_token=HgTwCKYS40&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355936.mkv&play_token=KnA5Q3Q6w7&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mqAQO6j5gkq6iwCXNbXpzf0RXBU.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Marvels (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355935.mkv&play_token=GgMqZCKyCp&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355935.mkv&play_token=4gl0MNlqmM&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uTCfTibqtk4f90cC59bLPMOmsfc.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Man from Toronto (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355934.mkv&play_token=sfiNLxHrBW&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355934.mkv&play_token=m7MQpzsA8v&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kCj91FGu80qX2Lhro1inuGzNrm2.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Last Kingdom : Sept rois doivent mourir (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355933.mkv&play_token=Y5GjfxKlJd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355933.mkv&play_token=OLBYICLVHQ&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ow9zjibNrz5TYVZ6cqwmvCR1YX1.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Last Black Man in San Francisco (2019)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355932.mkv&play_token=tR5Ccbvzsx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355932.mkv&play_token=GWq3ToICSV&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3UKEU27OOFPz4WctWVY03Ej5DuL.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Harder They Fall (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355931.mkv&play_token=PL25tL39AL&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gvlEFHu9FuYLmBZwsARTtuNIiDO.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Guest (2014)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355930.mkv&play_token=RQc9qRwz9U&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/omVZ8m4aQAbkk2vHyTlkeBZUc7A.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Green Knight (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355929.mkv&play_token=v2gixpvrA8&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qE7W89wgJOrUog2fdBrHWrUJHVw.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Get Out (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355928.mkv&play_token=HOrLXi8rFD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/azio74W2qw7bNg7ePqzkWywwK1n.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Flash (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355927.mkv&play_token=x12475g2y6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2HmsHdWompo6PB5smZxxPb2hqcN.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Family Plan (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355926.mkv&play_token=jCB87U1I8o&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4HNGWeWe1w0KT8A829cU5uVVeWK.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Fabelmans (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355925.mkv&play_token=dSivWHYQDA&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w7c49Qgp3TAUC4hlo0mtgRpLOGG.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Dog Stars (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355924.mkv&play_token=WWYCGgy6m6&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cMy05QAP5BEhlrEZ0Ylr66zj0P3.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Crow (1994)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355923.mkv&play_token=Mq4v3y6eKN&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qcL9cF0SpsXg7ioy6gbETEC6RCr.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Boy (2016)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355922.mkv&play_token=0NBA8X2PIs&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rH9uuXHAHsm6NdVzZPlhSReguLa.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Thanksgiving : La Semaine de l'horreur (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355921.mkv&play_token=oKsLyhKbgO&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4F2QwCOYHJJjecSvdOjStuVLkpu.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tetris (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355920.mkv&play_token=XATgZqgwSj&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yjeqiDKgOyrTROU5X4Rck01ldGF.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tenzing : à la conquête de l’Everest (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355919.mkv&play_token=yoh4Qiv5fd&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iyHQrfNsjZlfHJ8hyhNi0yAFnZa.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Taxi Driver (1976)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355918.mkv&play_token=vmY3FffWh4&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4isaTDz6W49UTdhorUFxi8ZVLSy.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tant qu'il y aura des hommes (1953)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355917.mkv&play_token=sGkLsDH4jI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/niP6SB6hbIHqe479IDNgtEoSTji.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Swan Song (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355916.mkv&play_token=IvxvM3JSCg&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fWy0eCAlwqdBG2V1yXHhs03sCld.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Super Mario Bros.  le film (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355915.mkv&play_token=U7M4PpDarY&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oFD2PLUwqbmhIov6kZ2EPb3loon.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Super 8 (2011)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355914.mkv&play_token=8vnsEoMKMH&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kNpQWAHKrCjrjT0pXz15BWXW1eB.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Starship Troopers (1997)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355913.mkv&play_token=zSgwaAJyMc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qAMAynbvhiV8dZInukskZjQwVZS.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Starman (1984)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355912.mkv&play_token=TEF7UjbO76&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8cr9tyuj2RCqDVdz8C44TGknGTW.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Star Wars : Les Derniers Jedi (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355911.mkv&play_token=g6ICt1AImY&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1pQc75SdFOKpo2AqoL58z5kF3YI.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Star Wars : L'Ascension de Skywalker (2019)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355910.mkv&play_token=rDyUeYzu9R&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355931.mkv&play_token=ZGx7ZWI7bp&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Guest (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355930.mkv&play_token=3nWXqTVG7X&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Green Knight (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355929.mkv&play_token=FLkQflN9ss&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Get Out (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355928.mkv&play_token=Echr6Jcbg1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Flash (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355927.mkv&play_token=5PZchh34MR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Family Plan (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355926.mkv&play_token=DdvIWwcvTJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Fabelmans (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355925.mkv&play_token=vgGP6BX6Rx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Dog Stars (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355924.mkv&play_token=Vi18mqcP5Z&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Crow (1994)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355923.mkv&play_token=qzxrUGx6fk&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ The Boy (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355922.mkv&play_token=0HVpyRy0Qx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Thanksgiving : La Semaine de l'horreur (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355921.mkv&play_token=cSLFxsGPuo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tetris (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355920.mkv&play_token=EfvfUEuDWV&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tenzing : à la conquête de l’Everest (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355919.mkv&play_token=iJP1QU0knb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Taxi Driver (1976)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355918.mkv&play_token=K8SujkUYJx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tant qu'il y aura des hommes (1953)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355917.mkv&play_token=F2iWC9Zsqk&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Swan Song (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355916.mkv&play_token=GfFNxhLmcJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Super Mario Bros.  le film (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355915.mkv&play_token=7fEUyx5Oi6&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Super 8 (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355914.mkv&play_token=mGc07WbNLZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Starship Troopers (1997)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355913.mkv&play_token=mmWrcd8YR5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Starman (1984)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355912.mkv&play_token=IoJYesifMa&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Star Wars : Les Derniers Jedi (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355911.mkv&play_token=ceboZ7O5dV&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Star Wars : L'Ascension de Skywalker (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355910.mkv&play_token=Bsxhld9sT6&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Star Trek  le film (1979)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355909.mkv&play_token=Be4JPZx0Ue&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Star Trek IV : Retour sur Terre (1986)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355908.mkv&play_token=eVGAaAgwBC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Star Trek III : À la recherche de Spock (1984)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355907.mkv&play_token=FxUAeTktCR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Star Trek II : La Colère de Khan (1982)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355906.mkv&play_token=HsVcTCQhUo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Star Trek (2009)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355905.mkv&play_token=DTuP2djH9p&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Spoiler Alert (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355904.mkv&play_token=LiwQKZ2D9f&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Spin  pour l'amour de la musique (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355903.mkv&play_token=8djIVfXaJT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7COPO5B9AOKIB4sEkvNu0wfve3c.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Spiderhead (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355902.mkv&play_token=ggoTU0BnjL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3bSWpsB2PqoTrJhW9cM6tJMDxIm.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Spider-Man : New Generation (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355901.mkv&play_token=fNSQI3FWIU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wFNNv1ZHglNdXJLYiEgpLY5sa9S.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Spider-Man : Homecoming (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355900.mkv&play_token=dt0croSNKI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qi6qwClvTfZJiI5GhsKbtkqg28W.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Sonic  le film (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355899.mkv&play_token=waZv7Jik9i&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oMCIfJMezZeJvLK124uj4T0BpAy.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Solo: A Star Wars Story (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355898.mkv&play_token=cI7xbLGtLd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uJ3Eb4zUtF1KFD5zd8CiYaFXWuu.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Snoopy présente : les 12 jours de Noël (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355897.mkv&play_token=MmTquSnP5x&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8kYdHpzaSH8BdmprbAdpnJlT2OC.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Snake Eyes (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355896.mkv&play_token=uAsVt15gZt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7U5ytZz3eInnBJaJUMFTdIqyZjj.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Sisu : De l'or et du sang (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355895.mkv&play_token=ux3waDIlkn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pJukqzxJxkkGlzCuNvHe66C4ce5.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Simetierre (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355894.mkv&play_token=lRFLJesaz8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/53NAWVwGC56iVlkgn7CGDgKr4CT.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Silver et le Livre des Rêves (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355893.mkv&play_token=BcQse0XBCT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A5JFVANRBrNbkraAerHjF8h8aLI.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Signes (2002)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355892.mkv&play_token=rMKLve1ENx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fQ0vGVTtxjCdAJnxwPZ88O3Wzrh.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Shutter Island (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355891.mkv&play_token=5ivlHDFlyd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2e8hcPLaWjLXdQLgdi5otr4Jj9L.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Shrek 2 (2004)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355890.mkv&play_token=HSy3vDkN99&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oBtTfWivXvP4E4O023JLEmpxIgA.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Showing Up (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355889.mkv&play_token=7k9K1Y3P12&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ESmsY38eOBcmAkym3hJqOBm7vP.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Shooter  tireur d'élite (2007)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355888.mkv&play_token=bkyaDlIpix&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cnniZQGtjK8kh2tsjih4GtkX6bl.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Shining (1980)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355887.mkv&play_token=JlVl5kZqQG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iz2V6Wc5eVVBbUqlTIkY4SrS5nW.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Shazam! La Rage des Dieux (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355886.mkv&play_token=XiB6goXxHs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lhQbFsO6rFoUo3kv5X61G6koiR1.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Shazam! (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355885.mkv&play_token=DwHubZxSBu&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/to6jUaLJonMuKW2YovtWfQKtLYP.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Seven (1995)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355884.mkv&play_token=1yYsfIn6hJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tABtj9BwYVDCM69h7AK38MDgw64.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Sergio (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355883.mkv&play_token=EyWNucJwC9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aT6z49r0Ewan23H74creoLDLIVL.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Scream (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355882.mkv&play_token=vVsODjcd1g&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9LfX3IBeByGdFkmkmNztKBr4nYv.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Scream (1996)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355881.mkv&play_token=mtrR6aQ6Zd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xDwMX7mI7m4t4rLNenuaAeGPmgt.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Sans filtre (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355880.mkv&play_token=8pmdRwJuFX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ZUVoCUk3i2gikavPlneVKYfjqj.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Sans un bruit 2 (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355879.mkv&play_token=hNEwSGVzmZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/syk93pduOxCejDrf0cGarfsptl2.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ San Andreas (2015)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355878.mkv&play_token=HYBpoM34Eh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w1cmavTc0IwISr9ypI1XkBtxhVK.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ S.O.S. Fantômes : L'Héritage (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355877.mkv&play_token=JhZOtIQXbU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6H6zVgrRBJouPryTllhY8z3gfB.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ S.O.S. Fantômes (1984)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355876.mkv&play_token=6tfj0km9bX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zQT3B6t7DDbW9sDUxZw9Vf8MTvF.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Rush (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355875.mkv&play_token=qC9GTYNrvE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5P4OrX9dR36xEocnfDZyM4tTIAx.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Rosaline (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355874.mkv&play_token=QEvLjoyt8w&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/829CIMdIhYgXWUSq7OjrpgtNAR7.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Rocky V (1990)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355873.mkv&play_token=HK3tYEhPmU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f1AD3a4B2USo51gYGLG8OkYKZHT.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ RoboCop (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355872.mkv&play_token=0tpfqSE1xC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rOdM5PqRLLMjS8DaN5dnsU4b5Fp.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Robin des Bois  prince des voleurs (1991)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355871.mkv&play_token=1OVhKUrO3e&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/77ibaylBuzhqfFBKQ2qStQUeLyM.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Robin des Bois (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355870.mkv&play_token=HZDl3GHucx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jydY2aLoblqrZR1bnK3pVBAxGtP.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ring (1998)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355869.mkv&play_token=P9coensA2K&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xormrixo6PYdjyh31JWT2LCBmjO.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Retour vers le futur III (1990)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355868.mkv&play_token=DR1MuGwBDK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pvSf95zo0GZNp83QCtmK1GFLHtT.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Retour vers le futur II (1989)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355867.mkv&play_token=gaQhnUCF0F&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iCgFtDUZxN8iUzNBCisjUrBmg2q.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Retour vers le futur (1985)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355866.mkv&play_token=ob3Dh873aP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/huY3JAjrLdAOv6lq3m8kcTNJs8r.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Resident Evil : Bienvenue à Raccoon City (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355865.mkv&play_token=7WBEd0iqIh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/way9dOm4dM2sm9UMcu2PEXMTX0q.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Resident Evil : Apocalypse (2004)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355864.mkv&play_token=4UfBOMUOpW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pICoWjcKSet6sA3yzxOkP8ChwYI.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Resident Evil (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355863.mkv&play_token=w30DT6ShSQ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/viHUDYVnIBHlKppj66pqFuTadhn.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Resident Evil (2002)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355862.mkv&play_token=W7DvF9vYpm&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b62t5xsAMGZ2LOLbD0l85xQE3tr.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Reservoir Dogs (1992)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355861.mkv&play_token=sl6XMPMjkC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Requiem for a Dream (2000)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355860.mkv&play_token=r7Wc1WyTiU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Replicas (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355859.mkv&play_token=ItwEafgtFM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Red One (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355858.mkv&play_token=NbsvgcUXRJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Red Notice (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355857.mkv&play_token=Cihq3Q0jWh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Rebel Moon - Partie 1 : Enfant du feu (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355856.mkv&play_token=omfga9j9b2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Reality (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355855.mkv&play_token=2yxkHSikxS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ran (1985)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355854.mkv&play_token=hNgFzn0ImA&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Rambo : Last Blood (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355853.mkv&play_token=bpV2gicDDJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Quasi (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355852.mkv&play_token=I2SVYGz8j1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pulp Fiction (1994)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355851.mkv&play_token=3EQ6vw75N5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Protection (très) rapprochée (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355850.mkv&play_token=cHaJm28UD7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Proposition indécente (1993)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355849.mkv&play_token=xERkxf4j5U&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Prey (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355848.mkv&play_token=BoA5RGIjtt&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Power Ballad (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355847.mkv&play_token=DNDJEYPvxj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7lUGWlBinGqm82KESkLr8lC1FK3.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Poltergeist (1982)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355846.mkv&play_token=Do9dmlqgRD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zZYk5lyQXPEcuvJIMfXZp6lvYb5.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Police Story (1985)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355845.mkv&play_token=YEbZjqyGy3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2HD9MuSt5Fk6i7uAgI3m75VATjk.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Police Flash 80 (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355844.mkv&play_token=kwtUeMBDiy&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/afutQ13HmG92veA1Xifj076JM6A.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Polar (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355843.mkv&play_token=x9eVhXVocN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oaRDJj3PcTkJGtfuyVPsQXq0v0y.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Point Break (2015)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355842.mkv&play_token=XlFV3UnQ5e&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rehBWOx9AIkZRKVuiemWvAMH40.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Platoon (1986)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355841.mkv&play_token=x1QBsAlTjW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bzOlMYEfNmgCDnFHj3zL3RBqwau.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pirates des Caraïbes : Le Secret du coffre maudit (2006)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355840.mkv&play_token=VeZwZKo0tN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fVMudKQfhosujwgAKhfxNGfS9sL.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pirates des Caraïbes : La Vengeance de Salazar (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355839.mkv&play_token=NifFsZDcgF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b7bTneo0DkxTcsGN55OxuPCuZtA.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pirates des Caraïbes : La Fontaine de jouvence (2011)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355838.mkv&play_token=oSRXRXbuXV&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/chuBtJWR76m9hH3V0nstm5jsLHU.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Phenomena (1985)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355837.mkv&play_token=QFQt3ia5dL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k5bZS2NsgVswuThBfyJYaV6T6zu.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pee-wee's Big Holiday (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355836.mkv&play_token=pu8SQZ63f2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pe6W1l0MSFUjZYCH3psEkJBXVav.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pearl (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355835.mkv&play_token=vqNURxDbSS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7hLSzZX2jROmEXz2aEoh6JKUFy2.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Parasite (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355834.mkv&play_token=4zfkaEK9Im&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g9d0PK7PgaoNs6kSBKnjeYmPBfF.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Pacific Rim : Uprising (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355833.mkv&play_token=9VhxiTzF6U&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Outsiders (1983)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355832.mkv&play_token=F2J07L0zVq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ouija (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355831.mkv&play_token=XEovWMWk3P&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Old Boy (2003)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355830.mkv&play_token=yUTJ1vRsys&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Old (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355829.mkv&play_token=JhnYppPNVD&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Okja (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355828.mkv&play_token=XoXl8NeQQS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Noël à Candy Cane Lane (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355827.mkv&play_token=wL3QGQa1Sw&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Notre-Dame brûle (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355826.mkv&play_token=mpXrn9DXUH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Nosferatu (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355825.mkv&play_token=jhJSYc3zlF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Normal (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355824.mkv&play_token=kuVgfs5V1b&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Nope (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355823.mkv&play_token=NWalOe1P2F&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ninja Turtles : Teenage Years (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355822.mkv&play_token=xJRhaCnJZo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ New York - Miami (1934)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355821.mkv&play_token=R4oWnaAQdn&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Narc (2002)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355820.mkv&play_token=XcEk7k54vX&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Métal Hurlant (1981)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355819.mkv&play_token=9RaIjeOBLE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dvPvUynqzmjELPUBSKS2olCnNjy.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ My Fair Lady (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355818.mkv&play_token=Gr8fqJVfDJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5OaYaunPjCbuqaSQ8KgDM01QMOr.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ My Dear F***ing Prince (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355817.mkv&play_token=kaiaCUiXqZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gYF3RJbZuks7PnpL0flaMj9Y9uB.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Murder Mystery 2 (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355816.mkv&play_token=mYFQDG696G&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d5gefer4mHnL5kOmlOP5rGumdM7.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mulholland Drive (2001)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355815.mkv&play_token=VluwoNArLP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/o7073AlEoBqltpsRBRDI6b5CyM6.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mr Wolff (2016)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355814.mkv&play_token=zzu5WriaBt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/buiZQPVLkEDva3j58Pf2YEwkYXb.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mother Land (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355813.mkv&play_token=xB24GQJUQ4&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rxw7an9VWIlaEzTB4ETadMWSdym.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mortal Kombat (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355812.mkv&play_token=YjUbxXWZBx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3bWRzSRlnhoJJRURlMN5HZnfdZC.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mortal Engines (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355811.mkv&play_token=XACc0eSD6Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/egTz53AbnxT5PK2qhIkznEoIMfB.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mort sur le Nil (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355810.mkv&play_token=QhTM2U0g2d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/thqgzBPEDYQX0taszVus5nYMtTZ.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Moonshot (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355809.mkv&play_token=XLMBUURR1w&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9EAwKjI9KcJuOLChFtNwg2EBoRA.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Moonfall (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355808.mkv&play_token=2zhtNWx6Ys&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wuFfq29NUhaksIIxg5EV24J3n2b.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mon beau Noël de chien (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355807.mkv&play_token=b1XcTDy6qO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kmIAbZt2JMiiqoCfaGQEHCU7vGg.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Missing : Disparition inquiétante (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355806.mkv&play_token=3o25hHtju0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vRJEpqZ3BX7N2SzAidQONcsrZsQ.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Misery (1990)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355805.mkv&play_token=I1moF8vhhH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Midway (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355804.mkv&play_token=nbu1XgXeiZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Merlin l'enchanteur (1963)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355803.mkv&play_token=yDQBFo1Anr&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Men in Black: International (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355802.mkv&play_token=p1l245RDtb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Men (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355801.mkv&play_token=iOD2CVAF9J&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Medellin (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355800.mkv&play_token=vYeaBF4GbO&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mean Streets (1973)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355799.mkv&play_token=0Cg3AQMVCN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mean Girls : Lolita malgré moi (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355798.mkv&play_token=tO1DwPquGQ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mayday (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355797.mkv&play_token=NBNT3sDOLm&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Matrix Revolutions (2003)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355796.mkv&play_token=Po5kAqYZrB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Matrix Resurrections (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355795.mkv&play_token=aTSWlmIbVb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Matrix (1999)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355794.mkv&play_token=1C5DzpVbsh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Matilda - La Comédie musicale (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355793.mkv&play_token=C3lbdsAIVV&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Matchbox – Le film (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355792.mkv&play_token=qdMyHe8cQd&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Masterplan (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355791.mkv&play_token=cFtKHn8M53&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Massacre à la tronçonneuse (1974)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355790.mkv&play_token=OLUE3TBL24&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Man of Steel (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355789.mkv&play_token=PIAahrB4q9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Malfaisante (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355788.mkv&play_token=DMYFoJBJP9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mais… qui a tué Harry ? (1955)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355787.mkv&play_token=rlik2W3pDt&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Magic Mike : Dernière Danse (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355786.mkv&play_token=xSpfnrXIbY&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Magic Mike (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355785.mkv&play_token=GY6SjyAUsy&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Maestro (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355784.mkv&play_token=8ob0v6qVjR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Madden (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355783.mkv&play_token=aiovgJ2P7Z&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mad Max (1979)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355782.mkv&play_token=aocsPIpBw5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Mad Heidi (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355781.mkv&play_token=bwzpGOSfYy&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ma belle-famille  Noël et moi (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355780.mkv&play_token=99ndnVZKrx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Luther : Soleil déchu (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355779.mkv&play_token=aD7Ukreak2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Lucy (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355778.mkv&play_token=EeBTjqRstT&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Luck (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355777.mkv&play_token=4kxRyXSGxG&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Luca (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355776.mkv&play_token=hgalvRPZt1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Love Again : Un peu  beaucoup  passionnément (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355775.mkv&play_token=Q4WJOkmXrB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Lord of War (2005)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355774.mkv&play_token=c53w6dW4j3&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Loin du périph (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355773.mkv&play_token=91gLi6cOG1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Lilly et l'Oiseau (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355772.mkv&play_token=clCB8svC7q&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Trolls 3 (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355771.mkv&play_token=rmKezqkCtM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Pages de l'Angoisse (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355770.mkv&play_token=ivduru43KD&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Maîtres de l'univers (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355769.mkv&play_token=E7Sjn3XFn9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Intrus (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355768.mkv&play_token=1j22HKupzx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Filles du docteur March (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355767.mkv&play_token=m4R3DQQH5E&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Dix Commandements (1956)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355766.mkv&play_token=YI7rPRlFBg&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Daleks envahissent la Terre (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355765.mkv&play_token=r3DeL6JCso&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Crimes du futur (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355764.mkv&play_token=JmQ66wkw0V&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Chaussons rouges (1948)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355763.mkv&play_token=XJuErKuIaM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xSnP3VSFRGNgLUi1CQxe4T4UJfn.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Bonnes étoiles (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355762.mkv&play_token=IegCFUJnj1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/khtFXG8CINJ6f8MOWtvjYCJzWe5.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Blancs ne savent pas sauter (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355761.mkv&play_token=3k9jLGIaYt&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aU1AKE8tTkZouGNImmArvfP5smR.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Animaux Fantastiques : Les Crimes de Grindelwald (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355760.mkv&play_token=lmHqNB0eU0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rK8s7bTDZiOs41FXsOcoSv8X9Y5.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le secret de la cité perdue (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355759.mkv&play_token=UWMVEz5T1r&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lMG04BIe2aouypYRBbstwTNieVF.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le pari de Chang (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355758.mkv&play_token=ONwKmsDcHB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/XXBFRbwPqzoZbe5l6GyaCN9egy.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le meilleur (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355757.mkv&play_token=ogUkFBnNl0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uuA4ng9thWpFVFpHMR5FtlKaaTD.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Samouraï (1967)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355756.mkv&play_token=2VyymrQ3ZH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1gO4SWCdMW0ptIRLQ455Ia5emC.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Règne animal (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355755.mkv&play_token=gxVhcOEk8x&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tEQlCGiiWvMvfD7Sz8d99Pouy39.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Retour du Jedi (1983)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355754.mkv&play_token=yBJupvy1k2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/37Fr7lY4QBHsuxlLJIfTNxW6nGW.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Prestige (2006)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355753.mkv&play_token=6WCT29R1pR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6qDyBIl9vizY5pneZ2tREaa86UC.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Parrain  3e partie (1990)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355752.mkv&play_token=xMMe8gS2Js&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k3uIbYtiuK8pwbCcbma29nTqmgG.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Parrain (1972)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355751.mkv&play_token=WE8VtOkYux&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tEHgoG7I8lltEbHldTWnhnjvlTs.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Mépris (1963)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355750.mkv&play_token=kRX5od6xcO&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7IhlEdwOrZvHF4Ow2cSYYv3ms3S.jpg" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Monde de Nate (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355749.mp4&play_token=UYg3ITgmiY&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Monde après nous (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355748.mkv&play_token=PplNhe4Lgd&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Mauvais Esprit d'Halloween (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355747.mkv&play_token=9YuDMFX01h&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Magicien d'Oz (1939)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355746.mkv&play_token=t5r29sboRs&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Loup-Garou de Londres (1981)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355745.mkv&play_token=odj4PnKhSU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Journal de Bridget Jones (2001)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355744.mkv&play_token=0cKF90pksb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Gospel de Noël (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355743.mkv&play_token=1CdLM5l9cv&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Gendarme de Saint-Tropez (1964)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355742.mkv&play_token=dVZzcVsKPe&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Dernier Voyage du Demeter (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355741.mkv&play_token=sPJ3DyU3WV&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Dernier Refuge (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355740.mkv&play_token=UqFcJBGwd2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Dernier Duel (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355739.mkv&play_token=ua3eS46fX3&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Crime de l'Orient-Express (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355738.mkv&play_token=crt0JD7URg&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Challenge (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355737.mkv&play_token=XGItyhFw9Q&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Cercle rouge (1970)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355736.mp4&play_token=hwtKbkrCQX&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Le Book Club 2 : Un nouveau chapitre (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355735.mkv&play_token=MPRjZxhwuz&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Protégée (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355734.mkv&play_token=PrdWn5bE5V&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Proie du Diable (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355733.mkv&play_token=CtfKvFPAR1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Petite Sirène (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355732.mkv&play_token=dxQMS6JnJE&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Petite Sirène (1989)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355731.mkv&play_token=fHTwtzWjYl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Pat' Patrouille : Le Film (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355730.mkv&play_token=WhgybC5mLw&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Méthode Williams (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355729.mkv&play_token=az9LxpPeAa&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Mort aux trousses (1959)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355728.mkv&play_token=rPDFw7jeS0&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Maison du mal (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355727.mkv&play_token=ZgUktche10&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Légende de Derry (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355726.mkv&play_token=KXktss6a0n&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Liste de Schindler (1993)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355725.mkv&play_token=wvjD06sZnQ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Guerre des mondes (2005)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355724.mkv&play_token=VyNS44jeS3&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Guerre des mondes (1953)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355723.mkv&play_token=LzNUZq4EaT&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Garçonnière (1960)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355722.mkv&play_token=56ax8uWb2e&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Féline (1982)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355721.mkv&play_token=Uv8sVUwDBd&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Fureur de vaincre (1972)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355720.mkv&play_token=fRyLqXsMkl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Firme (1993)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355719.mkv&play_token=XBoJdoPOXK&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Femme à la fenêtre (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355718.mkv&play_token=ZOHT24pR4c&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Faute au karma ? (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355717.mkv&play_token=c6q3TEeqfE&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Famille Addams (1991)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355716.mkv&play_token=3bCQ0HdPtT&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Dégustation (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355715.mkv&play_token=EmuuayxyZA&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Double Vie de Véronique (1991)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355714.mkv&play_token=2eMtgQ6P72&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Dernière Séance (1971)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355713.mkv&play_token=IjVMqmVb6d&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Cité des enfants perdus (1995)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355712.mkv&play_token=3CPkq7BoAu&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ La Belle et la Bête (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355711.mkv&play_token=9aYSQ7NqJv&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ LOL 2.0 (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355710.mkv&play_token=GTY1W67WTw&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L’Étrangleur de Boston (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355709.mkv&play_token=CSoQjv4HEC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Of an Age (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355708.mkv&play_token=8NzTe1FiQI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'Évadé d'Alcatraz (1979)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355707.mkv&play_token=REp9ftTWxN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'Étrange Pouvoir de Norman (2012)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355706.mkv&play_token=0yIqtJQNFz&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'École du bien et du mal (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355705.mkv&play_token=ZODHwBULBF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'Ombre d'Emily (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355704.mkv&play_token=kWt9F5AijF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'Odyssée (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355703.mkv&play_token=bGXPLFvwbW&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'Histoire sans fin (1984)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355702.mkv&play_token=sagXdsvoz8&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'Exorciste du Vatican (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355701.mkv&play_token=WQVlIn8PTG&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ L'Arriviste (1999)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355700.mkv&play_token=ujI1j0Q6aX&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Kalidor : La Légende du talisman (1985)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355699.mkv&play_token=Pnsff1njwe&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Kaamelott : Premier Volet (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355698.mkv&play_token=mAiK740f7N&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Jurassic World : Le Monde d’après (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355697.mkv&play_token=YSrlqxJauB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Jungle Cruise (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355696.mkv&play_token=pEWEB6oMrV&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Joker (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355695.mkv&play_token=BQydLFSlWO&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ John Wick : Chapitre 4 (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355694.mkv&play_token=U2Hm7YSgfb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Je suis une légende (2007)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355693.mkv&play_token=kOIl2GbdIb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Invisible Man (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355692.mkv&play_token=43MHnmXovU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Invasion Los Angeles (1988)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355691.mkv&play_token=HErZ0CeqdK&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Invasion (2007)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355690.mkv&play_token=4lb4RgdcDM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Insidious : The Red Door (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355689.mkv&play_token=ajPzeqN5NA&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Indiana Jones et le Cadran de la destinée (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355688.mkv&play_token=raoODn3doS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Independence Day (1996)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355687.mkv&play_token=wJFPKanxYN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Inception (2010)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355686.mkv&play_token=W15MDe8PYI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ils ont cloné Tyrone (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355685.mkv&play_token=sjwXusKFNk&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Transformers : The Last Knight (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355684.mkv&play_token=ugUTIyW0HZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Thor : Love and Thunder (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355683.mkv&play_token=kvlwPBe2qX&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Tenet (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355682.mkv&play_token=rbR94rHzcO&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Spider-Man : Far From Home (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355681.mkv&play_token=yFOwsOQEhP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Ready Player One (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355680.mkv&play_token=FATsn1jVar&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Nightmare Alley (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355679.mkv&play_token=mriTkJ84hk&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Les Gardiens de la Galaxie : Volume 3 (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355678.mkv&play_token=fRLWYpjv9I&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Interstellar (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355677.mkv&play_token=EFwZ9Wfg2q&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Doctor Strange in the Multiverse of Madness (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355676.mkv&play_token=8I03KuROJW&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Black Panther : Wakanda Forever (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355675.mkv&play_token=95TSataxzo&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Aquaman (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355674.mp4&play_token=P4LYi6APkz&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Alita : Battle Angel (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355673.mkv&play_token=Q1vlwdw3IE&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Hérédité (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355672.mkv&play_token=HD8hS0Gcog&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Hunt (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355671.mkv&play_token=Gzy0CDmRoI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Hunger Games : La Ballade du serpent et de l'oiseau chanteur (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355670.mkv&play_token=QGELGznSQN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Hubie Halloween (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355669.mkv&play_token=lvA2C87DwO&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ House of Gucci (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355668.mkv&play_token=xAdM935guc&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Hors d'atteinte (1998)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355667.mkv&play_token=jrP761gLrs&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Heartland (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355666.mkv&play_token=hZxwaBdXpL&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K DOLBY VISION",FR-4K┃ Heart of the Beast (2026)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355665.mkv&play_token=boFYzWjeoy&type=movie

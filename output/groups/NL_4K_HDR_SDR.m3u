@@ -1,683 +1,693 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/apa5G43Hha7kH7wJG0gkkHT7FA9.jpg" group-title="NL┃ 4K HDR | SDR",NL┃The Hunger Games - 4K  - 2012
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2489459.mkv&play_token=kRxbWNYaHB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/i7pst950ZAbbXY6A7n0qT64xZon.jpg" group-title="NL┃ 4K HDR | SDR",NL┃The Hunger Games: The Ballad of Songbirds & Snakes - 4K  - 2023
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2489458.mkv&play_token=CBCOTCWB6u&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vrQHDXjVmbYzadOXQ0UaObunoy2.jpg" group-title="NL┃ 4K HDR | SDR",NL┃The Hunger Games: Catching Fire - 4K  - 2013
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2489457.mkv&play_token=3MZfSLoFyn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4FAA18ZIja70d1Tu5hr5cj2q1sB.jpg" group-title="NL┃ 4K HDR | SDR",NL┃The Hunger Games: Mockingjay - Part 1 - 4K  (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2489456.mkv&play_token=WzD2ADC4HG&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lImKHDfExAulp16grYm8zD5eONE.jpg" group-title="NL┃ 4K HDR | SDR",NL┃The Hunger Games: Mockingjay - Part 2 - 4K (2015)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2489455.mkv&play_token=7CPdgmmKnq&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2558a0ef19034e82.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ X-Men 7 : Apocalypse - 4K - (2016)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426359.mkv&play_token=2YdKWcoQpf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426359.mkv&play_token=3akB6Z9TVs&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/067f89b66d5913e3.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ X-Men 6: Days of Future Past - 4K - (2014)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426358.mkv&play_token=7HKyxcMBwR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426358.mkv&play_token=FbJdOXDEr3&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/936613596ce16595.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ X-Men 5: First Class - 4K - (2011)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426357.mkv&play_token=AFF49ObAtz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426357.mkv&play_token=WnIPLMjZz2&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e6f4b160b7a4068e.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ X-Men 4 : Origins: Wolverine - 4K - (2009)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426356.mkv&play_token=eoezrdngTV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426356.mkv&play_token=jozo2tIDTM&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/31a5c44b632454dc.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ X-Men 3 : The Last Stand - 4K - (2006)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426355.mkv&play_token=haAhA1Hzyz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426355.mkv&play_token=JUiTwAbNH7&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/920e62e0c935abbd.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ X-Men 2 - 4K - 2003
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426354.mkv&play_token=qSrz6gfzGg&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426354.mkv&play_token=A3x6hxUlqL&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0447a90f1e9daf49.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ X-Men - 4K - 2000
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426353.mkv&play_token=QvsXmqThcG&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426353.mkv&play_token=RIlXrE3xHA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fbd3b0817fbd598b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Venom - 4K - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426352.mkv&play_token=CT2jUx7MHu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426352.mkv&play_token=ShsXG2HHIL&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/26fe50e02a7cf94d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Venom: The Last Dance - 4K - (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426351.mkv&play_token=H16NY8Wzn3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426351.mkv&play_token=3OCG80aV3q&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f12dbdd1aadab2d7.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Venom: Let There Be Carnage - 4K - (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426350.mkv&play_token=k8EQuO7mp0&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426350.mkv&play_token=5HBmuoIR25&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/58d9f8cf94e323ac.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Thunderbolts* - 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426349.mkv&play_token=KuxGrRYmOt&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426349.mkv&play_token=VjMsA0tbq1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5e8c8eab88f05a9b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Thor: The Dark World - 4K - (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426348.mkv&play_token=fSH8rQKc2x&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426348.mkv&play_token=YGWcUakPAG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e0d13ea0be5670da.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Thor: Ragnarok - 4K - (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426347.mkv&play_token=oJPAgZi1Op&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426347.mkv&play_token=xHh6i4dWx9&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d038505448515fe.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Thor: Love and Thunder - 4K - (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426346.mkv&play_token=YkaFo7Hh6s&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426346.mkv&play_token=WPFc0hK6Ps&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ef26afd7dad794e9.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Thor - 4K - 2011
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426345.mkv&play_token=Z8Z4viGOne&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426345.mkv&play_token=dYemVH9vHJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/80f8b6c1bcbea9d9.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Wolverine - 4K - 2013
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426344.mkv&play_token=YhQ5kAhhTQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2426344.mkv&play_token=Ig1x7Tvpt4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/91fa61e5740f7aa1.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Punisher: War Zone - 4K - 2008
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420994.mkv&play_token=3bU158dpZg&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420994.mkv&play_token=n7CkMg6TYY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc1b39f565bf6246.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Punisher - 4K - 2004
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420993.mkv&play_token=SVbOkNUF50&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420993.mkv&play_token=0bayLklkpy&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bca1b1f70d8063a0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Punisher - 4K - 1989
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420992.mkv&play_token=vBiMb6hz2Y&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420992.mkv&play_token=JutnTkjq2P&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cb53d14ea9623aaa.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The New Mutants - 4K - 2020
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420991.mkv&play_token=eGjej2i4wh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420991.mkv&play_token=8fgpeB7Jix&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bfc44fd93ba1f39f.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Amazing Spider-Man 2 - 4K - 2014
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420990.mkv&play_token=Bl0GHp6xen&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420990.mkv&play_token=NGSDWdle4O&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/462da5b6a68acc28.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Amazing Spider-Man - 4K - 2012
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420989.mkv&play_token=Lztwdp9fAx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420989.mkv&play_token=ACRDTL6QkL&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f9a529ac42e7dae0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Spider-Man: Brand New Day - 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420988.mkv&play_token=spavU5ZWet&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420988.mkv&play_token=qJIxVbNv9H&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6d9e94ea1a827b39.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Spider-Man 3 - 4K - 2007
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420987.mkv&play_token=o8lyiJdkqR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420987.mkv&play_token=EUHG5BHauE&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4a7e0dc1043235bf.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Spider-Man 2 - 4K - 2004
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420986.mkv&play_token=Hr00CBxjm4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420986.mkv&play_token=kw6vUrd9ju&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/47d15ae4e47867fc.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Spider-Man: No Way Home - 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420985.mkv&play_token=MLZT7RXG3Z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420985.mkv&play_token=uvZ7zPrYpr&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b62cc893c27cf519.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Spider-Man: Homecoming - 4K - 2017
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420984.mkv&play_token=AeqxTsH1Nu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420984.mkv&play_token=GfCVYcAeFA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1b2b8cf42a06dd51.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Spider-Man: Homecoming - 4K - 2017
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420983.mkv&play_token=6jVfH9Iq9e&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420983.mkv&play_token=7vPc1z8PzJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/54555545e0e82e9b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Spider-Man - 4K - 2002
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420982.mkv&play_token=5AyLIt8ew2&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420982.mkv&play_token=MT5jCW8KdG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/30d0e61c133b3c03.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Madame Web - 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420981.mkv&play_token=g5ELuOkuvC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420981.mkv&play_token=uJrPLGI9dN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/94b3e1ad47ef0d67.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Inglourious Basterds - 4K - 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420980.mkv&play_token=RLb6cTt0Ry&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2420980.mkv&play_token=LPr4LWhRAh&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a97b89b1f212b294.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Valkyrie 4K - 2008
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414770.mkv&play_token=JVgFT2ejEw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414770.mkv&play_token=1rcEhwGcAT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3c8014cccbd0f53d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Kraven the Hunter 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414769.mkv&play_token=kHe1VCUTT3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414769.mkv&play_token=B9tU5lrM7W&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c81efa7f108051e4.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Iron Man 3 - 4K - 2013
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414768.mkv&play_token=srq20oQnM4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414768.mkv&play_token=ZaCMpnyTTE&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f84271b3119d8996.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Iron Man 2 - 4K - 2010
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414767.mkv&play_token=nLYD1gLkxE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414767.mkv&play_token=bAf6fpTPsz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/925acd574500df4b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Iron Man 4K - 2008
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414766.mkv&play_token=TQ14WURAm9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414766.mkv&play_token=XztK8kqkpf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/131d77cbd4646466.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Eternals 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414765.mkv&play_token=op163LJzaH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414765.mkv&play_token=Yw7I4BhHa6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6f95544900414e82.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Doctor Strange in the Multiverse of Madness 4K - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414764.mkv&play_token=lxi4V79RaM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414764.mkv&play_token=YNeBSZBQnJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/648d4b78cf2da1c0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Doctor Strange 4K - 2016
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414763.mkv&play_token=0XpOtagkxH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2414763.mkv&play_token=6g0YoReNEQ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4483e4a0bcde7f31.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Polar Express 4K - 2004 [NL GESPROKEN]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361469.mkv&play_token=InnKVMqenN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2361469.mkv&play_token=83vUki4XTj&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e5f39f6bffcdab50.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Odyssey 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285025.mkv&play_token=zPoZyI7tyI&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285025.mkv&play_token=LgqeRMZ9aW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/66f955f2c5fa2ad8.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Titanic 4K - 1997
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2179439.mkv&play_token=0eD7dSqOYO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2179439.mkv&play_token=COT7nU2w81&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a90987cfb0e01244.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Woman on Top - 2000
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113574.mkv&play_token=bvcWpQ78VB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113574.mkv&play_token=g0dfmKwJl3&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/88a5406091e6adb9.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ I Swear - 4K (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113569.mkv&play_token=JGWdvtBptr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2113569.mkv&play_token=9A9C23qHfU&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b5cde31a8ca3bdc4.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Home [Hjem] (2026)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1952670.mkv&play_token=dbbKYZLQ9L&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1952670.mkv&play_token=vXgvlvCCMm&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5d54510e9a2b842f.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Barreda 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936810.mkv&play_token=pZN9VSFsiU&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1936810.mkv&play_token=U1v9uT0bnv&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4a4e088f6fcdfd3c.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mutiny 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1894821.mkv&play_token=vgQn2Bzia7&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1894821.mkv&play_token=y994TXdoBj&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/96477207979345a6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Reckless 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779754.mkv&play_token=EwiOKssI0p&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779754.mkv&play_token=6cB0ey8SS1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6e48de2dbd92a642.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Pressure 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779753.mkv&play_token=twQ4VB0HLT&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779753.mkv&play_token=uXSt8TeHwc&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7792d11f3cace590.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Personhood 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779752.mkv&play_token=9LUzXCiiQs&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779752.mkv&play_token=CMgo3wBG3h&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/217bb6470b7da889.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Oscar Shaw 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779751.mkv&play_token=mZfwBFvPEi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779751.mkv&play_token=5O3pkFt5Tk&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a6ad3ee6d97c3da0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mother's Pride 4k - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779750.mkv&play_token=Oyrr80ITUO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779750.mkv&play_token=4HgT6VRC20&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ef0e5a9fbb3e845e.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Мавка. Справжній міф 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779749.mkv&play_token=0difGnxlqo&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779749.mkv&play_token=LRsj68Dxkn&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/be54db0a7fc41e60.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Master of the Universe 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779748.mkv&play_token=RxtTlDKSo3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779748.mkv&play_token=l9F7bt0Len&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/130f0a0892b3e2f0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Maa Behen 4K- 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779747.mkv&play_token=rYkN5Nk2jy&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779747.mkv&play_token=hAjp6gPVkV&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/44d5e50d5b07ad55.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Deep Water 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779746.mkv&play_token=zgAQyvG7Lb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779746.mkv&play_token=4l96kJ8psx&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d3dac42fdc1ba586.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Deep Water 4K - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779745.mkv&play_token=rWN0taW5qv&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779745.mkv&play_token=BUNpspBmQp&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/87ae1d9beec7f0a1.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Bulls 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779744.mkv&play_token=PHQY40SoZj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779744.mkv&play_token=4V0PcyU8HY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ab7d986d1966d422.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Ancora più sexy 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779743.mkv&play_token=K9H6xD76Pi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1779743.mkv&play_token=sPWRvudEAz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/85857896ac3db57a.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Wolfs 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766311.mkv&play_token=eT5VHshKNV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766311.mkv&play_token=2DgaAgYg83&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/50de97de00b8427e.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Signal One 4k - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766310.mkv&play_token=EL5RFnYJv6&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766310.mkv&play_token=j6xoV0g7zv&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5d5e131366fc8b01.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Safe House 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766309.mkv&play_token=AbLZvfOfG8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766309.mkv&play_token=9J9FBYv1xd&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/375d73ec86d8424d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Little Brother 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766308.mkv&play_token=8FhUkZ9hfJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766308.mkv&play_token=wWSxvN1RG9&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c5229c81d19409e8.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Ben-Hur 4K - 1959
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766307.mp4&play_token=TkAAc0f6Ii&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1766307.mp4&play_token=tjipfnU525&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7da60641a78cc86e.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ De Schapenspeurders 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764523.mkv&play_token=7hLXTMux0E&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764523.mkv&play_token=kJJ6rW55sz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9df00f6ad85805f2.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Lost Bus 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764522.mkv&play_token=WYKInTRbdL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764522.mkv&play_token=Hu9V4IhGP7&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f838a53308eb406a.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Family Plan 2 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764521.mkv&play_token=EFB18GT0es&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764521.mkv&play_token=h3JWhIldwB&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/464e6989e316cbd1.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Family Plan 4K - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764520.mkv&play_token=acFGDIZhfH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764520.mkv&play_token=C7mKyZG7sN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bc17396be268d7e3.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Sharper 4K - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764519.mkv&play_token=scDTsxhSA1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764519.mkv&play_token=q1J3IUjsuI&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e2ed5ecabee8c2bb.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Rogue One: A Star Wars Story 4K - 2016
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764518.mkv&play_token=fT90eH2l71&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764518.mkv&play_token=XRlEav3qSS&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ded638a9863d7846.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Palmer 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764517.mkv&play_token=As9L39tq3a&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764517.mkv&play_token=HbJfAOyI6U&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/39b1db45086dc478.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Leven met Luipaarden 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764516.mkv&play_token=0AU4iFpyqZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764516.mkv&play_token=kOaKxbQDN6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7f210c8750ef22c8.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Highest 2 Lowest 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764515.mkv&play_token=ySrdSFAifQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764515.mkv&play_token=ez3IHZS8vA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8b51df30d65da495.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Greyhound 4K - 2020
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764514.mkv&play_token=JOG0vKt0HL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764514.mkv&play_token=0CPTC41mrt&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/80660fda0de9ccd6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Fountain of Youth 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764513.mkv&play_token=M88bUO6CoH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764513.mkv&play_token=dRCCe5MJzp&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cff84a30d67b237d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Fly Me to the Moon 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764512.mkv&play_token=ctEoOzy8zD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764512.mkv&play_token=avTXRkVQli&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3aadc09d52005a86.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Finch 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764511.mkv&play_token=HR8SbkGmSM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764511.mkv&play_token=cX045lgQKY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ffbdd81f10a5bb9a.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Eternity 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764510.mkv&play_token=JI7WH6f6gI&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764510.mkv&play_token=0rQAQEtItW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3b0eb1399de569e9.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Echo Valley 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764509.mkv&play_token=z1xikmDrhj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764509.mkv&play_token=uyvSXjFNda&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/18a965040bb6c984.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Punisher: One Last Kill 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764508.mkv&play_token=WRzuazzsrg&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1764508.mkv&play_token=RviI6bX50S&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/09dc3e7dca28ba09.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Wuthering Heights 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763497.mkv&play_token=tojM7ZhjAl&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763497.mkv&play_token=fxjaqtVsyI&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/76325147686ec9ad.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ WHO 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763496.mkv&play_token=LZzmNGLPNO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763496.mkv&play_token=GiQQeGYFKT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0e7035e2e4a5a382.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Welcome Table 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763495.mkv&play_token=KZj4qQf5rt&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763495.mkv&play_token=DjChotKJli&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/47c5d1a20c56e3c0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Gorge 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763493.mkv&play_token=8U4gDUuQk4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763493.mkv&play_token=040DfNdhew&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fdad502149a2396a.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Someone Like You 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763492.mkv&play_token=ZA7Y5XINBB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763492.mkv&play_token=PdzDffpKSB&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/70012d19811514d1.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ It Ends with Us 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763490.mkv&play_token=W3QjIGNNLG&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763490.mkv&play_token=9JD5JIgtNl&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8f86cf4c6244d076.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Inferno 4K - 2016
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763489.mkv&play_token=OF3btfkrN1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763489.mkv&play_token=qrijTV2nf4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/feb3764179f08baf.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Faithfully Yours 4K (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763487.mkv&play_token=AevLfN3NPA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763487.mkv&play_token=EWNT9LpjfI&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/12268335e6ec7a03.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Am I OK? 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763486.mkv&play_token=H5YMkUa1dp&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1763486.mkv&play_token=xkEJZwBjjJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7b41d7905e119e5f.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ They Will Kill You 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762831.mkv&play_token=Lz0XrZFq4z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762831.mkv&play_token=cgtO0KPyQ2&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a85893568963c1b5.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Lord of the Rings: The Two Towers 4K - 2002
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762830.mkv&play_token=dX2FJKBC4K&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762830.mkv&play_token=V5pnfehn6a&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5231cc6215521cd6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Lord of the Rings: The Return of the King 4K - 2003
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762829.mkv&play_token=irfhOQ6Iaf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762829.mkv&play_token=Kq4oiD5j4y&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/95c1f7b461a99a85.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Lord of the Rings: The Fellowship of the Ring 4K - 2001
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762828.mkv&play_token=Teu3E4onjf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762828.mkv&play_token=pyL9ZW1Ft6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5a2cec6d390edeb1.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Rapaces 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762827.mkv&play_token=Fmtzasloc1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762827.mkv&play_token=NxxVgmXL7q&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8be7bfd49ed5a2c5.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Peaky Blinders: The Immortal Man 4k - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762826.mkv&play_token=tuJusmiuGB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762826.mkv&play_token=jXdWPsmI2d&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e2655fde179bcb7b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ No One Will Save You 4K - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762825.mkv&play_token=9a9wPaszzT&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762825.mkv&play_token=WrbTHWlShY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4bb4f988edef7dae.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Avatar: Fire and Ash 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762824.mkv&play_token=d4KrvEq73Z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762824.mkv&play_token=aYZhgxOxjI&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/06a60f68e1323cc7.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Avatar: The Way of Water 4K - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762823.mkv&play_token=cHLxIb1f6w&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762823.mkv&play_token=WNcwlz86u4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d5fe34f6dc8bd2c0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Avatar 4K - 2009
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762822.mkv&play_token=CHgydB6xpu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762822.mkv&play_token=mrvBhEAN6j&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2119ece6ac772815.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Verliefd op Curaçao 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762694.mkv&play_token=tfQMzUklXj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762694.mkv&play_token=2p7GBzn1QN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/08c7c845a703f2a3.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Vengeance 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762693.mkv&play_token=VK5EwPWraQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762693.mkv&play_token=BXS8MHGimf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d094d334af321feb.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Punisher: One Last Kill 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762692.mkv&play_token=o3VUhAGkLS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762692.mkv&play_token=2Ct3Xxdn7e&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bb7a43465fa7be26.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Propeller One-Way Night Coach 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762691.mkv&play_token=kiqDS0PMNG&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762691.mkv&play_token=qK9azHrgwZ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fa966b29c63c9d28.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Office Romance 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762690.mkv&play_token=TYEjo00Amq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762690.mkv&play_token=hqhNSEiliu&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d5acfd9464248bf5.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Lift 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762689.mkv&play_token=gUmKhAZmUD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762689.mkv&play_token=ndoj3jXqbh&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fc163019030d25f2.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Ladies First 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762688.mkv&play_token=NV7SdqIYyL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762688.mkv&play_token=4C3orsnQTw&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0bd1210513e5bbcd.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ G20 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762687.mkv&play_token=FYiFQipQM9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762687.mkv&play_token=bZgAeUuHBX&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6643e4863354ef21.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Exterritorial 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762686.mkv&play_token=pMcSyEdoWa&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762686.mkv&play_token=Zc99yhVj4D&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d0fa36ed89f4f8cf.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Balls Up 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762685.mkv&play_token=EMxccOD4Mz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1762685.mkv&play_token=yQvRdGob2s&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/deb7344315a44664.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Over Your Dead Body 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760863.mkv&play_token=vuJ0ZXf4BR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760863.mkv&play_token=6zowaPT8ah&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eba9fd2c792ddedc.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mortal Kombat II 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760862.mkv&play_token=WZVKtEo0Kb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760862.mkv&play_token=LzD2vHYNFz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/aab0acbee3bf055d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Bluff 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760861.mkv&play_token=BTJ9dq3orH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760861.mkv&play_token=ciT60Gn7N0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c6563dbd710c4953.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ PAAZ 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760860.mkv&play_token=NwLjFcyy7f&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760860.mkv&play_token=VMNiLSqvke&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c18334aa4741fb11.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Killers of the Flower Moon 4K - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760859.mkv&play_token=TxSSX7cbG3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760859.mkv&play_token=Yo3loloHg5&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8de5a3d9d0881765.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Heads of State 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760858.mkv&play_token=jWERhA6Tsm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760858.mkv&play_token=2bFQF86Czw&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fc7c34735e726793.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Kolory zła: Czerń 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760857.mkv&play_token=B1PZhXhNwF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760857.mkv&play_token=k5whytZ6YE&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/76c0bea248b0b575.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Your Fault: London 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760856.mkv&play_token=b98hKaOpA4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760856.mkv&play_token=bnD1VSt9Gn&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/eb5229e7293a1c87.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Thursday Murder Club 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760855.mkv&play_token=wuuS19qqxJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760855.mkv&play_token=bOOp1jfWPG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/db7557e7f67adfd4.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Perfect Neighbor 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760854.mkv&play_token=6AgeBCQsZP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760854.mkv&play_token=JavmcjEu36&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0f06abad8f4c31f5.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Electric State 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760853.mkv&play_token=egr6nw0IFj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760853.mkv&play_token=olzGjYJH9l&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f5b58d114ca272d2.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Devil Wears Prada 4K - 2006
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760852.mkv&play_token=BFbgf9keCI&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760852.mkv&play_token=BGgdg3EHCk&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d71841a165801a76.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Sleeping Dogs 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760851.mkv&play_token=aydYhpxGZx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760851.mkv&play_token=IhTHI4ypHz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d4ed230241780ed6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Nightbitch 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760850.mkv&play_token=qJq4Ksx55y&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760850.mkv&play_token=cjtnwRqSfB&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1c456c5a9c290f42.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Damsel 4k - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760849.mkv&play_token=oB5NYmN6fg&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1760849.mkv&play_token=DHqYW8qv6p&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9f6d172ab87e2142.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Michael 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1748989.mkv&play_token=oAbI6At7uS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1748989.mkv&play_token=LWYQYx5SeU&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4091129ca760fce8.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Rebuilding 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1605832.mkv&play_token=b7sguir2JG&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1605832.mkv&play_token=HOVDI5qZA8&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4430ff91b1776b28.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Killer Whale 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1605831.mkv&play_token=KEQ7qwQVj6&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1605831.mkv&play_token=WKoXQTqe7j&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6ff227a43555e676.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Naa Haq 4K - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1605830.mkv&play_token=bcnl2mE92b&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1605830.mkv&play_token=tfWpR1qq3x&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/305fd81429a48443.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ De De pyaar De 2 - 4K [दे दे प्यार दे २] (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1605829.mkv&play_token=Ohnwv7EGuV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1605829.mkv&play_token=LzMKoLLdTv&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e49af33bb3dde89d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Sicario 4K (AV1) (2015)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600267.mkv&play_token=2JKyr4kXyj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600267.mkv&play_token=WzhRZlALqf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b201eaf5302cb9b9.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Greenland: Migration 4K - 2026
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600250.mkv&play_token=aVEPVnkqso&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1600250.mkv&play_token=i8haKVnwCW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/db1853cddf2b8eb9.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Dark Knight 4K - 2008
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1582395.mkv&play_token=iY5yYFsuwP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1582395.mkv&play_token=ZVk7xWQVeN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e0010e75a8157a90.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Personal History of David Copperfield (2019) 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543587.mkv&play_token=FLMCx4oBUR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543587.mkv&play_token=kNcM6vy5bZ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c4cf4003352e4067.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Ice Age Adventures of Buck Wild - 2022 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543585.mkv&play_token=1ytIqJgWbQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543585.mkv&play_token=Snc9Li72Yp&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e9b05c8660448281.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Good Nurse 4K - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543584.mkv&play_token=BuY5P2ltta&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543584.mkv&play_token=5BJbD3TThN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b4844ccb85809644.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Book of Life 4K (2014)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543583.mkv&play_token=AYTqsOe65l&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543583.mkv&play_token=ofRWDh8eWg&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b6c27d6c04a5dc5e.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Addams Family op Avontuur 4K (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543582.mkv&play_token=HBphhsUC0c&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543582.mkv&play_token=jx3uKT6vi1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/521f849ab587034e.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Addams Family 4K - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543581.mkv&play_token=GzhxwJ7iuw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543581.mkv&play_token=lac1J62rxa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/973c3c6df2e8cb58.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Terminator: Dark Fate 4K - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543580.mkv&play_token=2h3FnNuAht&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543580.mkv&play_token=WLxKwzZMBE&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2a28d28932a576f7.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Star Wars: Episode IX - The Rise of Skywalker 4K - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543578.mkv&play_token=5gQngCJwTk&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543578.mkv&play_token=pM3GgwtyRf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cc71d7b6efea3604.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Sonic the Hedgehog 4K - 2020
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543576.mkv&play_token=IznCRGmq6C&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543576.mkv&play_token=UbD4Yvjpm0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9b9443774277291b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Solo: A Star Wars Story 4K - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543575.mkv&play_token=NO9haxquHh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543575.mkv&play_token=tSRuCRhiVC&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b7b85a9b3cf5d326.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Snake Eyes: G.I. Joe Origins 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543574.mkv&play_token=HusYZnXjyM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543574.mkv&play_token=erHORRnITr&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e667b04114287cca.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Sing 2 - 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543573.mkv&play_token=ikgn0DGmxa&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543573.mkv&play_token=UXGWovEbEU&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/357faf7e6ee39ed3.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Sicario: Day of the Soldado 4K - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543572.mkv&play_token=iAXzF7hL5W&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543572.mkv&play_token=FCmjFh0oTs&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/faf0319bf39b191d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Shooter 4K - 2007
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543571.mkv&play_token=EILZYKT5ZE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543571.mkv&play_token=3Guf7AadDj&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/58601a49c087d57a.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Scream VI 4K - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543570.mkv&play_token=iveAFOmkWS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543570.mkv&play_token=I1oQBA8ZmW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0613c9469933fb59.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Robin Hood - 2018 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543569.mkv&play_token=PwlN5EzKA1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543569.mkv&play_token=5591sqyKsP&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7ae4892863b40f88.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Resident Evil: Welcome to Raccoon City 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543568.mkv&play_token=HAgJWyJgSd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543568.mkv&play_token=CGh9GY3PIJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/19ab898e182be9fa.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Ralph Breaks the Internet - 2018 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543567.mkv&play_token=zprujPbTbw&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543567.mkv&play_token=OVYlL8iRIz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/50a5ca97cbb84315.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Power Rangers - 2017 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543566.mkv&play_token=xWqY5eJJ7z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543566.mkv&play_token=GsoXi5Tj8m&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cea213f4db841fba.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Pokémon Detective Pikachu - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543565.mkv&play_token=GJCuDAfASb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543565.mkv&play_token=OreXKDKPJa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/021f5784ed0dc8d6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Plane 4K - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543564.mkv&play_token=ToN4Mxn5HK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543564.mkv&play_token=yeEBm6Wqu2&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e7b11598094e5ed6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Peter Pan & Wendy 4K - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543563.mkv&play_token=ZEIW4UpLJQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543563.mkv&play_token=PjVV8W7Okc&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/161c66fd6a4c8f6f.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Over the Moon 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543562.mkv&play_token=25d929Zqyz&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543562.mkv&play_token=ZvHPi2wZsK&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/482127ec7aa97373.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ One Shot 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543561.mkv&play_token=tFXZVl0Fv9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543561.mkv&play_token=ihbeg5L5kt&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7ae3550267b7fa20.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Once Upon a Time... in Hollywood 4K - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543560.mkv&play_token=mfrwmSx4uL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543560.mkv&play_token=q8ZxucOLzR&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/42c76c84b657ded4.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Old 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543559.mkv&play_token=E1jD5Nbu8U&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543559.mkv&play_token=O0mq2HDpwB&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/90730169bcec3bf6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ No Time to Die 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543558.mkv&play_token=1nO6ClL2U6&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543558.mkv&play_token=k1byn3Keok&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9c2b49d42b5075db.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ National Treasure 4K - 2004
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543557.mkv&play_token=seEZhMyi0W&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543557.mkv&play_token=1GA47Z75W6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b4e4338f32e8b9ce.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ National Treasure: Book of Secrets 4K - 2007
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543556.mkv&play_token=ma7i9g2nE8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543556.mkv&play_token=do52wHn5XQ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/be605486d50b463a.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Barely Legal 4K - 2003
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543555.mkv&play_token=A1cXFZ7BOy&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543555.mkv&play_token=o9RK9PihHX&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/695e22e6a728b0d1.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mother/Android 4K - 2021
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543554.mkv&play_token=tGCMTFkUlv&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543554.mkv&play_token=5sB1CMXz8z&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2f1e0d4fd5c574cb.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mortal Engines 4K - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543553.mkv&play_token=6dfmnSw4OE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543553.mkv&play_token=TxrU8Oh2VA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4818eaec97f6a614.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Morbius 4K - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543552.mkv&play_token=hqxWjeXAjh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543552.mkv&play_token=dh8vRzJ7HN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a145c148fb9e51df.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Moonfall 4K - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543551.mkv&play_token=8XD9ZJkFCi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543551.mkv&play_token=IUK9c5czBv&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b0ab99e2f0933301.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Monster Hunter 4K - 2020
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543550.mkv&play_token=1ATMfDZoUd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543550.mkv&play_token=X4Jbr5Gz38&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b29c4da8e40da2bf.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mission: Impossible - FallouT 4K - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543549.mkv&play_token=j3qN5JIkGT&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543549.mkv&play_token=clAlAUNg6t&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a6da45b9f04a402c.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Minions: Hoe Gru superschurk werd 4K (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543548.mkv&play_token=BR6DuBOcaJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543548.mkv&play_token=mssH6aAUwI&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e3caf07d5cc9ad9d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Men 4K - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543547.mkv&play_token=wSkZy7dfpC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543547.mkv&play_token=15rNOggWjC&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dbefbe8fc3387800.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mary Poppins Returns 4K - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543546.mkv&play_token=vbXtsbqNYS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543546.mkv&play_token=tdvwfBahAy&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/314b377ef7339f7f.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Maleficent: Mistress of Evil 4K - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543545.mkv&play_token=kZGIpr1CHR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543545.mkv&play_token=U5LxWdmd4u&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a4c6aae0868a5428.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Le Pacte des loups 4K (2001)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543544.mkv&play_token=SGScYbsPGF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543544.mkv&play_token=5LZKfW2Yj0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/03c2cd091b7bbff7.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Lara Croft Tomb Raider: The Cradle of Life 4K - 2003
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543543.mkv&play_token=jzgg8fUrdq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543543.mkv&play_token=n57vXDN3vp&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e0b0dcebc0c46898.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Lara Croft: Tomb Raider 4K - 2001
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543542.mkv&play_token=ucIWEAH5B8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543542.mkv&play_token=I8z1bQOCfV&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/29f596abf03af57f.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Knives Out 4K - 2019
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543541.mkv&play_token=TPFZnnf7Zd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543541.mkv&play_token=pcBiqJLIl9&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3a837615a40f7875.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic World Dominion 4K (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543540.mkv&play_token=lKCcj3G3p7&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543540.mkv&play_token=YHlvaJCSrG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d9db1873664bf1b6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic World: Fallen Kingdom 4K (2018)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543539.mkv&play_token=Mqf6CocV30&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543539.mkv&play_token=JwDHHBSnVX&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7ecf58107221a8d4.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic World: The Ride 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543538.mkv&play_token=9h3BnNI6Pi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543538.mkv&play_token=aWONIAcjNI&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ba2f006a801669bf.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic Park II 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543537.mkv&play_token=gnBMpQdhJN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543537.mkv&play_token=UKkBT8Jc5k&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/570e31c34a869ac8.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic Park III (2001) 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543536.mkv&play_token=3vwl1Tc0eV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543536.mkv&play_token=O2WY0Wlx2h&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/634f3f5a44c83831.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic Park - 1993 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543535.mkv&play_token=JCODxA23F5&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543535.mkv&play_token=IAyjHku1cZ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fe9bb737f31a640d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic World: Fallen Kingdom - 2018 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543534.mkv&play_token=rzcBxL6sYu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543534.mkv&play_token=RfiuhbsSPC&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c33acffc89712336.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Joker - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543533.mkv&play_token=WOXGUSZW8V&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543533.mkv&play_token=FbieQrd4qQ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/669f17505245cfeb.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jojo Rabbit - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543532.mkv&play_token=d7hZzuANxm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543532.mkv&play_token=fRomBieNmO&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/35355412b22d4798.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ John Wick: Chapter 4 - 2023 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543531.mkv&play_token=WYnEL3YFYQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543531.mkv&play_token=CrQab5UtPc&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7926ad1cbad51aad.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ John Wick: Chapter 3 - Parabellum - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543530.mkv&play_token=AG9DRG19Y9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543530.mkv&play_token=nJT9MT4apg&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/71258501aa262f40.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jackass Forever - 2022 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543529.mkv&play_token=Tw4eiiV9wc&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543529.mkv&play_token=IfQM6d9Yrb&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ef21d808f7c84029.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Iron Man 3 - 2013 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543528.mkv&play_token=tCQ64iyeVa&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543528.mkv&play_token=kTqnSR3q4m&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f5d5d39f64f2c88d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ House of Gucci - 2021 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543527.mkv&play_token=QubiODGdYl&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543527.mkv&play_token=2m3ui7zS72&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9eca28905decabe3.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Hotel Artemis - 2018 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543526.mkv&play_token=FWVE1MEwfN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543526.mkv&play_token=wjdYHhaUen&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/760e55064a03d13a.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Que baje Dios y lo vea - 2018 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543525.mkv&play_token=NV6S0WeuoJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543525.mkv&play_token=GRTw6gzSvT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5876bb0e10a1fbd3.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Hellboy - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543524.mkv&play_token=gdq2Ddagl3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543524.mkv&play_token=aWP4sWjLxG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/137f07bd8df2c4c0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Godzilla: King of the Monsters - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543523.mkv&play_token=n1gsoD1Lft&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543523.mkv&play_token=3yWgrgxcXT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/68c22fdfcf9d6406.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Glass - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543522.mkv&play_token=7HHxhaujSS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543522.mkv&play_token=fMMrbMZNf1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b05f3ed25e00ab7d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Gemini Man - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543521.mkv&play_token=VhoChLoCah&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543521.mkv&play_token=nE9TcMYBMN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1df80f5607b81f21.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Focus - 2015 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543520.mkv&play_token=ycGhj0EMZx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543520.mkv&play_token=PBKWM3OZN8&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b9623a6b0b041c6a.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Fast & Furious 9 - 2021 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543519.mkv&play_token=tlY2CXl4zm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543519.mkv&play_token=u3D3SZ5f6B&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8c36039a379cfc7f.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Falling for Christmas - 2022 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543518.mkv&play_token=mPqWUF4MuZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543518.mkv&play_token=jI9rV6Hq0t&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a675d06380aef6c1.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Evil Dead Rise - 2023 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543517.mkv&play_token=y9SkpVI5iV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543517.mkv&play_token=rM2cULiHoj&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4dd52f6ca905fedd.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Enola Holmes 2 - 2022 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543516.mkv&play_token=rA3r0CWSsv&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543516.mkv&play_token=Icrm4AIsUn&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7934dc23e153bab1.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Dune - 2021 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543515.mkv&play_token=bJF7x36s1Z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543515.mkv&play_token=rGXxxPz22n&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/072121bce8e90aae.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Don't Worry Darling - 2022 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543514.mkv&play_token=yxgh43SXL8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543514.mkv&play_token=Fhd0DelsPY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8acc079bf4849df9.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Don't Look Up - 2021 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543513.mkv&play_token=g9Xot68vrY&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543513.mkv&play_token=oLKO3MDUGG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/59cfbabba6b9a6c3.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ X-Men: Dark Phoenix - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543512.mkv&play_token=l9oshJqfL5&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543512.mkv&play_token=L833OuSkJm&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/55224c0ce9e6a147.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Dangerous - 2021 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543511.mkv&play_token=4hjPCTNwiJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543511.mkv&play_token=9Wn6wk9sOL&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/307cebd54192b977.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Cyrano - 2021 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543510.mkv&play_token=FUIsvKTvLb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543510.mkv&play_token=jK34Ah9uQ5&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2285057c416bb2c7.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Cry Macho - 2021 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543509.mkv&play_token=5VYwQxVO9C&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543509.mkv&play_token=aFnuMO2oVO&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7b268381f8bcc7c5.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Christmas with You - 2022 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543508.mkv&play_token=111dBDZnE8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543508.mkv&play_token=sDoVbe8Xdk&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bf9e0baf9eb9dd55.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Captain Marvel - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543507.mkv&play_token=tJHxWcBw3o&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543507.mkv&play_token=0EGtbKVkrU&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c73bd299f70a5073.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Brightburn - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543506.mkv&play_token=zBzbREtY4h&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543506.mkv&play_token=bOSNjnbG52&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d0a1945f25d0f634.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Bloodshot - 2020 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543505.mkv&play_token=7Bgq6lnEoH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543505.mkv&play_token=rYTXoUNPSa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8cd1409b6ac817d0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn) - 2020 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543504.mkv&play_token=fl5JojXQ9I&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543504.mkv&play_token=A3iJKdB54L&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/42da74110424a616.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Being the Ricardos - 2021 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543503.mkv&play_token=a7Fs9mXXhx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543503.mkv&play_token=KF2kc7wyqs&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/da332877f6a2dec4.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Avengers: Endgame - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543500.mkv&play_token=DfoS3AS9Tp&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543500.mkv&play_token=2RQN545OpH&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a45d80f6a09c6d03.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Ant-Man and the Wasp - 2018 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543499.mkv&play_token=bObsJBzF4E&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543499.mkv&play_token=z494MK84eA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a13c9f3663d05a66.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Anna - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543498.mkv&play_token=Gq3MZmstfF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543498.mkv&play_token=tPXcYaYG8Y&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/46b6bacb3d7823a0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Ambulance - 2022 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543497.mkv&play_token=q5uMB7ZJJY&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543497.mkv&play_token=IzmKQgzOUQ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d8df2997efce58a7.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ A Man Called Otto - 2022 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543496.mkv&play_token=BEJNnOZw3Z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543496.mkv&play_token=oqlBc4V6x3&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ee64906ea2799e54.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Aladdin - 2019 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543495.mkv&play_token=57oqhxrgW3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543495.mkv&play_token=L1mEC7pXJm&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3ecd2f64584e6db8.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Against the Ice - 2022 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543494.mkv&play_token=PM0rkfqbDT&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543494.mkv&play_token=H3lw4ssm1A&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5fbb88ec7df89931.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ 47 Ronin - 2013 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543493.mkv&play_token=JOghpdCAPP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543493.mkv&play_token=XnvfIFMVwB&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e90da92dfa673e3d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ 9/11: Inside the President's War Room - 2021 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543492.mkv&play_token=NqBIvJ6GVb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1543492.mkv&play_token=Te4SgakyZg&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6a3c0fc083cafc09.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Hunter Killer 4K - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1510092.mkv&play_token=p0dKJWIJew&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1510092.mkv&play_token=MUohqkXQe0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c46034cac602dd62.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Meg HEVC - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473953.mkv&play_token=82fagCC7yr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473953.mkv&play_token=gWw7SHkmyI&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ec2de3bb811384c4.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic Park: The Lost World 4K - 1997
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473952.mkv&play_token=kqWMZc7qvC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473952.mkv&play_token=aIUnHyPEK8&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a6e37809b741d6bb.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic World: Fallen Kingdom 4K - 2018
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473949.mkv&play_token=QfkunW2RIE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473949.mkv&play_token=9JUDBbgmHY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b23c954289968e15.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic World Dominion 4K - 2022
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473948.mkv&play_token=pFRkwLKba3&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473948.mkv&play_token=xnltRLycaX&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1005a3eb78c3731a.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic World 4K - 2015
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473947.mkv&play_token=xEBldfMAzp&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473947.mkv&play_token=RIl6xCtQwO&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6ff99f5388af9a0f.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic Park III 4K - 2001
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473946.mkv&play_token=URbN02y9oA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473946.mkv&play_token=VleUUn4ZW6&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/24f63787eeedb249.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Jurassic Park 4K - 1993
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473945.mkv&play_token=TXana29voZ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1473945.mkv&play_token=xJotSpISOf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a9d0ea30888dde11.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Merchants of Joy 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1472503.mkv&play_token=b25WxUqjg8&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1472503.mkv&play_token=32Rx1FJd0W&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3df10c001b9187d2.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Violent Ends 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452990.mkv&play_token=9hSZ05WFT1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452990.mkv&play_token=BrbGYsp5h7&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6a1b7582cfeda904.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Smashing Machine 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452988.mkv&play_token=fzkJHPTTsx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452988.mkv&play_token=fmnNYHx7RD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/757d89ffb36c93b5.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Roofman 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452987.mkv&play_token=YykW84Fh8r&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452987.mkv&play_token=24poaNEIPK&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/88f7d2449020f7db.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Queens of the Dead 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452986.mkv&play_token=T7KJ2YifdS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452986.mkv&play_token=4EG4ThRxHl&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b4714b3d1e9cb3c6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Nouvelle Vague 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452985.mkv&play_token=kj6I8ewtjj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452985.mkv&play_token=1h8W6bssa0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e90f432140c3cdff.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mithra Mandali 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452984.mkv&play_token=HXucJuIPE1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452984.mkv&play_token=lNWdtUFT8A&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d682e82aa9c08c7d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Midnight Boulevard 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452983.mkv&play_token=dV5fu5gSU6&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452983.mkv&play_token=hF7GMVWptp&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/abd6c26e41df7a51.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Lefter: The Story of the Ordinarius 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452982.mkv&play_token=OFFDJsIe9i&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452982.mkv&play_token=h7qSlRO7JG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/da552f509263c6f3.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Kill Tony: Kill or Be Killed 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452981.mkv&play_token=4lnRuHmdKe&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452981.mkv&play_token=0arhtNiFd0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1590ed834212ae62.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ If I Had Legs I'd Kick You 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452980.mkv&play_token=ePYgrQlkR0&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452980.mkv&play_token=BFpmLV2h81&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/6edefb0e16510763.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Frankenstein 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452979.mkv&play_token=0ODyB5j7ps&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452979.mkv&play_token=s1baE3K64j&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2b1e98b7fdc0af6d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Deathstalker 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452978.mkv&play_token=xwU3YciORF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452978.mkv&play_token=2NVI2ZvFdT&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/58ae94325e255fbd.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Come See Me in the Good Light 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452977.mkv&play_token=lyZ3u17VFO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452977.mkv&play_token=7tFF56E4QF&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4417c96dd7292f67.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ A Merry Little Ex-Mas 4K - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452976.mkv&play_token=E1hiKoet3a&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1452976.mkv&play_token=i3RiniNFV4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3fb4f788029941b4.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ A Very Jonas Christmas Movie 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1440389.mkv&play_token=9hpZCmlX1P&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1440389.mkv&play_token=zg5T3GwLjD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f77805256da30acd.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Soul on Fire 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1437918.mkv&play_token=WMFwx6z3Z4&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1437918.mkv&play_token=eeORoBQbgO&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/312bb53238d227d9.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Playdate 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1437914.mkv&play_token=PwHSvYATTN&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1437914.mkv&play_token=hDPx1icq55&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3856b4dd7ad4a500.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Red Sonja 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1430263.mkv&play_token=kp4SkuQZUm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1430263.mkv&play_token=BSodnkI8B3&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f00e1204cf2625ab.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Rundown 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327628.mkv&play_token=ueUgCg2ljQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1327628.mkv&play_token=9wErFwoA7e&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d79dd3a0e3181698.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Dracula: The Count's Kin 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1321012.mkv&play_token=e4OZzXYbmA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1321012.mkv&play_token=TM8EG92lvG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/702c3b0633908b8b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Undisputed 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317647.mkv&play_token=iVSNnzDzci&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317647.mkv&play_token=20yF1BmoLS&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9613c8455b78c154.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Superman 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317646.mkv&play_token=d9he0Vvm5f&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317646.mkv&play_token=RrD9UWnG6D&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/988c038b3fda626c.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mission: Impossible III 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317645.mkv&play_token=iZedVzu3Gy&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317645.mkv&play_token=1UeNoLZ7fM&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3974e459842e7665.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mission: Impossible II 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317644.mkv&play_token=EV0XApz2Uu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317644.mkv&play_token=sweHsWo050&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/00d8b1b17529c236.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mission: Impossible 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317643.mkv&play_token=5AMbbETo92&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317643.mkv&play_token=WXxhiFjLpm&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5edbcafbb60d9031.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mission: Impossible - The Final Reckoning 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317642.mkv&play_token=vnVywrJsjC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317642.mkv&play_token=29yBrZRQBt&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1bcddf994d64fabb.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mission: Impossible Rogue Nation 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317641.mkv&play_token=vSj1FuzFVx&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317641.mkv&play_token=PyRGqjz5vv&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/246887ad783898f5.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mission: Impossible - Ghost Protocol 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317640.mkv&play_token=N8mSTaQkUd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317640.mkv&play_token=2HtLyrrik7&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/273505b55cfe6d36.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mission: Impossible - Fallout 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317639.mkv&play_token=A5ReILPGZi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317639.mkv&play_token=JyrrIvQfn1&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f425910fa7e9cf78.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mission: Impossible - Dead Reckoning Part One 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317638.mkv&play_token=SYbEvbKxl7&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317638.mkv&play_token=7VPHJbmC6v&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/50c3b5b1f5316169.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Freaky Friday 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317637.mkv&play_token=aywBUiL5s1&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1317637.mkv&play_token=crUzRRcidM&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a9e465edc988c7c0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Insurgent 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1291471.mkv&play_token=VscZ5XpxQC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1291471.mkv&play_token=v9aXVIbSNW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1cd74a51d06e8b4d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Divergent 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1291467.mkv&play_token=GBfezIqxCf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1291467.mkv&play_token=Hgxlqda38U&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4bbecdbd90795c2b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Allegiant 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1291466.mkv&play_token=x0hED65aoJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1291466.mkv&play_token=PkMAowRZmi&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/68c1e170e0c6c4d3.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Texas Chainsaw Massacre: The Beginning 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1289091.mkv&play_token=PnSkflntSr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1289091.mkv&play_token=E0uxgkWwaD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/93237de51eb6adfb.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Texas Chainsaw Massacre 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1289090.mkv&play_token=81SGbIZQ9r&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1289090.mkv&play_token=wLUlRqJqfd&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b8f23da703d523d7.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ To Barcelona  Forever 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1222308.mkv&play_token=kC9BhvNE2i&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1222308.mkv&play_token=kU97bfTbED&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/614cea85690f2bcd.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Brazil 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1193660.mkv&play_token=vlF1nSuKXQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1193660.mkv&play_token=5WOlueyA4T&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/78b667db077f1b79.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ A Minecraft Movie 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1192623.mkv&play_token=pjO4Q1F2Ex&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1192623.mkv&play_token=EmWgY8aLnR&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a9ea128b2579ab00.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Sherlock Holmes: A Game of Shadows 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170300.mkv&play_token=Qs4ksnwMPu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170300.mkv&play_token=RdQfFCc8oF&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e300e1f0b5192293.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Sherlock Holmes 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170299.mkv&play_token=COTqsVDrWQ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1170299.mkv&play_token=5CZVe7VVuC&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/767464681cf419ef.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ No Country for Old Men 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1162612.mkv&play_token=Wg9chCp5uW&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1162612.mkv&play_token=TV333lVj7z&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b389a4c17933666e.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Warfare 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1162415.mkv&play_token=jlWMseGETV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1162415.mkv&play_token=pPSiwWbvCy&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/27a4e1fecfdcfd89.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Loft 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1162413.mkv&play_token=qX2YvLAPUS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1162413.mkv&play_token=FHIEykfYhd&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/110110f13774e624.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Expendables 3 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160485.mkv&play_token=btoXxVNtUE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160485.mkv&play_token=4A2xargejB&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/e49440848294770b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Expendables 2 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160484.mkv&play_token=NBx1sUNToi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160484.mkv&play_token=Za3p7vDKwP&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/65c2b7cf1c1c1830.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Expendables 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160483.mkv&play_token=MgI6tctOPn&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1160483.mkv&play_token=9TzXvTkn8M&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/4d1306b14bf0eb1e.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ A Complete Unknown 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1123556.mkv&play_token=ep1FJT3AMq&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1123556.mkv&play_token=zWitGY0c1f&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/23af6d49024c7798.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Unbreakable Boy 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121824.mkv&play_token=2BnAGNqbuO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121824.mkv&play_token=d7ZiIwOAXq&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fe1cf754b9e50da5.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Thicket 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121823.mkv&play_token=BgSEOBGtey&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121823.mkv&play_token=lkw2GC1lz7&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9e80f0829402093c.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Electric State 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121821.mkv&play_token=TyOZKJZKpg&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121821.mkv&play_token=ROfUaIWFBN&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/69d8b855b17920a0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Sniper: The Last Stand 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121820.mkv&play_token=GWOMuluIUE&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121820.mkv&play_token=3rktYlIsfX&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/1f9c061bf4f1e513.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Renner 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121819.mkv&play_token=IhUuP54esF&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121819.mkv&play_token=0Y08HMnGyG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/0e903f79c09effcf.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Nokturno 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121818.mkv&play_token=hwoSNhp50E&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121818.mkv&play_token=IxhUXW6Rzs&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7537ad74ec24b10d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Love Lies Bleeding 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121817.mkv&play_token=R1i0J8h0Cb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121817.mkv&play_token=XPnXs8ix5r&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c30a50f4da7f6e6c.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Heart Eyes 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121815.mkv&play_token=7haMGqXVVt&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121815.mkv&play_token=i3NsTZOpXE&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cc6ab3bddc6dba43.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Fog of War 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121814.mkv&play_token=tzvsyEoOps&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121814.mkv&play_token=F85zaWk2uy&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/dc060b6979393b8a.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Finding Me 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121813.mkv&play_token=W84TWyweEl&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121813.mkv&play_token=Cz279PhXZg&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a71f0c3090fe683f.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Control Freak 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121812.mkv&play_token=U8TwarbjVd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121812.mkv&play_token=MqOj7WqKPX&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7b9093465fe456a2.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Companion 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121811.mkv&play_token=8uZrmSuKOX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1121811.mkv&play_token=lwfT1EG70T&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/35359a62e8e86a64.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Les Parapluies de Cherbourg 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1115275.mkv&play_token=eEQZXasDXi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1115275.mkv&play_token=iDkSZUdVpD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c1246a024b3edea6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Turks Fruit 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1113113.mkv&play_token=LFTTBtUKAo&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1113113.mkv&play_token=Hh5cHRKb1i&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c5732eab76f343a1.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Ripley's Game 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1112211.mkv&play_token=dF5fMg14SL&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1112211.mkv&play_token=5g8ejsyb3i&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d47b839c935e313f.jpg" group-title="NL┃ 4K HDR | SDR",Contigo en el futuro - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1105344.mkv&play_token=35Qqn6Y60I&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1105344.mkv&play_token=FXv8F5tGC0&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/20c59eece91462d8.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Lisa Frankenstein 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1100138.mkv&play_token=0jKX52mB6t&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1100138.mkv&play_token=WhkZxktdoV&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/f26f0134a5b6b094.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Devil's Advocate 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1019092.mkv&play_token=sdVeHbBhK5&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1019092.mkv&play_token=odJeCCj1Pz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d68da3440b3e2288.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Paprika 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1019086.mkv&play_token=k5leZkhfW7&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1019086.mkv&play_token=d3lFgLfMu2&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/5c04cd21245b6886.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Lee 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1007292.mkv&play_token=ZhOQm4Oyvj&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1007292.mkv&play_token=c7nXapdBV4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/95373c852453881d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Gladiator II [4K]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994459.mkv&play_token=jx4lqIqqtp&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=994459.mkv&play_token=3YTAQIHhJa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/22819a632d2c5f97.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Rampage: Big Meets Bigger 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=868987.mkv&play_token=Bm9qpgteTc&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=868987.mkv&play_token=7scGiDbgKM&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fc5ca6428241c3ee.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ A Quiet Place: Day One 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=859037.mkv&play_token=HNYbvicN1O&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=859037.mkv&play_token=f7t68TmJe5&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3b461152cbffdbb8.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Fien & Teun: Circus op de boerderij
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854138.mkv&play_token=zuWGQthW0s&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=854138.mkv&play_token=lbN7yd8oQz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fc6c7b62e98138b3.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Condemned 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=840718.mkv&play_token=5If0g9to1A&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=840718.mkv&play_token=DSrgw8PRm4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/36d60311ea148334.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ 83 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=833762.mkv&play_token=R9ODppFY3z&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=833762.mkv&play_token=gK7t6ehNqw&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d101745a9deb2269.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mimi 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=829060.mkv&play_token=A2zCadO9yG&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=829060.mkv&play_token=6LT38gMnWG&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9e691881caaf5c7e.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Malcolm & Marie 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=829059.mkv&play_token=jSsamDmGDl&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=829059.mkv&play_token=uTbp6Ufkv4&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d1900664e5da7b86.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Amores perros 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=829058.mkv&play_token=QJI9ot2HCT&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=829058.mkv&play_token=nwP2j8l17Z&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/cc0dae0c3969e632.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Kiss the Girls 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=823478.mkv&play_token=obcVJpukuV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=823478.mkv&play_token=SUsicHyaec&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b0ddb00bf29317a2.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Emma 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820772.mkv&play_token=fu9evJz83M&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=820772.mkv&play_token=xfQh5tDg9O&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7889400f9c953c8e.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Neighbours 2 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=819952.mkv&play_token=lrt5sjP2sR&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=819952.mkv&play_token=81QdrUpmgU&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9f8dc4db4624a739.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Neighbours 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=819929.mkv&play_token=Kswmq8pU0P&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=819929.mkv&play_token=zDI9yQFmTz&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7eeebc107cc40431.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Bad Country 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=816363.mkv&play_token=Gc7xK79bKC&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=816363.mkv&play_token=wF31DwS1TX&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d176d7f359d9cc4d.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Bade Miyan Chote Miyan 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=816337.mkv&play_token=96kTo6xVIO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=816337.mkv&play_token=RfrQlCp1oW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/b8899a01611a8414.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Spanglish 4k
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=815314.mkv&play_token=lufxVNrKuD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=815314.mkv&play_token=2NxxYcmskY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/7d69c8901b12538c.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Scarlet Letter 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=803071.mkv&play_token=17Z4nKqYxA&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=803071.mkv&play_token=NAnT9iJ4YA&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/36818484b8865211.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Oorlogswinter 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=803070.mkv&play_token=mDURMyrECK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=803070.mkv&play_token=gLkkWwesRS&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fe5bc0edc0754b6b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ De Lift 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=803069.mkv&play_token=qfMbwrsibb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=803069.mkv&play_token=eURV7FBUup&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2a0a1a5601ccb634.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Atlas 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=799941.mkv&play_token=F36H7MIMyX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=799941.mkv&play_token=Rmxok378k2&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/8733a4bd5cb638cb.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Ghostbusters: Frozen Empire 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=795055.mkv&play_token=SniNXsqzGr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=795055.mkv&play_token=x1MeyzvYQa&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/50c701feedd07cd6.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Perfect Days 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=785192.mkv&play_token=ieL6EzSjzb&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=785192.mkv&play_token=FAJpL0mUuD&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ad227731f9ed98bc.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mrs. Chatterjee Vs Norway 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=771909.mkv&play_token=cUS8FFC108&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=771909.mkv&play_token=nvNMBzRKiQ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/ee1d0f55506b9268.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Wish 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=756158.mkv&play_token=OK2PHtPMfM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=756158.mkv&play_token=hpkOOf0M4l&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/af36f24c6d4703e2.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ My Name Is Loh Kiwan 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754588.mkv&play_token=3yQtTfa57u&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754588.mkv&play_token=edJP73bDW3&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/9d21e65a63369c2f.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Mean Girls 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754587.mkv&play_token=TDDyJ4XOnp&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754587.mkv&play_token=wIIiBDMwWW&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/923fb83c2d30aa81.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Kane 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754586.mkv&play_token=UlGIjP4bVd&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754586.mkv&play_token=dGvYDR0jNV&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/62181470d2274c6b.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Spaceman 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754471.mkv&play_token=0tWG91E6v0&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754471.mkv&play_token=dU5VWblsnJ&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/53683cd70e93be91.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Beekeeper 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754413.mkv&play_token=DWzDv99tyB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=754413.mkv&play_token=ZLo7EKKC0i&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/c3e6ed17c20e2be8.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Zone of Interest 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=738664.mkv&play_token=MSs4A3jTmO&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=738664.mkv&play_token=HSo56gxW1M&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/71471985c4f15f74.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Wish [NL GESPROKEN] 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=719125.mkv&play_token=dIRuNh092b&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=719125.mkv&play_token=D3qQ12HYRU&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/05d95c6b3a004718.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Ferrari 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=715966.mkv&play_token=4sZfYukbNh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=715966.mkv&play_token=m2WDUClsHX&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/bedf77aae7532955.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Aquaman and the Lost Kingdom 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=709001.mkv&play_token=dv8ekprkJc&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=709001.mkv&play_token=bP6bHVMMtq&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d0c14cf084ee76c1.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Wonka 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=709002.mkv&play_token=smWGZaGywH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=709002.mkv&play_token=astuBsS4NU&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/a2dbdcf515bb0cba.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Chronicles of Narnia-the Lion the Witch and the Wardrobe 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=693485.mkv&play_token=J3VmehMK4i&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=693485.mkv&play_token=gj5eobLiui&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/d1085b2f352a4b63.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Chronicles of Narnia-The Voyage of the Dawn Treader 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=693484.mkv&play_token=22g5c4sK6k&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=693484.mkv&play_token=qjVVklMXxU&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/65bcf5039cb10632.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Chronicles of Narnia 2008 Prince Caspian 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=693483.mkv&play_token=4NhTYm5Xqu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=693483.mkv&play_token=2pM3Ex7Dlf&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/fa4351974b8142b0.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Freelance 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=654258.mkv&play_token=bNBr8xCxxW&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=654258.mkv&play_token=dbHoKZSXTt&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/3b99627c92ba9d34.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ Run 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=607774.mkv&play_token=BOrjpz9JuM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=607774.mkv&play_token=0XJsAR5zIS&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/2c583b686632e640.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Little Mermaid 4K [NL-UK]
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=600574.mkv&play_token=0Zenwt4IrV&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=600574.mkv&play_token=eVPnJta8cY&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/fr/62239d0fe0cab489.jpg" group-title="NL┃ 4K HDR | SDR",NL┃ The Flash 4K
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=485110.mkv&play_token=asqkBpU0rH&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=485110.mkv&play_token=rWciMuViAX&type=movie

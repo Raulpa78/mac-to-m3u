@@ -1,113 +1,697 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3ZCfSSxZ2e4Kiwu3Y9dvfT5n1m6.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ À contre-sens (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362976.mkv&play_token=MnW00VspKC&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Jic8z9NEeCEmSJFgFHZF1lWMFo.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Vice-versa 2 (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362975.mkv&play_token=M04TfboxWc&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/udAo6hiJp42KFGRtvTuC4ku0QZK.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ To the Moon (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362974.mkv&play_token=Mwmp3rMVUD&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zctISSBEZRgVQPG178HqRJMnc4x.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Thunderbolts* (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362973.mkv&play_token=gCpgj0vZ8q&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cMy98uNJbNmNooDdYJlzqFJ9KkX.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Insider (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362972.mkv&play_token=W7pauNndEI&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nhZvza254SVeN5BMkjMHfwS7dvW.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Forgiven (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362971.mkv&play_token=MVka2N1m6Z&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/azio74W2qw7bNg7ePqzkWywwK1n.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Flash (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362970.mkv&play_token=a9BZ08jvdS&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gEeLJ1F8SnLZk6q8PEAZ3qjWVdP.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Crow (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362969.mkv&play_token=ckBcgE30YV&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m6nHiyKojdf6EZcNjM4O8KNkLhS.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Amateur (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362968.mkv&play_token=NtGoiep8Gv&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bL1U8TDb2ZiThIBFAdKHOfpv8lk.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Superman (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362967.mkv&play_token=WYnvrCYDIh&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jtNIsn2EvpMaAdzT25jjgsFPlLf.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Speak No Evil (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362966.mkv&play_token=GqH9OUQ6cr&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mLKQtg75oAx3L5prBuzfr7zWQBw.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Souviens-toi… l'été dernier (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362965.mkv&play_token=zoSp45Cmaz&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8kYdHpzaSH8BdmprbAdpnJlT2OC.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Snake Eyes (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362964.mkv&play_token=7uDj1hOv2w&type=movie
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ESmsY38eOBcmAkym3hJqOBm7vP.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Shooter  tireur d'élite (2007)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362963.mkv&play_token=hlOq6Cehwl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ À contre-sens (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362976.mkv&play_token=luDQaQGJei&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Vice-versa 2 (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362975.mkv&play_token=6vs0FcR2mI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ To the Moon (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362974.mkv&play_token=70z09xS8q5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Thunderbolts* (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362973.mkv&play_token=5tK3VW18SN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Insider (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362972.mkv&play_token=4NK5wyjtgI&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Forgiven (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362971.mkv&play_token=QrvcWL8FvS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Flash (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362970.mkv&play_token=CYiYpDIXgR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Crow (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362969.mkv&play_token=l3mA4d4lPa&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Amateur (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362968.mkv&play_token=0KUiBNuo6x&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Superman (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362967.mkv&play_token=q9gOiGnmMl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Speak No Evil (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362966.mkv&play_token=LzhJOYW77d&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Souviens-toi… l'été dernier (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362965.mkv&play_token=YorCb274uM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Snake Eyes (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362964.mkv&play_token=uxUQVnZl7M&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Shooter  tireur d'élite (2007)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362963.mkv&play_token=HZTVIgmovc&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ She Said (2022)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362962.mkv&play_token=DZSRtRMY0x&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362962.mkv&play_token=ZnelgPrp14&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Rosario (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362961.mkv&play_token=lY2b5ZVedr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362961.mkv&play_token=Z7HwYjRQlf&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Road House (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362960.mkv&play_token=JDIKxbAQWK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362960.mkv&play_token=kiFrEmRjzN&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Nobody 2 (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362959.mkv&play_token=md5IiMzBOe&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362959.mkv&play_token=YrX8e1HqHP&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Mr Wolff 2 (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362958.mkv&play_token=LbHsZ5vzdu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362958.mkv&play_token=k1hoHVjGzQ&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Mission : Impossible - The Final Reckoning (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362957.mkv&play_token=9O79nX5BuK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362957.mkv&play_token=JedW5HDd79&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ McWalter (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362956.mkv&play_token=lx9BCR3uoD&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362956.mkv&play_token=d8k9U0UYF7&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ MaXXXine (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362955.mkv&play_token=C0jz9DeYln&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362955.mkv&play_token=KP47XuiVCB&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Mantis (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362954.mkv&play_token=p8beeS3ytJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362954.mkv&play_token=uMT8JmWbWP&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Les Trois Mousquetaires : Milady (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362953.mkv&play_token=seobu2GKfJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362953.mkv&play_token=RvtSYVYJZZ&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Les Schtroumpfs  le film (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362952.mkv&play_token=HHJLwTXkDi&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362952.mkv&play_token=sAmEbZqI8e&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Les Désaccords du cœur (2020)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362951.mkv&play_token=qO3rI9RbmX&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362951.mkv&play_token=mLD61dvBxy&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Les Barbares (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362950.mkv&play_token=XrY3j2cjFm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362950.mkv&play_token=XRqpQKy6dv&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Les Bad Guys 2 (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362949.mkv&play_token=0BCbiHDVGW&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362949.mkv&play_token=9cWUjOHFJ5&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Les 4 Fantastiques : Premiers Pas (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362948.mkv&play_token=nxTKNVDHhu&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362948.mkv&play_token=m5gcAMxRq6&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Ministère de la Sale Guerre (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362947.mkv&play_token=l5RErOmXKM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362947.mkv&play_token=9TfW1tCJsm&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Cinquième Élément (1997)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362946.mkv&play_token=maHHzKqKG9&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362946.mkv&play_token=PYfSH71UGv&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ La Zone d'intérêt (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362945.mkv&play_token=GOQr3ratxS&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362945.mkv&play_token=jvCWBa0PwA&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ La Vie  ma vie (2017)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362944.mkv&play_token=1QcACRHJNM&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362944.mkv&play_token=Rnc9ZJhmvr&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ La Reine des neiges (2013)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362943.mkv&play_token=lv39tGzvHs&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362943.mkv&play_token=yoxRuzZde9&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ La Petite (2023)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362942.mkv&play_token=EStMt3oba0&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362942.mkv&play_token=fhHO1vreI9&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ La Pat' Patrouille : Le Film (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362941.mkv&play_token=EAIjFSYMfr&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362941.mkv&play_token=j8CcChnbLf&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ La Légende de Zorro (2005)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362940.mkv&play_token=VyvslZy9Rv&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2362940.mkv&play_token=etUadc66jG&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Karate Kid: Legends (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360859.mkv&play_token=N15bUE1lGn&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360859.mkv&play_token=il1Qg1HWUd&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Jurassic World : Renaissance (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360858.mkv&play_token=uK3hdmU90k&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360858.mkv&play_token=EECNosOJ6J&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Infinite (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360857.mkv&play_token=l7JEtFIkRf&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360857.mkv&play_token=oWL7C55CM6&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Horizon : Une saga américaine - Chapitre 1 (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360856.mkv&play_token=Oa8h4YAxG6&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360856.mkv&play_token=tha3kX1VEO&type=movie
 #EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Highest 2 Lowest (2025)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360855.mkv&play_token=9WaACVCnXB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360855.mkv&play_token=Nzhhlm3gyL&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l9pxH1WIu1ZSME1TsqMjHYFvfVA.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Cold Fusion - 2001
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360806.mkv&play_token=Bve6v9fyHg&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360806.mkv&play_token=DpBYlsoUD7&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yt2vkpIdfld62Rl7WQLKCgSRyiu.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Freakier Friday - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360805.mkv&play_token=30AY3MVB6I&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360805.mkv&play_token=4U2MRIATe8&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4khsAOhh6si1Qbx8lWqYQTk6gA5.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ F1 - The Movie - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360804.mkv&play_token=M5Srrbf4he&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360804.mkv&play_token=dCIMLbrpCe&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v64pw0k8FvWb7fvfpWCNj8il8Ei.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Everything's Going to Be Great - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360803.mkv&play_token=Tbo1op8j7a&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360803.mkv&play_token=Gh6b4uWgWt&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nMtJc5vwnzB0fLnccxs0JGDYCmv.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Frères ennemis - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360802.mkv&play_token=diooDJXAdh&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360802.mkv&play_token=Z32S9jnuBz&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tSgE2JQx0TGtoBEuhpfa3o3lMfT.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Meg 2: The Trench - 2023
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360801.mkv&play_token=anUUjjWdlK&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360801.mkv&play_token=KA4RO3PBAj&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pj1ROuB1AKJCpKV6nD7yt1vKfXy.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Emilia Pérez - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360800.mkv&play_token=ChKGAVvQMB&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360800.mkv&play_token=NCh7jlLxVD&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dG2DKybojcjrsTa6rlYDBtAfItu.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Elio - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360799.mkv&play_token=ajGCsVUDHk&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360799.mkv&play_token=UPl3K4LE7a&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iGO4hMzoDCeZCpP4BhzxOSQhOJt.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Eiffel (2021)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360798.mkv&play_token=jLzBsAVUTT&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360798.mkv&play_token=SFiuonSlpG&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iRNbRAIGQQr5diGnjpwJFm0dgt4.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Dune : Deuxième partie (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360797.mkv&play_token=W7S7XGRqBJ&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360797.mkv&play_token=fnRQ3QYJlw&type=movie
 #EXTINF:-1 tvg-logo="https://cover.mauve-cdn.net/FILMS/4K%20HDR10%2B/Die%20Hart%202%20-%20Die%20Harter%20%282024%29.png" group-title="FR┃ 4K HDR10+",FR-4K┃ Die Hart 2 Die Harter (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360789.mkv&play_token=hWccliynfP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360789.mkv&play_token=nUYPgvotPk&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fRbDHbGBXg6kwQYr3CRYeKPJW5q.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Dear Santa - 2024
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360788.mkv&play_token=HUGjnkVWJm&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360788.mkv&play_token=ozbvKtdfKq&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3TriEvr5SmYFwhmVdfb8C9Fyobl.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Conjuring: Last Rites - 2025
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360787.mkv&play_token=NX7J5tHxTP&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360787.mkv&play_token=17CjT8EtTe&type=movie
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4V06xpCUesnzXvkQav1q3RRlwxh.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Civil War (2024)
-http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360786.mkv&play_token=LzHsKsQf8C&type=movie
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360786.mkv&play_token=euhkzJ9uvD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n3Xa8g1sWrUVUal6zk0OoC9ARo1.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Captain America : Le Soldat de l'hiver (2014)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360785.mkv&play_token=PxpATt5wCw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/83Gis9pOKCvAdaKXCNChey4IZyL.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Americana (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360784.mkv&play_token=wLiMYV5f89&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ntxGGUSDMSSP0cflXbLTKk7C78u.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Captain America: Brave New World - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2360369.mkv&play_token=92GqLdT2on&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c71h4tvMrhUK9jENJrOJm5IRuNF.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ À deux mètres de toi (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356063.mkv&play_token=89MrB5OaC7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gn2vCmWO7jQBBto9SYuBHYZARaU.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Voyagers (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356062.mkv&play_token=gdDGle8FOB&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4bBfbgWF3kFyIpMGtJrZexcb9Zk.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Une équipe de rêve (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356061.mkv&play_token=jkp715TaLK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u1xYjmCpDqgUfLlSgq8HlHtVVor.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Un Homme en colère (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356060.mkv&play_token=BuHsQ6OfTP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vH1RnXfuz8n71xgF1t2xSRYYfe6.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Tár (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356059.mkv&play_token=GYbpgEiT43&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A806wuTGJECDh9krhQAhnieQcLr.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Ton Noël ou le mien ? (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356058.mkv&play_token=hr5EiWwiQJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5xJ0fOQOzJKzWsVL1R88maJpMqN.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Together (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356057.mkv&play_token=bT45qaHPj7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/au8scCY0oS9RRtgqeJbkIqyBj3U.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Tomorrow War (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356056.mkv&play_token=ei9UEnSEhl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m6Ej3F4tYTOHD26fvX1zN9bcEUg.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Tender Bar (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356055.mkv&play_token=dr3l3heN63&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8NxlrlvW1BN1syd0YmwBv7Wlb9.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Rental (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356054.mkv&play_token=APgD2cv7NE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kQZKw9jetOInPPdSZgbKFxJALHc.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The People We Hate at the Wedding (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356053.mkv&play_token=DQ9vllYp7u&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The In Between (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356052.mkv&play_token=nmmfYBEHYd&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Father (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356051.mkv&play_token=rEdmTdFoib&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Contracteur (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356050.mkv&play_token=lTHkqxk8iC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Big Ugly (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356049.mkv&play_token=1aSVGkwZft&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Spirit - L'indomptable (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356048.mkv&play_token=7lWqYJ1QFe&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Spirale : L'Héritage de Saw (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356047.mkv&play_token=Dw2jkzxM6i&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Sound of Metal (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356046.mkv&play_token=G7bAhHJhBc&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Son (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356045.mkv&play_token=U69n7FtWCM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Snatch  tu braques ou tu raques (2000)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356044.mkv&play_token=XLLtP1ERjl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Self Reliance (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356043.mkv&play_token=8t9LrSV9aF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Sans aucun remords (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356042.mkv&play_token=cJmmqMD5pU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Saint-Ex (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356041.mkv&play_token=i61tx7Xfil&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Sacrées Sorcières (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356040.mkv&play_token=IBNhaolZ9t&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ SAS : Rise of the Black Swan (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356039.mkv&play_token=RUdCXzwvE0&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Rendez-vous hier (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356038.mkv&play_token=JhpZkp4fMe&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Promising Young Woman (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356037.mkv&play_token=a2od6d59mT&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Pour l'amour de Sylvie (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356036.mkv&play_token=PU4BFY0qI9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Paranormal Activity: Next of Kin (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356035.mkv&play_token=7IwTxWLlFF&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ P!nk: All I Know So Far (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356034.mkv&play_token=axxRzecsZO&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ One Night in Miami… (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356033.mkv&play_token=zmmjdlELjA&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Ni Chaînes Ni Maîtres (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356032.mkv&play_token=6I6g6WK49R&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ My Son (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356031.mkv&play_token=r1VKGc1Xy4&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Most Dangerous Game (2021) MULTI
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356030.mkv&play_token=9VkxhLpyNN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Mon futur moi (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356029.mkv&play_token=HIfN8EoFnq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Master (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356028.mkv&play_token=s3sa9Yw61a&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Life of Chuck (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356027.mkv&play_token=xg9m9Jt06y&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Leurs enfants après eux (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356026.mkv&play_token=hWCYOFx8m7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Les Linceuls (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356025.mkv&play_token=3IOzRgu2xX&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Cercle littéraire de Guernesey (2018)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356024.mkv&play_token=yoEznfSBvl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Bal des folles (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356023.mkv&play_token=1SrFbWGPrn&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Late Night (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356022.mkv&play_token=nmIO1kwKLZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Land (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356021.mkv&play_token=lAFjbYddJy&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ La Grande Traversée (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356020.mkv&play_token=XjBxDX3KAG&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ La Grande Vadrouille (1966)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356019.mkv&play_token=e4fztFc3Z7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ L'Heureuse Élue (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356018.mkv&play_token=lhLfFLDpef&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ L'Impasse (1993)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356017.mkv&play_token=A19qdnILmH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ L'I.A. du mal (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356016.mkv&play_token=MSpAPIib90&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Kajillionaire (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356015.mkv&play_token=Welc5CqVGS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Itinéraire des petites choses (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356014.mkv&play_token=xVs8odJ3WZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Irresistible (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356013.mkv&play_token=nKb5nzvnLH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Ice Road : La Vengeance (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356012.mkv&play_token=KAVBVw72wu&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ I Want You Back (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356011.mkv&play_token=NhgT25Xwev&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ I Love America (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356010.mkv&play_token=iWuuxBC1zb&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Hold Your Breath (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356009.mkv&play_token=8YFlbri8Qw&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Historias lamentables (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356008.mkv&play_token=JCHcNqohAg&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Herself (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356007.mkv&play_token=gNZZDZF97K&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Halloween Kills (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356006.mkv&play_token=VYlAU06iNl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Half Brothers (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356005.mkv&play_token=DLWZxEUonB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ God Save the Tuche (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356004.mkv&play_token=7kxpUdJZAH&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Garfield : Héros malgré lui (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356003.mkv&play_token=LkbI5wMqua&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Flashback (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356002.mkv&play_token=m5UYJNL2tc&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Dìdi (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356001.mkv&play_token=FarpDIEUyU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Don't Breathe 2 (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2356000.mkv&play_token=Yzk1s7FWjh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Dark Web: Cicada 3301 (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355999.mkv&play_token=uIm25jdG2t&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Dans les yeux de Tammy Faye (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355998.mkv&play_token=fn1n13M7WO&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Cyrano (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355997.mkv&play_token=7vFclmb47Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6lHa2jM7iA218V7shQoJjsodhnc.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Coup de théâtre (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355996.mkv&play_token=woxMtUqqf5&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/puAXjlDq2u7I5itnRMKRUiwPVcx.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Cendrillon (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355995.mkv&play_token=lYOqXm2DTs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ldlpTitpSTBINwgifzlRRXveXUF.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ La Black Box (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355994.mkv&play_token=0UEhTzrF0P&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qmJSU1DGb0yWbJArGe4jczvniB5.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Hollywood 1953 (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355993.mkv&play_token=KhSeUdAkXx&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nyS3aPEidl1QCDqdp3t2JJwNVPo.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Années de chien (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2355992.mkv&play_token=ERwxgriPiX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iRZCM198NDQiJhq6DXcIrkADTh6.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Évasion 3 - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285921.mkv&play_token=dKu6rGxXf3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yNGwVuIuhTAKIYr3hj0ZzZWknH0.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Warfare - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285920.mkv&play_token=Zx0nsjUZeY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q2P9lYkctl5Ory71HEBMaFxbVlD.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Vast of Night - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285919.mkv&play_token=MCZwU70TSg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zEnKur0VdoXaXEn7irmB7AgtFau.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Piano Lesson - 2024
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285918.mkv&play_token=MdQEcfxBiJ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u88sm7KSLtCnz0JuIrCtVHD4rkE.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Manoir - 2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285917.mkv&play_token=WMvDdpVOeL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/utqCnOBNRpuEgMSI596cPfhUYjY.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ SuperGrave - 2007
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285916.mkv&play_token=YY5AwrJQ8R&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jaOmYOoUCPuvkV2uPOICiPMITZr.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Stalingrad - 1993
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285915.mkv&play_token=3fzkFhvwjz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cWXUMfnMj4ioReprwsDZgt8sghK.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Sovereign - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285914.mkv&play_token=ROlX1O0eVo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/waiygotg4N9BoLWIbrd3tzhaPks.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Base Secrète - 2022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285913.mkv&play_token=b16YsDHYJd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5HQPTiYFUhy2TTcc8pzoR16dXtq.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Savage X Fenty Show Vol. 2 - 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285912.mkv&play_token=fgVTNgVHm0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mvMlwG0Z4teH8UrgO2qfyN2NyIn.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Savage X Fenty Show - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285911.mkv&play_token=sHdxF8YJjC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oX1zSsd0kiVhCIzjmBJDXNxU2xh.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Rogue - 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285910.mkv&play_token=CQ0uWqwxgF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rozE1rQ67cBpHmB3uF5KheuCQZA.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Rencontres à Elizabethtown - 2005
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285909.mkv&play_token=Imdfohq6XA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4WgyE8nD9AAcSDseZ4UcjvcwWg.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Piége de Glace (Ice Road) (2021) MULTI
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285908.mkv&play_token=OfuMV43kjY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3sEo8DS8iWSquzft756vTXdEH2B.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Partir un jour - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285907.mkv&play_token=iYzueWALBU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jHh0hkCjIAEicS1vMaOu4fdHpuP.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Overdose - 2022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285906.mkv&play_token=t3zVryohNl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/inPINClWdxaKHNpOf7tZiCritEC.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Notre ami - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285905.mkv&play_token=j83Y5NqmIa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zJNFiWBGYSMbfTAk6Ygqdj6Rahq.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Nocturne - 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285904.mkv&play_token=GBD78P4W4n&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7yiSyQhhjTFphhfCUcn05tCQxyG.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Never Rarely Sometimes Always - 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285903.mkv&play_token=uh20y2Qw3j&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9M2ohC8DtCvV1uaUGtfkKEXZtsS.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Mon oncle Frank - 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285902.mkv&play_token=ZUg37qHm1F&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ybtAclsqaSYYWWHu3lFfxwiYAyc.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Mon espion : La Cité éternelle - 2024
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285901.mkv&play_token=0eVfzgXR82&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/19pHi0qrUKvnUtwx6EoVbFNxg1E.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Madres - 2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285900.mkv&play_token=5V68x4l85d&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sAZUy1rKscwYCyGTp16errPxji6.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Les Sept Mercenaires - 2016
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285899.mkv&play_token=jjPRLB6kb7&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ebBYduRvr0htpQKOU37oLgXFuk9.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Smoking - 2002
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285898.mkv&play_token=9W9JYne2el&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/za8zSkyfSJrO6APVQIMpVTYZkpR.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Les Intrus : Chapitre 2 - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285897.mkv&play_token=iuoK8KCQNU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7hPnW1yWlIJcKCEQ5Kbr5dMtrDp.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Musée des merveilles - 2017
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285896.mkv&play_token=aJaqgQW9FH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lhExfe0yTZL2DRVkou9hnNlOcc9.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Mauvais oeil - 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285895.mkv&play_token=3Y36nGqzP3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3BIN9TVvDrnfumb8Mm2EmrFsz3D.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ La Traversée - 2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285894.mkv&play_token=xCmO9fiurC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n3G5XLqmJSs4RvozoIsqaTWTHRq.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Lady of the Manor - 2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285893.mkv&play_token=x1oY1nq6aC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2o4FBP0smFXvhBE6CKm2isn2IBw.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ La Couleur pourpre - 2023
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285892.mkv&play_token=PiVy5YixmK&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bShgiEQoPnWdw4LBrYT5u18JF34.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ La Chapelle du Diable - 2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285891.mkv&play_token=QefN6xlFP8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7MhXiTmTl16LwXNPbWCmqxj7UxH.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Role Play - 2023
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285890.mkv&play_token=9w5KgbjEjp&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bbBGSm1kjgmZ0O3bPUQIbA0xlKQ.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Jerry & Marge Go Large - 2022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285889.mkv&play_token=XJcXr4KHKg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Inglourious Basterds - 2009
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285888.mkv&play_token=gp4Zh98qEP&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nvVvSswGqS7ud5p8AYTx10Hnmro.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Ils étaient un seul homme - 2023
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285853.mkv&play_token=VtxjIYjKJD&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f5GffMx59yXNhlsoipD1hOrFV5U.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ I Care a Lot. - 2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285852.mkv&play_token=ZFIzPXgVOY&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gk4boaamflMqJyzQ5hGdxupQ3Qp.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Honey Don't! - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285851.mkv&play_token=2qq3r1kfiA&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Here : Les plus belles années de notre vie - 2024
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285850.mkv&play_token=atIcL3Yr4j&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Get Duked ! - 2019
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285849.mkv&play_token=08AS5Wu9bq&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Friendship - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285848.mkv&play_token=qODZWDSlbr&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Encounter - 2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285847.mkv&play_token=h3xI3MrQ5E&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Eaux profondes - 2022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285846.mkv&play_token=9kvOFiI2LB&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Descendants : L’Ascension de Red - 2024
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285845.mkv&play_token=AuaQycv3O9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Demain c'est aujourd'hui - 2022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285844.mkv&play_token=m9cGQadmZN&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Célibataire  mode d'emploi - 2016
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285843.mkv&play_token=y2hqDJzx9W&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Canicule - 2021
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285842.mkv&play_token=Kopp0WFYGR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Borat  nouvelle mission filmée - 2020
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285841.mkv&play_token=cyDBWMjzmK&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Batman Azteca: Choque de imperios - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285840.mkv&play_token=h2ITDExZwC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Argentine  1985 - 2022
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285839.mkv&play_token=qMJZAXfzuV&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Apparence trompeuse - 2018
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285838.mkv&play_token=slN51qPKy3&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Alma & the Wolf - 2025
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285837.mkv&play_token=OcLODN3xY0&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rKDPapQ38mkcAjcUIINeAklBXI7.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Action ou Vérité - 2018
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285836.mkv&play_token=dK6brMFc09&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qhSFHOS9CeXTqGgmbCi5pteIc6k.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Tom Brady à tout prix - 2023
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=2285835.mkv&play_token=sismf6eIL8&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cFop1g8bFJ51wvpj1oRvmApXDZ3.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Y2K (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829966.mkv&play_token=0TOy6zXhrF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aKK2C3SErXIhNdT9gI93as2b8GV.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Wonka (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829965.mkv&play_token=dVUiLQoFes&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wXadsqbSWCiIcdytfbRmYHZeQBP.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Women Talking (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829964.mkv&play_token=I0s2bMrfX1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vOX1Zng472PC2KnS0B9nRfM8aaZ.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Wolfs (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829963.mkv&play_token=cOh9QgDf1P&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9eEQZLEkbC780qbfuanreKKpKs0.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Wish : Asha et la bonne étoile (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829962.mkv&play_token=wZIRWHhqNi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kQkgPhj6sCuoMWzPKWQVOWUXzib.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Wicked (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829961.mkv&play_token=jlO9Mlnp8z&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9eE05EIusx5OdRvLA76lrAiRXL6.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Visions (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829960.mkv&play_token=lR6814kX3L&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j0zGO01cLQZoIriXst8TAFJaUqJ.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Vermines (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829959.mkv&play_token=9UmgQQBHOn&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6UABPe0EWpSWhFnu8MuLXi6cQwB.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Until Dawn : La Mort sans fin (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829958.mkv&play_token=3YmLXx3yzp&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJuxC0xGoR6IGJ2R6nDzPqwAYqRQ61vjzEcj-4EJDWY2AG1dS-uvPo5j0v&s=10" group-title="FR┃ 4K HDR10+",FR-4K┃ UNE.QUIPE.DE.RVE (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829957.mkv&play_token=PBjp1ZJykh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k3DXRZvnQURUGDCc5TPOczSuS1W.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Une Bague pour Deux (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829956.mkv&play_token=oCgZPBqVwL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cVOIgHjvOwhgrqKiiUKVwEt83FY.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Tyler Perry: Pour solde de tout compte (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829955.mkv&play_token=3MCUV6LSxu&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Trois mille ans à t'attendre (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829954.mkv&play_token=4FnxeLqzfM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Trap (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829953.mkv&play_token=Dj1DjrYbXl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Transformers : Rise of the Beasts (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829952.mkv&play_token=9C0WKA7TS9&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ TR (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829951.mkv&play_token=xTA7kQSW0M&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ TON NOL OU LE MIEN (2004)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829950.mkv&play_token=61n9wYY2Bx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ To the Moon (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829949.mkv&play_token=MBnX4sRMix&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Woman in the Yard (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829948.mkv&play_token=wuWRUF8SOM&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Underdoggs (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829947.mkv&play_token=4ozoW6prdZ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ THE INSIDER (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829946.mkv&play_token=ixyzoZX1ir&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Gray in Between (2002)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829945.mkv&play_token=IG5tfXNa5X&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ The Forgiven (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829944.mkv&play_token=2qA9mhlpni&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Making The Flash: Worlds Collide (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829943.mkv&play_token=6dbpNLPuoJ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ THE.CROW (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829942.mkv&play_token=4OhJbPQ3Wa&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Survivre (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829941.mkv&play_token=J0bGxrfMwv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AiSmfZ6Dql9YmjEjnkOqhxM1HhD.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Spirited (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829940.mkv&play_token=ky7kDVwG0e&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/guBY8Kdp1DSJWw29QowTRauNYjV.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Speak No Evil (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829939.mkv&play_token=FdcPBlIBpz&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4J9rjaDTLlSsh6jBqSfdbgpF9FX.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Space Cadet (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829938.mkv&play_token=06kog65JkI&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xpdM0RDM6lWgtLsYVb1XpYmNxzd.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Sniper: G.R.I.T. (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829937.mkv&play_token=sZkGa2YEJE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3kbtoJw6ZN0UUQhSuiRbAatr2kV.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Smile (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829936.mkv&play_token=UfoBhC7Vd9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bZQweCDilXNvF8KuaEHcghM3Nwf.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Smile 2 (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829935.mkv&play_token=ftBT94pBe9&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ckx7WbMUFnREYMTP7Q4HmHQckGZ.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Shotgun Wedding (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829934.mkv&play_token=lN59ugDTTZ&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYpgR4xxSxMAVrANP4oo_hohIPdcPIwHkc_jC8lW8an2uyXdAkaPod4LI&s=10" group-title="FR┃ 4K HDR10+",FR-4K┃ SHE.SAID (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829933.mkv&play_token=Z4Xf03qfpR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/51CqiKVStZ2YPx64iPs3LDDiQnt.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Seul sur Mars (2015)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829932.mkv&play_token=Z14Wl9fAk4&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMGU0ZTgyNWItODM1NS00ZTY3LTgyMjAtNmJlYTYzNjc4ZjkyXkEyXkFqcGc@._V1_QL75_UX190_CR0,0,190,281_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ SELF RELIANCE JAMAIS SEUL (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829931.mkv&play_token=ZFp6LYK4KX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/waiygotg4N9BoLWIbrd3tzhaPks.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Base Secrète (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829930.mkv&play_token=XwJai2YXZX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dnO98gmVLXO1QRsFzmgCCZTcSGe.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Scream VI (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829929.mkv&play_token=CNqbV3AUOa&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aCy61aU7BMG7SfhkaAaasS0KzUO.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Sayen (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829928.mkv&play_token=SWTSgDSgE2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/45hVacMx3m0nzRwKiCG66en2A1r.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Sans un bruit : Jour 1 (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829927.mkv&play_token=SWawqWjc9k&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bDkdcKOFSUaeQLgX3HuDXmxaq1d.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Cours  ma jolie  cours. (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829926.mkv&play_token=GHRtaGx97O&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilHG4EayOVoYeKqslspY3pR4wzC.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Run (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829925.mkv&play_token=jv5P6NhfFY&type=movie
+#EXTINF:-1 tvg-logo="https://fr.web.img3.acsta.net/img/64/a6/64a6ac15dc89c5f3840020424ef8468d.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ ROSARIO VOSTFR (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829924.mkv&play_token=qutiOOHgNj&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BODVkYjlkM2UtNWVlMS00N2U1LTgxOTYtODlmNmE1YTgzMjczXkEyXkFqcGc@._V1_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ ROAD HOUSE (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829923.mkv&play_token=Me9oj7afbN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oJQdLfrpl4CQsHAKIxd3DJqYTVq.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Ricky Stanicky (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829922.mkv&play_token=raumSOx0yF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eGkaZomqTkCZkKjVTFCj6Sqt3PJ.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Renfield (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829921.mkv&play_token=S1Q31pv3zL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fdKZmSQHD17JjGUYkluhpttgJRi.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Raymond & Ray (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829920.mkv&play_token=fZySuRaSoH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ovHxxphDgjyEpYriDoGoIHfrdZL.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Quelqu'un que j'ai bien connu (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829919.mkv&play_token=Ro7ryn9Wgl&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ucO3NFIvMff71cBRR5EgYXPKWMC.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Perfect Addiction (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829918.mkv&play_token=mpJIb6Hkn3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ylr0lRmfpmTzTI7A4J7UDjuO71F.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Novembre (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829917.mkv&play_token=FhaB0Jyj0I&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tRNPOTxo6HDulYoDhwJ9CF0apXf.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Night Swim (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829916.mkv&play_token=TWuL5Oz2WR&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYzk4NTAxNGQtY2JhMC00YjQ4LTllOTktMjBjODFkNGNhODI1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ NI CHANES NI MATRES (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829915.mkv&play_token=HczJzTIweA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wdbiMjXd4CxPfCx4r4Jfy8cGec0.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ My Policeman (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829914.mkv&play_token=PpBzPAB6DN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yFmGIHZsSzLScB2WFGUlzTqIpYr.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Music Hole (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829913.mkv&play_token=yxSUGFC6WM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jbOSUAWMGzGL1L4EaUF8K6zYFo7.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Mufasa : Le Roi Lion (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829912.mkv&play_token=1Q8skg9t2I&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gjYuYabv5iyiIXqQaXMN6uNbsic.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Mothers' Instinct (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829911.mkv&play_token=qt75JJsvNA&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/u3yozs3oGY0ubwf4cKQKOMWqNx3.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Mon oncle Frank (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829910.mkv&play_token=XnnAa1y0Bo&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5acwhiThQjCYrqggJ00HXyWZq27.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ My Dear Future Me (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829909.mkv&play_token=NueMhUdY45&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BOTYwZDlmNzAtYjM2Mi00Y2UwLWI5NGUtMTJjYWE3YzM4OTVhXkEyXkFqcGc@._V1_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ MON ESPION 2 LA CIT TERNELLE (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829908.mkv&play_token=XZwxOcbuar&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/HuUEvkjw8NVg8DJELJnQVhseW9.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Vogelvlucht (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829907.mkv&play_token=akdPA5KGFU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vjAMj81oYBryzGBhJk4gcK0M636.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Marlowe (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829906.mkv&play_token=PZKrOBzubS&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jaYmP4Ct8YLnxWAW2oYkUjeXtzm.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Marcel  le coquillage (avec ses chaussures) (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829905.mkv&play_token=OyvL0ao9MH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lXfETghKc1YTrGgOJfg1CdO3dio.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Lilo & Stitch (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829904.mkv&play_token=P4VkcuPJYv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ivXtvzfliGvoJ1DhSHIGyYBToWe.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Licorice Pizza (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829903.mkv&play_token=4G9HNE0v7W&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRly8xc4FPUGE_kKvGz1nnEEB2tCFI_n2XmqLhQ7JSxW3g36q0NCnUjstU&s=10" group-title="FR┃ 4K HDR10+",FR-4K┃ LI A DU MAL (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829902.mkv&play_token=TXPAhIYwEL&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZWVlNjM0YzYtODVlZC00ZDUyLWI3MjMtYjU2MzRjY2E5ZjNhXkEyXkFqcGc@._V1_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ LHEUREUSE LUE (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829901.mkv&play_token=oH9Z6ewoO3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yIXICkqthsqbNtvtEd6rpIt3cT4.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ L'Exorcisme de ma meilleure amie (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829900.mkv&play_token=zrXxvQD2hC&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BN2NlNjY5MWItYjYzMy00ZDZmLWJiYzYtMzcxMDM5NDRkZmRhXkEyXkFqcGc@._V1_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ LEURS ENFANTS APRS EUX (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829899.mkv&play_token=3TMlqhMoVZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8Y4XOIWhpOvSOEn8XrxbkH9yAXO.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Voyeurs (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829898.mkv&play_token=BYV1kYgoW1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mmaz2IESTJkKf77tSOKZ3PxV7NN.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Infallibles (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829897.mkv&play_token=2KarSuorr8&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlGsXRQ7_A8bHn1APZN-B3h96UewzI_q073i9IdPTwzSUc0hYNQRzVHuH6&s=10" group-title="FR┃ 4K HDR10+",FR-4K┃ LES DSACCORDS DU CUR (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829896.mkv&play_token=F6qOmY736g&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tjNuMuNAeKQ5pgbHe6blJR3HoYG.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Les Cartes du mal (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829895.mkv&play_token=I5glF02Wia&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN1uNBG9mjcQiu60O4A03j7nKE2tyZH3B5hZ9lYqnMTuYil0z5eamUpXau&s=10" group-title="FR┃ 4K HDR10+",FR-4K┃ LES BARBARES (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829894.mkv&play_token=FD2rlp8ye1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n6YuufL2cR15ikStkPFmz3tBxeW.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ De Foute Jongens (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829893.mkv&play_token=nasEWpTRmq&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zgH8Ej50n2cvJCMJrxd4twEwSqz.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Samaritain (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829892.mkv&play_token=d0EG3EVvNN&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hAT4nOUdgHfLq1VcTy73QPe43LJ.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Robot sauvage (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829891.mkv&play_token=sFes5I1xuW&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eTPBizhkX6B9NgzPzkhVIOvwXxZ.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Remplaçant (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829890.mkv&play_token=MhoLUFKoOs&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/130H1gap9lFfiTF9iDrqNIkFvC9.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Pire Voisin au monde (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829889.mkv&play_token=6Tw7e6DwhK&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/S/pv-target-images/64f9dd5d610e69ff926c05e421c7b352ec8c7cceb95d024cf2003cca4e4587d6.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ LE MINISTRE DE LA SALE GUERRE (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829888.mkv&play_token=RAsfpjfMxe&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fPtUgMcLIboqlTlPrq0bQpKK8eq.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ The Menu (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829887.mkv&play_token=uAuuUIX6vR&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lhExfe0yTZL2DRVkou9hnNlOcc9.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Mauvais oeil (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829886.mkv&play_token=O6X8SJ83bX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a6welBP7DtjHDsr6fwT5IuCS33f.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Livre de Catherine (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829885.mkv&play_token=JtNnk4Rb4q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/280oDNVaSywOFGWKwM9THBeZkJo.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Autumn and the Black Jaguar (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829884.mkv&play_token=zzwnwBthdC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/g4tMniKxol1TBJrHlAtiDjjlx4Q.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Couteau par la lame (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829883.mkv&play_token=Q6JUxaYlbC&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xv7UDA0ayc6DGhrebMyZcuvQS7J.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Comte de Monte-Cristo (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829882.mkv&play_token=p7xBzGOab2&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vLKsSOCASmJU6oUbiE2msiDsSmF.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Lady Scorpions (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829881.mkv&play_token=hpnfVEJs7g&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThmvbjxTAKlq7RKTvwJQtOf6RCpSrPm17uIikbmFCsk-5pawVNeH4K10Rh&s=10" group-title="FR┃ 4K HDR10+",FR-4K┃ LA ZONE DINTRT (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829880.mkv&play_token=swtTZCvJiv&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMzAzODg1MTUtNDljYS00OWZjLTlkYTQtMGY2ZTI0ZDU2YTk1XkEyXkFqcGc@._V1_QL75_UX190_CR0,0,190,281_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ LA VIE MA VIE (2017)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829879.mkv&play_token=mbMWf9rPW8&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYmU1Mjg3ODMtMTA2MS00NzVmLThiODctZmU1OTNjOTg3OTNiXkEyXkFqcGc@._V1_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ LA TRAVERSE CAUSEWAY (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829878.mkv&play_token=jYftLbkqlX&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mINJaa34MtknCYl5AjtNJzWj8cD.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ La Reine des neiges II (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829877.mkv&play_token=UUx9ctMrUN&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BNzdmYTE5MjQtMmQ3Yi00ZjgyLTk1NWQtMDQ5Yzk4YmM3ODgwXkEyXkFqcGc@._V1_QL75_UX190_CR0,2,190,281_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ LA REINE DES NEIGES (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829876.mkv&play_token=PGDOu3nGuM&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMWUwNGFkOTgtYmE4NS00ZmVlLThkYWYtYzkxZDc0NWJkNWMzXkEyXkFqcGc@._V1_QL75_UY281_CR14,0,190,281_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ LA PETITE (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829875.mkv&play_token=DT3UIkLcgM&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2o4FBP0smFXvhBE6CKm2isn2IBw.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ La Couleur pourpre (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829874.mkv&play_token=XiU3yCDD3A&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qpPMewlugFaejXjz4YNDnpTniFX.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Krypto et les Super-Animaux (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829873.mkv&play_token=2zgNvpIPUw&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dm06L9pxDOL9jNSK4Cb6y139rrG.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Knock at the Cabin (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829872.mkv&play_token=txu2fWyriT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qjEzlTLyeDba1yqF7lZQrbRjlR6.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Kinds of Kindness (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829871.mkv&play_token=YOSYVK07UQ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Jeux de guerre (1992)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829870.mkv&play_token=Fc7VZRJyPk&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ JEU DE RLE (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829869.mkv&play_token=lPrI6c8BY4&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Jerry & Marge Go Large (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829868.mkv&play_token=ckkNM7pzhP&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Iron Man 3 (2013)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829867.mkv&play_token=0a2VugW8eO&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ IMAX CAPTAIN AMERICA BRAVE NEW WORLD (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829866.mkv&play_token=YmHSkE6NsR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ I'm Your Woman (2020)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829865.mkv&play_token=bgV9WUOBdV&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ ILS TAIENT UN SEUL HOMME THE BOYS IN THE BOAT (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829864.mkv&play_token=Z3obRvMvYe&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ I Wanna Dance with Somebody (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829863.mkv&play_token=UISpolBKa8&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Hurry Up Tomorrow (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829862.mkv&play_token=MPqJofdRJx&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ House of Spoils (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829861.mkv&play_token=pfaYHaFQDC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ HORIZON UNE SAGA AMRICAINE CHAPITRE 1 (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829860.mkv&play_token=dnu2Utb861&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Holland (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829859.mkv&play_token=DoUYXmd9p5&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Où sont les hommes ? (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829858.mkv&play_token=xx0dzzk4PC&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ HERE LES PLUS BELLES ANNES DE NOTRE VIE (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829857.mkv&play_token=KG53v6ExNh&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ym7K1GT8ffMM179srQT6WFn0z3Y.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Hawa (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829856.mkv&play_token=mbFh3dMgTF&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n7dgMQh2jaDtKXtXZXCheiKPVR0.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Harold en het magische paarse krijtje (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829855.mkv&play_token=WPN5nnfRyd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oHhD5jD4S5ElPNNFCDKXJAzMZ5h.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Goodnight Mommy (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829854.mkv&play_token=8xar1kBsZ3&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gUPnmDkNRSLFynbpNw9VJrYBEgT.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Gladiator II (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829853.mkv&play_token=42VIikQAvg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xP1GXV1gms9b5BpHZP7S8qs8FO.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Gigi & Nate (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829852.mkv&play_token=SSWkKG3Z1z&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeSnPBU_p-kpXC5r1xsKgki3h-hrD_vjMOcfWoBorSOkSBG_m_tR9vAixM&s=10" group-title="FR┃ 4K HDR10+",FR-4K┃ GARFIELD HROS MALGR LUI (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829851.mkv&play_token=Kzy3F6EwgC&type=movie
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNcGOBG-oIUySeDQcFnm3E5kXLTehOqzHF9Mp_3zcdERibNoqubaBM76E&s=10" group-title="FR┃ 4K HDR10+",FR-4K┃ FUSION (2003)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829850.mkv&play_token=8zkevOoHOL&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lo5mfglsGeMYmAkSRXs9DATNJxk.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Freaky Tales (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829849.mkv&play_token=oWWLQmsXEH&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ucgzejQtypWik9dIpIjMISpGIyD.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Ferrari (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829848.mkv&play_token=RDVHWSPW4t&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wIeC7vIPSezTJcFsATAZkRMV0TZ.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Fast & Furious X (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829847.mkv&play_token=XEeP2MzaBZ&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kMOqbt2cdWryPJIrxnwzplPNmF6.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Fancy Dance (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829846.mkv&play_token=1rHkORKtvs&type=movie
+#EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BMjljZGY0MWMtNzgyNy00MDc2LWIwZDEtYzNhMzk5Y2M3NmZjXkEyXkFqcGc@._V1_.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ EVERYTHINGS GOING TO BE GREAT VOSTFR (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829845.mkv&play_token=iTKfmkp34J&type=movie
+#EXTINF:-1 tvg-logo="https://fr.web.img3.acsta.net/pictures/23/06/13/10/45/4427962.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ EN EAUX TRS TROUBLES (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829844.mkv&play_token=I7wYnLDE8X&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iZvzMpREGiqDQ5eYbx8z70qPgst.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Émily  criminelle malgré elle (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829843.mkv&play_token=caRWH7SYqE&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ EMILIA PREZ (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829842.mkv&play_token=BkcWW2VBEh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Emergency (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829841.mkv&play_token=0AJI6tDMzn&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Emancipation (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829840.mkv&play_token=7MWDQMxOUS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ DUNE DEUXIME PARTIE (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829839.mkv&play_token=524aoeBXe2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Drive-Away Dolls (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829838.mkv&play_token=TF1wLs2qbl&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Don't Make Me Go (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829837.mkv&play_token=K5aiUSk4la&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Die Hart: The Movie (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829836.mkv&play_token=dEP8FDKJxf&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ DIE HART 2 DIE HARTER (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829835.mkv&play_token=JLHqXEoG9o&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Destination Finale : Bloodlines (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829834.mkv&play_token=VjaH1Rmeqj&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Descendants : L’Ascension de Red (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829833.mkv&play_token=Jgonf2PDIs&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ DEMAIN CEST AUJOURDHUI VOSTFR (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829832.mkv&play_token=6WWWm7MMvU&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ DEAR SANTA (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829831.mkv&play_token=f05hBEBzSS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ DDI (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829830.mkv&play_token=rRkZKgFQpE&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ COUP DE THTRE (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829829.mkv&play_token=k9TsJ63umk&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ CONTRESENS (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829828.mkv&play_token=Q7ilP6iSmS&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Civil War (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829827.mkv&play_token=MBQYFlUDnR&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Cellar Door (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829826.mkv&play_token=L9Im4VKeH1&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Canary Black (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829825.mkv&play_token=1c9cPvAAFh&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Brittany Runs a Marathon (2019)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829824.mkv&play_token=LcWUk5733G&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Bonjour Tristesse (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829823.mkv&play_token=Z5JnP6j87Z&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Blitz (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829822.mkv&play_token=XwlUZScOvY&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Black Adam (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829821.mkv&play_token=sZeARBZqPp&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Bingo Hell (2021)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829820.mkv&play_token=45N7UMb0i2&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Beetlejuice Beetlejuice (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829819.mkv&play_token=l0nqHlTh6n&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Bagman (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829818.mkv&play_token=dxArXXdGf7&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Back to Black (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829817.mkv&play_token=wPNhIdY3y6&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Arthur  malédiction (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829816.mkv&play_token=M7bgdzFbqQ&type=movie
+#EXTINF:-1 tvg-logo="" group-title="FR┃ 4K HDR10+",FR-4K┃ Argylle (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829815.mkv&play_token=BXe3MuH50Q&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ZjOG0RZlOM6YBiVdDbINadSxS4.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Argentine  1985 (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829814.mkv&play_token=GFDTk7JKFj&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y1zseasmkIWs2IKIIVQOU5UuwaK.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Apocalypse Z : le début de la fin (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829813.mkv&play_token=fJIZufi25S&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2hq8EKF6kaUyOxB9KhmIb5JUxEe.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Ant-Man et la Guêpe : Quantumania (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829812.mkv&play_token=u8zPL2XWt1&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AoVl7S2fFhPylmh1EZQJ264IqZ8.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Amsterdam (2022)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829811.mkv&play_token=evRh8NMAVv&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jvJukGb6ZkUlcsETYx4PTrGQPdX.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Alerte Amber (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829810.mkv&play_token=SqU0jH6Myb&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8GynOD6XB3HOKJ20c0KIut9iUux.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Alma & the Wolf (2025)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829809.mkv&play_token=ekWaOWHhtU&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xmDypImhT0OOloQIj3JLslUrBw8.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Alien : Romulus (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829808.mkv&play_token=cKvlWkqqfd&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6JQu7F1YCPm2ylTTmpxrspwoAFA.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Air (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829807.mkv&play_token=SoxqhTq1Xi&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qvpOyAuB86vvCRK16WZGUwGioSd.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Abigail (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829806.mkv&play_token=XUszGWA6tg&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gM3mJvKZnngO2ErJbt2lysoAoA0.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Tom Brady à tout prix (2023)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829805.mkv&play_token=3QyYf67mmE&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3T8LGcTIXttCqGpMCdCA1NI109s.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Le Prix de la Rédemption (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829804.mkv&play_token=wRwv6SBupT&type=movie
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/muc6iqZBPFPJNyPkerwKayZwBQ7.jpg" group-title="FR┃ 4K HDR10+",FR-4K┃ Joker: Folie à Deux (2024)
+http://nexusconnects.org:80/play/movie.php?mac=A0:BB:3E:03:BA:6C&stream=1829803.mkv&play_token=q4iZKd3Gw5&type=movie
